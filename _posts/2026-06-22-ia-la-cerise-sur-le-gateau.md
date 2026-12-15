@@ -11,7 +11,7 @@ excerpt: "95 % des PME ne sont pas prêtes pour l'IA. Pas à cause d'un manque d
 image: "/assets/img/blog/26-ia-la-cerise-sur-le-gateau/logo_1024.webp"
 active: true
 parent_category: data
-category_label: Intelligence Artificielle
+category_label: Intelligence artificielle
 ---
 
 Laurent est un dirigeant de PME industrielle en Lot-et-Garonne qui a décidé début 2025 d'intégrer l'IA dans son pilotage. 
@@ -53,7 +53,7 @@ Vous ne vous trompez plus tout seul. Vous vous trompez avec une technologie soph
 
 Voici une situation type. Une PME de commerce connecte un outil d'analyse à sa base clients pour préparer une campagne de fidélisation. La base contient 8 clients. L'outil génère une analyse en quelques secondes. Le rapport est propre, les chiffres précis.
 
-![Analyse clients sans filtre — 8 clients, CA total 177 900 €](/assets/img/blog/26-ia-la-cerise-sur-le-gateau/1-sans-filtre.webp){: width="415" height="310" loading="lazy" decoding="async"}
+![Analyse clients sans filtre : 8 clients, CA total 177 900 €](/assets/img/blog/26-ia-la-cerise-sur-le-gateau/1-sans-filtre.webp){: width="415" height="310" loading="lazy" decoding="async"}
 *l'outil analyse 8 clients pour un CA total de 177 900 €.*
 
 Pierre Lefèvre, 22 800 € de CA, 3e "meilleur client". Sauf que Pierre Lefèvre a passé sa dernière commande en novembre 2024 et ne répond plus aux emails depuis six mois. Il est parti chez un concurrent. Sa fiche n'a jamais été marquée inactive dans le système, mais ça, on ne le voit pas ici.
@@ -62,7 +62,7 @@ La campagne de fidélisation va lui être envoyée. Classé priorité par l'outi
 
 Maintenant, regardez la même base avec la colonne "Actif" visible :
 
-![Analyse clients avec filtre — 5 clients actifs, CA réel 124 600 €](/assets/img/blog/26-ia-la-cerise-sur-le-gateau/2-avec-filtre.webp){: width="492" height="268" loading="lazy" decoding="async"}
+![Analyse clients avec filtre : 5 clients actifs, CA réel 124 600 €](/assets/img/blog/26-ia-la-cerise-sur-le-gateau/2-avec-filtre.webp){: width="492" height="268" loading="lazy" decoding="async"}
 *5 clients actifs réels, CA = 124 600 €. Les lignes en rouge (Lefèvre, Rousseau, Petit) représentent 53 300 € analysés par erreur,  des clients qui ne commandent plus.*
 
 La réalité : 5 clients actifs, 124 600 € de CA. **53 300 €, soit 30 % du total, étaient des fantômes dans la base.** L'outil a parfaitement exécuté sa tâche. Sur des données qui ne reflétaient plus la réalité depuis des mois.
@@ -88,7 +88,7 @@ La PME qui adoptera vraiment l'IA avec succès n'est pas nécessairement celle q
 
 Il n'y a pas de mystère sur ce qu'il faut construire avant d'intégrer l'IA. Il y a quatre couches. Elles ne sont pas optionnelles, et leur ordre compte.
 
-**Couche 1 — Des données propres et fiables.**
+**Couche 1 : Des données propres et fiables.**
 Un client, une fiche. 
 Un produit, une référence. 
 Une facture, une seule source de vérité. 
@@ -98,15 +98,15 @@ L'IA ne peut pas corriger ça, elle part de là et fait avec.
 Selon une étude Experian menée auprès d'entreprises françaises, **19 % des données sont estimées erronées en moyenne** et **66 % des organisations n'ont aucune approche centralisée** pour gérer la qualité de leurs données [4]. 
 Ce n'est pas un problème de grandes entreprises : c'est la réalité de la plupart des PME qui n'ont jamais fait d'audit data.
 
-**Couche 2 — Des outils interconnectés qui se parlent.**
+**Couche 2 : Des outils interconnectés qui se parlent.**
 Votre comptabilité, votre CRM, votre outil de gestion de stock ou de chantiers, ils contiennent chacun une partie de la vérité. L'IA a besoin d'une vue d'ensemble cohérente. Si ces outils fonctionnent en silos, l'IA voit des fragments, pas un tableau. 
 Elle vous donnera des recommandations partielles, parfois contradictoires, sans vous prévenir qu'il manque la moitié du contexte.
 
-**Couche 3 — Des process rationalisés et documentés.**
+**Couche 3 : Des process rationalisés et documentés.**
 L'IA peut vous aider à suivre un process. Elle ne peut pas inventer un process qui n'existe pas. Si la façon de traiter une commande ou de qualifier un prospect dépend de la personne du jour, ou n'a jamais été formalisée, l'IA reproduit l'aléatoire. 
 Pire : elle le systématise à grande échelle.
 
-**Couche 4 — Des indicateurs utiles et actionnables.**
+**Couche 4 : Des indicateurs utiles et actionnables.**
 Qu'est-ce que vous mesurez vraiment ? 
 Pas juste le chiffre d'affaires global, mais : 
 - les marges par famille de produits, 
@@ -233,21 +233,21 @@ La promesse était belle, la démo convaincante, l'abonnement accessible. Mais i
 
 Construire le gâteau, données fiables, outils connectés, process documentés, indicateurs qui ont du sens, c'est un investissement qui rapporte même sans IA. Et quand l'IA arrive dessus, elle peut enfin tenir. Elle vous rend plus pertinent, plus rapide, plus lucide dans vos décisions. Parce qu'elle amplifie quelque chose de solide.
 
-L'outil n'est jamais la difficulté. La difficulté, c'est de savoir dans quel ordre avancer — et d'avoir quelqu'un qui comprend votre métier pour poser les bonnes fondations.
+L'outil n'est jamais la difficulté. La difficulté, c'est de savoir dans quel ordre avancer, et d'avoir quelqu'un qui comprend votre métier pour poser les bonnes fondations.
 
 
 ---
 
 ## Sources
 
-[1] Agence IA — "Agents IA spécialisés finance : l'avantage méconnu pour PME et dirigeants", 2026 — <https://www.agence-ia.com/blog/agents-ia-specialises-finance-lavantage-meconnu-pour-pme-et-dirigeants-guide-inedit-pour-bien-choisir-son-agence-en-2026/>
+[1] Agence IA, "Agents IA spécialisés finance : l'avantage méconnu pour PME et dirigeants", 2026, <https://www.agence-ia.com/blog/agents-ia-specialises-finance-lavantage-meconnu-pour-pme-et-dirigeants-guide-inedit-pour-bien-choisir-son-agence-en-2026/>
 
-[2] IBM Institute for Business Value — "The True Cost of Poor Data Quality", IBM — <https://www.ibm.com/think/insights/cost-of-poor-data-quality>
+[2] IBM Institute for Business Value, "The True Cost of Poor Data Quality", IBM, <https://www.ibm.com/think/insights/cost-of-poor-data-quality>
 
-[3] Direction générale des Entreprises — Baromètre France Num 2025 : le numérique et l'intelligence artificielle dans les TPE et PME — <https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2025-le>
+[3] Direction générale des Entreprises, Baromètre France Num 2025 : le numérique et l'intelligence artificielle dans les TPE et PME, <https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2025-le>
 
-[4] Experian Marketing Services / Comarketing-News — "La mauvaise qualité des données pénalise les entreprises françaises" — <https://comarketing-news.fr/la-mauvaise-qualite-des-donnees-penalise-les-entreprises-francaises/>
+[4] Experian Marketing Services / Comarketing-News, "La mauvaise qualité des données pénalise les entreprises françaises", <https://comarketing-news.fr/la-mauvaise-qualite-des-donnees-penalise-les-entreprises-francaises/>
 
-[5] Gartner — "Data Quality Remains BI and Analytics Leaders' Biggest Challenge" (cité via IBM Think, 2021) — données de mauvaise qualité coûtent en moyenne 12,9 millions de dollars par an aux organisations — <https://www.ibm.com/think/insights/cost-of-poor-data-quality>
+[5] Gartner, "Data Quality Remains BI and Analytics Leaders' Biggest Challenge" (cité via IBM Think, 2021). Les données de mauvaise qualité coûtent en moyenne 12,9 millions de dollars par an aux organisations. <https://www.ibm.com/think/insights/cost-of-poor-data-quality>
 
-[6] Quel-ERP — "Échec ERP en 2026 : les erreurs fréquentes et comment les éviter" — <https://www.quel-erp.com/magazine/echec-erp-en-2026-les-erreurs-frequentes-et-comment-les-eviter/>
+[6] Quel-ERP, "Échec ERP en 2026 : les erreurs fréquentes et comment les éviter", <https://www.quel-erp.com/magazine/echec-erp-en-2026-les-erreurs-frequentes-et-comment-les-eviter/>

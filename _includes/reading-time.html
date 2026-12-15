@@ -1,0 +1,15 @@
+{%- comment -%}
+  Temps de lecture réel, sur 200 mots par minute, blocs de code non comptés.
+  Usage : {% include reading-time.html content=post.content %}
+  Depuis une page, pas depuis un article : Jekyll n'a pas encore converti le
+  contenu des autres articles à ce moment-là.
+{%- endcomment -%}
+{%- assign rt_words = 0 -%}
+{%- assign rt_parts = include.content | split: '<pre' -%}
+{%- for rt_part in rt_parts -%}
+{%- assign rt_text = rt_part | split: '</pre>' | last | strip_html | number_of_words -%}
+{%- assign rt_words = rt_words | plus: rt_text -%}
+{%- endfor -%}
+{%- assign rt_min = rt_words | plus: 199 | divided_by: 200 -%}
+{%- if rt_min < 1 -%}{%- assign rt_min = 1 -%}{%- endif -%}
+{{- rt_min -}}

@@ -4,7 +4,7 @@
       "id": 1,
       "label": "Saisie et récupération des informations",
       "axis_weight": 25,
-      "step_title": "Comment récupérez-vous les informations utiles à votre activité ?",
+      "step_title": "D’où viennent vos informations ?",
       "questions": [
         {
           "id": 1,

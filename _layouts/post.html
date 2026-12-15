@@ -10,7 +10,7 @@ layout: default
 </div>
 
 <!-- Post Hero -->
-<header class="post-hero" {% if page.image %}style="--hero-img: url('{{ page.image | relative_url }}')"{% endif %}>
+<header class="post-hero">
   <div class="post-hero__noise" aria-hidden="true"></div>
   <div class="post-hero__mesh" aria-hidden="true"></div>
 
@@ -31,12 +31,10 @@ layout: default
           {% if page.category_label %}
           <span class="post-hero__category-pill">{{ page.category_label }}</span>
           {% endif %}
-          {% if page.read_time %}
           <span class="post-hero__readtime">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            {{ page.read_time }}
+            {% include reading-time.html content=content %} min de lecture
           </span>
-          {% endif %}
         </div>
 
         <h1 class="post-hero__title">{{ page.title }}</h1>
@@ -48,7 +46,7 @@ layout: default
         <div class="post-hero__footer">
           <div class="post-hero__author">
             <div class="post-hero__avatar" aria-hidden="true">
-              <img src="{{ '/assets/img/Photo_profil-960.webp' | relative_url }}" alt="" width="44" height="44" decoding="async">
+              <img src="{{ '/assets/img/Photo_profil-96.webp' | relative_url }}" alt="" width="44" height="44" decoding="async">
             </div>
             <div class="post-hero__author-info">
               <span class="post-hero__author-name">{{ page.author | default: g.author.name }}</span>
@@ -74,7 +72,11 @@ layout: default
       {% if page.image %}
       <div class="post-hero__right">
         <div class="post-hero__img-frame">
-          <img src="{{ page.image | relative_url }}" alt="{{ page.title }}" loading="eager" width="560" height="360">
+          {% comment %} Masquée sous 900 px : sur mobile, un pixel transparent évite de télécharger l'image {% endcomment %}
+          <picture>
+            <source media="(max-width: 900px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+            {% include components/cover-img.html src=page.image alt=page.image_alt sizes="440px" loading="eager" priority="high" %}
+          </picture>
           <div class="post-hero__img-glow" aria-hidden="true"></div>
         </div>
       </div>
@@ -132,6 +134,11 @@ layout: default
       <!-- ── Contenu principal ── -->
       <div class="post-content" id="postContent">
 
+        <!-- Sommaire repliable, mobile et tablette (rempli par main.js) -->
+        <details class="post-toc-mobile" id="postTocMobile" hidden>
+          <summary>Sommaire de l'article</summary>
+        </details>
+
         {{ content }}
 
         <!-- CTA de fin d'article : Talend pour la catégorie talend-talaxie, Diagnostic sinon -->
@@ -162,7 +169,7 @@ layout: default
         <div class="post-author-bio reveal" aria-label="À propos de l'auteur">
           <div class="post-author-bio__inner">
             <div class="post-author-bio__avatar">
-              <img src="{{ '/assets/img/Photo_profil-960.webp' | relative_url }}" alt="Martial Bodet, consultant data BM Data" width="48" height="48" loading="lazy">
+              <img src="{{ '/assets/img/Photo_profil-96.webp' | relative_url }}" alt="Martial Bodet, consultant data BM Data" width="48" height="48" loading="lazy">
             </div>
             <div class="post-author-bio__content">
               <p class="post-author-bio__name">Martial Bodet</p>
@@ -210,7 +217,7 @@ layout: default
         <h2>Cet article vous a inspiré ?</h2>
         <p>Découvrez comment ces idées pourraient s'appliquer concrètement à votre entreprise.</p>
         <div class="cta-actions">
-          <a href="{{ '/contact/' | relative_url }}" class="btn btn-gold btn-lg">Prendre rendez-vous</a>
+          <a href="{{ '/contact/' | relative_url }}" class="btn btn-gold btn-lg">Réserver un échange gratuit</a>
           <a href="{{ '/blog/' | relative_url }}" class="btn btn-outline">Voir tous les articles</a>
         </div>
       </div>
@@ -232,9 +239,20 @@ layout: default
       <h2>D'autres articles qui pourraient vous intéresser</h2>
     </div>
     <div class="grid grid-auto">
-      {% assign recent_posts = site.posts | where_exp: "p", "p.url != page.url" | limit: 3 %}
-      {% for post in recent_posts %}
-      {% include components/post-card.html post=post %}
+      {% comment %} 3 articles au plus : même thème d'abord, puis même univers, puis les plus récents {% endcomment %}
+      {% assign same_label = site.posts | where: "category_label", page.category_label %}
+      {% assign same_parent = site.posts | where: "parent_category", page.parent_category %}
+      {% assign candidates = same_label | concat: same_parent | concat: site.posts %}
+      {% assign shown = page.url | append: "|" %}
+      {% assign shown_count = 0 %}
+      {% for post in candidates %}
+        {% assign marker = post.url | append: "|" %}
+        {% unless shown contains marker %}
+          {% include components/post-card.html post=post %}
+          {% assign shown = shown | append: marker %}
+          {% assign shown_count = shown_count | plus: 1 %}
+        {% endunless %}
+        {% if shown_count == 3 %}{% break %}{% endif %}
       {% endfor %}
     </div>
     <div class="section-footer">

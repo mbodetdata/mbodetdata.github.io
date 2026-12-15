@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "FAQ — Automatisation, migration, BI"
+title: "FAQ : Automatisation, migration, BI"
 description: "Réponses aux questions les plus fréquentes sur les services de BM Data : budget, durée, outils, compatibilité, approche. Tout ce que vous voulez savoir avant de nous contacter."
 permalink: /faq/
 body_class: "page-faq"
@@ -49,7 +49,7 @@ body_class: "page-faq"
           </div>
           <div class="stat-divider" aria-hidden="true"></div>
           <div class="stat-pill">
-            <span class="stat-number">0€</span>
+            <span class="stat-number">24 h</span>
             <span class="stat-label">pour répondre</span>
           </div>
         </div>
@@ -89,13 +89,13 @@ body_class: "page-faq"
           <span class="faq-sidebar__label">Catégories</span>
           <div class="faq-filters" role="tablist" aria-label="Filtrer par thème">
             <button class="faq-filter-btn active" type="button" data-category="all" role="tab" aria-selected="true">
-              <span class="faq-filter-icon" aria-hidden="true">◈</span>
+              <span class="faq-filter-icon" aria-hidden="true">{% include components/faq-icon.html id="all" %}</span>
               <span class="faq-filter-name">Toutes les questions</span>
               <span class="faq-filter-count">{{ faq_total_questions }}</span>
             </button>
             {% for cat in d.categories %}
             <button class="faq-filter-btn" type="button" data-category="{{ cat.id }}" role="tab" aria-selected="false">
-              <span class="faq-filter-icon" aria-hidden="true">{% if cat.id == 'general' %}💡{% elsif cat.id == 'offre' %}🎯{% elsif cat.id == 'budget' %}💰{% elsif cat.id == 'process' %}🔄{% elsif cat.id == 'technique' %}⚙️{% else %}✦{% endif %}</span>
+              <span class="faq-filter-icon" aria-hidden="true">{% include components/faq-icon.html id=cat.id %}</span>
               <span class="faq-filter-name">{{ cat.label }}</span>
               <span class="faq-filter-count">{{ cat.questions | size }}</span>
             </button>
@@ -125,7 +125,7 @@ body_class: "page-faq"
         {% assign cat_index = forloop.index0 %}
         <div class="faq-category fade-up" data-category="{{ cat.id }}" id="faqcat-{{ cat.id }}">
           <div class="faq-category__header">
-            <span class="faq-category__icon" aria-hidden="true">{% if cat.id == 'general' %}💡{% elsif cat.id == 'offre' %}🎯{% elsif cat.id == 'budget' %}💰{% elsif cat.id == 'process' %}🔄{% elsif cat.id == 'technique' %}⚙️{% else %}✦{% endif %}</span>
+            <span class="faq-category__icon" aria-hidden="true">{% include components/faq-icon.html id=cat.id %}</span>
             <h2 class="faq-category__title">{{ cat.label }}</h2>
             <span class="faq-category__count" aria-label="{{ cat.questions | size }} questions">{{ cat.questions | size }}</span>
           </div>
@@ -179,7 +179,7 @@ body_class: "page-faq"
         <span class="cta-ring cta-ring--1"></span>
         <span class="cta-ring cta-ring--2"></span>
       </div>
-      <div class="faq-cta__icon" aria-hidden="true">💬</div>
+      <div class="faq-cta__icon" aria-hidden="true">{% include components/faq-icon.html id="contact" %}</div>
       <h2 id="faq-cta-title" class="faq-cta__title">{{ d.cta.title }}</h2>
       <p class="faq-cta__subtitle">{{ d.cta.subtitle }}</p>
       <a href="{{ d.cta.primary.url | relative_url }}" class="btn btn-primary btn-lg faq-cta__btn">

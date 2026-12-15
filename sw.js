@@ -4,12 +4,10 @@
  */
 
 /* Incrémenter à chaque changement de stratégie : l'ancien cache est purgé à l'activation. */
-const CACHE_NAME = 'bmdata-v2';
+const CACHE_NAME = 'bmdata-v3';
 
 const STATIC_ASSETS = [
   '/',
-  '/assets/css/main.css',
-  '/assets/js/main.js',
   '/assets/img/logo_192.png',
   '/assets/img/logo_512.png',
   '/manifest.json'

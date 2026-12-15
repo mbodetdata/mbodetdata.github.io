@@ -217,10 +217,10 @@ Si le calcul penche du bon côté, l'étape suivante est concrète : c'est l'obj
 
 ## Sources
 
-[1] Sage France — *142 jours perdus dans les tâches administratives* : [https://www.sage.com/fr-fr/blog/temps-perdu-taches-administratives-142-jours/](https://www.sage.com/fr-fr/blog/temps-perdu-taches-administratives-142-jours/) — 6 heures perdues par semaine et par PME en tâches administratives sans valeur ajoutée
+[1] Sage France, *142 jours perdus dans les tâches administratives* : [https://www.sage.com/fr-fr/blog/temps-perdu-taches-administratives-142-jours/](https://www.sage.com/fr-fr/blog/temps-perdu-taches-administratives-142-jours/), 6 heures perdues par semaine et par PME en tâches administratives sans valeur ajoutée
 
-[2] CPME — *Rapport d'activité 2025* : [https://www.cpme.fr/publications/rapports-dactivite](https://www.cpme.fr/publications/rapports-dactivite) — 28 % des dirigeants de TPE-PME consacrent au minimum 2 jours par semaine aux tâches administratives
+[2] CPME, *Rapport d'activité 2025* : [https://www.cpme.fr/publications/rapports-dactivite](https://www.cpme.fr/publications/rapports-dactivite), 28 % des dirigeants de TPE-PME consacrent au minimum 2 jours par semaine aux tâches administratives
 
-[3] Forrester Consulting pour Qonto — *Total Economic Impact of Qonto*, mars 2025 : [https://qonto.com/fr/resources/white-paper/total-economic-impact](https://qonto.com/fr/resources/white-paper/total-economic-impact) — ROI de 267 % sur 3 ans, 20 jours de productivité récupérés par an, rentabilité en moins de 6 mois
+[3] Forrester Consulting pour Qonto, *Total Economic Impact of Qonto*, mars 2025 : [https://qonto.com/fr/resources/white-paper/total-economic-impact](https://qonto.com/fr/resources/white-paper/total-economic-impact), ROI de 267 % sur 3 ans, 20 jours de productivité récupérés par an, rentabilité en moins de 6 mois
 
-[4] Baromètre France Num 2024 — [https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2024-perception](https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2024-perception) — 50 % des PME gèrent encore leurs processus à la main ou via des outils non connectés
+[4] Baromètre France Num 2024, [https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2024-perception](https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2024-perception), 50 % des PME gèrent encore leurs processus à la main ou via des outils non connectés

@@ -195,12 +195,12 @@ La vraie question n'est pas "est-ce que j'en ai besoin ?", si vous avez lu jusqu
 
 ## Sources
 
-[1] Algomind.ai — *Comparatif outils BI : 80 % des besoins PME couverts par des outils accessibles* — [https://algomind.ai/ressources/comparatif-outils-bi](https://algomind.ai/ressources/comparatif-outils-bi)
+[1] Algomind.ai, *Comparatif outils BI : 80 % des besoins PME couverts par des outils accessibles*, [https://algomind.ai/ressources/comparatif-outils-bi](https://algomind.ai/ressources/comparatif-outils-bi)
 
-[2] France Num — *Piloter sa TPE/PME avec les données : quel type de solution choisir ?* — [https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/gestion-traitement-et-analyse-des-donnees/piloter-sa-tpe](https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/gestion-traitement-et-analyse-des-donnees/piloter-sa-tpe)
+[2] France Num, *Piloter sa TPE/PME avec les données : quel type de solution choisir ?*, [https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/gestion-traitement-et-analyse-des-donnees/piloter-sa-tpe](https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/gestion-traitement-et-analyse-des-donnees/piloter-sa-tpe)
 
-[3] France Num — *Comment piloter la croissance de son entreprise avec les bons indicateurs de performance ?* — [https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/gestion-traitement-et-analyse-des-donnees/comment](https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/gestion-traitement-et-analyse-des-donnees/comment)
+[3] France Num, *Comment piloter la croissance de son entreprise avec les bons indicateurs de performance ?*, [https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/gestion-traitement-et-analyse-des-donnees/comment](https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/gestion-traitement-et-analyse-des-donnees/comment)
 
-[4] France Num — *Baromètre France Num 2025 : le numérique et l'intelligence artificielle dans les TPE et PME* — [https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2025-le](https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2025-le)
+[4] France Num, *Baromètre France Num 2025 : le numérique et l'intelligence artificielle dans les TPE et PME*, [https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2025-le](https://www.francenum.gouv.fr/guides-et-conseils/strategie-numerique/comprendre-le-numerique/barometre-france-num-2025-le)
 
-[5] Bpifrance Le Lab — *Baromètre TPE-PME : après une année 2025 difficile, l'horizon s'éclaircit timidement pour 2026* — [https://lelab.bpifrance.fr/barometre-tpe-pme-apres-une-annee-2025-difficile-lhorizon-seclaircit-timidement-pour-2026-2/](https://lelab.bpifrance.fr/barometre-tpe-pme-apres-une-annee-2025-difficile-lhorizon-seclaircit-timidement-pour-2026-2/)
+[5] Bpifrance Le Lab, *Baromètre TPE-PME : après une année 2025 difficile, l'horizon s'éclaircit timidement pour 2026*, [https://lelab.bpifrance.fr/barometre-tpe-pme-apres-une-annee-2025-difficile-lhorizon-seclaircit-timidement-pour-2026-2/](https://lelab.bpifrance.fr/barometre-tpe-pme-apres-une-annee-2025-difficile-lhorizon-seclaircit-timidement-pour-2026-2/)

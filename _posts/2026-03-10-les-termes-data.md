@@ -14,7 +14,7 @@ parent_category: data
 category_label: Glossaire
 ---
 
-## Introduction — Quand le vocabulaire bloque plus que la technique
+## Introduction : Quand le vocabulaire bloque plus que la technique
 
 Dans beaucoup d’entreprises, les projets data ne coincent pas d’abord sur l’outil.
 
@@ -883,7 +883,7 @@ Un **token** est un jeton technique utilisé pour authentifier ou autoriser un a
 
 ---
 
-## Conclusion — Un bon projet data commence rarement par un dashboard
+## Conclusion : Un bon projet data commence rarement par un dashboard
 
 Quand on parle data en entreprise, on pense souvent d’abord à l’outil.
 
@@ -948,37 +948,37 @@ Et côté entreprise, sans jargon :
 
 ### Sources officielles
 
-- [Microsoft Learn — Qu’est-ce que Power Query ?](https://learn.microsoft.com/fr-fr/power-query/power-query-what-is-power-query)
-- [Microsoft Learn — Référence DAX](https://learn.microsoft.com/fr-fr/dax/)
-- [Microsoft Learn — Vue d’ensemble de DAX](https://learn.microsoft.com/fr-fr/dax/dax-overview)
-- [Microsoft Learn — Créer des colonnes calculées dans Power BI Desktop](https://learn.microsoft.com/fr-fr/power-bi/transform-model/desktop-calculated-columns)
-- [Microsoft Learn — Tutoriel : créer des mesures dans Power BI Desktop](https://learn.microsoft.com/fr-fr/power-bi/transform-model/desktop-tutorial-create-measures)
-- [Microsoft Learn — Découvrez le schéma en étoile et son importance pour Power BI](https://learn.microsoft.com/fr-fr/power-bi/guidance/star-schema)
-- [Microsoft Learn — Utilisation de DirectQuery dans Power BI Desktop](https://learn.microsoft.com/fr-fr/power-bi/connect-data/desktop-use-directquery)
-- [Microsoft Learn — Configurer une actualisation planifiée dans Power BI](https://learn.microsoft.com/fr-fr/power-bi/connect-data/refresh-scheduled-refresh)
-- [Microsoft Learn — Planification des passerelles de données Power BI](https://learn.microsoft.com/fr-fr/power-bi/guidance/powerbi-implementation-planning-data-gateways)
-- [Microsoft Learn — Espaces de travail dans Power BI](https://learn.microsoft.com/fr-fr/power-bi/collaborate-share/service-new-workspaces)
-- [Qlik / Talend Help — Error handling in Talend Studio](https://help.qlik.com/talend/en-US/studio-user-guide/8.0-R2024-12/error-handling-in-talend-studio)
-- [Qlik / Talend Help — Logs and errors scenarios](https://help.qlik.com/talend/en-US/components/8.0/logs-and-errors/logs-and-errors-scenario)
-- [Qlik / Talend Help — Orchestration components](https://help.qlik.com/talend/en-US/components/8.0/orchestration/orchestration-component)
-- [Qlik / Talend Help — tJoin](https://help.qlik.com/talend/fr-FR/components/8.0/processing/tjoin)
-- [Qlik / Talend Help — tHMap](https://help.qlik.com/talend/fr-FR/components/8.0/data-mapping/thmap)
-- [AWS — Quelle est la différence entre ETL et ELT ?](https://aws.amazon.com/fr/compare/the-difference-between-etl-and-elt/)
-- [AWS — Qu’est-ce qu’un data warehouse ?](https://aws.amazon.com/fr/what-is/data-warehouse/)
-- [IETF — RFC 4180 : Common Format and MIME Type for CSV Files](https://www.rfc-editor.org/rfc/rfc4180)
-- [IETF — RFC 8259 : The JavaScript Object Notation (JSON) Data Interchange Format](https://www.rfc-editor.org/info/rfc8259)
-- [W3C — Extensible Markup Language (XML)](https://www.w3.org/XML/)
-- [IETF — RFC 6749 : The OAuth 2.0 Authorization Framework](https://www.rfc-editor.org/info/rfc6749)
-- [CNIL — Identifier les données personnelles](https://www.cnil.fr/fr/identifier-les-donnees-personnelles)
-- [CNIL — L’anonymisation de données personnelles](https://www.cnil.fr/fr/technologies/lanonymisation-de-donnees-personnelles)
+- [Microsoft Learn : Qu’est-ce que Power Query ?](https://learn.microsoft.com/fr-fr/power-query/power-query-what-is-power-query)
+- [Microsoft Learn : Référence DAX](https://learn.microsoft.com/fr-fr/dax/)
+- [Microsoft Learn : Vue d’ensemble de DAX](https://learn.microsoft.com/fr-fr/dax/dax-overview)
+- [Microsoft Learn : Créer des colonnes calculées dans Power BI Desktop](https://learn.microsoft.com/fr-fr/power-bi/transform-model/desktop-calculated-columns)
+- [Microsoft Learn, Tutoriel : créer des mesures dans Power BI Desktop](https://learn.microsoft.com/fr-fr/power-bi/transform-model/desktop-tutorial-create-measures)
+- [Microsoft Learn : Découvrez le schéma en étoile et son importance pour Power BI](https://learn.microsoft.com/fr-fr/power-bi/guidance/star-schema)
+- [Microsoft Learn : Utilisation de DirectQuery dans Power BI Desktop](https://learn.microsoft.com/fr-fr/power-bi/connect-data/desktop-use-directquery)
+- [Microsoft Learn : Configurer une actualisation planifiée dans Power BI](https://learn.microsoft.com/fr-fr/power-bi/connect-data/refresh-scheduled-refresh)
+- [Microsoft Learn : Planification des passerelles de données Power BI](https://learn.microsoft.com/fr-fr/power-bi/guidance/powerbi-implementation-planning-data-gateways)
+- [Microsoft Learn : Espaces de travail dans Power BI](https://learn.microsoft.com/fr-fr/power-bi/collaborate-share/service-new-workspaces)
+- [Qlik / Talend Help : Error handling in Talend Studio](https://help.qlik.com/talend/en-US/studio-user-guide/8.0-R2024-12/error-handling-in-talend-studio)
+- [Qlik / Talend Help : Logs and errors scenarios](https://help.qlik.com/talend/en-US/components/8.0/logs-and-errors/logs-and-errors-scenario)
+- [Qlik / Talend Help : Orchestration components](https://help.qlik.com/talend/en-US/components/8.0/orchestration/orchestration-component)
+- [Qlik / Talend Help : tJoin](https://help.qlik.com/talend/fr-FR/components/8.0/processing/tjoin)
+- [Qlik / Talend Help : tHMap](https://help.qlik.com/talend/fr-FR/components/8.0/data-mapping/thmap)
+- [AWS : Quelle est la différence entre ETL et ELT ?](https://aws.amazon.com/fr/compare/the-difference-between-etl-and-elt/)
+- [AWS : Qu’est-ce qu’un data warehouse ?](https://aws.amazon.com/fr/what-is/data-warehouse/)
+- [IETF, RFC 4180 : Common Format and MIME Type for CSV Files](https://www.rfc-editor.org/rfc/rfc4180)
+- [IETF, RFC 8259 : The JavaScript Object Notation (JSON) Data Interchange Format](https://www.rfc-editor.org/info/rfc8259)
+- [W3C : Extensible Markup Language (XML)](https://www.w3.org/XML/)
+- [IETF, RFC 6749 : The OAuth 2.0 Authorization Framework](https://www.rfc-editor.org/info/rfc6749)
+- [CNIL : Identifier les données personnelles](https://www.cnil.fr/fr/identifier-les-donnees-personnelles)
+- [CNIL : L’anonymisation de données personnelles](https://www.cnil.fr/fr/technologies/lanonymisation-de-donnees-personnelles)
 
 ### Sources BMData
 
-- [BMData — Accueil](https://bmdata.fr/)
-- [BMData — Prestations](https://bmdata.fr/services/)
-- [BMData — Réalisations data & automatisation](https://bmdata.fr/realisations/)
-- [BMData — Talend/Talaxie : comment les entreprises automatisent leurs données sans infrastructure complexe](https://bmdata.fr/blog/utilisation-talend/)
-- [BMData — API vs Webhook : comprendre la différence et implémenter un webhook sécurisé avec Talaxie](https://bmdata.fr/blog/API-et-Webhook-talaxie-esb/)
-- [BMData — Talaxie : sécuriser l’entrée du pipeline avec tSchemaComplianceCheck](https://bmdata.fr/blog/tSchemaComplianceCheck/)
-- [BMData — Talaxie : bien configurer tWriteJSONField et le JSON Tree](https://bmdata.fr/blog/tWriteJSONField/)
-- [BMData — Migration de Talend Open Studio vers Talaxie : guide complet en 8 étapes](https://bmdata.fr/blog/migration-talend-vers-talaxie/)
+- [BMData : Accueil](https://bmdata.fr/)
+- [BMData : Prestations](https://bmdata.fr/services/)
+- [BMData : Réalisations data & automatisation](https://bmdata.fr/realisations/)
+- [BMData, Talend/Talaxie : comment les entreprises automatisent leurs données sans infrastructure complexe](https://bmdata.fr/blog/utilisation-talend/)
+- [BMData, API vs Webhook : comprendre la différence et implémenter un webhook sécurisé avec Talaxie](https://bmdata.fr/blog/API-et-Webhook-talaxie-esb/)
+- [BMData, Talaxie : sécuriser l’entrée du pipeline avec tSchemaComplianceCheck](https://bmdata.fr/blog/tSchemaComplianceCheck/)
+- [BMData, Talaxie : bien configurer tWriteJSONField et le JSON Tree](https://bmdata.fr/blog/tWriteJSONField/)
+- [BMData, Migration de Talend Open Studio vers Talaxie : guide complet en 8 étapes](https://bmdata.fr/blog/migration-talend-vers-talaxie/)

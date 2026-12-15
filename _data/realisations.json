@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "Réalisations — Automatisation, migration et reporting pour TPE/PME | BM Data",
-    "description": "Projets data menés par Martial Bodet pour des TPE, PME et grands comptes : automatisation, migration de données, tableaux de bord et connexion d'outils, avec BM Data ou en expérience antérieure."
+    "title": "Réalisations : automatisation, migration et reporting pour TPE/PME | BM Data",
+    "description": "Projets data menés par Martial Bodet pour des TPE, PME et grands comptes : automatisation, migration de données, tableaux de bord et connexion d'outils, avec BM Data ou en expérience antérieure."
   },
   "hero": {
     "eyebrow": "Réalisations",
     "title": "Des réalisations concrètes en automatisation, migration et reporting",
-    "subtitle": "Des projets menés pour des TPE et PME sur des enjeux concrets : supprimer les ressaisies, sécuriser un changement d'outil, fiabiliser les données et mieux piloter l'activité. Les projets marqués « Avant BM Data » ont été réalisés en tant que salarié, avant la création de BM Data : je les présente pour illustrer mon expérience."
+    "subtitle": "Des projets menés pour des TPE et PME sur des enjeux concrets : supprimer les ressaisies, sécuriser un changement d'outil, fiabiliser les données et mieux piloter l'activité. Les projets marqués « Avant BM Data » ont été réalisés en tant que salarié, avant la création de BM Data : je les présente pour illustrer mon expérience."
   },
   "filters": [
     "Tous",
@@ -26,7 +26,7 @@
       "category": "Automatisation",
       "tags": ["Talend", "FTP", "Sage"],
       "challenge": "Cinq magasins, cinq exports de caisse et plus aucune vue comptable consolidée depuis le mois de mars. Les fichiers ne pouvaient pas être intégrés en l'état par la comptabilité.",
-      "solution": "Un traitement quotidien qui récupère les exports des 5 caisses, les consolide et produit deux livrables : un fichier d'intégration comptable et un classeur de suivi par magasin.",
+      "solution": "Un traitement quotidien qui récupère les exports des 5 caisses, les consolide et produit deux livrables : un fichier d'intégration comptable et un classeur de suivi par magasin.",
       "results": [
         { "value": "5 magasins", "label": "consolidés dans un traitement quotidien" },
         { "value": "Vue comptable rétablie", "label": "après plusieurs mois d'interruption" },
@@ -70,7 +70,7 @@
       "category": "Formation",
       "tags": ["Power BI", "Power Query", "DAX"],
       "challenge": "L'équipe devait reprendre la main sur des rapports Power BI développés par d'autres, sans en maîtriser la construction ni les choix de modélisation.",
-      "solution": "Un parcours de 21 heures en 6 demi-journées, construit sur un fil rouge unique qui suit la chaîne de production réelle d'un projet Power BI : préparer, modéliser, calculer, restituer, publier.",
+      "solution": "Un parcours de 21 heures en 6 demi-journées, construit sur un fil rouge unique qui suit la chaîne de production réelle d'un projet Power BI : préparer, modéliser, calculer, restituer, publier.",
       "results": [
         { "value": "21 heures", "label": "en 6 demi-journées, sur les données de l'entreprise" },
         { "value": "Autonomie", "label": "sur les rapports déjà en production" },
@@ -94,7 +94,7 @@
       "challenge": "Chaque intervention planifiée dans Cadulis était recopiée à la main dans l'outil de facturation. Une heure par jour, et le risque d'erreur de copier-coller qui va avec.",
       "solution": "Une interconnexion entre Cadulis et Pennylane qui génère les brouillons de facture pré-remplis à partir des données réelles de l'intervention.",
       "results": [
-        { "value": "1 h/jour → 15 min", "label": "de contrôle au lieu de saisie" },
+        { "value": "1 h/jour → 15 min", "label": "de contrôle au lieu de saisie" },
         { "value": "Zéro copier-coller", "label": "les erreurs de recopie disparaissent" },
         { "value": "Facturation plus rapide", "label": "donc encaissée plus tôt" }
       ],
@@ -162,7 +162,7 @@
       "challenge": "Le pilotage financier devait être fiabilisé à partir d'une centralisation des données et d'automatisations limitant les doubles saisies.",
       "solution": "Centralisation sur Azure, automatisations et tableau de bord Power BI pour fiabiliser le pilotage financier sans doubles saisies.",
       "results": [
-        { "value": "Centralisé", "label": "toutes les données au même endroit" },
+        { "value": "Données centralisées", "label": "toutes au même endroit" },
         { "value": "Sans doubles saisies", "label": "processus plus fluides" },
         { "value": "Pilotage fiabilisé", "label": "lecture financière plus robuste" }
       ],
@@ -187,7 +187,7 @@
       "results": [
         { "value": "SLA pilotés", "label": "vision claire des engagements" },
         { "value": "Backlog suivi", "label": "lecture consolidée de l'activité support" },
-        { "value": "Plus rapide", "label": "priorisation des actions facilitée" }
+        { "value": "Priorités plus claires", "label": "pour décider des actions à mener" }
       ],
       "quote": null,
       "quote_author": null,
@@ -232,7 +232,7 @@
       "solution": "Passage d'Oracle vers MongoDB pour sécuriser des données médicales sensibles et améliorer la performance au quotidien.",
       "results": [
         { "value": "Migration sécurisée", "label": "données médicales sensibles mieux protégées" },
-        { "value": "Plus performant", "label": "usage quotidien amélioré" },
+        { "value": "Meilleures performances", "label": "au quotidien" },
         { "value": "Zéro perte", "label": "continuité garantie pendant la transition" }
       ],
       "quote": null,
@@ -301,8 +301,8 @@
       "solution": "Mise en place de flux d'automatisation pour connecter les logiciels clients au TMS OneWorld de façon fiable.",
       "results": [
         { "value": "Échanges fiables", "label": "connexion sécurisée avec le TMS" },
-        { "value": "Connecté", "label": "liaison entre logiciels clients et OneWorld" },
-        { "value": "Automatisé", "label": "traitements plus robustes" }
+        { "value": "Logiciels reliés", "label": "ceux des clients et OneWorld" },
+        { "value": "Traitements automatisés", "label": "et plus robustes" }
       ],
       "quote": null,
       "quote_author": null,
@@ -323,9 +323,9 @@
       "challenge": "Dans un contexte multi-clients, les flux devaient être standardisés et surveillés en continu pour éviter les ruptures d'exploitation.",
       "solution": "Flux standardisés avec supervision continue et alertes automatiques pour sécuriser un environnement WMS IzyPro.",
       "results": [
-        { "value": "Standardisé", "label": "flux homogénéisés entre systèmes" },
-        { "value": "Supervisé", "label": "suivi continu de l'exploitation" },
-        { "value": "Alerté", "label": "détection automatique des anomalies" }
+        { "value": "Flux standardisés", "label": "un même cadre entre les systèmes" },
+        { "value": "Suivi en continu", "label": "de l'exploitation" },
+        { "value": "Alertes automatiques", "label": "en cas d'anomalie" }
       ],
       "quote": null,
       "quote_author": null,
@@ -346,7 +346,7 @@
       "challenge": "Les flux WMS devaient être maintenus et optimisés pour réduire les incidents et préserver la continuité des opérations logistiques.",
       "solution": "Maintenance et optimisation des flux WMS Reflex pour réduire les incidents et améliorer la continuité des opérations.",
       "results": [
-        { "value": "Optimisé", "label": "flux WMS plus stables" },
+        { "value": "Flux WMS optimisés", "label": "et plus stables" },
         { "value": "Moins d'incidents", "label": "exploitation mieux sécurisée" },
         { "value": "Continuité", "label": "opérations logistiques mieux maintenues" }
       ],
@@ -359,10 +359,10 @@
     }
   ],
   "cta": {
-    "title": "Votre besoin ressemble à l'un de ces cas ?",
+    "title": "Votre besoin ressemble à l'un de ces cas ?",
     "subtitle": "Parlons de votre contexte. Je peux vous aider sur des sujets de migration, d'automatisation, de connexion d'outils ou de reporting avec une approche concrète et adaptée à votre situation.",
     "primary": {
-      "label": "Discuter de mon projet",
+      "label": "Réserver un échange gratuit",
       "url": "/contact/"
     },
     "secondary": {

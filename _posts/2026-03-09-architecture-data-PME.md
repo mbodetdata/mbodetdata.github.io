@@ -14,7 +14,7 @@ parent_category: data
 category_label: Architecture
 ---
 
-## Introduction — Le vrai problème n’est souvent pas le dashboard
+## Introduction : Le vrai problème n’est souvent pas le dashboard
 
 Dans beaucoup de PME, un projet BI démarre de manière très pragmatique.
 
@@ -375,34 +375,34 @@ Tu n’as pas besoin de tout refaire d’un coup.
 
 Le plus efficace est souvent de procéder par étapes.
 
-### Étape 1 — Identifier les sources critiques
+### Étape 1 : Identifier les sources critiques
 {: .post-h4}
 
 Commence par les 2 ou 3 sources qui alimentent les indicateurs les plus importants.
 
-### Étape 2 — Sortir les transformations du dashboard
+### Étape 2 : Sortir les transformations du dashboard
 {: .post-h4}
 
 Tout ce qui relève du nettoyage, du rapprochement ou de la normalisation doit migrer vers le pipeline.
 
-### Étape 3 — Créer une base centrale simple
+### Étape 3 : Créer une base centrale simple
 {: .post-h4}
 
 Même une base relationnelle bien structurée peut déjà faire une énorme différence.
 
-### Étape 4 — Brancher la BI sur des tables préparées
+### Étape 4 : Brancher la BI sur des tables préparées
 {: .post-h4}
 
 Le dashboard doit lire des données déjà stabilisées, pas improviser leur préparation.
 
-### Étape 5 — Ajouter des logs et un minimum d’historique
+### Étape 5 : Ajouter des logs et un minimum d’historique
 {: .post-h4}
 
 C’est souvent ce qui fait la différence entre un pipeline “qui marche aujourd’hui” et un pipeline maintenable.
 
 ---
 
-## FAQ — Architecture data, ETL et BI en PME
+## FAQ : Architecture data, ETL et BI en PME
 
 ### Faut-il une architecture data complète dès le début ?
 {: .post-h4}
@@ -486,8 +486,8 @@ Si tu veux aller au-delà des concepts et structurer un cas réel :
 
 - [Services Talend & Talaxie](/services/)
 - [Services Power BI](/services/)
-- [UBA : centralisation Azure, automatisations Talend et pilotage Power BI](/portfolio/uba-data-automation.html) — la chaîne Sources → ETL → Base → BI de bout en bout
-- [SOFIPEL : interconnexion API KeplerVo vers une base MySQL](/portfolio/sofipel-interconnexion-keplervo.html) — consolider plusieurs systèmes en une vue unique (expérience antérieure à BM Data)
+- [UBA : centralisation Azure, automatisations Talend et pilotage Power BI](/portfolio/uba-data-automation.html) : la chaîne Sources → ETL → Base → BI de bout en bout
+- [SOFIPEL : interconnexion API KeplerVo vers une base MySQL](/portfolio/sofipel-interconnexion-keplervo.html) : consolider plusieurs systèmes en une vue unique (expérience antérieure à BM Data)
 - [Voir des réalisations concrètes](/realisations/)
 
 ---
@@ -531,10 +531,10 @@ Tu peux aussi :
 
 ## Sources
 
-- [Microsoft Learn — Architecture de solution BI dans le Centre d’excellence](https://learn.microsoft.com/fr-fr/power-bi/guidance/center-of-excellence-business-intelligence-solution-architecture)
-- [Microsoft Learn — Découvrez le schéma en étoile et son importance pour Power BI](https://learn.microsoft.com/fr-fr/power-bi/guidance/star-schema)
-- [Microsoft Learn — DirectQuery dans Power BI](https://learn.microsoft.com/fr-fr/power-bi/connect-data/desktop-directquery-about)
-- [Qlik / Talend Help — Architecture fonctionnelle de Talend Data Integration](https://help.qlik.com/talend/fr-FR/studio-getting-started-guide-data-integration/8.0/functional-architecture)
-- [Qlik / Talend Help — Gestion des erreurs dans Studio Talend](https://help.qlik.com/talend/fr-FR/studio-user-guide/8.0-R2024-10/error-handling-in-talend-studio)
-- [AWS — Qu’est-ce que l’ETL ?](https://aws.amazon.com/fr/what-is/etl/)
-- [AWS — ETL et ELT : différence entre les approches de traitement des données](https://aws.amazon.com/fr/compare/the-difference-between-etl-and-elt/)
+- [Microsoft Learn : Architecture de solution BI dans le Centre d’excellence](https://learn.microsoft.com/fr-fr/power-bi/guidance/center-of-excellence-business-intelligence-solution-architecture)
+- [Microsoft Learn : Découvrez le schéma en étoile et son importance pour Power BI](https://learn.microsoft.com/fr-fr/power-bi/guidance/star-schema)
+- [Microsoft Learn : DirectQuery dans Power BI](https://learn.microsoft.com/fr-fr/power-bi/connect-data/desktop-directquery-about)
+- [Qlik / Talend Help : Architecture fonctionnelle de Talend Data Integration](https://help.qlik.com/talend/fr-FR/studio-getting-started-guide-data-integration/8.0/functional-architecture)
+- [Qlik / Talend Help : Gestion des erreurs dans Studio Talend](https://help.qlik.com/talend/fr-FR/studio-user-guide/8.0-R2024-10/error-handling-in-talend-studio)
+- [AWS : Qu’est-ce que l’ETL ?](https://aws.amazon.com/fr/what-is/etl/)
+- [AWS, ETL et ELT : différence entre les approches de traitement des données](https://aws.amazon.com/fr/compare/the-difference-between-etl-and-elt/)

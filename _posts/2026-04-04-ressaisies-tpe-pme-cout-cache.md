@@ -260,7 +260,7 @@ Oui. France Num explique que l’automatisation est aujourd’hui plus accessibl
 
 ### Faut-il changer tous ses logiciels pour automatiser ?
 
-Non. Dans beaucoup de cas, le premier gain vient d’une meilleure circulation des informations entre les outils déjà en place. L’objectif n’est pas forcément de tout remplacer, mais d’éviter une ressaisie inutile ou de simplifier une étape importante. Et si un changement de logiciel devient inévitable, [changer de logiciel sans perdre ses données est tout à fait maîtrisable](/blog/changer-logiciel-sans-perdre-donnees-pme/) — à condition de bien préparer la migration.
+Non. Dans beaucoup de cas, le premier gain vient d’une meilleure circulation des informations entre les outils déjà en place. L’objectif n’est pas forcément de tout remplacer, mais d’éviter une ressaisie inutile ou de simplifier une étape importante. Et si un changement de logiciel devient inévitable, [changer de logiciel sans perdre ses données est tout à fait maîtrisable](/blog/changer-logiciel-sans-perdre-donnees-pme/), à condition de bien préparer la migration.
 
 ### Par quoi commencer si on ne sait pas quoi automatiser ?
 

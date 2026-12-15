@@ -13,7 +13,7 @@ parent_category: talend-talaxie
 category_label: ESB
 ---
 
-## Introduction — Tu passes côté émetteur
+## Introduction : Tu passes côté émetteur
 
 Dans la **partie 1**, tu as mis en place la réception d’un webhook sécurisé :
 
@@ -101,9 +101,9 @@ C’est lui qui fabrique et envoie le webhook. Il va :
 
 **Flux cible :**
 
-[Job Talaxie — `Emetteur`]  
+[Job Talaxie : `Emetteur`]  
 &nbsp;&nbsp;&nbsp;&nbsp;↓ `POST` JSON + `X-Signature-256: sha256=<hex>`  
-[Job Talaxie — `Receveur`]
+[Job Talaxie : `Receveur`]
 
 Tu peux exécuter les deux :
 - sur le **même runtime** (lab rapide),
@@ -148,7 +148,7 @@ import javax.crypto.Mac;
 import javax.crypto.spec.SecretKeySpec;
 
 /**
- * Routine Talend — Signature & vérification HMAC (générique)
+ * Routine Talend : Signature & vérification HMAC (générique)
  *
  * Principe
  * --------
@@ -284,9 +284,9 @@ public class HmacSig {
 
 ## Créer un job `Receveur`
 
-L’objectif de ce job est simple : **recevoir** le webhook et **vérifier** la signature HMAC, comme en partie 1 — mais avec un setup minimal pour le lab.
+L’objectif de ce job est simple : **recevoir** le webhook et **vérifier** la signature HMAC, comme en partie 1, mais avec un setup minimal pour le lab.
 
-### Étape 1 — Dupliquer le job de la partie 1
+### Étape 1 : Dupliquer le job de la partie 1
 
 1) Duplique le job créé en partie 1.  
 2) Garde uniquement **une seule route / une seule branche**.  
@@ -303,7 +303,7 @@ C’est indispensable, parce que la signature HMAC doit être calculée sur ces 
 
 ![tRestRequest - Une seule route]({{ '/assets/img/blog/11-esb-api-webhook-partie-2/1-receveur-trestrequest-schema.webp' | relative_url }}){: alt="tRESTRequest, une route, le webhook Talaxie" loading="lazy" decoding="async" width="532" height="391"}
 
-### Étape 2 — Adapter le `tJava` (vérification de signature)
+### Étape 2 : Adapter le `tJava` (vérification de signature)
 
 Dans la partie 1, tu avais déjà une vérification HMAC côté serveur.  
 Ici, l’idée est simplement de **basculer sur la routine `HmacSig`**.
@@ -332,7 +332,7 @@ import java.nio.charset.StandardCharsets;
 ~~~ java
 
 /**
- * tJava (Talend) — Vérification de signature HMAC-SHA256 (générique)
+ * tJava (Talend) : Vérification de signature HMAC-SHA256 (générique)
  *
  * Objectif
  * --------
@@ -393,7 +393,7 @@ System.out.println(
 );
 ~~~
 
-### Étape 3 — Adapter le `tExtractJSONFields`
+### Étape 3 : Adapter le `tExtractJSONFields`
 
 Dernière étape côté `Receveur` : adapter l’extraction JSON.
 
@@ -432,7 +432,7 @@ Son rôle est volontairement minimal : il **fabrique** une requête valide, la *
 
 ---
 
-### Étape 1 — Construire le JSON (payload)
+### Étape 1 : Construire le JSON (payload)
 
 On part sur un payload très simple, avec 4 champs :
 
@@ -455,7 +455,7 @@ Objectif : obtenir un JSON qui sera envoyé **tel quel** au `Receveur`.
 
 ---
 
-### Étape 2 — Calculer la signature HMAC-SHA256
+### Étape 2 : Calculer la signature HMAC-SHA256
 
 Ici, tu signes le payload avant de l’envoyer.  
 La signature doit être calculée sur le **body brut (bytes)** : exactement ce qui sera envoyé au `Receveur`.
@@ -477,7 +477,7 @@ Il te reste à l’appeler depuis `Emetteur` :
 ~~~java
 
 /**
- * tJava (Talend) — Génération d'une signature HMAC-SHA256 pour appel webhook
+ * tJava (Talend) : Génération d'une signature HMAC-SHA256 pour appel webhook
  *
  * Objectif
  * --------
@@ -553,7 +553,7 @@ Ce code s’appuie sur **5 variables de contexte**. Tu dois donc les créer (et 
 
 ---
 
-### Étape 3 — Appeler l’endpoint via `tRESTClient`
+### Étape 3 : Appeler l’endpoint via `tRESTClient`
 
 Dernière étape côté `Emetteur` : envoyer le webhook au job `Receveur`.
 
@@ -602,7 +602,7 @@ Objectif : valider deux comportements simples.
 
 ---
 
-#### Test 1 — Secret correct
+#### Test 1 : Secret correct
 
 **Résultat attendu : `200`**
 
@@ -614,7 +614,7 @@ Côté `Receveur`, tu dois voir que la requête est acceptée et que le JSON est
 
 ---
 
-#### Test 2 — Secret incorrect
+#### Test 2 : Secret incorrect
 
 **Résultat attendu : `401`**
 
@@ -632,7 +632,7 @@ Côté `Receveur`, tu dois voir le rejet :
 
 ---
 
-#### Test 3 — JSON modifié (même “sens”, bytes différents)
+#### Test 3 : JSON modifié (même “sens”, bytes différents)
 
 **Résultat attendu : `401`**
 
@@ -732,10 +732,10 @@ Tu sais :
 
 ### Sources
 
-- [RFC 2104 — HMAC](https://datatracker.ietf.org/doc/html/rfc2104)
-- [GitHub — Webhook events and payloads](https://docs.github.com/en/webhooks/webhook-events-and-payloads) *(référence “industrie”, même si ici on utilise `X-Signature-256`)*
-- [GitHub — Validating webhook deliveries](https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries) *(principe HMAC + body brut)*
-- [Oracle Java — `javax.crypto.Mac`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/javax/crypto/Mac.html)
-- [Talend/Qlik — `tRESTClient`](https://help.qlik.com/talend/en-US/components/8.0/esb-rest/trestclient)
-- [OWASP — REST Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html)
-- [OWASP — Message Replay Vulnerabilities](https://scs.owasp.org/SCWE/SCSVS-COMM/SCWE-022/)
+- [RFC 2104 : HMAC](https://datatracker.ietf.org/doc/html/rfc2104)
+- [GitHub : Webhook events and payloads](https://docs.github.com/en/webhooks/webhook-events-and-payloads) *(référence “industrie”, même si ici on utilise `X-Signature-256`)*
+- [GitHub : Validating webhook deliveries](https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries) *(principe HMAC + body brut)*
+- [Oracle Java : `javax.crypto.Mac`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/javax/crypto/Mac.html)
+- [Talend/Qlik : `tRESTClient`](https://help.qlik.com/talend/en-US/components/8.0/esb-rest/trestclient)
+- [OWASP : REST Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html)
+- [OWASP : Message Replay Vulnerabilities](https://scs.owasp.org/SCWE/SCSVS-COMM/SCWE-022/)

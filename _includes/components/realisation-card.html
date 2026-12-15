@@ -55,7 +55,9 @@
   <div class="rc-body">
     <p class="rc-eyebrow">{{ p.sector }}</p>
     <h{{ rc_h }} class="rc-title">{{ p.title }}</h{{ rc_h }}>
-    <p class="rc-desc">{{ p.challenge | truncate: 115 }}</p>
+    {% comment %} Première phrase entière : jamais de texte coupé en plein milieu {% endcomment %}
+    {% assign rc_first = p.challenge | split: '. ' | first | strip %}
+    <p class="rc-desc">{{ rc_first }}{% unless rc_first contains '.' %}.{% endunless %}</p>
 
     {% if p.tools %}
     <div class="rc-tools" aria-label="Outils utilisés">

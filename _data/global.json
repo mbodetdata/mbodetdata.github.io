@@ -2,11 +2,12 @@
   "site_name": "BM Data",
   "tagline": "Moins de ressaisies. Des chiffres fiables. Un pilotage clair.",
   "baseline": "Automatisation · Migration · Reporting pour TPE/PME",
-  "description": "BM Data aide les TPE et PME à gagner du temps, fiabiliser leurs données et mieux piloter leur activité — sans complexité inutile.",
+  "description": "BM Data aide les TPE et PME à gagner du temps, fiabiliser leurs données et mieux piloter leur activité, sans complexité inutile.",
   "contact": {
     "email": "contact@bmdata.fr",
     "phone": "+33 (0)6 70 21 09 28",
     "phone_display": "06 70 21 09 28",
+    "phone_link": "+33670210928",
     "address": "Agen",
     "region": "Lot-et-Garonne (47)",
     "full_address": "Agen, 47000, France"
@@ -29,10 +30,15 @@
   },
   "hub": {
     "url": "https://hub.bmdata.fr",
-    "label": "Accéder au Hub BM Data"
+    "label": "Ma carte de visite numérique"
+  },
+  "google_reviews": {
+    "endpoint": "https://n8n.bmdata.fr/webhook/avis-google",
+    "profile_url": "https://share.google/VnpW1SoaNpHHkCVau",
+    "review_url": "https://g.page/r/CcLasPGQn6PUEBM/review"
   },
   "footer": {
-    "copyright": "BM Data — Tous droits réservés",
+    "copyright": "BM Data. Tous droits réservés.",
     "legal_url": "/mentions-legales/",
     "privacy_url": "/politique-de-confidentialite/"
   }

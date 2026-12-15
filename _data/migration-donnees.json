@@ -1,18 +1,18 @@
 {
   "meta": {
     "title": "Migration de données sans perte pour TPE et PME",
-    "description": "Vous changez de logiciel et vous craignez de perdre votre historique ? Je reprends vos données de l'ancien outil vers le nouveau : inventaire, transposition, contrôles et bascule maîtrisée. Devis sous 24 h."
+    "description": "Vous changez de logiciel et vous craignez de perdre votre historique ? Je reprends vos données de l'ancien outil vers le nouveau : inventaire, transposition, contrôles et bascule maîtrisée. Devis sous 24 h."
   },
   "hero": {
     "eyebrow": "Migration de données",
     "title_lead": "Changer de logiciel",
     "title_accent": "sans laisser vos données derrière vous",
-    "subtitle": "Le nouvel outil vous plaît, c'est la reprise de l'existant qui bloque. Historique client, factures, catalogue, champs maison : je m'occupe du transfert, des contrôles et de la bascule.",
+    "subtitle": "Le nouvel outil vous plaît, c'est la reprise de l'existant qui bloque. Historique client, factures, catalogue, champs maison : je m'occupe du transfert, des contrôles et de la bascule.",
     "pills": [
       "Historique conservé",
       "Rejouée à blanc avant la bascule",
       "Agen et partout en France",
-      "Devis sous 24 h"
+      "Devis sous 24 h"
     ]
   },
   "intro": {
@@ -63,7 +63,7 @@
       {
         "number": "1",
         "title": "Inventorier l'existant",
-        "description": "Ce qu'il y a réellement dans l'ancien système : volumes, champs effectivement utilisés, doublons, données mortes. C'est souvent la première fois que quelqu'un regarde vraiment."
+        "description": "Ce qu'il y a réellement dans l'ancien système : volumes, champs effectivement utilisés, doublons, données mortes. C'est souvent la première fois que quelqu'un regarde vraiment."
       },
       {
         "number": "2",
@@ -85,7 +85,7 @@
   "tools": {
     "eyebrow": "Sur votre existant",
     "title": "La reprise s'adapte à vos deux outils",
-    "text": "Une migration dépend de ce que l'ancien système accepte de rendre et de ce que le nouveau accepte de recevoir. Entre les deux, tout est affaire de transformation : c'est là que se trouve le vrai travail, et il ne dépend pas d'une technologie en particulier.",
+    "text": "Une migration dépend de ce que l'ancien système accepte de rendre et de ce que le nouveau accepte de recevoir. Entre les deux, tout est affaire de transformation : c'est là que se trouve le vrai travail, et il ne dépend pas d'une technologie en particulier.",
     "groups": [
       {
         "label": "Extraction et transformation",
@@ -100,11 +100,11 @@
         "items": ["API REST", "Imports natifs", "Connecteurs éditeur", "EDI"]
       }
     ],
-    "note": "L'éditeur de votre nouvel outil propose souvent une reprise standard. Quand elle suffit, je vous le dis. Mon travail commence là où elle s'arrête : les champs personnalisés, l'historique complet, et tout ce qui n'entre pas dans son modèle d'import."
+    "note": "L'éditeur de votre nouvel outil propose souvent une reprise standard. Quand elle suffit, je vous le dis. Mon travail commence là où elle s'arrête : les champs personnalisés, l'historique complet, et tout ce qui n'entre pas dans son modèle d'import."
   },
   "cases": {
     "title": "Des migrations déjà menées",
-    "subtitle": "Bases de données, boutique en ligne, applicatif métier : le contexte change, la méthode reste la même.",
+    "subtitle": "Bases de données, boutique en ligne, applicatif métier : le contexte change, la méthode reste la même.",
     "ids": [
       "frele-loup-migration-prestashop",
       "eiffage-migration-medicale",
@@ -142,28 +142,28 @@
     "title": "Questions fréquentes",
     "items": [
       {
-        "q": "Combien de temps dure une migration ?",
-        "a": "De quelques jours pour une reprise simple à plusieurs semaines quand les modèles de données diffèrent beaucoup ou que l'historique est volumineux. Ce qui allonge le délai, ce n'est presque jamais le transfert lui-même : ce sont les décisions à prendre sur les cas particuliers."
+        "q": "Combien de temps dure une migration ?",
+        "a": "De quelques jours pour une reprise simple à plusieurs semaines quand les modèles de données diffèrent beaucoup ou que l'historique est volumineux. Ce qui allonge le délai, ce n'est presque jamais le transfert lui-même : ce sont les décisions à prendre sur les cas particuliers."
       },
       {
-        "q": "Peut-on continuer à travailler pendant la migration ?",
+        "q": "Peut-on continuer à travailler pendant la migration ?",
         "a": "Oui. Le travail de préparation et les migrations à blanc se font sans toucher à votre système en production. Seule la bascule finale demande un créneau, généralement en fin de semaine ou en période creuse."
       },
       {
-        "q": "Que deviennent les données qu'on ne migre pas ?",
+        "q": "Que deviennent les données qu'on ne migre pas ?",
         "a": "Elles ne disparaissent pas. On les sort dans un format lisible et durable, consultable en cas de besoin ou de contrôle. Reprendre dix ans d'historique dans un outil de production coûte souvent plus cher que de l'archiver proprement."
       },
       {
-        "q": "Et si la bascule se passe mal ?",
-        "a": "C'est justement le rôle des migrations à blanc : au moment de la vraie bascule, l'opération a déjà été jouée plusieurs fois. L'ancien système reste par ailleurs accessible en lecture le temps que vous ayez confiance dans le nouveau."
+        "q": "Et si la bascule se passe mal ?",
+        "a": "C'est justement le rôle des migrations à blanc : au moment de la vraie bascule, l'opération a déjà été jouée plusieurs fois. L'ancien système reste par ailleurs accessible en lecture le temps que vous ayez confiance dans le nouveau."
       }
     ]
   },
   "cta": {
-    "title": "Qu'est-ce qui vous retient de changer d'outil ?",
-    "subtitle": "Un échange de 30 minutes suffit à savoir ce qui est récupérable dans votre ancien système, et à quel coût. Gratuit, sans engagement.",
+    "title": "Qu'est-ce qui vous retient de changer d'outil ?",
+    "subtitle": "Un échange de 30 minutes suffit à savoir ce qui est récupérable dans votre ancien système, et à quel coût. Gratuit, sans engagement.",
     "primary": {
-      "label": "Demander un devis",
+      "label": "Parler de mon projet",
       "url": "/contact/?service=migration"
     },
     "secondary": {

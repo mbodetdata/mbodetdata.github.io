@@ -203,7 +203,7 @@ Résultat :
 
 ## 4.4 Pas à pas : intégrer tSchemaComplianceCheck dans ton job
 
-### Pré-requis — Définition des schémas d’entrée
+### Pré-requis : Définition des schémas d’entrée
 
 #### Personnes
 
@@ -233,7 +233,7 @@ Schéma strict (contrat métier) :
 
 ---
 
-### Étape 1 — Lecture tolérante de `personnes.csv`
+### Étape 1 : Lecture tolérante de `personnes.csv`
 
 - Ajoute un `tFileInputDelimited`,
 - Séparateur `;`,
@@ -241,7 +241,7 @@ Schéma strict (contrat métier) :
 - Encodage UTF-8,
 - Schéma : permissif (tout en String).
 
-### Étape 2 — Lecture tolérante de `adresses.csv`
+### Étape 2 : Lecture tolérante de `adresses.csv`
 
 Effectue exactement la même configuration que pour l’étape 1, mais avec le fichier adresses.
 
@@ -251,7 +251,7 @@ Normalement, tu devrais obtenir quelque chose qui ressemble à ceci :
 
 ---
 
-### Étape 3 — Ajouter `tSchemaComplianceCheck`
+### Étape 3 : Ajouter `tSchemaComplianceCheck`
 
 Pour tes deux sous-jobs, ajoute `tSchemaComplianceCheck` :
 
@@ -284,7 +284,7 @@ Pour le flux Reject, reste en **Built-in** :
 
 ---
 
-### Étape 4 — Exploiter le Reject
+### Étape 4 : Exploiter le Reject
 
 Pour l’instant, les rejets sont affichés via un `tLogRow`.
 
@@ -339,7 +339,7 @@ et tu la paieras en production.
 👉 Tu passes d’un ETL qui subit…  
 à un ETL **qui protège la PROD**.
 
-Et si ton pipeline doit produire du JSON après cette validation, [tWriteJSONField](/blog/tWriteJSONField/) est l’étape suivante naturelle — avec un guide complet pour maîtriser le JSON Tree sans se prendre les pieds dedans. Et si la sortie attendue est un document plutôt que du JSON, [produire un PDF avec tFileOutputPDF2](/blog/tFileOutputPDF2/) s’inscrit dans la même étape de sortie du pipeline.
+Et si ton pipeline doit produire du JSON après cette validation, [tWriteJSONField](/blog/tWriteJSONField/) est l’étape suivante naturelle, avec un guide complet pour maîtriser le JSON Tree sans se prendre les pieds dedans. Et si la sortie attendue est un document plutôt que du JSON, [produire un PDF avec tFileOutputPDF2](/blog/tFileOutputPDF2/) s’inscrit dans la même étape de sortie du pipeline.
 
 Ce type de contrôle prend tout son sens sur une reprise de données : l’étude de cas [migration applicative Media Participations](/portfolio/media-participations-migration.html), menée en tant que salarié avant la création de BM Data, s’appuie sur cette validation pour conserver l’historique métier sans écart.
 ---

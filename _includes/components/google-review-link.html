@@ -1,0 +1,5 @@
+{%- comment -%} Lien « Laisser un avis sur Google ». Adresse : google_reviews.review_url dans _data/global.json {%- endcomment -%}
+{%- assign review_url = site.data.global.google_reviews.review_url -%}
+{%- if review_url and review_url != "" -%}
+<a class="gr-link" href="{{ review_url }}" target="_blank" rel="noopener">Laisser un avis sur Google<span class="sr-only"> (nouvel onglet)</span></a>
+{%- endif -%}

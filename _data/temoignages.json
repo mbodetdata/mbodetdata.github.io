@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Témoignages — BM Data, consultant data pour TPE/PME | Agen",
-    "description": "Ce que disent les clients et partenaires de BM Data : fiabilité, clarté, résultats concrets. Martial Bodet accompagne les TPE et PME à Agen et partout en France."
+    "title": "Témoignages : BM Data, consultant data pour TPE/PME | Agen",
+    "description": "Ce que disent les clients et partenaires de BM Data : fiabilité, clarté, résultats concrets. Martial Bodet accompagne les TPE et PME à Agen et partout en France."
   },
   "hero": {
     "eyebrow": "Témoignages",
@@ -17,7 +17,6 @@
       "company": "Axysweb",
       "sector": "Intégration de données",
       "service": "Collaboration professionnelle",
-      "rating": 5,
       "featured": true,
       "source_label": "Recommandation LinkedIn",
       "source_url": "https://www.linkedin.com/in/martial-bodet/"
@@ -38,9 +37,9 @@
   "linkedin_url": "https://www.linkedin.com/in/martial-bodet/",
   "cta": {
     "title": "Parlons de votre projet",
-    "subtitle": "Un premier échange de 30 minutes pour comprendre votre situation et voir ce que je peux améliorer concrètement. Gratuit, sans engagement.",
+    "subtitle": "Un premier échange de 30 minutes pour comprendre votre situation et voir ce que je peux améliorer concrètement. Gratuit, sans engagement.",
     "primary": {
-      "label": "Faire le point gratuitement",
+      "label": "Réserver un échange gratuit",
       "url": "/contact/"
     }
   }

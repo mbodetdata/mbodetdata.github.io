@@ -51,7 +51,7 @@ AES = sécurité
 
 ---
 
-## 2. Ce qui change — et ce qui reste identique
+## 2. Ce qui change : et ce qui reste identique
 
 **On garde :**
 - une routine Java `Chiffrements`,
@@ -66,7 +66,7 @@ AES = sécurité
 
 ---
 
-## 3. Routine Java AES — version prête à l’emploi
+## 3. Routine Java AES : version prête à l’emploi
 
 Voici la routine java, prête pour être copiée directement dans ta classe `Chiffrements.java`.     
 > Remplace la totalitée, j'ai repris les methodes de chiffrement/dechiffrement de Base64.
@@ -330,14 +330,14 @@ La mécanique reste la même que celle présentée dans l’article Base64 :
 
 La différence : cette fois, le secret devient **inexploitable** sans la clé AES.
 
-### Étape 1 — Mettre à jour la routine Java
+### Étape 1 : Mettre à jour la routine Java
 
 - Remplace toute la routine par celle fournie dans cet article.  
 - Talend/Talaxie recompile, et ton chiffrement AES est immédiatement disponible.
 
 ![Création routine AES]({{ '/assets/img/blog/6-chiffrement_AES/1-creation_routine_aes.webp' | relative_url }}){: alt="Ajout AES dans la routine Talend/Talaxie" loading="lazy" decoding="async" width="1639" height="626"}
 
-### Étape 2 — Définir la clé AES (la même que dans l’article Base64)
+### Étape 2 : Définir la clé AES (la même que dans l’article Base64)
 
 Nous allons reprendre exactement la même clé que dans le premier article, pour assurer la continuité :
 ```
@@ -346,7 +346,7 @@ F7Cjb9aQo!U$yBnoXcRPGxknctUb!7@qWzCo$?cc
 
 > Cette clé est un exemple : ne l’utilise jamais en production, ne la versionne pas dans Git, stocke-la uniquement dans un fichier externe, une variable d’environnement, ou ton scheduler.
 
-### Étape 3 — Chiffrer un mot de passe avec AES
+### Étape 3 : Chiffrer un mot de passe avec AES
 
 On reprend aussi le même mot de passe :
 ```
@@ -376,7 +376,7 @@ WKiL9JWaa3DwWBs621wbADFILkKvAnIrVFMxq2s9Q6fJAHN2rjJMLeklt/9XGpfCm0ukULYE
 ![Robustesse à base64decode.org]({{ '/assets/img/blog/6-chiffrement_AES/4-robustesse_a_base64decode.org.webp' | relative_url }}){: alt="Robustesse au decodage par base64decode.org" loading="lazy" decoding="async" width="1055" height="814"}
 
 
-### Étape 4 — Déchiffrer dans tes composants Talend/Talaxie
+### Étape 4 : Déchiffrer dans tes composants Talend/Talaxie
 
 Dans un champ mot de passe d’un `tDBConnection`, par exemple :
 ```java
@@ -389,7 +389,7 @@ Où :
 
 Ton mot de passe n’apparaît nulle part en clair, ni dans les `.item`, ni dans les logs.
 
-### Étape 5 — Vérifier que tout fonctionne correctement
+### Étape 5 : Vérifier que tout fonctionne correctement
 
 Après intégration :
 - ✔ La connexion fonctionne avec la bonne clé AES  

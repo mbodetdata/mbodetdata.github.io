@@ -42,7 +42,7 @@ Sources utiles :
 
 - [1. À quoi sert vraiment tWriteJSONField ?](#1-à-quoi-sert-vraiment-twritejsonfield-)
 - [2. Comprendre le JSON Tree](#2-comprendre-le-json-tree-et-ce-quil-représente-vraiment)
-- [3. Les attributs du JSON Tree](#3-les-attributs-du-json-tree--type--et--class-)
+- [3. Les attributs du JSON Tree](#3-les-attributs-du-json-tree--type-et-class)
 - [4. Construire le bon JSON](#4-construire-le-bon-json--on-commence-par-la-cible)
 - [5. Rétrospective et mise en perspective](#5-rétrospective-et-mise-en-perspective)
 

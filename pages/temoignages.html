@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Témoignages — Avis clients PME"
+title: "Témoignages : Avis clients PME"
 description: "Ce que disent les clients de BM Data : témoignages de dirigeants de TPE et PME accompagnés par Martial Bodet dans leur transformation data à Agen."
 permalink: /temoignages/
 body_class: "page-temoignages"
@@ -33,33 +33,38 @@ body_class: "page-temoignages"
 <!-- TÉMOIGNAGES GRILLE -->
 <section class="section">
   <div class="container">
-    <div class="grid grid-auto">
+    <div class="testimonial-grid">
       {% for t in d.testimonials %}
         {% include components/testimonial-card.html testimonial=t %}
       {% endfor %}
     </div>
+
+    {% include components/google-reviews.html keep_link=true %}
+
+    <p class="testimonial-note testimonial-note--center">{{ d.note }}</p>
   </div>
 </section>
 
 <!-- RÉSUMÉ STATS -->
-<section class="stats-band" aria-label="Résultats clients">
+<section class="stats-band" aria-label="Repères">
   <div class="container">
     <div class="stats-grid">
+      {% assign own_projects = site.data.realisations.projects | where_exp: "p", "p.anterieur != true" %}
       <div class="stat-item">
-        <span class="stat-value">100%</span>
-        <span class="stat-label">Clients satisfaits</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-value">5/5</span>
-        <span class="stat-label">Note moyenne</span>
+        <span class="stat-value">{{ own_projects | size }}</span>
+        <span class="stat-label">Clients BM Data en référence</span>
       </div>
       <div class="stat-item">
         <span class="stat-value">15+</span>
-        <span class="stat-label">Projets réalisés</span>
+        <span class="stat-label">Projets menés dans ma carrière</span>
       </div>
       <div class="stat-item">
         <span class="stat-value">5+</span>
         <span class="stat-label">Années d'expérience</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value">24 h</span>
+        <span class="stat-label">Pour vous répondre, jours ouvrés</span>
       </div>
     </div>
   </div>

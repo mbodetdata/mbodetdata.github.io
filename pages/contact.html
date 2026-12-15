@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Contact et devis — Consultant data TPE/PME"
+title: "Contact et devis : Consultant data TPE/PME"
 description: "Demandez un devis ou un premier échange gratuit de 30 minutes pour automatiser vos données. Martial Bodet, consultant data indépendant à Agen, répond sous 24 h ouvrées."
 permalink: /contact/
 body_class: "page-contact"
@@ -71,7 +71,7 @@ body_class: "page-contact"
       <div class="page-hero__right">
         <p class="ch-subtitle">{{ d.hero.subtitle }}</p>
         <div class="ch-ctas">
-          <a href="#contact-form-section" class="btn-cta-dark" data-track="cta-contact">
+          <a href="#contact-form-section" class="btn-cta-dark open-form" data-track="cta-contact">
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
               <polyline points="22,6 12,13 2,6"/>
@@ -152,8 +152,7 @@ body_class: "page-contact"
     <div class="contact-center">
       <div class="action-card fade-up">
         <div class="action-tabs" role="tablist" aria-label="Choisir un mode de contact">
-          <button class="action-tab tab-book-btn active" id="tab-book" role="tab" aria-selected="true" aria-controls="panel-book" type="button">
-            <span class="tab-badge" aria-hidden="true">⚡</span>
+          <button class="action-tab active" id="tab-book" role="tab" aria-selected="true" aria-controls="panel-book" type="button">
             <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
               <line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/>
@@ -161,7 +160,7 @@ body_class: "page-contact"
             </svg>
             <span class="tab-text">Réserver un créneau</span>
           </button>
-          <button class="action-tab" id="tab-form" role="tab" aria-selected="false" aria-controls="panel-form" type="button">
+          <button class="action-tab" id="tab-form" role="tab" aria-selected="false" aria-controls="panel-form" type="button" tabindex="-1">
             <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
               <polyline points="22,6 12,13 2,6"/>
@@ -251,7 +250,7 @@ body_class: "page-contact"
               <div>
                 <label class="pf-label" for="company_size">Taille de l'entreprise <span class="pf-opt">facultatif</span></label>
                 <select id="company_size" name="company_size" class="pf-select">
-                  <option value="">— Choisir —</option>
+                  <option value="">Choisir</option>
                   <option value="1" data-employees="1">Indépendant / 1 personne</option>
                   <option value="2-9" data-employees="5">2 à 9 salariés</option>
                   <option value="10-49" data-employees="25">10 à 49 salariés</option>
@@ -263,7 +262,7 @@ body_class: "page-contact"
             <div class="pf-group">
               <label class="pf-label" for="service">Sujet de votre demande <span class="pf-opt">facultatif</span></label>
               <select id="service" name="service" class="pf-select">
-                <option value="">— Choisir un sujet —</option>
+                <option value="">Choisir un sujet</option>
                 <option value="tableau-de-bord">Tableau de bord de pilotage</option>
                 <option value="automatisation">Automatisation des reportings</option>
                 <option value="analyse">Analyse de données</option>

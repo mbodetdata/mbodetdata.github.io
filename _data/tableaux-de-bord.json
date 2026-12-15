@@ -1,23 +1,23 @@
 {
   "meta": {
     "title": "Tableaux de bord de pilotage pour TPE et PME",
-    "description": "Vos chiffres sont éparpillés entre Excel, votre logiciel de gestion et votre comptabilité ? Je construis des tableaux de bord clairs, mis à jour tout seuls, sur les indicateurs qui comptent vraiment pour votre activité. Devis sous 24 h."
+    "description": "Vos chiffres sont éparpillés entre Excel, votre logiciel de gestion et votre comptabilité ? Je construis des tableaux de bord clairs, mis à jour tout seuls, sur les indicateurs qui comptent vraiment pour votre activité. Devis sous 24 h."
   },
   "hero": {
     "eyebrow": "Tableaux de bord et reporting",
     "title_lead": "Un tableau de bord de pilotage",
     "title_accent": "que vous ouvrez vraiment le lundi matin",
-    "subtitle": "La plupart des tableaux de bord finissent abandonnés : trop de graphiques, une mise à jour à la main, et des réponses à des questions que personne ne se posait. Je construis l'inverse.",
+    "subtitle": "La plupart des tableaux de bord finissent abandonnés : trop de graphiques, une mise à jour à la main, et des réponses à des questions que personne ne se posait. Je construis l'inverse.",
     "pills": [
       "Mis à jour tout seul",
       "Sur vos données réelles",
       "Agen et partout en France",
-      "Devis sous 24 h"
+      "Devis sous 24 h"
     ]
   },
   "intro": {
     "title": "Le problème n'est presque jamais l'outil",
-    "text": "Excel, Power BI, Looker Studio : tous savent afficher un graphique. Ce qui sépare un tableau de bord utile d'un tableau de bord abandonné, ce n'est pas la technologie — c'est d'avoir clarifié, avant de construire, quelles décisions il doit aider à prendre.",
+    "text": "Excel, Power BI, Looker Studio : tous savent afficher un graphique. Ce qui sépare un tableau de bord utile d'un tableau de bord abandonné, ce n'est pas la technologie : c'est d'avoir clarifié, avant de construire, quelles décisions il doit aider à prendre.",
     "text2": "Un bon tableau de bord tient sur une page, se met à jour sans que personne y touche, et donne le même chiffre à tout le monde."
   },
   "signs": {
@@ -32,12 +32,12 @@
       {
         "icon": "database",
         "title": "Les chiffres ne concordent pas d'un service à l'autre",
-        "text": "Le commercial annonce un montant, la comptabilité un autre. Personne n'a tort : ce sont deux façons de compter qui n'ont jamais été mises d'accord."
+        "text": "Le commercial annonce un montant, la comptabilité un autre. Personne n'a tort : ce sont deux façons de compter qui n'ont jamais été mises d'accord."
       },
       {
         "icon": "map",
         "title": "Vous voyez les problèmes trop tard",
-        "text": "Une marge qui s'érode, un client qui décroche, un poste de coût qui dérape : visible à la clôture trimestrielle, quand il n'y a plus grand-chose à faire."
+        "text": "Une marge qui s'érode, un client qui décroche, un poste de coût qui dérape : visible à la clôture trimestrielle, quand il n'y a plus grand-chose à faire."
       },
       {
         "icon": "users",
@@ -58,22 +58,22 @@
   },
   "chain": {
     "title": "Ce qu'on fait, et dans cet ordre",
-    "subtitle": "L'ordre compte plus que l'outil : commencer par les données plutôt que par les décisions est la façon la plus sûre de produire un tableau que personne n'ouvrira.",
+    "subtitle": "L'ordre compte plus que l'outil : commencer par les données plutôt que par les décisions est la façon la plus sûre de produire un tableau que personne n'ouvrira.",
     "steps": [
       {
         "number": "1",
         "title": "Partir des décisions",
-        "description": "Quelles questions devez-vous pouvoir trancher chaque semaine ? Ce sont elles qui déterminent les indicateurs, pas l'inverse. Cette étape prend une réunion et évite des mois de travail à côté du sujet."
+        "description": "Quelles questions devez-vous pouvoir trancher chaque semaine ? Ce sont elles qui déterminent les indicateurs, pas l'inverse. Cette étape prend une réunion et évite des mois de travail à côté du sujet."
       },
       {
         "number": "2",
         "title": "Aller chercher les chiffres à la source",
-        "description": "Logiciel de gestion, caisse, comptabilité, CRM, fichiers Excel : la donnée est récupérée là où elle est produite, jamais ressaisie."
+        "description": "Logiciel de gestion, caisse, comptabilité, CRM, fichiers Excel : la donnée est récupérée là où elle est produite, jamais ressaisie."
       },
       {
         "number": "3",
         "title": "Poser les règles de calcul une seule fois",
-        "description": "Marge, chiffre d'affaires, encours, taux de remplissage : chaque indicateur est défini une fois, écrit noir sur blanc, et calculé de la même façon pour tout le monde."
+        "description": "Marge, chiffre d'affaires, encours, taux de remplissage : chaque indicateur est défini une fois, écrit noir sur blanc, et calculé de la même façon pour tout le monde."
       },
       {
         "number": "4",
@@ -119,7 +119,7 @@
       {
         "number": "1",
         "title": "On liste les décisions à éclairer",
-        "description": "Un échange de 30 minutes pour comprendre votre activité et ce que vous aimeriez pouvoir trancher plus vite."
+        "description": "Un échange de 30 minutes pour comprendre votre activité et ce que vous aimeriez pouvoir trancher plus vite."
       },
       {
         "number": "2",
@@ -142,36 +142,36 @@
     "title": "Questions fréquentes",
     "items": [
       {
-        "q": "Power BI ou Excel : lequel choisir ?",
+        "q": "Power BI ou Excel : lequel choisir ?",
         "a": "Cela dépend surtout du nombre de sources à croiser et du nombre de personnes qui consultent. Excel reste très bien pour un besoin isolé et une poignée d'utilisateurs. Power BI prend l'avantage dès qu'il faut croiser plusieurs sources, rafraîchir automatiquement et diffuser à plusieurs personnes avec des droits différents."
       },
       {
-        "q": "Vous êtes intégrateur ou revendeur Power BI ?",
-        "a": "Intégrateur, oui : je vous aide à choisir la bonne formule, je connecte vos sources, je construis les rapports et je les mets en production. Revendeur, non : les licences Power BI s'achètent directement auprès de Microsoft, au tarif public, sans intermédiaire. Mon rôle est de vous éviter de payer ce dont vous n'avez pas besoin. Power BI Desktop, l'outil de conception, est gratuit, et tant qu'une seule personne consulte les chiffres, il suffit souvent pour démarrer."
+        "q": "Vous êtes intégrateur ou revendeur Power BI ?",
+        "a": "Intégrateur, oui : je vous aide à choisir la bonne formule, je connecte vos sources, je construis les rapports et je les mets en production. Revendeur, non : les licences Power BI s'achètent directement auprès de Microsoft, au tarif public, sans intermédiaire. Mon rôle est de vous éviter de payer ce dont vous n'avez pas besoin. Power BI Desktop, l'outil de conception, est gratuit, et tant qu'une seule personne consulte les chiffres, il suffit souvent pour démarrer."
       },
       {
-        "q": "Intervenez-vous en dehors d'Agen ?",
-        "a": "Oui. Je suis basé à Agen, mais un projet de tableau de bord se mène très bien à distance : accès sécurisé à vos sources, points réguliers en visio, maquette partagée en ligne. J'accompagne des TPE et PME partout en France."
+        "q": "Intervenez-vous en dehors d'Agen ?",
+        "a": "Oui. Je suis basé à Agen, mais un projet de tableau de bord se mène très bien à distance : accès sécurisé à vos sources, points réguliers en visio, maquette partagée en ligne. J'accompagne des TPE et PME partout en France."
       },
       {
-        "q": "Faut-il que nos données soient propres avant de commencer ?",
-        "a": "Non, et si c'était la condition, personne ne commencerait jamais. Le nettoyage fait partie du travail. En revanche, la construction d'un tableau de bord fait remonter les incohérences existantes : c'est souvent la première fois qu'on voit noir sur blanc les doublons ou les libellés fantaisistes."
+        "q": "Faut-il que nos données soient propres avant de commencer ?",
+        "a": "Non, et si c'était la condition, personne ne commencerait jamais. Le nettoyage fait partie du travail. En revanche, la construction d'un tableau de bord fait remonter les incohérences existantes : c'est souvent la première fois qu'on voit noir sur blanc les doublons ou les libellés fantaisistes."
       },
       {
-        "q": "Combien de temps pour avoir un premier tableau de bord ?",
-        "a": "Une première version exploitable se voit en quelques jours quand les données sont accessibles. Ce qui allonge le délai, ce n'est presque jamais la construction : ce sont les accès à obtenir et les règles de calcul à trancher entre les personnes concernées."
+        "q": "Combien de temps pour avoir un premier tableau de bord ?",
+        "a": "Une première version exploitable se voit en quelques jours quand les données sont accessibles. Ce qui allonge le délai, ce n'est presque jamais la construction : ce sont les accès à obtenir et les règles de calcul à trancher entre les personnes concernées."
       },
       {
-        "q": "Qui pourra le faire évoluer ensuite ?",
+        "q": "Qui pourra le faire évoluer ensuite ?",
         "a": "Vous, si vous le souhaitez. Je remets le fichier construit ensemble et je montre comment ajouter un indicateur ou modifier un filtre. Si votre équipe veut aller plus loin et reprendre entièrement la main, c'est l'objet d'une formation dédiée."
       }
     ]
   },
   "cta": {
-    "title": "Quelle décision aimeriez-vous pouvoir prendre plus vite ?",
-    "subtitle": "Un échange de 30 minutes suffit à identifier les trois ou quatre indicateurs qui changeraient vraiment quelque chose pour vous. Gratuit, sans engagement.",
+    "title": "Quelle décision aimeriez-vous pouvoir prendre plus vite ?",
+    "subtitle": "Un échange de 30 minutes suffit à identifier les trois ou quatre indicateurs qui changeraient vraiment quelque chose pour vous. Gratuit, sans engagement.",
     "primary": {
-      "label": "Demander un devis",
+      "label": "Parler de mon projet",
       "url": "/contact/?service=tableau-de-bord"
     },
     "secondary": {

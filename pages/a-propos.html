@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "À propos — Martial Bodet, consultant data"
+title: "À propos : Martial Bodet, consultant data"
 description: "Martial Bodet aide les TPE et PME à automatiser leurs tâches, fiabiliser leurs chiffres et mieux piloter leur activité. Basé à Agen, disponible partout en France."
 permalink: /a-propos/
 # Ancienne URL encore positionnee dans Google (125 impressions, pos. 10,4) : elle renvoyait un 404.
@@ -65,7 +65,7 @@ body_class: "page-about"
         <p style="margin-bottom:1.25rem;font-size:var(--text-base);line-height:1.8;">{{ p }}</p>
         {% endfor %}
         <div style="display:flex;flex-wrap:wrap;gap:1rem;margin-top:2rem;">
-          <a href="{{ '/contact/' | relative_url }}" class="btn btn-primary">Prendre rendez-vous</a>
+          <a href="{{ '/contact/' | relative_url }}" class="btn btn-primary">Réserver un échange gratuit</a>
           <a href="{{ '/realisations/' | relative_url }}" class="btn btn-outline">Voir les réalisations</a>
         </div>
       </div>
@@ -80,7 +80,7 @@ body_class: "page-about"
       <span class="section-eyebrow">Valeurs</span>
       <h2 id="values-title">{{ d.values.title }}</h2>
     </div>
-    <div class="grid grid-auto">
+    <div class="grid grid-duo">
       {% for v in d.values.items %}
       <div class="card fade-up">
         <div class="card-body">
@@ -181,7 +181,7 @@ body_class: "page-about"
 <!-- ZONE D'INTERVENTION -->
 <section class="section" aria-labelledby="local-title">
   <div class="container">
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;">
+    <div class="about-local">
       <div>
         <span class="section-eyebrow">Zone d'intervention</span>
         <h2 id="local-title">{{ d.local.title }}</h2>
@@ -203,7 +203,7 @@ body_class: "page-about"
             </div>
             <div>
               <strong style="display:block;font-size:.875rem;">Téléphone</strong>
-              <a href="tel:{{ g.contact.phone | remove: ' ' | remove: '(' | remove: ')' }}" style="color:var(--color-blue);font-size:.875rem;">{{ g.contact.phone_display }}</a>
+              <a href="tel:{{ g.contact.phone_link }}" style="color:var(--color-blue-dark);font-size:.875rem;">{{ g.contact.phone_display }}</a>
             </div>
           </div>
           <div style="display:flex;align-items:center;gap:1rem;">
@@ -212,12 +212,12 @@ body_class: "page-about"
             </div>
             <div>
               <strong style="display:block;font-size:.875rem;">Email</strong>
-              <a href="mailto:{{ g.contact.email }}" style="color:var(--color-blue);font-size:.875rem;">{{ g.contact.email }}</a>
+              <a href="mailto:{{ g.contact.email }}" style="color:var(--color-blue-dark);font-size:.875rem;">{{ g.contact.email }}</a>
             </div>
           </div>
         </div>
         <div style="margin-top:2rem;">
-          <a href="{{ '/contact/' | relative_url }}" class="btn btn-primary w-full" style="justify-content:center;">Prendre rendez-vous</a>
+          <a href="{{ '/contact/' | relative_url }}" class="btn btn-primary w-full" style="justify-content:center;">Réserver un échange gratuit</a>
         </div>
       </div>
     </div>

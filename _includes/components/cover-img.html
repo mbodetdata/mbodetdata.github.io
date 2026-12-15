@@ -1,0 +1,17 @@
+{%- comment -%}
+  Image de couverture d'article, servie à la bonne taille.
+  Usage : {% include components/cover-img.html src=post.image alt=post.title sizes="(max-width: 640px) 100vw, 400px" %}
+  Paramètres : src, alt, sizes ; optionnels : loading (lazy par défaut), priority (high).
+  Largeurs : _data/image-variants.json (scripts/make-image-variants.py)
+  Dimensions : _data/image-dimensions.json (scripts/add-img-dimensions.py)
+{%- endcomment -%}
+{%- assign ci_key  = include.src | prepend: '/' | replace: '//', '/' -%}
+{%- assign ci_dim  = site.data['image-dimensions'][ci_key] -%}
+{%- assign ci_vars = site.data['image-variants'][ci_key] -%}
+{%- assign ci_base = ci_key | remove: '.webp' -%}
+{%- capture ci_srcset -%}
+{%- for w in ci_vars -%}{{ ci_base | append: '-' | append: w | append: '.webp' | relative_url }} {{ w }}w, {% endfor -%}
+{{ ci_key | relative_url }} {{ ci_dim[0] | default: 1400 }}w
+{%- endcapture -%}
+{%- if ci_vars.size > 0 -%}{%- assign ci_first = ci_vars | last -%}{%- capture ci_src -%}{{ ci_base }}-{{ ci_first }}.webp{%- endcapture -%}{%- else -%}{%- assign ci_src = ci_key -%}{%- endif -%}
+<img src="{{ ci_src | relative_url }}" srcset="{{ ci_srcset }}" sizes="{{ include.sizes | default: '100vw' }}" alt="{{ include.alt | escape }}"{% if ci_dim %} width="{{ ci_dim[0] }}" height="{{ ci_dim[1] }}"{% endif %} loading="{{ include.loading | default: 'lazy' }}" decoding="async"{% if include.priority %} fetchpriority="{{ include.priority }}"{% endif %}>

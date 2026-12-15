@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "À propos — Martial Bodet, consultant data pour TPE/PME | BM Data Agen",
+    "title": "À propos : Martial Bodet, consultant data pour TPE/PME | BM Data Agen",
     "description": "Martial Bodet aide les TPE et PME à automatiser leurs tâches, fiabiliser leurs chiffres et mieux piloter leur activité. Basé à Agen, disponible partout en France."
   },
   "hero": {
     "eyebrow": "À propos",
-    "title": "Martial Bodet — J'aide les TPE et PME à mieux exploiter leurs données",
+    "title": "Martial Bodet : j'aide les TPE et PME à mieux exploiter leurs données",
     "subtitle": "Pas de jargon, pas d'usine à gaz. Des solutions concrètes pour gagner du temps, fiabiliser vos chiffres et mieux piloter votre activité.",
     "image": "/assets/img/Photo_profil-960.webp",
     "image_alt": "Martial Bodet, consultant data BM Data à Agen"
@@ -13,7 +13,7 @@
   "intro": {
     "title": "Pourquoi j'ai créé BM Data",
     "paragraphs": [
-      "J'ai créé BM Data avec une conviction simple : les données ne sont pas réservées aux grandes entreprises. Une TPE ou une PME bien équipée, avec <a href=\"/blog/tableau-de-bord-comment-piloter-son-activite/\">les bons indicateurs</a> et les bons outils, peut prendre des décisions aussi éclairées que n'importe quel grand groupe.",
+      "J'ai créé BM Data avec une conviction simple : les données ne sont pas réservées aux grandes entreprises. Une TPE ou une PME bien équipée, avec <a href=\"/blog/tableau-de-bord-comment-piloter-son-activite/\">les bons indicateurs</a> et les bons outils, peut prendre des décisions aussi éclairées que n'importe quel grand groupe.",
       "Après plusieurs années dans le conseil et l'analyse de données dans des environnements variés, j'ai décidé de mettre cette expertise au service des entrepreneurs et des dirigeants locaux, ceux qui ont un vrai besoin mais qui n'ont pas la taille pour embaucher un directeur data à temps plein. Selon les cas, cela passe par une mission ponctuelle ou par une <a href=\"/formation/\">montée en compétence de l'équipe</a>.",
       "Basé à Agen, j'interviens principalement en Lot-et-Garonne et en Nouvelle-Aquitaine, en présentiel ou à distance selon vos préférences."
     ]
@@ -45,11 +45,11 @@
   },
 "expertise": {
   "title": "Domaines d'intervention",
-  "intro": "Je travaille sur trois axes principaux : automatisation des tâches répétitives, migration et consolidation de données, mise en place de reportings et tableaux de bord. La liste ci-dessous détaille les outils maîtrisés mais l'essentiel reste le résultat, pas la technologie.",
+  "intro": "Je travaille sur quatre axes principaux : automatisation des tâches répétitives, interconnexion de logiciels, migration et consolidation de données, mise en place de reportings et tableaux de bord. La liste ci-dessous détaille les outils maîtrisés, mais l'essentiel reste le résultat, pas la technologie.",
   "categories": [
     {
       "name": "Automatisation & intégration",
-      "items": ["Talend / Talaxie", "Python", "Power Automate", "Apps Script", "VBA", "SQL", "API REST"]
+      "items": ["Talend / Talaxie", "Python", "Power Automate", "n8n", "Apps Script", "VBA", "SQL", "API REST"]
     },
     {
       "name": "Reporting & tableaux de bord",
@@ -57,7 +57,7 @@
     },
     {
       "name": "Outils en exploration",
-      "items": ["n8n", "ClicData", "TIMi"]
+      "items": ["ClicData", "TIMi"]
     }
   ]
 },
@@ -67,7 +67,7 @@
     {
       "year": "2025",
       "title": "Création de BM Data",
-      "description": "Lancement de mon activité de conseil data indépendant à Agen, avec une volonté claire : rendre l’automatisation, la migration de données et le reporting accessibles aux TPE et PME du Lot-et-Garonne. BM Data est née pour proposer un accompagnement concret, utile et adapté aux réalités des petites structures."
+      "description": "Lancement de mon activité de conseil data indépendant à Agen, avec une volonté claire : rendre l’automatisation, la migration de données et le reporting accessibles aux TPE et PME du Lot-et-Garonne. BM Data est née pour proposer un accompagnement concret, utile et adapté aux réalités des petites structures."
     },
     {
       "year": "2023-2025",
@@ -82,7 +82,7 @@
         {
       "year": "2020",
       "title": "Formation développeur Java JEE / Angular",
-      "description": "Première base solide dans le développement d’applications et la logique informatique. Cette formation m’a apporté les fondamentaux techniques qui me servent encore aujourd’hui : comprendre le fonctionnement des outils, structurer des solutions robustes et concevoir des environnements fiables, pensés pour durer."
+      "description": "Première base solide dans le développement d’applications et la logique informatique. Cette formation m’a apporté les fondamentaux techniques qui me servent encore aujourd’hui : comprendre le fonctionnement des outils, structurer des solutions robustes et concevoir des environnements fiables, pensés pour durer."
     },
     {
       "year": "2019",
@@ -108,8 +108,8 @@
 },
 "cta": {
   "title": "Parlons simplement de votre situation",
-  "subtitle": "30 minutes pour faire le point sur vos outils, vos tâches répétitives et vos reportings. Je vous dis clairement ce que je peux améliorer et comment. Gratuit, sans engagement.",
-  "primary": { "label": "Faire le point gratuitement", "url": "/contact/" },
+  "subtitle": "30 minutes pour faire le point sur vos outils, vos tâches répétitives et vos reportings. Je vous dis clairement ce que je peux améliorer et comment. Gratuit, sans engagement.",
+  "primary": { "label": "Réserver un échange gratuit", "url": "/contact/" },
   "secondary": { "label": "Voir les réalisations", "url": "/realisations/" }
 }
 }

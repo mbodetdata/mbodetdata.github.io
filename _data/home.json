@@ -5,7 +5,7 @@
 "subtitle": "BM Data aide les TPE et PME à automatiser les tâches répétitives, simplifier les changements d’outils et mettre en place des tableaux de bord clairs pour mieux suivre leur activité.",
 "slogan": ["La bonne donnée,", "Au bon endroit,", "Au bon moment."],
   "cta_primary": {
-    "label": "Faire le point sur mon activité",
+    "label": "Réserver un échange gratuit",
     "url": "/contact/"
   },
   "cta_secondary": {
@@ -13,7 +13,7 @@
     "url": "/services/"
   },
   "trust_indicators": [
-    "Réponse sous 24 h",
+    "Réponse sous 24 h",
     "Premier échange offert",
     "Sans jargon technique"
   ]
@@ -22,12 +22,12 @@
     { "value": "5+", "label": "Années d'expérience", "icon": "calendar" },
     { "value": "15+", "label": "Projets réalisés",     "icon": "chart" },
     { "value": "France", "label": "Interventions à distance",  "icon": "star" },
-    { "value": "24 h", "label": "Délai de réponse",    "icon": "clock" }
+    { "value": "24 h", "label": "Délai de réponse",    "icon": "clock" }
   ],
 
   "problems": {
-    "title": "Ces situations vous parlent ?",
-    "subtitle": "Beaucoup de TPE/PME perdent du temps à cause d'outils mal connectés et de tâches encore trop manuelles",
+    "title": "Ces situations vous parlent ?",
+    "subtitle": "Beaucoup de TPE/PME perdent du temps à cause d'outils mal connectés et de tâches encore trop manuelles.",
     "items": [
       {
         "icon": "table",
@@ -62,10 +62,10 @@
 
   "services_intro": {
     "title": "Comment BM Data peut vous aider",
-    "subtitle": "Automatisation, migration de données et reporting : des solutions concrètes pour gagner du temps, fiabiliser vos informations et mieux piloter votre activité",
+    "subtitle": "Automatisation, connexion de vos logiciels, migration de données et reporting : des solutions concrètes pour gagner du temps, fiabiliser vos informations et mieux piloter votre activité.",
     "link_label": "Découvrir les services",
     "link_url": "/services/",
-    "alt_note": "Vous préférez que votre équipe apprenne à le faire elle-même ?",
+    "alt_note": "Vous préférez que votre équipe apprenne à le faire elle-même ?",
     "alt_label": "Découvrir la formation",
     "alt_url": "/formation/"
   },
@@ -74,24 +74,30 @@
     "icon": "automatisation",
     "title": "Automatiser les tâches répétitives",
     "description": "Réduisez les copier-coller, les mises à jour manuelles et les risques d’erreur grâce à des automatisations simples et adaptées à votre fonctionnement.",
-    "url": "/services/#automatisations"
+    "url": "/automatisation-donnees/"
+  },
+  {
+    "icon": "interconnexion",
+    "title": "Connecter vos logiciels entre eux",
+    "description": "Un devis dans un outil, une facture dans un autre : je fais communiquer vos logiciels pour que chaque information ne soit saisie qu’une seule fois.",
+    "url": "/interconnexion-logiciels/"
   },
   {
     "icon": "migration",
     "title": "Réussir vos migrations de données",
     "description": "Changez d’outil ou regroupez vos données plus simplement. Vos informations sont reprises proprement, sans repartir de zéro.",
-    "url": "/services/#migration"
+    "url": "/migration-donnees/"
   },
   {
     "icon": "dashboard",
     "title": "Mettre en place un reporting clair",
     "description": "Suivez les indicateurs importants dans des tableaux de bord faciles à lire pour gagner en visibilité et piloter votre activité plus sereinement.",
-    "url": "/services/#reporting"
+    "url": "/tableaux-de-bord/"
   }
 ],
 "why": {
-  "title": "Pourquoi choisir BM Data ?",
-  "subtitle": "Un accompagnement simple, concret et adapté aux réalités des TPE et PME",
+  "title": "Pourquoi choisir BM Data ?",
+  "subtitle": "Un accompagnement simple, concret et adapté aux réalités des TPE et PME.",
   "items": [
     {
       "icon": "local",
@@ -101,7 +107,7 @@
     {
       "icon": "language",
       "title": "Un discours clair et compréhensible",
-      "description": "Pas de jargon inutile : je vous explique les choses simplement pour que vous compreniez les enjeux, les solutions et les résultats."
+      "description": "Pas de jargon inutile : je vous explique les choses simplement pour que vous compreniez les enjeux, les solutions et les résultats."
     },
     {
       "icon": "target",
@@ -117,25 +123,25 @@
 },
   "realisations_intro": {
     "title": "Quelques projets récents",
-    "subtitle": "Des missions concrètes menées pour des TPE et PME — sur des sujets d'automatisation, de migration et de pilotage.",
+    "subtitle": "Des missions concrètes menées pour des TPE et PME : automatisation, connexion d'outils, migration et pilotage.",
     "link_label": "Voir toutes les réalisations",
     "link_url": "/realisations/"
   },
   "testimonial_featured": {
     "quote": "Avant BM Data, je passais chaque lundi matin à préparer mon reporting à la main. Aujourd'hui c'est automatique, et j'ai enfin le temps de piloter vraiment mon activité.",
-    "author": "Directeur commercial, PME industrielle — Agen",
+    "author": "Directeur commercial, PME industrielle, Agen",
     "link_label": "Lire tous les témoignages",
     "link_url": "/temoignages/"
   },
   "cta_section": {
     "title": "Moins de ressaisies, des chiffres fiables, une meilleure visibilité sur votre activité.",
-    "subtitle": "Un premier échange de 30 minutes pour faire le point sur votre situation. Gratuit, sans engagement, sans jargon.",
+    "subtitle": "Un premier échange de 30 minutes pour faire le point sur votre situation. Gratuit, sans engagement, sans jargon.",
     "cta_primary": {
-      "label": "Faire le point gratuitement",
+      "label": "Réserver un échange gratuit",
       "url": "/contact/"
     },
     "cta_secondary": {
-      "label": "Tester ma maturité data",
+      "label": "Faire le diagnostic gratuit",
       "url": "/score-maturite-data/"
     }
   }

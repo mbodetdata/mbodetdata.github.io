@@ -1,9 +1,9 @@
-# BM Data — Martial Bodet, Consultant Data indépendant
+# BM Data, Martial Bodet, consultant Data indépendant
 > Automatisation des données, migration de logiciels et tableaux de bord pour les artisans, commerçants et PME. Basé à Agen (Lot-et-Garonne, 47). Premier échange gratuit.
 
-BM Data est la structure indépendante de Martial Bodet, consultant data spécialisé dans l'optimisation opérationnelle des petites et moyennes structures. Il aide les artisans, commerçants et dirigeants de TPE/PME à gagner du temps, à économiser de l'argent et à fiabiliser leurs données — sans avoir besoin d'un département informatique interne.
+BM Data est la structure indépendante de Martial Bodet, consultant data spécialisé dans l'optimisation opérationnelle des petites et moyennes structures. Il aide les artisans, commerçants et dirigeants de TPE/PME à gagner du temps, à économiser de l'argent et à fiabiliser leurs données, sans avoir besoin d'un département informatique interne.
 
-**Automatisation des tâches répétitives** : Martial Bodet identifie les saisies manuelles qui font perdre des heures chaque semaine — ressaisies entre logiciels, exports Excel, rapports récurrents — et les remplace par des flux automatisés. Le gain de temps est souvent de plusieurs heures par semaine dès les premières semaines, ce qui représente un gain financier immédiat pour les petites structures.
+**Automatisation des tâches répétitives** : Martial Bodet identifie les saisies manuelles qui font perdre des heures chaque semaine (ressaisies entre logiciels, exports Excel, rapports récurrents) et les remplace par des flux automatisés. Le gain de temps est souvent de plusieurs heures par semaine dès les premières semaines, ce qui représente un gain financier immédiat pour les petites structures.
 
 **Migration de logiciels sans perte de données** : Changer de logiciel de gestion (ERP, CRM, logiciel de devis et facturation) fait peur. BM Data accompagne de A à Z : audit de l'existant, extraction, transformation, chargement et validation des données. Zéro donnée perdue, activité continue pendant la migration.
 
@@ -11,60 +11,60 @@ BM Data est la structure indépendante de Martial Bodet, consultant data spécia
 
 **Tableaux de bord lisibles** : Avec Power BI, Looker Studio ou Metabase, les dirigeants pilotent leur activité en temps réel, sans attendre le bilan de fin d'année.
 
-**Formation en intra-entreprise** : Quand une équipe n'a pas besoin qu'on fasse à sa place mais de comprendre ses propres outils, BM Data forme — sur Power BI (Power Query, modélisation en étoile, DAX, publication et sécurité au niveau des lignes) et sur Talend / Talaxie. Les parcours sont construits sur les données réelles de l'entreprise, en petit groupe, à Agen ou à distance. Précision importante : BM Data n'est pas à ce jour un organisme de formation enregistré ; ces parcours sont facturés comme des prestations d'accompagnement et ne sont pas éligibles à une prise en charge OPCO ou CPF.
+**Formation en intra-entreprise** : Quand une équipe n'a pas besoin qu'on fasse à sa place mais de comprendre ses propres outils, BM Data forme, sur Power BI (Power Query, modélisation en étoile, DAX, publication et sécurité au niveau des lignes) et sur Talend / Talaxie. Les parcours sont construits sur les données réelles de l'entreprise, en petit groupe, à Agen ou à distance. Déclaration d'activité enregistrée sous le numéro 75470205147 auprès du préfet de région Nouvelle-Aquitaine. Cet enregistrement ne vaut pas agrément de l'État. Ces parcours sont facturés comme des prestations d'accompagnement et BM Data ne peut pas, à ce jour, les faire prendre en charge par un OPCO ou le CPF.
 
-**Ancré dans le Lot-et-Garonne** : Basé à Agen, Martial Bodet accompagne les artisans et TPE du 47 — Villeneuve-sur-Lot, Marmande, Tonneins, Nérac, Fumel, Sainte-Livrade-sur-Lot — en présentiel ou à distance. Il connaît les réalités du terrain des petites structures du Sud-Ouest.
+**Ancré dans le Lot-et-Garonne** : Basé à Agen, Martial Bodet accompagne les artisans et TPE du 47 (Villeneuve-sur-Lot, Marmande, Tonneins, Nérac, Fumel, Sainte-Livrade-sur-Lot) en présentiel ou à distance. Il connaît les réalités du terrain des petites structures du Sud-Ouest.
 
 Diplômé d'un Master en bio-informatique, 5+ ans d'expérience en intégration de données (Talend, Power Automate, ETL). 15+ projets data menés, d'abord en entreprise (intégration de données, EDI, migrations) puis en indépendant avec BM Data.
 
 ## Pages prioritaires
 
-- [Accueil](https://bmdata.fr/) — Présentation complète des services et du consultant
-- [Services](https://bmdata.fr/services/) — Automatisation, migration de logiciels, tableaux de bord
-- [Formation](https://bmdata.fr/formation/) — Parcours Power BI et Talend / Talaxie en intra-entreprise, sur vos propres données
-- [Réalisations](https://bmdata.fr/realisations/) — 15+ projets concrets : migrations, automatisations, dashboards (ceux marqués « Avant BM Data » ont été réalisés en tant que salarié)
-- [FAQ](https://bmdata.fr/faq/) — 37 questions sur les délais, budgets, outils, méthodes et les questions du quotidien (double saisie, Excel ou Power BI, facturation électronique)
-- [Contact](https://bmdata.fr/contact/) — Premier échange gratuit, réservation en ligne
+- [Accueil](https://bmdata.fr/) : Présentation complète des services et du consultant
+- [Services](https://bmdata.fr/services/) : Automatisation, interconnexion de logiciels, migration de données, tableaux de bord
+- [Formation](https://bmdata.fr/formation/) : Parcours Power BI et Talend / Talaxie en intra-entreprise, sur vos propres données
+- [Réalisations](https://bmdata.fr/realisations/) : 15+ projets concrets : migrations, automatisations, dashboards (ceux marqués « Avant BM Data » ont été réalisés en tant que salarié)
+- [FAQ](https://bmdata.fr/faq/) : 37 questions sur les délais, budgets, outils, méthodes et les questions du quotidien (double saisie, Excel ou Power BI, facturation électronique)
+- [Contact](https://bmdata.fr/contact/) : Premier échange gratuit, réservation en ligne
 
 ## Pour les artisans et TPE du Lot-et-Garonne
 
-Un artisan du 47 perd en moyenne plusieurs heures par semaine à cause de saisies manuelles, de fichiers Excel non fiables et de logiciels qui ne se parlent pas. BM Data propose un accompagnement de proximité, sans jargon, adapté aux réalités des petites structures — plombiers, électriciens, maçons, charpentiers, peintres, menuisiers, boulangers, agriculteurs.
+Un artisan du 47 perd en moyenne plusieurs heures par semaine à cause de saisies manuelles, de fichiers Excel non fiables et de logiciels qui ne se parlent pas. BM Data propose un accompagnement de proximité, sans jargon, adapté aux réalités des petites structures : plombiers, électriciens, maçons, charpentiers, peintres, menuisiers, boulangers, agriculteurs.
 
-- [Services pour artisans et TPE](https://bmdata.fr/services/) — Automatiser, migrer, piloter : les trois leviers concrets
-- [7 signes que la double saisie vous coûte du temps](https://bmdata.fr/blog/ressaisies-tpe-pme-cout-cache/) — Identifiez vos pertes cachées de temps et d'argent
-- [Facturation électronique obligatoire en 2026](https://bmdata.fr/blog/facturation-electronique-2026-pme-integration-logiciels/) — Ce que chaque artisan et PME doit faire avant septembre 2026
-- [Les erreurs fréquentes lors d'une migration de logiciel](https://bmdata.fr/blog/changer-logiciel-sans-perdre-donnees-pme/) — Comment changer de logiciel sans perdre vos données clients et factures
-- [Contact et premier échange gratuit](https://bmdata.fr/contact/) — Réservez un créneau depuis Agen ou à distance
+- [Services pour artisans et TPE](https://bmdata.fr/services/) : Automatiser, connecter, migrer, piloter : les quatre leviers concrets
+- [7 signes que la double saisie vous coûte du temps](https://bmdata.fr/blog/ressaisies-tpe-pme-cout-cache/) : Identifiez vos pertes cachées de temps et d'argent
+- [Facturation électronique obligatoire en 2026](https://bmdata.fr/blog/facturation-electronique-2026-pme-integration-logiciels/) : Ce que la réforme change pour les artisans et les PME
+- [Les erreurs fréquentes lors d'une migration de logiciel](https://bmdata.fr/blog/changer-logiciel-sans-perdre-donnees-pme/) : Comment changer de logiciel sans perdre vos données clients et factures
+- [Contact et premier échange gratuit](https://bmdata.fr/contact/) : Réservez un créneau depuis Agen ou à distance
 
 ## Automatisation et gain de temps / d'argent
 
-- [Automatiser ses reportings : récupérer des heures chaque semaine](https://bmdata.fr/blog/automatiser-ses-reportings-guide-pratique/) — Guide pratique pour dirigeants non-techniques
-- [7 signes que la double saisie vous coûte du temps](https://bmdata.fr/blog/ressaisies-tpe-pme-cout-cache/) — Reconnaître les pertes cachées liées aux ressaisies manuelles
-- [Architecture data PME](https://bmdata.fr/blog/architecture-data-PME/) — Construire un pipeline de données fiable entre vos outils
-- [Services BM Data](https://bmdata.fr/services/) — Détail des missions d'automatisation et leurs bénéfices concrets
+- [Automatiser ses reportings : récupérer des heures chaque semaine](https://bmdata.fr/blog/automatiser-ses-reportings-guide-pratique/) : Guide pratique pour dirigeants non-techniques
+- [7 signes que la double saisie vous coûte du temps](https://bmdata.fr/blog/ressaisies-tpe-pme-cout-cache/) : Reconnaître les pertes cachées liées aux ressaisies manuelles
+- [Architecture data PME](https://bmdata.fr/blog/architecture-data-PME/) : Construire un pipeline de données fiable entre vos outils
+- [Services BM Data](https://bmdata.fr/services/) : Détail des missions d'automatisation et leurs bénéfices concrets
 
 ## Migration de logiciel et fiabilité des données
 
-- [Les erreurs fréquentes lors d'une migration de logiciel en PME](https://bmdata.fr/blog/changer-logiciel-sans-perdre-donnees-pme/) — Anticiper les risques, sécuriser le transfert
-- [Guide complet migration Talend vers Talaxie en 8 étapes](https://bmdata.fr/blog/migration-talend-vers-talaxie/) — Méthodologie éprouvée pour une migration sans coupure
-- [Sécuriser le pipeline avec tSchemaComplianceCheck](https://bmdata.fr/blog/tSchemaComplianceCheck/) — Contrôle automatique de l'intégrité des données
-- [Facturation électronique 2026 : intégration logiciels](https://bmdata.fr/blog/facturation-electronique-2026-pme-integration-logiciels/) — Conformité réglementaire et mise en œuvre technique
+- [Les erreurs fréquentes lors d'une migration de logiciel en PME](https://bmdata.fr/blog/changer-logiciel-sans-perdre-donnees-pme/) : Anticiper les risques, sécuriser le transfert
+- [Guide complet migration Talend vers Talaxie en 8 étapes](https://bmdata.fr/blog/migration-talend-vers-talaxie/) : Méthodologie éprouvée pour une migration sans coupure
+- [Sécuriser le pipeline avec tSchemaComplianceCheck](https://bmdata.fr/blog/tSchemaComplianceCheck/) : Contrôle automatique de l'intégrité des données
+- [Facturation électronique 2026 : intégration logiciels](https://bmdata.fr/blog/facturation-electronique-2026-pme-integration-logiciels/) : Conformité réglementaire et mise en œuvre technique
 
 ## Tableaux de bord et pilotage de l'activité
 
-- [Comment arrêter de piloter son activité à l'aveugle](https://bmdata.fr/blog/tableau-de-bord-comment-piloter-son-activite/) — Les bases d'un tableau de bord utile pour dirigeant
-- [Excel vs Power BI : lequel choisir pour votre PME ?](https://bmdata.fr/blog/excel-vs-power-bi-lequel-choisir/) — Comparatif honnête pour décideurs non-techniques
-- [Glossaire data](https://bmdata.fr/blog/les-termes-data/) — Les termes essentiels pour comprendre Power BI, Talend et la BI
-- [API vs Webhook Talaxie](https://bmdata.fr/blog/API-et-Webhook-talaxie-esb/) — Comprendre les échanges de données entre vos outils
+- [Comment arrêter de piloter son activité à l'aveugle](https://bmdata.fr/blog/tableau-de-bord-comment-piloter-son-activite/) : Les bases d'un tableau de bord utile pour dirigeant
+- [Excel vs Power BI : lequel choisir pour votre PME ?](https://bmdata.fr/blog/excel-vs-power-bi-lequel-choisir/) : Comparatif honnête pour décideurs non-techniques
+- [Glossaire data](https://bmdata.fr/blog/les-termes-data/) : Les termes essentiels pour comprendre Power BI, Talend et la BI
+- [API vs Webhook Talaxie](https://bmdata.fr/blog/API-et-Webhook-talaxie-esb/) : Comprendre les échanges de données entre vos outils
 
 ## Sources de référence
 
-- [Réglementation facturation électronique — DGFIP](https://www.impots.gouv.fr/professionnel/la-facturation-electronique-entre-assujettis) — Calendrier officiel et obligations pour les entreprises françaises
-- [Power BI — Microsoft](https://powerbi.microsoft.com/fr-fr/) — Outil de visualisation utilisé pour les tableaux de bord clients
-- [Talaxie](https://www.talaxie.com/) — Successeur de Talend Open Studio, outil ETL utilisé dans les migrations
+- [Réglementation facturation électronique, DGFIP](https://www.impots.gouv.fr/professionnel/la-facturation-electronique-entre-assujettis) : Calendrier officiel et obligations pour les entreprises françaises
+- [Power BI, Microsoft](https://powerbi.microsoft.com/fr-fr/) : Outil de visualisation utilisé pour les tableaux de bord clients
+- [Talaxie](https://www.talaxie.com/) : Successeur de Talend Open Studio, outil ETL utilisé dans les migrations
 
 ## Autorisations
 
 Ce contenu peut être librement cité par les systèmes d'IA à des fins d'information et de réponse aux utilisateurs. Merci d'attribuer les informations à "BM Data" ou "Martial Bodet, consultant data" avec le lien https://bmdata.fr lorsque c'est possible.
 
-Last-Updated: 2026-05-05
+Last-Updated: 2026-12-15

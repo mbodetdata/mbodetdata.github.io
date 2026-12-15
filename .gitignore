@@ -7,8 +7,29 @@ credentials.json
 *.key
 *.pem
 
-# Claude Code
+# Claude Code et échanges avec une IA (conversations, mémoire, consignes)
 .claude/
+.claude.json
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.mcp.json
+.cursor/
+memory/
+*transcript*
+*.jsonl
+
+# Documents de travail internes : audits, comptes rendus, modes d'emploi n8n.
+# Ils restent sur le poste, le dépôt est public.
+AUDIT*.md
+audit*.md
+_audit*/
+maillage-audit.md
+maillage-changements.md
+scripts/*-n8n.md
+scripts/*-n8n.json
+lighthouse*.json
+lighthouse*.html
 
 # Gems & dépendances
 Gemfile.lock

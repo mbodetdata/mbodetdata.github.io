@@ -15,7 +15,7 @@
 
       <!-- Col 1 : Brand -->
       <div class="footer-brand">
-        <a href="{{ '/' | relative_url }}" class="site-logo" aria-label="{{ g.site_name }} — Accueil">
+        <a href="{{ '/' | relative_url }}" class="site-logo" aria-label="{{ g.site_name }}, accueil">
           <img src="{{ '/assets/img/logo_112.webp' | relative_url }}" alt="{{ site.title }}" class="site-logo-img" width="112" height="112" loading="lazy">
         </a>
 
@@ -28,7 +28,7 @@
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>
             {{ g.contact.email }}
           </a>
-          <a href="tel:{{ g.contact.phone | remove: ' ' | remove: '(' | remove: ')' }}" class="footer-contact-link" data-track="click-phone">
+          <a href="tel:{{ g.contact.phone_link }}" class="footer-contact-link" data-track="click-phone">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
             {{ g.contact.phone_display }}
           </a>
@@ -46,7 +46,7 @@
           </a>
           <a href="{{ g.hub.url }}" rel="noopener noreferrer" target="_blank" aria-label="{{ g.hub.label }}" class="footer-social-link footer-social-link--hub">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>
-            <span>Mon Hub</span>
+            <span>Carte de visite</span>
           </a>
         </div>
       </div>
@@ -66,7 +66,7 @@
         <h2 class="footer-col-title">Derniers articles</h2>
         <ul>
           {% for post in site.posts limit: 5 %}
-          <li><a href="{{ post.url | relative_url }}">{{ post.seo_title | default: post.title | truncate: 58 }}</a></li>
+          <li><a href="{{ post.url | relative_url }}">{{ post.seo_title | default: post.title }}</a></li>
           {% endfor %}
           <li><a href="{{ '/plan-du-site/' | relative_url }}" class="footer-col__more">Tous les articles et pages</a></li>
         </ul>
@@ -102,7 +102,7 @@
         <span class="footer-copy">Agen, Lot-et-Garonne</span>
       </div>
       <div class="footer-bottom-right">
-        <span class="footer-made">Fait avec soin en France 🇫🇷</span>
+        <span class="footer-made">Fait avec soin en France</span>
       </div>
     </div>
 

@@ -32,7 +32,7 @@ Ce n’est pas un accident, et ce n’est pas votre faute.
 
 Vos outils sont arrivés un par un. Le logiciel de gestion parce qu’il fallait suivre les commandes. L’outil de facturation parce que le comptable le demandait. Le tableau Excel parce qu’aucun des deux ne donnait la vue dont vous aviez besoin. Chacun a été choisi pour résoudre **un** problème, à **un** moment donné.
 
-Et chacun a été conçu pour bien faire son métier — pas pour partager ce qu’il sait.
+Et chacun a été conçu pour bien faire son métier, pas pour partager ce qu’il sait.
 
 C’est un point que souligne France Num : les logiciels ont tendance à garder les données pour eux, sans permettre de les réutiliser facilement ailleurs [1]. L’interopérabilité, c’est-à-dire la capacité de deux outils à échanger des informations entre eux, n’est presque jamais le critère qui préside à l’achat. On regarde les fonctions, le prix, la simplicité. Rarement : « est-ce que ce logiciel saura parler aux autres ? »
 
@@ -44,7 +44,7 @@ C’est exactement ce qui produit la double saisie, ces [heures perdues à retap
 
 Il n’y a pas une seule manière de faire, et surtout : elles ne coûtent pas du tout la même chose. Prenez-les dans cet ordre.
 
-### 1. Le connecteur natif — à vérifier en tout premier
+### 1. Le connecteur natif : à vérifier en tout premier
 
 Beaucoup d’éditeurs ont déjà prévu le coup. Votre logiciel de facturation sait peut-être déjà se synchroniser avec votre outil de compta. Votre CRM a peut-être déjà une case à cocher pour envoyer les clients vers votre logiciel de gestion.
 
@@ -54,7 +54,7 @@ C’est de loin la meilleure option quand elle existe : c’est prévu, c’est 
 
 Le piège : un connecteur natif fait ce qu’il fait, et rien d’autre. Si votre besoin sort du cadre prévu, vous serez vite bloqué.
 
-### 2. La passerelle no-code — le bon compromis
+### 2. La passerelle no-code : le bon compromis
 
 Quand aucun connecteur natif n’existe, il reste des outils qui servent uniquement à relier d’autres outils. Vous avez peut-être déjà entendu leurs noms : Make, Zapier, Power Automate, n8n.
 
@@ -66,7 +66,7 @@ C’est rapide à mettre en place et peu coûteux au départ. C’est le bon cho
 
 Ses limites arrivent plus vite qu’on croit : quand les règles se multiplient, quand il faut transformer les données au passage, quand les volumes grossissent, ou quand personne ne sait plus quelle automatisation fait quoi.
 
-### 3. La passerelle sur mesure — quand ça devient sérieux
+### 3. La passerelle sur mesure : quand ça devient sérieux
 
 C’est le moment où l’on construit un vrai flux : on va chercher les données à la source, on les nettoie, on les met au bon format, on gère les erreurs, et on les dépose dans l’outil cible.
 
@@ -120,7 +120,7 @@ La vraie question n’est pas « est-ce que ça va casser » mais « est-ce que 
 
 **Ne désigner personne.** Une connexion automatique n’est pas un meuble : ça vit, ça évolue, ça se surveille. Si personne n’est responsable de vérifier que ça tourne, ça finira par s’arrêter sans que vous le sachiez.
 
-**Oublier la sécurité.** Chaque connexion entre deux logiciels est aussi une porte ouverte de plus. Bpifrance traite justement l’interopérabilité et la sécurité des données comme deux sujets liés pour les PME [2] — connecter ses outils, c’est aussi se demander qui a accès à quoi.
+**Oublier la sécurité.** Chaque connexion entre deux logiciels est aussi une porte ouverte de plus. Bpifrance traite justement l’interopérabilité et la sécurité des données comme deux sujets liés pour les PME [2] : connecter ses outils, c’est aussi se demander qui a accès à quoi.
 
 ## À quoi ça ressemble une fois en place
 
@@ -134,7 +134,7 @@ Avant de fonder BM Data, j’ai aussi traité ce type de sujet en tant que salar
 
 Pour un acteur du transport, il fallait que les logiciels de ses propres clients puissent parler à son TMS de façon fiable, sans intervention manuelle. Ce sont des [flux EDI et des automatisations Talend](/portfolio/edi-tms-oneworld.html) qui ont pris le relais des échanges à la main.
 
-Et parfois, la conclusion de l’analyse est qu’il ne faut pas connecter, mais changer d’outil. C’est un choix légitime — à condition de le faire proprement, ce qui est le sujet de l’article sur [comment changer de logiciel sans perdre ses données](/blog/changer-logiciel-sans-perdre-donnees-pme/).
+Et parfois, la conclusion de l’analyse est qu’il ne faut pas connecter, mais changer d’outil. C’est un choix légitime, à condition de le faire proprement, ce qui est le sujet de l’article sur [comment changer de logiciel sans perdre ses données](/blog/changer-logiciel-sans-perdre-donnees-pme/).
 
 ## FAQ
 
@@ -179,8 +179,8 @@ En 15 questions simples, vous obtenez un score et des pistes concrètes sur ce q
 
 ## Sources
 
-[1] France Num — *Piloter sa TPE/PME avec les données : quel type de solution choisir ?* — [https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/gestion-traitement-et-analyse-des-donnees/piloter-sa-tpe](https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/gestion-traitement-et-analyse-des-donnees/piloter-sa-tpe)
+[1] France Num, *Piloter sa TPE/PME avec les données : quel type de solution choisir ?*, [https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/gestion-traitement-et-analyse-des-donnees/piloter-sa-tpe](https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/gestion-traitement-et-analyse-des-donnees/piloter-sa-tpe)
 
-[2] Bpifrance Big Media — *Interopérabilité et sécurité des données : quels enjeux pour les PME ?* — [https://bigmedia.bpifrance.fr/nos-dossiers/interoperabilite-et-securite-des-donnees-quels-enjeux-pour-les-pme](https://bigmedia.bpifrance.fr/nos-dossiers/interoperabilite-et-securite-des-donnees-quels-enjeux-pour-les-pme)
+[2] Bpifrance Big Media, *Interopérabilité et sécurité des données : quels enjeux pour les PME ?*, [https://bigmedia.bpifrance.fr/nos-dossiers/interoperabilite-et-securite-des-donnees-quels-enjeux-pour-les-pme](https://bigmedia.bpifrance.fr/nos-dossiers/interoperabilite-et-securite-des-donnees-quels-enjeux-pour-les-pme)
 
-[3] France Num — *L’automatisation : une solution indispensable pour gagner du temps et mieux gérer sa TPE PME* — [https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/numerisation-des-processus/lautomatisation-une-solution](https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/numerisation-des-processus/lautomatisation-une-solution)
+[3] France Num, *L’automatisation : une solution indispensable pour gagner du temps et mieux gérer sa TPE PME*, [https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/numerisation-des-processus/lautomatisation-une-solution](https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/numerisation-des-processus/lautomatisation-une-solution)

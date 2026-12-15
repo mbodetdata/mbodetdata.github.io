@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Un tableau de bord ne devrait pas seulement vous dire ce qui s'est passé — mais ce qui va se passer si vous décidez"
+title: "Un tableau de bord ne devrait pas seulement vous dire ce qui s'est passé, mais ce qui va se passer si vous décidez"
 seo_title: "Tableau de bord PME : simuler une décision avant d'agir"
 description: "Remise, marge, produit à retirer du catalogue : combien de décisions prenez-vous encore sans savoir ce qu'elles vont vous coûter ou vous rapporter ?"
 date: 2026-09-07

@@ -1,16 +1,16 @@
 {
   "meta": {
-    "title": "Contact — Prendre rendez-vous avec BM Data | Consultant data Agen",
-    "description": "Contactez BM Data pour un premier échange gratuit. Martial Bodet, consultant data à Agen, répond sous 24 h. Formulaire, téléphone ou email."
+    "title": "Contact : prendre rendez-vous avec BM Data | Consultant data Agen",
+    "description": "Contactez BM Data pour un premier échange gratuit. Martial Bodet, consultant data à Agen, répond sous 24 h. Formulaire, téléphone ou email."
   },
   "hero": {
     "eyebrow": "Contact",
     "title": "Parlons de votre projet",
-    "subtitle": "Premier échange gratuit et sans engagement. Je vous réponds sous 24 h ouvrées."
+    "subtitle": "Choisissez un créneau dans mon agenda ou écrivez-moi en quelques lignes. Le premier échange est gratuit, sans engagement, et je réponds sous 24 h ouvrées."
   },
   "intro": {
-    "title": "Comment puis-je vous aider ?",
-    "text": "Que vous ayez un projet précis en tête ou que vous souhaitiez simplement comprendre comment les données pourraient améliorer votre activité, le premier échange est là pour ça. Pas de discours commercial, pas de pression : juste une conversation honnête."
+    "title": "Comment puis-je vous aider ?",
+    "text": "Que vous ayez un projet précis en tête ou que vous souhaitiez simplement comprendre comment les données pourraient améliorer votre activité, le premier échange est là pour ça. Pas de discours commercial, pas de pression : juste une conversation honnête."
   },
   "contact_info": [
     {
@@ -115,8 +115,8 @@
       }
     ],
     "submit_label": "Envoyer ma demande",
-    "privacy_notice": "Vos données sont utilisées uniquement pour répondre à votre demande et ne sont jamais transmises à des tiers. Consultez notre <a href='/politique-de-confidentialite/'>politique de confidentialité</a>.",
-    "success_message": "Merci pour votre message ! Je vous réponds sous 24 h ouvrées.",
+    "privacy_notice": "Vos données servent uniquement à répondre à votre demande : elles arrivent dans ma messagerie et dans mon outil de suivi client. Elles ne sont jamais vendues. <a href='/politique-de-confidentialite/'>En savoir plus</a>.",
+    "success_message": "Merci pour votre message ! Je vous réponds sous 24 h ouvrées.",
     "error_message": "Une erreur est survenue. Veuillez réessayer ou me contacter directement par email.",
     "endpoint": "https://n8n.bmdata.fr/webhook/formulaire-contact"
   },
@@ -126,7 +126,7 @@
       {
         "icon": "calendar",
         "title": "Réserver un créneau",
-        "description": "Prenez directement rendez-vous dans mon agenda en ligne pour un échange de 30 minutes.",
+        "description": "Prenez directement rendez-vous dans mon agenda en ligne pour un échange de 30 minutes.",
         "cta_label": "Choisir un créneau",
         "cta_url": "/contact/"
       },

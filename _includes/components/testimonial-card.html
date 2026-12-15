@@ -9,7 +9,7 @@
 
 {% assign t = include.testimonial %}
 
-<article class="testimonial-card fade-up">
+<article class="testimonial-card fade-up"{% if t.source_label == 'Avis Google' %} data-google-copy{% endif %}>
 
   <div class="testimonial-card__head">
     {% if t.source_label %}

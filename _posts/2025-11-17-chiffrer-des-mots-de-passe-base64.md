@@ -185,11 +185,11 @@ Cependant, comme dit plus haut, cela ne permet pas de réellement chiffrer un mo
 
 ## 3. Comment utiliser ce mécanisme dans un job Talend/Talaxie ?
 
-### Étape 1 — Créer une routine Java
+### Étape 1 : Créer une routine Java
 Crée une routine Java et ajoute les deux méthodes communiquées plus haut.
 ![Création de la routine]({{ '/assets/img/blog/5-chiffrement_base_64/1-creation_routine.webp' | relative_url }}){: alt="Création d'une routine dans Talend/Talaxie" loading="lazy" decoding="async" width="1669" height="611"}
 
-### Étape 2 — Définir la clé de déchiffrement
+### Étape 2 : Définir la clé de déchiffrement
 Ta clé “secrète” doit être :
 
 - stockée dans un fichier externe non versionné,  
@@ -207,7 +207,7 @@ F7Cjb9aQo!U$yBnoXcRPGxknctUb!7@qWzCo$?cc
 
 ---
 
-### Étape 3 — Chiffrer tes mots de passe
+### Étape 3 : Chiffrer tes mots de passe
 Utilise un petit job pour transformer ton mot de passe, par exemple :
 
 Mot de passe : 
@@ -242,7 +242,7 @@ C’est **cette chaîne chiffrée** que tu stockes ensuite dans tes variables de
 
 ---
 
-### Étape 4 — Déchiffrer dans le job
+### Étape 4 : Déchiffrer dans le job
 Dans n’importe quel composant utilisant un mot de passe, ou permettant d'appeler du code java  :
 
 - tu appelles ta routine de déchiffrement,  
@@ -255,7 +255,7 @@ Cette approche fonctionne parfaitement dans : `tDBConnection`, `tFTPConnection`,
 
 ---
 
-### Étape 5 — Vérifier que tout fonctionne correctement
+### Étape 5 : Vérifier que tout fonctionne correctement
 
 Après intégration :
 
@@ -301,7 +301,7 @@ Voici les bonnes pratiques à adopter :
 > Aucune chaîne sensible en clair dans le projet. Aucun accès possible sans la clé.   
 > Si quelqu’un récupère ton workspace, il ne doit rien pouvoir exploiter.
 
-➡️ [Article 2/2 — AES](/blog/chiffrer-des-mots-de-passe-AES/) : passer de l’encodage Base64 à un vrai chiffrement cryptographique, avec une routine AES-256 prête à l’emploi.
+➡️ [Article 2/2 : AES](/blog/chiffrer-des-mots-de-passe-AES/) : passer de l’encodage Base64 à un vrai chiffrement cryptographique, avec une routine AES-256 prête à l’emploi.
 
 ---
 

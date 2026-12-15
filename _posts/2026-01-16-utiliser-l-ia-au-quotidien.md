@@ -13,7 +13,7 @@ parent_category: ia
 category_label: Intelligence artificielle
 ---
 
-## Introduction — L’IA fait rire… mais ce n’est pas pour ça qu’elle est utile
+## Introduction : L’IA fait rire… mais ce n’est pas pour ça qu’elle est utile
 
 Ah, l’IA.
 
@@ -85,7 +85,7 @@ Ce sont celles qui :
 Avant de parler d’outils, de prompts ou de configuration, il faut poser des règles claires.  
 Sans elles, l’IA reste un gadget.
 
-### Règle n°1 — L’IA est un coéquipier, pas un décideur
+### Règle n°1 : L’IA est un coéquipier, pas un décideur
 
 Je ne demande jamais à l’IA :
 - de décider à ma place,
@@ -105,7 +105,7 @@ En revanche, je lui demande :
 
 ---
 
-### Règle n°2 — Une IA doit avoir un rôle clair
+### Règle n°2 : Une IA doit avoir un rôle clair
 
 Une IA généraliste, sans rôle précis, devient vite moyenne.  
 Pas parce qu’elle est “nulle”… mais parce que tu lui demandes d’être tout à la fois : prof, consultant, rédacteur, juriste, coach, psy, chef étoilé, etc.
@@ -127,7 +127,7 @@ Mais dès qu’il y a des exigences (qualité, cohérence, esprit critique, cont
 
 ---
 
-### Règle n°3 — Une IA doit avoir le droit de me contredire
+### Règle n°3 : Une IA doit avoir le droit de me contredire
 
 Par défaut, une IA cherche à être agréable.  
 Et si tu utilises ChatGPT “en mode normal”, tu l’as sûrement déjà vu : c’est souvent trop gentil, trop lisse, trop “oui oui excellente idée”.
@@ -152,7 +152,7 @@ pas dans la phrase mal tournée… mais dans l’hypothèse jamais formulée.
 
 ---
 
-### Règle n°4 — Les instructions comptent plus que le modèle
+### Règle n°4 : Les instructions comptent plus que le modèle
 
 Pour faire un comparatif avec l’automobile :  
 - le modèle, c’est le moteur ;
@@ -180,7 +180,7 @@ C’est exactement comme briefer quelqu’un :
 
 ---
 
-## Mise en pratique — Ce que je mets réellement en place (pas à pas)
+## Mise en pratique : Ce que je mets réellement en place (pas à pas)
 
 Passons maintenant à la partie concrète.  
 Voici **exactement** comment je mets ces principes en œuvre.
@@ -190,7 +190,7 @@ Voici **exactement** comment je mets ces principes en œuvre.
 
 ---
 
-### Étape 1 — Je donne des instructions générales à ChatGPT
+### Étape 1 : Je donne des instructions générales à ChatGPT
 
 Dans les paramètres de ChatGPT, tu as l’onglet “Personnalisation”.  
 C’est ici que commence l’aventure.
@@ -235,7 +235,7 @@ Donc ne prends jamais une réponse pour argent comptant juste parce qu’elle es
 
 ---
 
-### Étape 2 — Créer un GPT générateur de prompts
+### Étape 2 : Créer un GPT générateur de prompts
 
 Écrire de bons prompts en permanence est fatigant.  
 C’est un peu comme faire la vaisselle : ce n’est pas compliqué… mais au bout de la 47e assiette, tu commences à envisager des choix de vie.
@@ -292,7 +292,7 @@ Simplement :
 
 ---
 
-### Étape 3 — Séparer les usages
+### Étape 3 : Séparer les usages
 
 On l’a vu : tout mélanger, ne rien structurer, tout faire dans le même chat… c’est la meilleure façon de se tirer une balle dans le pied.
 
@@ -338,7 +338,7 @@ C’est parfait pour un sujet qui vit sur plusieurs sessions, avec de l’histor
 Et maintenant, on passe à la suite : on va créer un Projet pour notre assistant culinaire.  
 Mesdames et messieurs… j’ai nommé le grand… **GPTchebest**.
 
-#### GPTchebest — Création du prompt
+#### GPTchebest : Création du prompt
 
 On va utiliser notre PromptGenerator et voir ce qu’il sait faire.
 
@@ -363,7 +363,7 @@ C’est l’itération : tu testes, tu ajustes, tu ajoutes une contrainte, tu af
 > Ici, je valide dès la première itération pour l’exemple.  
 > Mais dans la vraie vie, je considère toujours que “la v1” est juste… une v1.
 
-#### GPTchebest — Création du Projet
+#### GPTchebest : Création du Projet
 
 Maintenant qu’on a le prompt (les instructions), on passe à la partie “construction du labo” : le Projet.
 
@@ -400,7 +400,7 @@ tu as un chef avec une personnalité, des règles, et un cadre.
 
 ---
 
-### Étape 4 — Converser, pas interroger
+### Étape 4 : Converser, pas interroger
 
 Je n’utilise pas l’IA comme Google.  
 Sinon je pourrais juste taper “recette poulet ananas” et finir avec un truc en 47 étapes qui commence par “d’abord, élève ton poulet pendant 6 ans”.
@@ -449,7 +449,7 @@ Et tu vois ce qui se passe : la réponse devient plus pertinente, plus alignée,
 
 ---
 
-### Étape 5 — Utiliser l’IA comme challenger d’idées
+### Étape 5 : Utiliser l’IA comme challenger d’idées
 
 C’est, de loin, l’usage le plus précieux.  
 Pas parce que l’IA est “plus intelligente que toi”… mais parce qu’elle est infatigable et sans ego.
@@ -484,7 +484,7 @@ Sois direct, pas de blabla.
 
 ---
 
-## Conclusion — Bien utiliser l’IA, c’est apprendre à être contredit
+## Conclusion : Bien utiliser l’IA, c’est apprendre à être contredit
 
 Bien utiliser l’IA, ce n’est pas automatiser ta pensée.  
 C’est au contraire la mettre sous tension : l’exposer à la contradiction.

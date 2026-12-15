@@ -171,7 +171,7 @@ La question pertinente n'est donc pas « comment éliminer l'erreur », parce qu
 
 > 📸 *La fiche créée, avec le recto et le verso attachés. Le contrôle prend dix secondes.*
 
-C'est la même logique que la ligne rejetée conservée dans un flux ETL, ou que le fichier source archivé après un import — le principe est détaillé dans [sécuriser le pipeline avec tSchemaComplianceCheck](/blog/tSchemaComplianceCheck/). La donnée transformée et sa source voyagent ensemble. Ce n'est pas de la précaution excessive, c'est ce qui sépare un système auditable d'une boîte noire.
+C'est la même logique que la ligne rejetée conservée dans un flux ETL, ou que le fichier source archivé après un import : le principe est détaillé dans [sécuriser le pipeline avec tSchemaComplianceCheck](/blog/tSchemaComplianceCheck/). La donnée transformée et sa source voyagent ensemble. Ce n'est pas de la précaution excessive, c'est ce qui sépare un système auditable d'une boîte noire.
 
 Et c'est transposable bien au-delà des cartes de visite. Une facture fournisseur lue automatiquement, un bon de livraison scanné, un relevé d'heures photographié sur un chantier : dans tous ces cas, le document d'origine doit rester accessible depuis l'enregistrement qu'il a produit. Le jour où un montant est contesté, vous avez la pièce sous la main.
 

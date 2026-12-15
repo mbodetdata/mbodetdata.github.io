@@ -42,7 +42,7 @@ social:
 # SEO & open graph
 favicon: "/assets/img/favicon/favicon-32.png"
 logo: "/assets/img/logo_512.webp"
-og_image: "/assets/img/logo_512.webp"
+og_image: "/assets/img/partage-bmdata.png"
 twitter_card: "summary_large_image"
 
 # Build
@@ -70,9 +70,7 @@ collections:
     output: true
     permalink: /blog/:title/
 
-# Pagination blog
-paginate: 6
-paginate_path: "/blog/page:num/"
+# Pas de pagination : la page /blog/ liste tous les articles.
 
 # Exclusions du build
 exclude:
@@ -90,6 +88,10 @@ exclude:
   - scripts
   - maillage-audit.md
   - maillage-changements.md
+  - AUDIT-UX.md
+  # Sources : seules les versions .min sont servies (scripts/build-assets.mjs)
+  - assets/css/main.css
+  - assets/js/main.js
 
 # Defaults
 defaults:

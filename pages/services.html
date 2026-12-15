@@ -61,26 +61,6 @@ body_class: "page-services"
       <p>{{ d.intro.text }}</p>
     </div>
 
-    <!-- Passerelle vers les pages de prestation : ancre = requête cible.
-         Remplace un paragraphe qui empilait les quatre liens dans une phrase. -->
-    <div class="svc-needs">
-      <p class="svc-needs__title">{{ d.intro.needs_title }}</p>
-      <ul class="svc-needs__list">
-        {% for n in d.intro.needs %}
-        <li>
-          <a href="{{ n.url | relative_url }}" class="svc-need">
-            <span class="svc-need__label">
-              {{ n.label }}
-              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </span>
-            <span class="svc-need__text">{{ n.text }}</span>
-          </a>
-        </li>
-        {% endfor %}
-      </ul>
-      <p class="svc-needs__more">Pour approfondir avant d'en discuter : le guide pour <a href="{{ '/blog/automatiser-ses-reportings-guide-pratique/' | relative_url }}">automatiser ses reportings pas à pas</a> détaille les cinq niveaux, du Power Query à l'automatisation complète des flux. Côté pilotage, <a href="{{ '/blog/tableau-de-bord-comment-piloter-son-activite/' | relative_url }}">choisir les bons indicateurs</a> vient avant le choix de l'outil, et <a href="{{ '/blog/architecture-data-PME/' | relative_url }}">structurer une architecture data de PME</a> s'adresse à ceux dont les sources se multiplient.</p>
-    </div>
-
     <div class="svc-value-grid">
       <div class="svc-value-card fade-up">
         <div class="svc-value-icon svc-value-icon--blue">
@@ -144,7 +124,7 @@ body_class: "page-services"
             <div class="svc-card__example">
               <span class="svc-card__example-label">
                 <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-                Cas concret
+                Cas réel anonymisé
               </span>
               <p>{{ s.example }}</p>
             </div>
@@ -166,7 +146,8 @@ body_class: "page-services"
 
               {% if s.detail_url %}
               <a href="{{ s.detail_url | relative_url }}" class="svc-card__detail">
-                Voir le détail de la prestation
+                {% comment %} Ancre descriptive : elle reprend le besoin exprimé par le client {% endcomment %}
+                {% assign need = d.intro.needs | where: "url", s.detail_url | first %}{{ need.label | default: "Voir le détail de la prestation" }}
                 <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </a>
               {% endif %}
@@ -205,6 +186,8 @@ body_class: "page-services"
       {% endfor %}
 
     </div>
+
+    <p class="svc-needs__more">Pour approfondir avant d'en discuter : le guide pour <a href="{{ '/blog/automatiser-ses-reportings-guide-pratique/' | relative_url }}">automatiser ses reportings pas à pas</a> détaille les cinq niveaux, du Power Query à l'automatisation complète des flux. Côté pilotage, <a href="{{ '/blog/tableau-de-bord-comment-piloter-son-activite/' | relative_url }}">choisir les bons indicateurs</a> vient avant le choix de l'outil, et <a href="{{ '/blog/architecture-data-PME/' | relative_url }}">structurer une architecture data de PME</a> s'adresse à ceux dont les sources se multiplient.</p>
   </div>
 </section>
 
@@ -233,7 +216,7 @@ body_class: "page-services"
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
           </a>
           <p class="svc-formation__proof">
-            {{ ft.proof.text }} —
+            {{ ft.proof.text }}.
             <a href="{{ ft.proof.url | relative_url }}">{{ ft.proof.label }}</a>
           </p>
         </div>

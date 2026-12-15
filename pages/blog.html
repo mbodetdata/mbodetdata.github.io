@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Blog — Conseils data pour TPE/PME"
+title: "Blog : Conseils data pour TPE/PME"
 seo_title: "Blog TPE PME : automatiser et piloter vos chiffres"
 description: "Conseils concrets et sans jargon pour les dirigeants de TPE et PME : supprimer la double saisie, connecter ses outils, construire un tableau de bord."
 permalink: /blog/
@@ -8,10 +8,12 @@ body_class: "page-blog"
 ---
 
 {% assign g = site.data.global %}
-{% assign all_cats = site.posts | map: "category" | compact | uniq %}
+{% assign all_cats = site.posts | map: "category_label" | compact | uniq | sort_natural %}
 {% assign articles_total = site.posts.size %}
 {% assign cats_total = all_cats | size %}
-{% assign read_minutes = articles_total | times: 6 %}
+{% assign read_minutes = 0 %}
+{% for p in site.posts %}{% capture one_time %}{% include reading-time.html content=p.content %}{% endcapture %}{% assign one_time = one_time | strip | plus: 0 %}{% assign read_minutes = read_minutes | plus: one_time %}{% endfor %}
+{% assign read_hours = read_minutes | divided_by: 60.0 | round %}
 
 <!-- HERO + STATS (layout 2 colonnes) -->
 <section class="page-hero blog-hero-split" aria-labelledby="blog-title">
@@ -27,7 +29,7 @@ body_class: "page-blog"
       </nav>
       <span class="section-eyebrow">Blog</span>
       <h1 id="blog-title">Conseils data pour les dirigeants de TPE/PME</h1>
-      <p>Des articles clairs et pratiques pour comprendre comment vos données peuvent améliorer vos décisions — sans jargon technique.</p>
+      <p>Des articles clairs et pratiques pour comprendre comment vos données peuvent améliorer vos décisions, sans jargon technique.</p>
     </div>
 
     <!-- Colonne droite : stats -->
@@ -41,7 +43,7 @@ body_class: "page-blog"
             <div class="blog-stat__icon-wrap">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5.586a1 1 0 0 1 .707.293l5.414 5.414A1 1 0 0 1 19 9.414V19a2 2 0 0 1-2 2z"/></svg>
             </div>
-            <div class="blog-stat__num"><span class="blog-stat__count" aria-live="polite">0</span></div>
+            <div class="blog-stat__num"><span class="blog-stat__count">{{ articles_total }}</span></div>
             <div class="blog-stat__label">Articles publiés</div>
             <div class="blog-stat__bar"></div>
           </div>
@@ -51,17 +53,17 @@ body_class: "page-blog"
             <div class="blog-stat__icon-wrap">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 0 1 0 2.828l-7 7a2 2 0 0 1-2.828 0l-7-7A2 2 0 0 1 3 12V7a4 4 0 0 1 4-4z"/></svg>
             </div>
-            <div class="blog-stat__num"><span class="blog-stat__count" aria-live="polite">0</span></div>
+            <div class="blog-stat__num"><span class="blog-stat__count">{{ cats_total }}</span></div>
             <div class="blog-stat__label">Thématiques couvertes</div>
             <div class="blog-stat__bar"></div>
           </div>
 
-          <div class="blog-stat" data-count="{{ read_minutes }}" data-suffix=" min">
+          <div class="blog-stat" data-count="{{ read_hours }}" data-suffix=" h">
             <div class="blog-stat__glow blog-stat__glow--teal"></div>
             <div class="blog-stat__icon-wrap">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg>
             </div>
-            <div class="blog-stat__num"><span class="blog-stat__count" aria-live="polite">0</span><span class="blog-stat__unit"> min</span></div>
+            <div class="blog-stat__num"><span class="blog-stat__count">{{ read_hours }}</span><span class="blog-stat__unit"> h</span></div>
             <div class="blog-stat__label">De lecture au total</div>
             <div class="blog-stat__bar"></div>
           </div>
@@ -99,28 +101,25 @@ body_class: "page-blog"
 
     <!-- Article à la une -->
     {% assign featured = pme_posts.first %}
-    <div class="fade-up" style="background:white;border-radius:var(--radius-2xl);border:var(--border-card);overflow:hidden;display:grid;grid-template-columns:1fr 1fr;margin-bottom:4rem;box-shadow:var(--shadow-card);">
-      <div style="background:linear-gradient(135deg,var(--color-navy-mid),var(--color-navy));min-height:300px;display:flex;align-items:center;justify-content:center;">
+    <div class="blog-featured fade-up">
+      <div class="blog-featured__media">
         {% if featured.image %}
-        {% comment %} Dimensions réelles : _data/image-dimensions.json (scripts/add-img-dimensions.py) {% endcomment %}
-        {% assign featured_key = featured.image | prepend: '/' | replace: '//', '/' %}
-        {% assign featured_dim = site.data['image-dimensions'][featured_key] %}
-        <img src="{{ featured.image | relative_url }}" alt="{{ featured.image_alt | default: featured.title }}"{% if featured_dim %} width="{{ featured_dim[0] }}" height="{{ featured_dim[1] }}"{% endif %} style="width:100%;height:100%;object-fit:cover;" loading="eager">
-        {% else %}
-        <span style="font-size:4rem;opacity:.15;" aria-hidden="true">📝</span>
+        {% assign featured_alt = featured.image_alt | default: featured.title %}
+        {% include components/cover-img.html src=featured.image alt=featured_alt sizes="(max-width: 900px) 92vw, 600px" loading="eager" %}
         {% endif %}
       </div>
-      <div style="padding:2.5rem;display:flex;flex-direction:column;">
-        <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:1rem;">
-          {% if featured.category %}<span class="badge badge-blue">{{ featured.category }}</span>{% endif %}
-          <span style="font-size:.75rem;color:var(--color-gray-400);">À la une</span>
+      <div class="blog-featured__body">
+        <div class="blog-featured__meta">
+          {% assign featured_cat = featured.category_label | default: featured.category %}
+          {% if featured_cat %}<span class="badge badge-blue">{{ featured_cat }}</span>{% endif %}
+          <span class="blog-featured__flag">À la une</span>
         </div>
-        <h2 style="font-size:var(--text-2xl);margin-bottom:1rem;line-height:1.3;">
-          <a href="{{ featured.url | relative_url }}" style="color:var(--color-navy);">{{ featured.title }}</a>
+        <h2 class="blog-featured__title">
+          <a href="{{ featured.url | relative_url }}">{{ featured.title }}</a>
         </h2>
-        <p style="font-size:.875rem;color:var(--color-gray-500);flex:1;line-height:1.7;">{{ featured.excerpt | strip_html | truncate: 200 }}</p>
-        <div style="display:flex;align-items:center;justify-content:space-between;margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid var(--color-gray-100);">
-          <time style="font-size:.75rem;color:var(--color-gray-400);" datetime="{{ featured.date | date_to_xmlschema }}">
+        <p class="blog-featured__text">{{ featured.excerpt | strip_html | strip | truncatewords: 34, '…' }}</p>
+        <div class="blog-featured__foot">
+          <time datetime="{{ featured.date | date_to_xmlschema }}">
             {{ featured.date | date: "%d/%m/%Y" }}
           </time>
           <a href="{{ featured.url | relative_url }}" class="btn btn-primary btn-sm">Lire l'article</a>
@@ -137,7 +136,6 @@ body_class: "page-blog"
 
     {% else %}
     <div style="text-align:center;padding:4rem 0;">
-      <div style="font-size:3rem;margin-bottom:1.5rem;" aria-hidden="true">📝</div>
       <h2>Les premiers articles arrivent bientôt</h2>
       <p style="max-width:480px;margin:1rem auto 2rem;">Revenez prochainement pour découvrir nos conseils pratiques sur la data pour TPE/PME.</p>
       <a href="{{ '/contact/' | relative_url }}" class="btn btn-primary">Contacter BM Data</a>
@@ -152,7 +150,7 @@ body_class: "page-blog"
   <div class="container">
     <div class="section-header" style="margin-bottom:2.5rem;">
       <span class="section-eyebrow">Expertise technique</span>
-      <h2 id="expert-section-title" style="font-size:var(--text-2xl);">Articles techniques — Talend & Talaxie</h2>
+      <h2 id="expert-section-title" style="font-size:var(--text-2xl);">Articles techniques : Talend et Talaxie</h2>
       <p style="color:var(--color-gray-500);max-width:600px;margin:0 auto;">Ces articles s'adressent à des profils techniques (intégrateurs, développeurs data, chefs de projet IT). Ils illustrent le niveau d'expertise mis au service des projets.</p>
     </div>
 
@@ -168,13 +166,13 @@ body_class: "page-blog"
 <!-- CTA Newsletter / Contact -->
 <section class="section section--light">
   <div class="container">
-    <div style="background:var(--color-hero-bg);border-radius:var(--radius-2xl);padding:3rem;display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:center;">
+    <div class="blog-ask">
       <div>
-        <h3 style="color:white;margin-bottom:.5rem;">Une question sur la data dans votre entreprise ?</h3>
-        <p style="color:rgba(255,255,255,.65);font-size:.875rem;">Je réponds à toutes les questions, sans engagement, lors d'un premier échange gratuit.</p>
+        <h2 class="blog-ask__title">Une question sur la data dans votre entreprise&nbsp;?</h2>
+        <p class="blog-ask__text">Je réponds à toutes les questions, sans engagement, lors d'un premier échange gratuit.</p>
       </div>
       <div>
-        <a href="{{ '/contact/' | relative_url }}" class="btn btn-gold">Poser ma question</a>
+        <a href="{{ '/contact/?service=autre' | relative_url }}" class="btn btn-gold">Poser ma question</a>
       </div>
     </div>
   </div>

@@ -27,7 +27,7 @@ Ce guide explique comment :
 
 ---
 
-> 💡 **Astuce — Compatibilité Talaxie**  
+> 💡 **Astuce : Compatibilité Talaxie**  
 > Ce composant fonctionne parfaitement sous **Talaxie**, le fork open source de Talend.  
 > Si vous migrez ou prévoyez de le faire, consultez :  
 > [Migrer Talend vers Talaxie →](https://bmdata.fr/blog/migration-talend-vers-talaxie/)
@@ -49,7 +49,7 @@ Avant de commencer, assurez-vous d’avoir :
 Le composant est disponible ici :  
 👉 **[tFileOutputPDF2.zip](https://github.com/TalendExchange/Components/raw/refs/heads/main/archive/patrick%20moire/components/tOutputPDF2/files/v_1.3__tFileOutputPDF2.zip?download=)**
 
-> 💡 **Astuce — Github Talend Exchange**  
+> 💡 **Astuce : Github Talend Exchange**  
 > Retrouvez bon nombres de composant sur les archives github [TalendExchange](https://github.com/TalendExchange/Components)
 
 

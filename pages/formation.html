@@ -220,7 +220,8 @@ body_class: "page-formation"
           {{ d.notice.label }}
         </p>
         <p>{{ d.notice.text }}</p>
-      </div>
+        {% for line in d.notice.details %}<p>{{ line }}</p>
+        {% endfor %}      </div>
     </div>
   </div>
 </section>

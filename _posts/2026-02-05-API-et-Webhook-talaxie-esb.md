@@ -14,7 +14,7 @@ parent_category: talend-talaxie
 category_label: ESB
 ---
 
-## Introduction — Une API, tu la sollicites. Un webhook, il te prévient.
+## Introduction : Une API, tu la sollicites. Un webhook, il te prévient.
 
 Quand tu débutes, tu mets souvent **API** et **webhook** dans le même sac : *“un truc HTTP”*.  
 Sauf que la différence n’est pas un détail : c’est une **question de direction**.
@@ -115,10 +115,10 @@ Exemple :
 Avant d’attaquer le tuto, voilà ce qu’il te faut.
 
 ### Ce qu’il te faut
-- **Talaxie ESB** (V202511) — [Téléchargement](https://deilink.fr/#/download)
-- **Un runtime Talaxie/Talend (Karaf / Runtime_ESBSE)** — [Téléchargement](https://github.com/mbodetdata/BMDATA_Runtime_ESBSE_Talend-Talaxie)
+- **Talaxie ESB** (V202511) : [Téléchargement](https://deilink.fr/#/download)
+- **Un runtime Talaxie/Talend (Karaf / Runtime_ESBSE)** : [Téléchargement](https://github.com/mbodetdata/BMDATA_Runtime_ESBSE_Talend-Talaxie)
 - **Un compte GitHub** et un repo de test (même vide)
-- **Caddy installé** (reverse proxy + HTTPS) — [Téléchargement](https://caddyserver.com/download)
+- **Caddy installé** (reverse proxy + HTTPS) : [Téléchargement](https://caddyserver.com/download)
 
 ### Le setup que j’utilise (pour que tu aies le contexte)
 - Je déploie le runtime **Karaf** sur une **VM Ubuntu Server**.  
@@ -129,7 +129,7 @@ Avant d’attaquer le tuto, voilà ce qu’il te faut.
 
 ---
 
-## Le cas simple — un endpoint “Hello World” testable avec Postman
+## Le cas simple : un endpoint “Hello World” testable avec Postman
 
 On commence volontairement **très simple** : un mini endpoint que tu peux appeler depuis **Postman**.  
 C’est ton *hello world* version ESB : juste assez pour comprendre le trio gagnant :
@@ -180,7 +180,7 @@ Dans mon exemple, je l’appelle `Exemple_webhook`.
 
 ---
 
-#### Étape 1 — Mets des logs tout de suite 
+#### Étape 1 : Mets des logs tout de suite 
 
 Un job ESB, dans Karaf, c’est souvent un service qui **tourne en continu**.  
 Donc si tu n’as pas de logs, tu vas vite te retrouver à fixer la console en espérant un miracle.
@@ -196,7 +196,7 @@ Pour ce lab, on fait minimal (mais utile) :
 
 ---
 
-#### Étape 2 — Ajoute le composant d’entrée : `tRestRequest`
+#### Étape 2, Ajoute le composant d’entrée : `tRestRequest`
 
 Si tu connais `tRestClient`, c’est normal : il sert à **appeler** une API.  
 Ici, tu veux **exposer** un endpoint : donc `tRestRequest`.
@@ -211,7 +211,7 @@ Ici, tu veux **exposer** un endpoint : donc `tRestRequest`.
 
 ---
 
-#### Étape 3 — Crée la route `POST /services/webhook/test`
+#### Étape 3 : Crée la route `POST /services/webhook/test`
 
 Dans `tRestRequest`, clique sur le **+ vert** pour ajouter une route.
 
@@ -237,7 +237,7 @@ Paramètres de la route :
 
 ---
 
-#### Étape 4 — Ajoute un minimum de “signal” dans la branche
+#### Étape 4 : Ajoute un minimum de “signal” dans la branche
 
 L’objectif ici est simple : **être sûr que la route déclenche bien quelque chose**.
 
@@ -252,7 +252,7 @@ Option pratique (et simple à maintenir) :
 
 ---
 
-#### Étape 5 — Lance le job
+#### Étape 5 : Lance le job
 
 Lance le job dans le Studio.
 
@@ -263,7 +263,7 @@ Lance le job dans le Studio.
 
 ---
 
-#### Étape 6 — Test Postman : le 404 “logique”
+#### Étape 6, Test Postman : le 404 “logique”
 
 Appelle l’endpoint dans Postman.
 
@@ -306,7 +306,7 @@ Objectif : que ton endpoint vive **dans le runtime**, pas uniquement dans ton ID
 
 ---
 
-#### Étape 1 — Construire le job 
+#### Étape 1 : Construire le job 
 
 Pour déployer il faut d’abord **builder**.  
 Ici, ton job ESB est packagé en **bundle OSGi**,donc exploitable par Karaf.
@@ -315,7 +315,7 @@ Résultat attendu : un **.jar** prêt à être déployé.
 
 ---
 
-#### Étape 2 — Déposer le JAR dans le dossier `deploy`
+#### Étape 2 : Déposer le JAR dans le dossier `deploy`
 
 Copie le JAR dans le dossier de déploiement automatique du runtime :
 
@@ -328,7 +328,7 @@ Exemple chez moi :
 
 ---
 
-#### Étape 3 — Démarrer Karaf et vérifier l’installation
+#### Étape 3 : Démarrer Karaf et vérifier l’installation
 
 Démarre le runtime avec :
 
@@ -514,7 +514,7 @@ TON_DOMAINE.duckdns.org {
 	}
 
 	# =========================================================
-	# 3) WEBHOOK TEST (CUSTOM) — Token simple
+	# 3) WEBHOOK TEST (CUSTOM) : Token simple
 	#
 	# URL publique      : POST https://TON_DOMAINE.duckdns.org/webhook/test
 	# Service interne   : http://127.0.0.1:8088/services/webhook/test
@@ -614,12 +614,12 @@ sudo journalctl -u caddy -n 100 --no-pager
 URL publique (exemple) :  
 `https://testesb.duckdns.org/webhook/test`
 
-#### Test 1 — Sans token (tu dois être refusé)
+#### Test 1 : Sans token (tu dois être refusé)
 Résultat attendu : **401 Unauthorized**.
 
 ![Unauthorized dans postman]({{ '/assets/img/blog/10-esb-api-webhook/3-1-postman.webp' | relative_url }}){: alt="Unauthorized dans postman" loading="lazy" decoding="async" width="1481" height="505"}
 
-#### Test 2 — Avec le token (tu dois passer)
+#### Test 2 : Avec le token (tu dois passer)
 Header :
 - `X-Webhook-Token: TON_SECRET_TRES_LONG`
 
@@ -640,7 +640,7 @@ La suite devient vraiment intéressante : **webhook GitHub + signature HMAC**, p
 
 ---
 
-## Le cas plus complexe — un webhook GitHub (Stars) avec signature HMAC
+## Le cas plus complexe : un webhook GitHub (Stars) avec signature HMAC
 
 Ici on passe du “webhook de test” à un cas réel : **GitHub** t’envoie une requête HTTP quand quelqu’un **ajoute** ou **retire** une étoile sur un repo.  
 L’objectif : Comprendre les mecanisme derriere le webhook, et comment ça s'implemente.
@@ -718,7 +718,7 @@ import javax.crypto.Mac;
 import javax.crypto.spec.SecretKeySpec;
 
 /**
- * Routine Talend — Vérification de signature GitHub "X-Hub-Signature-256" (HMAC-SHA256)
+ * Routine Talend : Vérification de signature GitHub "X-Hub-Signature-256" (HMAC-SHA256)
  *
  * Contexte (GitHub Webhooks)
  * -------------------------
@@ -883,7 +883,7 @@ Le code du tJava
 
 ~~~java
 /**
- * tJava (Talaxie) — Vérification de la signature GitHub "X-Hub-Signature-256"
+ * tJava (Talaxie) : Vérification de la signature GitHub "X-Hub-Signature-256"
  *
  * Objectif
  * --------
@@ -1084,7 +1084,7 @@ TON_DOMAINE.duckdns.org {
 	}
 
 	# =========================================================
-	# 3) WEBHOOK TEST (CUSTOM) — Token simple
+	# 3) WEBHOOK TEST (CUSTOM) : Token simple
 	#
 	# URL publique      : POST https://TON_DOMAINE.duckdns.org/webhook/test
 	# Service interne   : http://127.0.0.1:8088/services/webhook/test
@@ -1136,7 +1136,7 @@ TON_DOMAINE.duckdns.org {
 	}
 
 	# =========================================================
-	# 4) WEBHOOK GITHUB — Signature X-Hub-Signature-256
+	# 4) WEBHOOK GITHUB : Signature X-Hub-Signature-256
 	#
 	# URL publique      : POST https://TON_DOMAINE.duckdns.org/webhook/github
 	# Service interne   : http://127.0.0.1:8088/services/webhook/github
@@ -1210,11 +1210,11 @@ TON_DOMAINE.duckdns.org {
 
 Tu as modifié ton job : rebuild + mise à jour du bundle.
 
-#### Étape 1 — Rebuild + copie dans `deploy`
+#### Étape 1 : Rebuild + copie dans `deploy`
 - Rebuild le job (bundle OSGi)
 - Recopie le `.jar` dans `/container/deploy`
 
-#### Étape 2 — Mettre à jour le bundle dans Karaf
+#### Étape 2 : Mettre à jour le bundle dans Karaf
 
 1) Récupère l’ID :
 ~~~sh
@@ -1312,7 +1312,7 @@ Tu modifies (pretty JSON, conversion String, encodage…) → signature KO.
 
 **8) “GitHub renvoie les webhooks si je réponds 500 ?”**  
 Oui : si tu ne réponds pas correctement, il y a des retries/redeliver.  
-Le bon réflexe : répondre vite (2xx si accepté), et traiter ensuite si besoin (queue) — même en POC, garde ça en tête.
+Le bon réflexe : répondre vite (2xx si accepté), et traiter ensuite si besoin (queue). Même en POC, garde ça en tête.
 
 **9) “Quel code HTTP je dois renvoyer à GitHub ?”**  
 - **200/204** : accepté  
@@ -1353,12 +1353,12 @@ En POC, c’est utile pour valider ton code, mais le test “réel” reste GitH
 
 ### Sources
 
-- [GitHub — Validating webhook deliveries](https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries)
-- [GitHub — Webhook events and payloads](https://docs.github.com/en/webhooks/webhook-events-and-payloads)
-- [GitHub — Troubleshooting webhooks](https://docs.github.com/fr/enterprise-cloud@latest/webhooks/testing-and-troubleshooting-webhooks/troubleshooting-webhooks)
-- [Caddy — reverse_proxy](https://caddyserver.com/docs/caddyfile/directives/reverse_proxy)
-- [Caddy — rewrite](https://caddyserver.com/docs/caddyfile/directives/rewrite)
-- [Talend (Qlik Help) — ESB REST components](https://help.qlik.com/talend/en-US/components/8.0/esb-rest/esb-rest-component)
+- [GitHub : Validating webhook deliveries](https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries)
+- [GitHub : Webhook events and payloads](https://docs.github.com/en/webhooks/webhook-events-and-payloads)
+- [GitHub : Troubleshooting webhooks](https://docs.github.com/fr/enterprise-cloud@latest/webhooks/testing-and-troubleshooting-webhooks/troubleshooting-webhooks)
+- [Caddy : reverse_proxy](https://caddyserver.com/docs/caddyfile/directives/reverse_proxy)
+- [Caddy : rewrite](https://caddyserver.com/docs/caddyfile/directives/rewrite)
+- [Talend (Qlik Help) : ESB REST components](https://help.qlik.com/talend/en-US/components/8.0/esb-rest/esb-rest-component)
 
 ### Liens pour le tuto : 
 - Le projet complet : [Téléchargement](https://github.com/mbodetdata/BMDATA_Blog-webhook)

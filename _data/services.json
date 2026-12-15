@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Services — Automatisation, interconnexion, migration et reporting pour TPE/PME | BM Data",
+    "title": "Services : automatisation, interconnexion, migration et reporting pour TPE/PME | BM Data",
     "description": "Automatisez vos tâches répétitives, sécurisez votre changement d’outil ou mettez en place un reporting utile. BM Data accompagne les TPE et PME à Agen et partout en France."
   },
   "hero": {
@@ -16,7 +16,7 @@
       {
         "url": "/automatisation-donnees/",
         "label": "Automatiser un traitement répétitif",
-        "text": "Le même export, le même nettoyage, le même envoi — toutes les semaines."
+        "text": "Le même export, le même nettoyage, le même envoi, toutes les semaines."
       },
       {
         "url": "/interconnexion-logiciels/",
@@ -42,7 +42,7 @@
       "number": "01",
       "title": "Automatisations",
       "subtitle": "Moins de tâches manuelles, moins d’erreurs, plus de temps",
-      "description": "Vous passez du temps à copier, coller, mettre à jour des fichiers ou refaire les mêmes actions chaque semaine ? Je mets en place des automatisations simples pour éviter les manipulations répétitives et rendre vos traitements plus fiables.",
+      "description": "Vous passez du temps à copier, coller, mettre à jour des fichiers ou refaire les mêmes actions chaque semaine ? Je mets en place des automatisations simples pour éviter les manipulations répétitives et rendre vos traitements plus fiables.",
       "benefits": [
         "Réduction des copier-coller et des ressaisies",
         "Moins d’erreurs manuelles",
@@ -57,9 +57,9 @@
         "API"
       ],
       "target": "TPE et PME qui veulent gagner du temps sur leurs tâches répétitives",
-      "example": "Un gérant passait 2 h chaque lundi à copier ses chiffres de vente dans un fichier de suivi. Après automatisation : le récapitulatif arrive tout seul dans sa boîte mail le lundi matin à 8 h.",
+      "example": "Un gérant passait 2 h chaque lundi à copier ses chiffres de vente dans un fichier de suivi. Après automatisation : le récapitulatif arrive tout seul dans sa boîte mail le lundi matin à 8 h.",
       "cta": {
-        "label": "Automatiser mes tâches",
+        "label": "Parler de mon projet",
         "url": "/contact/?service=automatisations"
       },
       "detail_url": "/automatisation-donnees/"
@@ -70,7 +70,7 @@
       "number": "02",
       "title": "Interconnexion de logiciels",
       "subtitle": "Vos outils se parlent, vous arrêtez de recopier",
-      "description": "Un devis dans un outil, une facture dans un autre, un fichier Excel pour recoller le tout : la même information circule à la main. Je fais communiquer vos logiciels entre eux, sans remplacer ce qui fonctionne déjà.",
+      "description": "Un devis dans un outil, une facture dans un autre, un fichier Excel pour recoller le tout : la même information circule à la main. Je fais communiquer vos logiciels entre eux, sans remplacer ce qui fonctionne déjà.",
       "benefits": [
         "Fin des doubles saisies",
         "Une information saisie une seule fois",
@@ -85,10 +85,10 @@
         "Power Automate"
       ],
       "target": "TPE et PME dont les logiciels ne communiquent pas entre eux",
-      "example": "Chaque intervention planifiée était recopiée à la main dans l'outil de facturation : une heure par jour. Après interconnexion, les brouillons de facture arrivent pré-remplis, il ne reste qu'à contrôler.",
+      "example": "Chaque intervention planifiée était recopiée à la main dans l'outil de facturation : une heure par jour. Après interconnexion, les brouillons de facture arrivent pré-remplis, il ne reste qu'à contrôler.",
       "detail_url": "/interconnexion-logiciels/",
       "cta": {
-        "label": "Connecter mes outils",
+        "label": "Parler de mon projet",
         "url": "/contact/?service=interconnexion"
       }
     },
@@ -98,7 +98,7 @@
       "number": "03",
       "title": "Migration de données",
       "subtitle": "Changez d’outil sans perdre vos informations",
-      "description": "Vous changez de logiciel, vous regroupez vos données ou vous souhaitez repartir sur une base plus propre ? Je vous accompagne pour transférer vos informations de façon sécurisée, claire et progressive, sans repartir de zéro.",
+      "description": "Vous changez de logiciel, vous regroupez vos données ou vous souhaitez repartir sur une base plus propre ? Je vous accompagne pour transférer vos informations de façon sécurisée, claire et progressive, sans repartir de zéro.",
       "benefits": [
         "Reprise des données existantes",
         "Changement d’outil plus simple à gérer",
@@ -112,9 +112,9 @@
         "API"
       ],
       "target": "TPE et PME qui changent d’outil ou veulent mieux organiser leurs données",
-      "example": "Un artisan changeait de logiciel de facturation. Il craignait de perdre 4 ans d’historique clients. Résultat : toutes les fiches et commandes ont été reprises proprement, sans ressaisie, en quelques jours.",
+      "example": "Un artisan changeait de logiciel de facturation. Il craignait de perdre 4 ans d’historique clients. Résultat : toutes les fiches et commandes ont été reprises proprement, sans ressaisie, en quelques jours.",
       "cta": {
-        "label": "Parler de ma migration",
+        "label": "Parler de mon projet",
         "url": "/contact/?service=migration"
       },
       "detail_url": "/migration-donnees/"
@@ -125,7 +125,7 @@
       "number": "04",
       "title": "Reporting",
       "subtitle": "Des chiffres clairs, au bon endroit, au bon moment",
-      "description": "Je mets en place des reportings simples et lisibles pour vous aider à retrouver rapidement les bonnes informations. Fini les fichiers dispersés et les rapports bricolés à la main : vous disposez d’une vue claire sur les chiffres importants pour votre activité.",
+      "description": "Je mets en place des reportings simples et lisibles pour vous aider à retrouver rapidement les bonnes informations. Fini les fichiers dispersés et les rapports bricolés à la main : vous disposez d’une vue claire sur les chiffres importants pour votre activité.",
       "benefits": [
         "Informations plus faciles à retrouver",
         "Reportings plus clairs et plus lisibles",
@@ -139,9 +139,9 @@
         "Talaxie"
       ],
       "target": "TPE et PME qui veulent suivre leur activité avec des reportings simples",
-      "example": "Un responsable commercial cherchait ses chiffres dans 3 fichiers différents à chaque fin de semaine. Après : un tableau de bord actualisé automatiquement, avec les indicateurs qui comptent, lisible en 2 minutes.",
+      "example": "Un responsable commercial cherchait ses chiffres dans 3 fichiers différents à chaque fin de semaine. Après : un tableau de bord actualisé automatiquement, avec les indicateurs qui comptent, lisible en 2 minutes.",
       "cta": {
-        "label": "Mettre en place un reporting",
+        "label": "Parler de mon projet",
         "url": "/contact/?service=reporting"
       },
       "detail_url": "/tableaux-de-bord/"
@@ -150,16 +150,16 @@
   "formation_teaser": {
     "eyebrow": "Autre forme d'accompagnement",
     "title": "Ou apprendre à le faire vous-même",
-    "text": "Les quatre prestations ci-dessus, c'est « je le construis pour vous ». Il arrive qu'une équipe n'ait pas besoin de ça : elle a besoin de comprendre ses propres rapports et ses propres flux, pour les faire évoluer seule. Dans ce cas, je forme — en intra-entreprise, sur vos données.",
+    "text": "Les quatre prestations ci-dessus, c'est « je le construis pour vous ». Il arrive qu'une équipe n'ait pas besoin de ça : elle a besoin de comprendre ses propres rapports et ses propres flux, pour les faire évoluer seule. Dans ce cas, je forme, en intra-entreprise et sur vos données.",
     "items": [
-      "Power BI — de la source de données au rapport publié et sécurisé",
-      "Talend / Talaxie — construire des flux qu'on peut relancer sans crainte",
+      "Power BI : de la source de données au rapport publié et sécurisé",
+      "Talend / Talaxie : construire des flux qu'on peut relancer sans crainte",
       "À Agen en présentiel, partout en France à distance"
     ],
     "proof": {
-      "text": "Dernier parcours en date : 21 h chez Fonroche Lighting",
+      "text": "Dernier parcours en date : 21 h chez Fonroche Lighting",
       "url": "/portfolio/fonroche-formation-power-bi.html",
-      "label": "voir le cas"
+      "label": "Voir le cas"
     },
     "cta": {
       "label": "Découvrir la formation",
@@ -167,8 +167,8 @@
     }
   },
   "process": {
-    "title": "Comment se déroule un accompagnement ?",
-    "subtitle": "Un cadre simple, en 4 étapes",
+    "title": "Comment se déroule un accompagnement ?",
+    "subtitle": "Un cadre simple, en 4 étapes.",
     "steps": [
       {
         "number": "1",
@@ -193,14 +193,14 @@
     ]
   },
   "cta": {
-    "title": "Vous ne savez pas par où commencer ? C’est normal.",
-    "subtitle": "Un premier échange de 30 minutes suffit souvent pour identifier la priorité la plus simple et la plus utile. Gratuit, sans engagement.",
+    "title": "Vous ne savez pas par où commencer ? C’est normal.",
+    "subtitle": "Un premier échange de 30 minutes suffit souvent pour identifier la priorité la plus simple et la plus utile. Gratuit, sans engagement.",
     "primary": {
-      "label": "Faire le point gratuitement",
+      "label": "Réserver un échange gratuit",
       "url": "/contact/"
     },
     "secondary": {
-      "label": "Tester ma maturité data",
+      "label": "Faire le diagnostic gratuit",
       "url": "/score-maturite-data/"
     }
   }

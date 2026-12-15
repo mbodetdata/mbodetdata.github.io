@@ -14,7 +14,7 @@
     "solution": "Une synchronisation développée sous Zoho DataPrep qui fait converger les deux instances Résamania vers une base client et un CRM Zoho uniques.",
     "steps": [
       "Collecte quotidienne des exports des deux instances Résamania déposés sur un serveur FTP",
-      "Développement des traitements de synchronisation sous Zoho DataPrep : mapping, normalisation, dédoublonnage sur l'adresse e-mail",
+      "Développement des traitements de synchronisation sous Zoho DataPrep : mapping, normalisation, dédoublonnage sur l'adresse e-mail",
       "Alimentation automatique de la base client et du CRM Zoho, sans manipulation de fichiers intermédiaires"
     ],
     "results": [
@@ -23,14 +23,14 @@
       { "value": "Fin des copier-coller", "label": "des heures de saisie récupérées" }
     ],
     "tech": [
-      "Chaque instance Résamania dépose un export complet au format CSV sur un serveur FTP, tous les jours à 21 h. Les traitements développés sous Zoho DataPrep alignent les deux structures sources sur un schéma commun : mapping des champs, normalisation des formats, puis dédoublonnent sur l'adresse e-mail, champ obligatoire et unique côté Résamania, avant écriture dans Zoho.",
-      "Le rapprochement se fait sur un export complet plutôt que sur un différentiel : à chaque exécution, le CRM reflète l'état réel de l'outil de réservation, corrections comprises. À ce jour, aucun cas de double inscription entre les deux sites n'a été rencontré."
+      "Chaque instance Résamania dépose un export complet au format CSV sur un serveur FTP, tous les jours à 21 h. Les traitements développés sous Zoho DataPrep alignent les deux structures sources sur un schéma commun : mapping des champs, normalisation des formats, puis dédoublonnent sur l'adresse e-mail, champ obligatoire et unique côté Résamania, avant écriture dans Zoho.",
+      "Le rapprochement se fait sur un export complet plutôt que sur un différentiel : à chaque exécution, le CRM reflète l'état réel de l'outil de réservation, corrections comprises. À ce jour, aucun cas de double inscription entre les deux sites n'a été rencontré."
     ],
     "quote": null,
     "quote_author": null,
     "tools": ["Résamania", "FTP", "Zoho DataPrep", "Zoho CRM"],
     "related": [
-      { "url": "/interconnexion-logiciels/", "label": "Interconnexion de logiciels : la prestation" },
+      { "url": "/interconnexion-logiciels/", "label": "Interconnexion de logiciels : la prestation" },
       { "url": "/blog/ressaisies-tpe-pme-cout-cache/", "label": "Le coût caché des ressaisies en TPE/PME" },
       { "url": "/blog/architecture-data-PME/", "label": "Structurer une architecture data de PME" },
       { "url": "/portfolio/sofipel-interconnexion-keplervo.html", "label": "SOFIPEL • Interconnexion KeplerVo" }
@@ -64,8 +64,8 @@
     "quote_author": null,
     "tools": ["Talend", "Collecte multi-sources", "Tableau de bord temps réel"],
     "related": [
-      { "url": "/tableaux-de-bord/", "label": "Tableaux de bord de pilotage : la prestation" },
-      { "url": "/blog/tableau-de-bord-et-pilotage-temps-reel/", "label": "Tableau de bord et pilotage en temps réel : ce que ça change" },
+      { "url": "/tableaux-de-bord/", "label": "Tableaux de bord de pilotage : la prestation" },
+      { "url": "/blog/tableau-de-bord-et-pilotage-temps-reel/", "label": "Tableau de bord et pilotage en temps réel : ce que ça change" },
       { "url": "/blog/tableau-de-bord-comment-piloter-son-activite/", "label": "Piloter son activité avec un tableau de bord" },
       { "url": "/portfolio/reporting-change-itop.html", "label": "Reporting Change • iTop" }
     ]
@@ -89,22 +89,22 @@
       "Déclenchement par webhook et génération des brouillons de facture pré-remplis, laissés à la validation du dirigeant"
     ],
     "results": [
-      { "value": "1 h/jour → 15 min", "label": "de contrôle au lieu de saisie" },
+      { "value": "1 h/jour → 15 min", "label": "de contrôle au lieu de saisie" },
       { "value": "Zéro copier-coller", "label": "les erreurs de recopie disparaissent" },
       { "value": "Facturation plus rapide", "label": "donc encaissée plus tôt" }
     ],
     "tech": [
-      "L'interconnexion est configurée directement dans Cadulis, via son connecteur intégré vers Pennylane : aucune brique tierce à héberger ni à maintenir. Sur une TPE sans informaticien, c'est un critère de conception à part entière, la solution la plus simple qui fait le travail est celle qui tiendra dans le temps.",
-      "Le déclenchement est événementiel : un webhook émis par Cadulis appelle Pennylane à la volée, sans traitement planifié ni fenêtre d'attente. Les variables de l'intervention, client, prestation réalisée, éléments facturables, sont mappées sur les lignes de facture attendues. Point de conception volontaire : le traitement crée un brouillon, jamais une facture émise. La validation reste humaine c'est ce qui rend l'automatisation acceptable sur un objet aussi sensible qu'une facture client."
+      "L'interconnexion est configurée directement dans Cadulis, via son connecteur intégré vers Pennylane : aucune brique tierce à héberger ni à maintenir. Sur une TPE sans informaticien, c'est un critère de conception à part entière, la solution la plus simple qui fait le travail est celle qui tiendra dans le temps.",
+      "Le déclenchement est événementiel : un webhook émis par Cadulis appelle Pennylane à la volée, sans traitement planifié ni fenêtre d'attente. Les variables de l'intervention, client, prestation réalisée, éléments facturables, sont mappées sur les lignes de facture attendues. Point de conception volontaire : le traitement crée un brouillon, jamais une facture émise. La validation reste humaine c'est ce qui rend l'automatisation acceptable sur un objet aussi sensible qu'une facture client."
     ],
     "quote": null,
     "quote_author": null,
     "tools": ["Cadulis", "Pennylane", "Webhook"],
     "related": [
-      { "url": "/interconnexion-logiciels/", "label": "Interconnexion de logiciels : la prestation" },
+      { "url": "/interconnexion-logiciels/", "label": "Interconnexion de logiciels : la prestation" },
       { "url": "/blog/ressaisies-tpe-pme-cout-cache/", "label": "Le coût caché des ressaisies en TPE/PME" },
       { "url": "/blog/connecter-ses-logiciels-entre-eux/", "label": "Connecter ses logiciels entre eux sans tout changer" },
-      { "url": "/blog/facturation-electronique-2026-pme-integration-logiciels/", "label": "Facturation électronique 2026-2027 : ce que les PME doivent préparer" },
+      { "url": "/blog/facturation-electronique-2026-pme-integration-logiciels/", "label": "Facturation électronique 2026-2027 : ce que les PME doivent préparer" },
       { "url": "/portfolio/edi-tms-oneworld.html", "label": "Connexion logiciels • TMS OneWorld" }
     ]
   },
@@ -129,14 +129,14 @@
     ],
     "results": [
       { "value": "EDI fiable", "label": "échanges sécurisés avec le TMS" },
-      { "value": "Connecté", "label": "liaison entre logiciels clients et OneWorld" },
-      { "value": "Automatisé", "label": "traitements Talend plus robustes" }
+      { "value": "Logiciels reliés", "label": "ceux des clients et OneWorld" },
+      { "value": "Traitements automatisés", "label": "avec Talend, plus robustes" }
     ],
     "quote": null,
     "quote_author": null,
     "tools": ["Talend", "EDI", "TMS OneWorld"],
     "related": [
-      { "url": "/interconnexion-logiciels/", "label": "Interconnexion de logiciels : la prestation" },
+      { "url": "/interconnexion-logiciels/", "label": "Interconnexion de logiciels : la prestation" },
       { "url": "/blog/utilisation-talend/", "label": "Automatiser ses données avec Talend, sans infrastructure complexe" },
       { "url": "/portfolio/edi-wms-izypro.html", "label": "EDI • WMS IzyPro" },
       { "url": "/portfolio/declic-serrurerie-cadulis-pennylane.html", "label": "Declic Serrurerie • Facturation automatisée" }
@@ -162,16 +162,16 @@
       "Mise en place des alertes automatiques pour la détection des anomalies"
     ],
     "results": [
-      { "value": "Standardisé", "label": "flux EDI homogénéisés" },
-      { "value": "Supervisé", "label": "suivi continu de l'exploitation" },
-      { "value": "Alerté", "label": "détection automatique des anomalies" }
+      { "value": "Flux standardisés", "label": "un même cadre EDI entre les systèmes" },
+      { "value": "Suivi en continu", "label": "de l'exploitation" },
+      { "value": "Alertes automatiques", "label": "en cas d'anomalie" }
     ],
     "quote": null,
     "quote_author": null,
     "tools": ["EDI", "WMS IzyPro", "Supervision continue"],
     "related": [
-      { "url": "/automatisation-donnees/", "label": "Automatisation de traitements : la prestation" },
-      { "url": "/interconnexion-logiciels/", "label": "Interconnexion de logiciels : la prestation" },
+      { "url": "/automatisation-donnees/", "label": "Automatisation de traitements : la prestation" },
+      { "url": "/interconnexion-logiciels/", "label": "Interconnexion de logiciels : la prestation" },
       { "url": "/blog/utilisation-talend/", "label": "Automatiser ses données avec Talend, sans infrastructure complexe" },
       { "url": "/portfolio/edi-tms-oneworld.html", "label": "EDI • TMS OneWorld" },
       { "url": "/portfolio/edi-wms-reflex.html", "label": "EDI • WMS Reflex" }
@@ -197,7 +197,7 @@
       "Mise en place d'un suivi de la stabilité pour limiter les incidents"
     ],
     "results": [
-      { "value": "Optimisé", "label": "flux WMS plus stables" },
+      { "value": "Flux WMS optimisés", "label": "et plus stables" },
       { "value": "Moins d'incidents", "label": "exploitation mieux sécurisée" },
       { "value": "Continuité", "label": "opérations logistiques mieux maintenues" }
     ],
@@ -205,7 +205,7 @@
     "quote_author": null,
     "tools": ["EDI", "WMS Reflex"],
     "related": [
-      { "url": "/interconnexion-logiciels/", "label": "Interconnexion de logiciels : la prestation" },
+      { "url": "/interconnexion-logiciels/", "label": "Interconnexion de logiciels : la prestation" },
       { "url": "/blog/utilisation-talend/", "label": "Automatiser ses données avec Talend, sans infrastructure complexe" },
       { "url": "/portfolio/edi-wms-izypro.html", "label": "EDI • WMS IzyPro" },
       { "url": "/portfolio/edi-tms-oneworld.html", "label": "EDI • TMS OneWorld" }
@@ -226,21 +226,21 @@
     "challenge": "Des données médicales sensibles devaient être migrées vers une nouvelle base en renforçant la sécurité et les performances d'usage.",
     "solution": "Passage d'Oracle vers MongoDB pour sécuriser des données médicales sensibles et améliorer la performance au quotidien.",
     "steps": [
-      "Audit de la base Oracle : structure, volumes et identification des données sensibles",
+      "Audit de la base Oracle : structure, volumes et identification des données sensibles",
       "Développement des transformations pour la migration vers MongoDB",
       "Contrôles de conformité et validation de l'intégrité des données migrées"
     ],
     "results": [
       { "value": "Oracle → MongoDB", "label": "migration de la base de données" },
-      { "value": "Sécurisé", "label": "données médicales sensibles mieux protégées" },
-      { "value": "Plus performant", "label": "usage quotidien amélioré" }
+      { "value": "Base sécurisée", "label": "données médicales sensibles mieux protégées" },
+      { "value": "Meilleures performances", "label": "au quotidien" }
     ],
     "quote": null,
     "quote_author": null,
     "tools": ["Oracle", "MongoDB"],
     "related": [
-      { "url": "/migration-donnees/", "label": "Migration de données : la prestation" },
-      { "url": "/blog/rgpd-donnees-clients-guide-pme/", "label": "RGPD et données clients : le guide pour les PME" },
+      { "url": "/migration-donnees/", "label": "Migration de données : la prestation" },
+      { "url": "/blog/rgpd-donnees-clients-guide-pme/", "label": "RGPD et données clients : le guide pour les PME" },
       { "url": "/blog/changer-logiciel-sans-perdre-donnees-pme/", "label": "Changer de logiciel sans perdre ses données" },
       { "url": "/portfolio/media-participations-migration.html", "label": "Media Participations • Migration applicative" }
     ]
@@ -257,14 +257,14 @@
     "image": null,
     "image_alt": "Formation Power BI de 21 heures pour l'équipe Fonroche Lighting",
     "challenge": "L'équipe devait reprendre la main sur des rapports Power BI développés par d'autres, sans en maîtriser la construction ni les choix de modélisation.",
-    "solution": "Un parcours de 21 heures en 6 demi-journées, construit sur un fil rouge unique qui suit la chaîne de production réelle d'un projet Power BI : préparer, modéliser, calculer, restituer, publier.",
+    "solution": "Un parcours de 21 heures en 6 demi-journées, construit sur un fil rouge unique qui suit la chaîne de production réelle d'un projet Power BI : préparer, modéliser, calculer, restituer, publier.",
     "steps": [
       "Connexion aux sources, fichiers, dossier, API et base de données, et préparation dans Power Query",
       "Transformations avancées, gestion des types et des erreurs pour des requêtes ré-exécutables",
       "Modélisation en schéma en étoile, relations, table Date et mesures DAX fondamentales",
-      "DAX avancé : Time Intelligence, variables et manipulation du contexte de filtre",
-      "Conception de rapports : visuels, thème d'entreprise, interactivité et navigation",
-      "Publication dans le service Power BI : espaces de travail, Apps, actualisation et sécurité au niveau des lignes"
+      "DAX avancé : Time Intelligence, variables et manipulation du contexte de filtre",
+      "Conception de rapports : visuels, thème d'entreprise, interactivité et navigation",
+      "Publication dans le service Power BI : espaces de travail, Apps, actualisation et sécurité au niveau des lignes"
     ],
     "results": [
       { "value": "21 heures", "label": "en 6 demi-journées, sur les données de l'entreprise" },
@@ -272,17 +272,17 @@
       { "value": "Diffusion sécurisée", "label": "publication, Apps et RLS maîtrisées" }
     ],
     "tech": [
-      "21 heures réparties en 6 demi-journées de 3 h 30, sur un fil rouge unique : le fichier de travail s'enrichit de séance en séance jusqu'au rapport publié et sécurisé. Ingestion et préparation d'abord, connexion à des fichiers CSV et Excel, à un dossier, à une API et à une base PostgreSQL (Supabase) puis Power Query avancé : profilage des colonnes, dépivotement, colonnes personnalisées en langage M, gestion des erreurs (try / otherwise), Append et Merge avec fuzzy matching.",
-      "Vient ensuite la modélisation schéma en étoile, cardinalités, sens de filtrage, table Date dédiée puis le DAX : CALCULATE et FILTER, variables VAR / RETURN, RANKX, et Time Intelligence (SAMEPERIODLASTYEAR, DATESYTD, périodes glissantes). La restitution couvre le choix des visuels, le thème d'entreprise, le drill-down, le drillthrough, les signets et la navigation multi-pages. La dernière demi-journée est consacrée au service Power BI : publication, espaces de travail et Apps, actualisation automatique via passerelle, gestion des accès et sécurité au niveau des lignes (RLS statique et dynamique).",
-      "L'ordre n'est pas neutre : la modélisation et les mesures passent avant la création des rapports, parce qu'un rapport n'a de sens que s'il s'appuie sur un modèle relié et des mesures fiables. La RLS arrive en dernier parce qu'elle s'appuie sur les relations du modèle. Cet enchaînement évite de reconstruire ou republier les rapports en cours de formation."
+      "21 heures réparties en 6 demi-journées de 3 h 30, sur un fil rouge unique : le fichier de travail s'enrichit de séance en séance jusqu'au rapport publié et sécurisé. Ingestion et préparation d'abord, connexion à des fichiers CSV et Excel, à un dossier, à une API et à une base PostgreSQL (Supabase) puis Power Query avancé : profilage des colonnes, dépivotement, colonnes personnalisées en langage M, gestion des erreurs (try / otherwise), Append et Merge avec fuzzy matching.",
+      "Vient ensuite la modélisation schéma en étoile, cardinalités, sens de filtrage, table Date dédiée puis le DAX : CALCULATE et FILTER, variables VAR / RETURN, RANKX, et Time Intelligence (SAMEPERIODLASTYEAR, DATESYTD, périodes glissantes). La restitution couvre le choix des visuels, le thème d'entreprise, le drill-down, le drillthrough, les signets et la navigation multi-pages. La dernière demi-journée est consacrée au service Power BI : publication, espaces de travail et Apps, actualisation automatique via passerelle, gestion des accès et sécurité au niveau des lignes (RLS statique et dynamique).",
+      "L'ordre n'est pas neutre : la modélisation et les mesures passent avant la création des rapports, parce qu'un rapport n'a de sens que s'il s'appuie sur un modèle relié et des mesures fiables. La RLS arrive en dernier parce qu'elle s'appuie sur les relations du modèle. Cet enchaînement évite de reconstruire ou republier les rapports en cours de formation."
     ],
     "quote": null,
     "quote_author": null,
     "tools": ["Power BI", "Power Query", "DAX", "Power BI Service"],
     "related": [
-      { "url": "/formation/", "label": "Formation Power BI et Talend : les parcours" },
-      { "url": "/blog/excel-vs-power-bi-lequel-choisir/", "label": "Excel ou Power BI : lequel choisir ?" },
-      { "url": "/blog/automatiser-ses-reportings-guide-pratique/", "label": "Automatiser ses reportings : guide pratique" },
+      { "url": "/formation/", "label": "Formation Power BI et Talend : les parcours" },
+      { "url": "/blog/excel-vs-power-bi-lequel-choisir/", "label": "Excel ou Power BI : lequel choisir ?" },
+      { "url": "/blog/automatiser-ses-reportings-guide-pratique/", "label": "Automatiser ses reportings : guide pratique" },
       { "url": "/blog/architecture-data-PME/", "label": "Structurer une architecture data de PME" },
       { "url": "/portfolio/reporting-change-itop.html", "label": "Reporting Change • iTop" }
     ]
@@ -315,7 +315,7 @@
     "quote_author": null,
     "tools": ["Talend", "API", "PrestaShop"],
     "related": [
-      { "url": "/migration-donnees/", "label": "Migration de données : la prestation" },
+      { "url": "/migration-donnees/", "label": "Migration de données : la prestation" },
       { "url": "/blog/changer-logiciel-sans-perdre-donnees-pme/", "label": "Changer de logiciel sans perdre ses données" },
       { "url": "/portfolio/media-participations-migration.html", "label": "Media Participations • Migration applicative" }
     ]
@@ -348,7 +348,7 @@
     "quote_author": null,
     "tools": ["Talend", "Contrôles qualité", "Migration applicative"],
     "related": [
-      { "url": "/migration-donnees/", "label": "Migration de données : la prestation" },
+      { "url": "/migration-donnees/", "label": "Migration de données : la prestation" },
       { "url": "/blog/changer-logiciel-sans-perdre-donnees-pme/", "label": "Changer de logiciel sans perdre ses données" },
       { "url": "/blog/tSchemaComplianceCheck/", "label": "Sécuriser l'entrée du pipeline avec tSchemaComplianceCheck" },
       { "url": "/portfolio/frele-loup-migration-prestashop.html", "label": "Frère-Loup • Migration e-commerce" },
@@ -383,9 +383,9 @@
     "quote_author": null,
     "tools": ["Talend OSS", "Talaxie"],
     "related": [
-      { "url": "/migration-donnees/", "label": "Migration de données : la prestation" },
-      { "url": "/blog/migration-talend-vers-talaxie/", "label": "Migrer de Talend Open Studio vers Talaxie : guide en 8 étapes" },
-      { "url": "/blog/talend-studios/", "label": "Les différents Studios Talend : lequel choisir ?" },
+      { "url": "/migration-donnees/", "label": "Migration de données : la prestation" },
+      { "url": "/blog/migration-talend-vers-talaxie/", "label": "Migrer de Talend Open Studio vers Talaxie : guide en 8 étapes" },
+      { "url": "/blog/talend-studios/", "label": "Les différents Studios Talend : lequel choisir ?" },
       { "url": "/blog/architecture-data-PME/", "label": "Structurer une architecture data de PME" }
     ]
   },
@@ -405,21 +405,21 @@
     "solution": "Création d'un dashboard Power BI connecté à iTop pour piloter les SLA, suivre le backlog et prioriser plus vite.",
     "steps": [
       "Connexion du flux de données iTop vers Power BI et modélisation du modèle de données",
-      "Construction du rapport : SLA, backlog, niveaux de priorité et tendances",
+      "Construction du rapport : SLA, backlog, niveaux de priorité et tendances",
       "Déploiement du dashboard et accompagnement à la prise en main par l'équipe support"
     ],
     "results": [
       { "value": "SLA pilotés", "label": "vision plus claire des engagements" },
       { "value": "Backlog suivi", "label": "lecture consolidée de l'activité support" },
-      { "value": "Plus rapide", "label": "priorisation des actions facilitée" }
+      { "value": "Priorités plus claires", "label": "pour décider des actions à mener" }
     ],
     "quote": null,
     "quote_author": null,
     "tools": ["Power BI", "iTop"],
     "related": [
-      { "url": "/tableaux-de-bord/", "label": "Tableaux de bord de pilotage : la prestation" },
-      { "url": "/blog/excel-vs-power-bi-lequel-choisir/", "label": "Excel ou Power BI : lequel choisir ?" },
-      { "url": "/blog/automatiser-ses-reportings-guide-pratique/", "label": "Automatiser ses reportings : guide pratique" },
+      { "url": "/tableaux-de-bord/", "label": "Tableaux de bord de pilotage : la prestation" },
+      { "url": "/blog/excel-vs-power-bi-lequel-choisir/", "label": "Excel ou Power BI : lequel choisir ?" },
+      { "url": "/blog/automatiser-ses-reportings-guide-pratique/", "label": "Automatiser ses reportings : guide pratique" },
       { "url": "/portfolio/dashboardtv-operations.html", "label": "DashboardTV • Opérations temps réel" },
       { "url": "/portfolio/fonroche-formation-power-bi.html", "label": "Fonroche Lighting • Formation Power BI" }
     ]
@@ -452,9 +452,9 @@
     "quote_author": null,
     "tools": ["API KeplerVo", "MySQL"],
     "related": [
-      { "url": "/interconnexion-logiciels/", "label": "Interconnexion de logiciels : la prestation" },
+      { "url": "/interconnexion-logiciels/", "label": "Interconnexion de logiciels : la prestation" },
       { "url": "/blog/architecture-data-PME/", "label": "Structurer une architecture data de PME" },
-      { "url": "/blog/API-et-Webhook-talaxie-esb/", "label": "API vs Webhook : comprendre la différence" },
+      { "url": "/blog/API-et-Webhook-talaxie-esb/", "label": "API vs Webhook : comprendre la différence" },
       { "url": "/portfolio/uba-data-automation.html", "label": "UBA • Data & Automatisation (Azure)" },
       { "url": "/portfolio/active-square-resamania-zoho-crm.html", "label": "Active Square • Résamania vers Zoho CRM" }
     ]
@@ -478,7 +478,7 @@
       "Création du tableau de bord Power BI pour le pilotage financier consolidé"
     ],
     "results": [
-      { "value": "Azure", "label": "centralisation des données" },
+      { "value": "Données sur Azure", "label": "centralisées au même endroit" },
       { "value": "Sans doubles saisies", "label": "processus plus fluides" },
       { "value": "Pilotage fiabilisé", "label": "lecture financière plus robuste" }
     ],
@@ -486,11 +486,11 @@
     "quote_author": null,
     "tools": ["Azure", "Talend", "Power BI"],
     "related": [
-      { "url": "/automatisation-donnees/", "label": "Automatisation de traitements : la prestation" },
-      { "url": "/tableaux-de-bord/", "label": "Tableaux de bord de pilotage : la prestation" },
+      { "url": "/automatisation-donnees/", "label": "Automatisation de traitements : la prestation" },
+      { "url": "/tableaux-de-bord/", "label": "Tableaux de bord de pilotage : la prestation" },
       { "url": "/blog/architecture-data-PME/", "label": "Structurer une architecture data de PME" },
       { "url": "/blog/ressaisies-tpe-pme-cout-cache/", "label": "Le coût caché des ressaisies en TPE/PME" },
-      { "url": "/blog/automatiser-ses-reportings-guide-pratique/", "label": "Automatiser ses reportings : guide pratique" },
+      { "url": "/blog/automatiser-ses-reportings-guide-pratique/", "label": "Automatiser ses reportings : guide pratique" },
       { "url": "/portfolio/velos-du-bassin-consolidation-caisses.html", "label": "Les Vélos du Bassin • Consolidation des caisses" }
     ]
   },
@@ -506,9 +506,9 @@
     "image": null,
     "image_alt": "Consolidation quotidienne des caisses de 5 magasins avec Talend",
     "challenge": "Cinq magasins, cinq exports de caisse et plus aucune vue comptable consolidée depuis le mois de mars. Les fichiers ne pouvaient pas être intégrés en l'état par la comptabilité.",
-    "solution": "Un traitement quotidien qui récupère les exports des 5 caisses, les consolide et produit deux livrables : un fichier d'intégration comptable et un classeur de suivi par magasin.",
+    "solution": "Un traitement quotidien qui récupère les exports des 5 caisses, les consolide et produit deux livrables : un fichier d'intégration comptable et un classeur de suivi par magasin.",
     "steps": [
-      "Récupération par FTP des exports de caisse des 5 magasins, tous les jours à 11 h",
+      "Récupération par FTP des exports de caisse des 5 magasins, tous les jours à 11 h",
       "Contrôle de présence des fichiers, avec alerte et reprise sur erreur si un magasin n'a pas déposé le sien",
       "Consolidation et comptabilisation des mouvements des 5 points de vente",
       "Génération d'un export prêt à intégrer en comptabilité et d'un classeur de suivi à 5 onglets, envoyés automatiquement"
@@ -519,16 +519,16 @@
       { "value": "2 livrables", "label": "un export à intégrer dans Sage, un classeur de suivi" }
     ],
     "tech": [
-      "Un job Talend s'exécute tous les jours à 11 h. Il récupère par FTP les exports de caisse au format CSV des cinq magasins et contrôle leur présence avant tout calcul : si un magasin n'a pas déposé son fichier, une alerte est levée et une reprise sur erreur est déclenchée. Un total faux est plus dangereux qu'un total absent c'est là que se joue la confiance dans le chiffre livré.",
-      "Deux livrables sont produits à chaque exécution : un export CSV consolidé listant l'ensemble des magasins et des mouvements d'argent, prêt à être intégré en comptabilité ; et un classeur Excel à cinq onglets, un par magasin, pour le suivi comptable au quotidien. Les deux partent automatiquement par mail."
+      "Un job Talend s'exécute tous les jours à 11 h. Il récupère par FTP les exports de caisse au format CSV des cinq magasins et contrôle leur présence avant tout calcul : si un magasin n'a pas déposé son fichier, une alerte est levée et une reprise sur erreur est déclenchée. Un total faux est plus dangereux qu'un total absent c'est là que se joue la confiance dans le chiffre livré.",
+      "Deux livrables sont produits à chaque exécution : un export CSV consolidé listant l'ensemble des magasins et des mouvements d'argent, prêt à être intégré en comptabilité ; et un classeur Excel à cinq onglets, un par magasin, pour le suivi comptable au quotidien. Les deux partent automatiquement par mail."
     ],
     "quote": null,
     "quote_author": null,
     "tools": ["Talend", "FTP", "Sage"],
     "related": [
-      { "url": "/automatisation-donnees/", "label": "Automatisation de traitements : la prestation" },
-      { "url": "/tableaux-de-bord/", "label": "Tableaux de bord de pilotage : la prestation" },
-      { "url": "/blog/automatiser-ses-reportings-guide-pratique/", "label": "Automatiser ses reportings : guide pratique" },
+      { "url": "/automatisation-donnees/", "label": "Automatisation de traitements : la prestation" },
+      { "url": "/tableaux-de-bord/", "label": "Tableaux de bord de pilotage : la prestation" },
+      { "url": "/blog/automatiser-ses-reportings-guide-pratique/", "label": "Automatiser ses reportings : guide pratique" },
       { "url": "/blog/ressaisies-tpe-pme-cout-cache/", "label": "Le coût caché des ressaisies en TPE/PME" },
       { "url": "/portfolio/uba-data-automation.html", "label": "UBA • Data & Automatisation (Azure)" }
     ]

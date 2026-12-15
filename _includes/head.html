@@ -16,7 +16,7 @@
 
 <!-- Title -->
 {% if page.url == "/" %}
-<title>{{ g.site_name }} — {{ g.baseline }}</title>
+<title>{{ g.site_name }} : {{ g.baseline }}</title>
 {% elsif page.layout == "post" or title_end == g.site_name %}
 <title>{{ page_title }}</title>
 {% else %}
@@ -44,6 +44,11 @@
 <meta property="og:description"  content="{{ page_desc | strip_html | truncate: 200 }}">
 <meta property="og:url"          content="{{ canonical_url }}">
 <meta property="og:image"        content="{{ page_image | absolute_url }}">
+{% unless page.og_image or page.image %}
+<meta property="og:image:width"  content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt"    content="BM Data, consultant data pour TPE et PME à Agen">
+{% endunless %}
 <meta property="og:site_name"    content="{{ g.site_name }}">
 <meta property="og:locale"       content="fr_FR">
 
@@ -77,7 +82,7 @@
 <link rel="preload" href="{{ '/assets/fonts/inter-latin-var.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 
 <!-- CSS -->
-<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/main.min.css' | relative_url }}?v={{ site.data.assets.css }}">
 
 <!-- Feed -->
 <link rel="alternate" type="application/rss+xml" title="{{ g.site_name }} Blog" href="{{ '/feed.xml' | relative_url }}">
