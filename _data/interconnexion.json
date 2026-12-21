@@ -42,12 +42,12 @@
       {
         "icon": "users",
         "title": "Une absence bloque toute la chaîne",
-        "text": "Quand la personne qui fait la recopie est en congé, le flux s'arrête. C'est le signe qu'un processus repose sur quelqu'un plutôt que sur un système."
+        "text": "Quand la personne qui fait la recopie est en congé, tout s'arrête. C'est le signe que le travail repose sur quelqu'un plutôt que sur un système."
       },
       {
         "icon": "building",
-        "title": "Votre logiciel métier n'a pas de connecteur",
-        "text": "Pas d'intégration native avec votre facturation ou votre CRM, et l'éditeur n'a rien prévu. C'est fréquent, et ce n'est presque jamais bloquant."
+        "title": "Votre logiciel ne se connecte à rien",
+        "text": "Aucun lien possible avec votre facturation ou votre suivi client, et l'éditeur n'a rien prévu. C'est fréquent, et ce n'est presque jamais bloquant."
       },
       {
         "icon": "map",
@@ -63,7 +63,7 @@
       {
         "number": "1",
         "title": "Récupérer",
-        "description": "Aller chercher la donnée là où elle est : base de données, API, fichier déposé, export planifié, webhook. Y compris dans des logiciels qui n'avaient rien prévu pour ça."
+        "description": "Aller chercher l'information là où elle est, y compris dans des logiciels qui n'avaient rien prévu pour ça. Un simple export peut suffire."
       },
       {
         "number": "2",
@@ -72,23 +72,23 @@
       },
       {
         "number": "3",
-        "title": "Mettre à disposition",
-        "description": "La donnée arrive dans l'outil cible au bon format : fiche client créée, brouillon de facture pré-rempli, ligne de commande intégrée, fichier prêt à charger."
+        "title": "Déposer au bon endroit",
+        "description": "L'information arrive dans le second logiciel, prête à l'emploi : fiche client créée, brouillon de facture pré-rempli, ligne de commande intégrée, fichier prêt à charger."
       },
       {
         "number": "4",
         "title": "Surveiller",
-        "description": "Un flux sans surveillance finit par tomber sans que personne le voie. Les lignes rejetées sont tracées et les anomalies signalées, pour que le silence veuille dire que tout va bien."
+        "description": "Une connexion sans surveillance finit par tomber sans que personne le voie. Chaque anomalie est donc signalée, pour que le silence veuille dire que tout va bien."
       }
     ]
   },
   "tools": {
     "eyebrow": "Sur votre existant",
     "title": "Je m'adapte à vos outils, pas l'inverse",
-    "text": "Il n'existe pas un bon outil d'interconnexion. Il y a celui qui convient à votre existant, à votre budget et à ce que vous pourrez maintenir dans la durée. Selon les cas, ce sera un ETL, une plateforme d'automatisation, un appel d'API direct ou un simple dépôt de fichier planifié.",
+    "text": "Il n'existe pas un bon outil d'interconnexion. Il y a celui qui convient à votre existant, à votre budget et à ce que vous pourrez maintenir dans la durée. Selon les cas, ce sera une passerelle directe entre vos logiciels, une plateforme d'automatisation ou un simple échange de fichiers programmé.",
     "groups": [
       {
-        "label": "ETL et intégration",
+        "label": "Pour transformer les données",
         "items": [
           "Talend",
           "Talaxie",
@@ -97,7 +97,7 @@
         ]
       },
       {
-        "label": "Plateformes d'automatisation",
+        "label": "Pour enchaîner les étapes",
         "items": [
           "n8n",
           "Power Automate",
@@ -106,7 +106,7 @@
         ]
       },
       {
-        "label": "Modes d'échange",
+        "label": "Pour échanger entre logiciels",
         "items": [
           "API REST",
           "Webhook",
@@ -119,8 +119,8 @@
     "note": "Et si votre logiciel métier n'offre aucune de ces portes d'entrée, il en reste presque toujours une : un export, une base de données, ou un fichier déposé quelque part."
   },
   "cases": {
-    "title": "Des interconnexions déjà en production",
-    "subtitle": "Six contextes différents, six piles techniques différentes. C'est le besoin qui décide, pas l'outil.",
+    "title": "Des interconnexions sur des cas réels",
+    "subtitle": "Des entreprises très différentes, des solutions différentes. C'est le besoin qui décide, pas l'outil.",
     "categories": [
       "Connexion d'outils",
       "Interconnexion",
@@ -144,12 +144,12 @@
       {
         "number": "3",
         "title": "Je construis et je teste sur vos données",
-        "description": "Le flux est développé puis rejoué sur vos données réelles, y compris les cas tordus, jusqu'à ce que le résultat soit celui attendu."
+        "description": "La connexion est construite puis testée sur vos données réelles, y compris les cas tordus, jusqu'à ce que le résultat soit celui attendu."
       },
       {
         "number": "4",
         "title": "Ça tourne, et vous êtes prévenu si ça coince",
-        "description": "Mise en production, surveillance des rejets, et une alerte si un jour le flux ne passe plus."
+        "description": "La connexion est en service, surveillée, et une alerte part si un jour l'information ne passe plus."
       }
     ]
   },

@@ -5,10 +5,10 @@
     "og_hint": "automatisation, tâches répétitives, gain de temps, TPE PME"
   },
   "hero": {
-    "eyebrow": "Automatisation de traitements",
+    "eyebrow": "Automatiser les tâches répétitives",
     "title_lead": "Automatiser ce que vous refaites",
     "title_accent": "chaque semaine à la main",
-    "subtitle": "Un export à récupérer, un fichier à nettoyer, des chiffres à recoller, un envoi à faire : la même séquence, tous les lundis. Je la transforme en traitement qui tourne seul.",
+    "subtitle": "Un export à récupérer, un fichier à nettoyer, des chiffres à recoller, un envoi à faire : la même séquence, tous les lundis. Je fais en sorte qu'elle se fasse toute seule.",
     "pills": [
       "Ça tourne à l'heure dite",
       "Vous êtes prévenu si ça coince",
@@ -23,7 +23,7 @@
   },
   "signs": {
     "title": "Vous êtes concerné si",
-    "subtitle": "Les traitements que j'automatise le plus souvent commencent tous par une de ces phrases.",
+    "subtitle": "Les tâches que j'automatise le plus souvent commencent toutes par une de ces phrases.",
     "items": [
       {
         "icon": "clock",
@@ -37,13 +37,13 @@
       },
       {
         "icon": "database",
-        "title": "Vos traitements Excel deviennent fragiles",
+        "title": "Vos fichiers Excel deviennent fragiles",
         "text": "Des formules empilées au fil des années, une macro que plus personne n'ose modifier, et un fichier qui casse dès qu'une colonne bouge."
       },
       {
         "icon": "users",
         "title": "Une seule personne sait faire",
-        "text": "La procédure n'est écrite nulle part. Quand cette personne est absente, le traitement n'est pas fait, ou il est fait autrement."
+        "text": "La procédure n'est écrite nulle part. Quand cette personne est absente, le travail n'est pas fait, ou il est fait autrement."
       },
       {
         "icon": "map",
@@ -52,19 +52,19 @@
       },
       {
         "icon": "building",
-        "title": "Le traitement est fait en retard, ou pas du tout",
-        "text": "Quand la semaine est chargée, le reporting saute. Ce qui dépend de la disponibilité de quelqu'un finit toujours par être irrégulier."
+        "title": "C'est fait en retard, ou pas du tout",
+        "text": "Quand la semaine est chargée, le suivi des chiffres saute. Ce qui dépend de la disponibilité de quelqu'un finit toujours par être irrégulier."
       }
     ]
   },
   "chain": {
     "title": "Ce qu'on fait, et dans cet ordre",
-    "subtitle": "Automatiser un mauvais processus ne fait qu'accélérer le problème : on commence donc par le regarder.",
+    "subtitle": "Automatiser une mauvaise méthode ne fait qu'accélérer le problème : on commence donc par le regarder.",
     "steps": [
       {
         "number": "1",
         "title": "Décrire la séquence réelle",
-        "description": "Pas la procédure théorique : ce que la personne fait vraiment, y compris les corrections manuelles qu'elle applique sans y penser. C'est souvent là que se cachent les règles métier."
+        "description": "Pas la procédure théorique : ce que la personne fait vraiment, y compris les corrections manuelles qu'elle applique sans y penser. C'est souvent là que se cachent les vraies règles de votre activité."
       },
       {
         "number": "2",
@@ -73,39 +73,39 @@
       },
       {
         "number": "3",
-        "title": "Construire le traitement",
-        "description": "Récupération des sources, transformations, contrôles, production du livrable. Les lignes qui ne passent pas sont écartées et tracées plutôt que de faire tomber l'ensemble."
+        "title": "Construire l'automatisation",
+        "description": "Elle récupère les fichiers, les met en forme, vérifie les chiffres et prépare le résultat. Une ligne en erreur est mise de côté et signalée, sans bloquer le reste."
       },
       {
         "number": "4",
         "title": "Planifier et surveiller",
-        "description": "Le traitement tourne à l'heure convenue. S'il échoue ou rencontre des données inattendues, vous êtes prévenu, pour que l'absence de nouvelle veuille dire que tout va bien."
+        "description": "Tout se lance à l'heure convenue. Si quelque chose échoue ou paraît anormal, vous êtes prévenu, pour que l'absence de nouvelle veuille dire que tout va bien."
       }
     ]
   },
   "tools": {
     "eyebrow": "Sur votre existant",
     "title": "L'automatisation la plus simple qui fait le travail",
-    "text": "Un traitement automatisé doit tenir des années sans vous. Ce critère élimine plus d'options qu'un comparatif de fonctionnalités : mieux vaut un mécanisme modeste que vous comprenez qu'une usine à gaz dont vous dépendez.",
+    "text": "Une automatisation doit tenir des années sans que vous y touchiez : mieux vaut un mécanisme modeste que vous comprenez qu'une usine à gaz dont vous dépendez.",
     "groups": [
       {
-        "label": "Traitements et flux",
+        "label": "Pour préparer les données",
         "items": ["Talend", "Talaxie", "Python", "SQL", "Power Query"]
       },
       {
-        "label": "Orchestration",
+        "label": "Pour enchaîner les étapes",
         "items": ["n8n", "Power Automate", "Node-RED", "Tâches planifiées"]
       },
       {
-        "label": "Entrées et sorties",
+        "label": "Pour recevoir et envoyer",
         "items": ["API REST", "Webhook", "FTP / SFTP", "E-mail", "Excel", "CSV"]
       }
     ],
     "note": "Il arrive qu'une fonction native de votre logiciel fasse déjà le travail, ou qu'un export programmé suffise. Quand c'est le cas, je vous le dis : ça ne me fait pas de mission, mais ça vous fait une dépendance de moins."
   },
   "cases": {
-    "title": "Des traitements qui tournent seuls",
-    "subtitle": "Consolidation quotidienne, facturation, supervision de flux : le même principe appliqué à des contextes très différents.",
+    "title": "Des tâches qui se font toutes seules",
+    "subtitle": "Regrouper des caisses, préparer des factures, suivre ses chiffres : le même principe, dans des entreprises très différentes.",
     "ids": [
       "velos-du-bassin-consolidation-caisses",
       "declic-serrurerie-cadulis-pennylane",
@@ -115,7 +115,7 @@
   },
   "process": {
     "title": "Comment ça se passe",
-    "subtitle": "On commence petit, sur un traitement précis, et on mesure.",
+    "subtitle": "On commence petit, sur une tâche précise, et on mesure.",
     "steps": [
       {
         "number": "1",
@@ -124,18 +124,18 @@
       },
       {
         "number": "2",
-        "title": "Je chiffre le traitement, pas le projet",
+        "title": "Je chiffre cette tâche, pas un grand projet",
         "description": "Un périmètre précis, un prix annoncé. Si le gain de temps ne justifie pas le coût, je vous le dis avant de commencer."
       },
       {
         "number": "3",
         "title": "Construction et vérification côte à côte",
-        "description": "Le traitement automatisé est comparé au résultat produit à la main, sur plusieurs périodes, jusqu'à ce que les deux coïncident exactement."
+        "description": "Le résultat automatique est comparé à celui produit à la main, sur plusieurs périodes, jusqu'à ce que les deux coïncident exactement."
       },
       {
         "number": "4",
-        "title": "Mise en production et surveillance",
-        "description": "Le traitement est planifié, les erreurs sont tracées et signalées. Vous récupérez le temps, pas un nouveau sujet de préoccupation."
+        "title": "Ça tourne, sous surveillance",
+        "description": "Tout se lance à l'heure prévue, et la moindre erreur est signalée. Vous récupérez le temps, pas un nouveau sujet de préoccupation."
       }
     ]
   },
@@ -145,6 +145,10 @@
       {
         "q": "Faut-il automatiser dès maintenant ?",
         "a": "Pas forcément. Un processus qui change encore tous les mois n'est pas prêt à être figé dans un traitement. En revanche, une manipulation stable depuis un an et répétée chaque semaine est mûre : le calcul est vite fait entre le temps qu'elle coûte et ce qu'elle coûterait à automatiser."
+      },
+      {
+        "q": "Faut-il de l'intelligence artificielle pour automatiser ?",
+        "a": "Le plus souvent, non. Si vos documents ont toujours la même présentation, des règles simples suffisent, et le résultat se vérifie facilement. L'IA devient utile quand chaque document est différent : c'est elle qui m'aide à <a href=\"/blog/ocr-cartes-de-visite-n8n-zoho/\">transformer une carte de visite photographiée en fiche client</a>. Je vous dis dans quel cas vous êtes avant de commencer."
       },
       {
         "q": "Est-ce que ça remplace quelqu'un ?",

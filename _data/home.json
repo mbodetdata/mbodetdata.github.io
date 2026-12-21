@@ -46,23 +46,58 @@
       {
         "icon": "puzzle",
         "title": "Vous voulez changer d'outil sans savoir par où commencer",
-        "description": "La migration des données peut vite devenir un frein quand on manque de méthode, de temps ou de visibilité.",
+        "description": "Vos clients, vos factures, des années d'historique : on repousse le changement de peur d'en perdre une partie.",
         "link_label": "Changer de logiciel sans perdre ses données",
         "link_url": "/blog/changer-logiciel-sans-perdre-donnees-pme/"
       },
       {
         "icon": "question",
         "title": "Vous manquez de visibilité pour décider",
-        "description": "Sans reporting clair et à jour, il est plus difficile de suivre les bons indicateurs et de prendre des décisions avec confiance.",
+        "description": "Sans chiffres clairs et à jour, difficile de savoir ce qui marche, ce qui coince, et de décider en confiance.",
         "link_label": "Piloter son entreprise en temps réel",
         "link_url": "/blog/tableau-de-bord-et-pilotage-temps-reel/"
       }
     ]
   },
 
+  "concrete": {
+    "title": "Concrètement, ça change quoi ?",
+    "subtitle": "Quatre exemples tirés de vrais projets.",
+    "items": [
+      {
+        "before": "Cinq magasins, cinq fichiers de caisse à regrouper pour la comptabilité.",
+        "after": "Chaque jour, un seul fichier prêt pour la comptabilité arrive par email.",
+        "link_label": "Voir le projet Les Vélos du Bassin",
+        "link_url": "/portfolio/velos-du-bassin-consolidation-caisses.html"
+      },
+      {
+        "before": "Une heure par jour à recopier les interventions dans la facturation.",
+        "after": "Les brouillons de facture sont prêts. Il reste quinze minutes de vérification.",
+        "link_label": "Voir la facturation automatisée",
+        "link_url": "/portfolio/declic-serrurerie-cadulis-pennylane.html"
+      },
+      {
+        "before": "Deux heures chaque lundi à copier les ventes dans un fichier de suivi.",
+        "after": "Le récapitulatif arrive tout seul par email, le lundi à 8 h.",
+        "link_label": "Automatiser une tâche répétitive",
+        "link_url": "/automatisation-donnees/"
+      },
+      {
+        "before": "Des cartes de visite qui s'empilent, à saisir une par une.",
+        "after": "Deux photos, et le contact est dans le logiciel de suivi client.",
+        "link_label": "Voir comment ça marche",
+        "link_url": "/blog/ocr-cartes-de-visite-n8n-zoho/"
+      }
+    ],
+    "note": "Derrière, il y a des outils comme n8n, Power Automate ou Talend, et de l'intelligence artificielle quand elle est vraiment utile. Vous n'avez pas à vous en occuper.",
+    "cta_title": "Et chez vous, qu'est-ce qui prend du temps ?",
+    "cta_label": "En parler 30 minutes, c'est gratuit",
+    "cta_url": "/contact/"
+  },
+
   "services_intro": {
     "title": "Comment BM Data peut vous aider",
-    "subtitle": "Automatisation, connexion de vos logiciels, migration de données et reporting : des solutions concrètes pour gagner du temps, fiabiliser vos informations et mieux piloter votre activité.",
+    "subtitle": "Quatre façons de vous rendre du temps, selon ce qui vous freine aujourd'hui.",
     "link_label": "Découvrir les services",
     "link_url": "/services/",
     "alt_note": "Vous préférez que votre équipe apprenne à le faire elle-même ?",
@@ -84,14 +119,14 @@
   },
   {
     "icon": "migration",
-    "title": "Réussir vos migrations de données",
-    "description": "Changez d’outil ou regroupez vos données plus simplement. Vos informations sont reprises proprement, sans repartir de zéro.",
+    "title": "Changer de logiciel sans perdre vos données",
+    "description": "Clients, factures, historique : tout est repris proprement dans le nouvel outil. C’est ce qu’on appelle une migration de données.",
     "url": "/migration-donnees/"
   },
   {
     "icon": "dashboard",
-    "title": "Mettre en place un reporting clair",
-    "description": "Suivez les indicateurs importants dans des tableaux de bord faciles à lire pour gagner en visibilité et piloter votre activité plus sereinement.",
+    "title": "Suivre vos chiffres sans effort",
+    "description": "Des tableaux de bord faciles à lire, à jour tout seuls, avec seulement les chiffres qui comptent pour votre activité.",
     "url": "/tableaux-de-bord/"
   }
 ],
@@ -112,7 +147,7 @@
     {
       "icon": "target",
       "title": "Des solutions utiles au quotidien",
-      "description": "L’objectif n’est pas de faire compliqué, mais de vous faire gagner du temps, fiabiliser vos données et vous aider à mieux piloter votre activité."
+      "description": "L’objectif n’est pas de faire compliqué, mais de vous faire gagner du temps et de vous donner des chiffres justes."
     },
     {
       "icon": "scale",
@@ -123,7 +158,7 @@
 },
   "realisations_intro": {
     "title": "Quelques projets récents",
-    "subtitle": "Des missions concrètes menées pour des TPE et PME : automatisation, connexion d'outils, migration et pilotage.",
+    "subtitle": "Des missions concrètes menées pour des TPE et PME : connexion d'outils, automatisation, pilotage et formation.",
     "link_label": "Voir toutes les réalisations",
     "link_url": "/realisations/"
   },

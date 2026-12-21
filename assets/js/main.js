@@ -15,7 +15,8 @@
       header.classList.toggle('scrolled', window.scrollY > 20);
     };
     window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
+    /* À l'image suivante : lire scrollY tout de suite forcerait un calcul de mise en page */
+    requestAnimationFrame(onScroll);
   }
 
   /* ─── Navigation mobile ─── */
@@ -533,36 +534,30 @@
     });
   });
 
-  /* ─── Pré-remplissage formulaire depuis URL ─── */
-  const params = new URLSearchParams(window.location.search);
-  const serviceParam = params.get('service');
-  const serviceSelect = document.getElementById('service');
-  // On compare des formes normalisées : sans cette étape, ?service=tableau-de-bord
-  // ne retrouvait pas l'option value="tableau-de-bord" (tirets contre espaces),
-  // et ?service=automatisations ratait value="automatisation" (pluriel).
-  const normService = s => (s || '').toLowerCase().replace(/[-_]+/g, ' ').trim();
-  // Certains CTA du site emploient un libellé absent tel quel de la liste.
-  const serviceAlias = { 'reporting': 'tableau de bord', 'automatisations': 'automatisation' };
-
-  if (serviceParam && serviceSelect) {
-    const wanted = serviceAlias[normService(serviceParam)] || normService(serviceParam);
-    const options = Array.from(serviceSelect.querySelectorAll('option'));
-    const match =
-      options.find(opt => normService(opt.value) === wanted) ||
-      options.find(opt => {
-        const v = normService(opt.value);
-        return v && (v.includes(wanted) || wanted.includes(v));
-      });
-    if (match) { match.selected = true; }
-  }
-  const auditParam = params.get('audit');
-  if (auditParam === '1' && serviceSelect) {
-    const options = serviceSelect.querySelectorAll('option');
-    options.forEach(opt => {
-      if (opt.value.toLowerCase().includes('audit')) {
-        opt.selected = true;
-      }
-    });
+  /* ─── Sujet de la demande, déduit du lien d'arrivée (?service=…, ?audit=1) ───
+     Le champ est caché : le visiteur n'a rien à choisir, le sujet arrive dans l'email. */
+  const serviceField = document.getElementById('service');
+  if (serviceField) {
+    const params = new URLSearchParams(window.location.search);
+    const subjects = {
+      'tableau-de-bord': 'Tableau de bord de pilotage',
+      'automatisation': 'Automatisation',
+      'analyse': 'Analyse de données',
+      'strategie': 'Stratégie et gouvernance',
+      'formation': 'Formation',
+      'interconnexion': 'Interconnexion de logiciels',
+      'migration': 'Migration et intégration',
+      'audit': 'Audit gratuit',
+      'autre': 'Autre'
+    };
+    // Certains liens du site emploient un autre mot que la liste.
+    const aliases = { 'reporting': 'tableau-de-bord', 'automatisations': 'automatisation' };
+    const asked = params.get('audit') === '1' ? 'audit' : (params.get('service') || '').toLowerCase();
+    const key = aliases[asked] || asked;
+    if (Object.prototype.hasOwnProperty.call(subjects, key)) {
+      serviceField.value = key;
+      serviceField.dataset.label = subjects[key];
+    }
   }
 
   /* ─── Révélation des sections au scroll ─── */
@@ -862,6 +857,7 @@
 
   /* ── Formulaire : compté uniquement quand l'envoi est confirmé ── */
   document.addEventListener('bmdata:form-sent', function () { gcTrack('form-submit'); });
+  document.addEventListener('bmdata:quiz-done', function () { gcTrack('diagnostic-termine'); });
   document.addEventListener('bmdata:quiz-sent', function () { gcTrack('diagnostic-submit'); });
 
   /* ── Scroll depth ── */
@@ -1086,6 +1082,55 @@ if (document.querySelector('.faq-hero')) {
   })();
 }
 
+/* ═══ Anti-spam des formulaires (contact et diagnostic) ═══
+   Trois signaux sont calculés ici, mais c'est n8n qui juge :
+     · honeypot : le champ « website », hors écran, qu'un humain ne voit
+                  pas et n'atteint pas au clavier ;
+     · rythme   : temps passé sur la page, durée de saisie et nombre
+                  d'interactions réelles dans la zone observée ;
+     · jeton    : empreinte du timestamp de chargement, qu'un POST
+                  envoyé directement sur l'URL du webhook n'a pas.
+   Rien n'est supprimé dans le navigateur : la décision appartient au
+   workflow. Sinon un remplissage automatique malheureux ferait
+   disparaître un vrai message sans que personne le sache. */
+function bmdAntispam(zone, hpField) {
+  var HP_SECRET    = 'bmdata-contact-v1';
+  var loadedAt     = Date.now();
+  var typingFrom   = 0;
+  var interactions = 0;
+
+  /* FNV-1a 32 bits : quelques lignes à reproduire à l'identique dans n8n. */
+  function hpToken(ts) {
+    var s = HP_SECRET + ':' + ts;
+    var h = 0x811c9dc5;
+    for (var i = 0; i < s.length; i++) {
+      h = Math.imul(h ^ s.charCodeAt(i), 0x01000193) >>> 0;
+    }
+    return h.toString(36);
+  }
+
+  /* Un robot qui affecte .value ne déclenche aucun de ces événements. */
+  ['keydown', 'pointerdown', 'paste', 'input', 'change'].forEach(function (type) {
+    zone.addEventListener(type, function (ev) {
+      if (ev.target === hpField) return;
+      if (!typingFrom) typingFrom = Date.now();
+      if (interactions < 500) interactions++;
+    }, true);
+  });
+
+  return function () {
+    var now = Date.now();
+    return {
+      hp:           hpField ? hpField.value.trim() : '',
+      ts:           loadedAt,
+      token:        hpToken(loadedAt),
+      page_ms:      now - loadedAt,
+      typing_ms:    typingFrom ? now - typingFrom : 0,
+      interactions: interactions
+    };
+  };
+}
+
 /* ═══ PAGE: contact.html ═══ */
 if (document.querySelector('.page-contact')) {
   (function () {
@@ -1138,43 +1183,8 @@ if (document.querySelector('.page-contact')) {
       if (e.key === 'Escape' && overlay.classList.contains('open')) closeModal();
     });
 
-    /* ── TABS ── */
-    var tabForm   = document.getElementById('tab-form');
-    var tabBook   = document.getElementById('tab-book');
-    var panelForm = document.getElementById('panel-form');
-    var panelBook = document.getElementById('panel-book');
-
-    function switchTab(activeTab, activePanel, inactiveTab, inactivePanel) {
-      activeTab.classList.add('active');
-      activeTab.setAttribute('aria-selected', 'true');
-      activeTab.tabIndex = 0;
-      inactiveTab.classList.remove('active');
-      inactiveTab.setAttribute('aria-selected', 'false');
-      inactiveTab.tabIndex = -1;
-      activePanel.classList.add('active');
-      inactivePanel.classList.remove('active');
-    }
-
-    function showForm()    { switchTab(tabForm, panelForm, tabBook, panelBook); }
-    function showBooking() { switchTab(tabBook, panelBook, tabForm, panelForm); }
-
-    tabForm.addEventListener('click', showForm);
-    tabBook.addEventListener('click', showBooking);
-
-    /* Clavier : flèches, Début et Fin passent d'un onglet à l'autre */
-    [tabForm, tabBook].forEach(function (tab) {
-      tab.addEventListener('keydown', function (e) {
-        if (['ArrowLeft', 'ArrowRight', 'Home', 'End'].indexOf(e.key) === -1) return;
-        e.preventDefault();
-        var target = e.key === 'Home' ? tabBook : e.key === 'End' ? tabForm : (tab === tabForm ? tabBook : tabForm);
-        if (target === tabForm) showForm(); else showBooking();
-        target.focus();
-      });
-    });
-
-    /* « Envoyer un message » : ouvre le formulaire, y descend et place le curseur */
+    /* « Envoyer un message » : descend au formulaire et place le curseur */
     function goToForm(withFocus) {
-      showForm();
       var card = document.querySelector('.action-card');
       card.classList.add('visible');
       card.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
@@ -1188,7 +1198,6 @@ if (document.querySelector('.page-contact')) {
     /* Arrivée depuis un lien qui vise le formulaire (?service=…, ?audit=1, #formulaire) */
     var query = new URLSearchParams(window.location.search);
     if (query.get('service') || query.get('audit') === '1' || window.location.hash === '#formulaire') {
-      showForm();
       window.addEventListener('load', function () { goToForm(false); });
     }
 
@@ -1207,53 +1216,7 @@ if (document.querySelector('.page-contact')) {
 
     var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
-    /* ── ANTISPAM ────────────────────────────────────────────
-       Trois signaux sont calculés ici, mais c'est n8n qui juge :
-         · honeypot : le champ #website, hors écran, qu'un humain ne voit
-                      pas et n'atteint pas au clavier ;
-         · rythme   : temps passé sur la page, durée de saisie et nombre
-                      d'interactions réelles avec le formulaire ;
-         · jeton    : empreinte du timestamp de chargement, qu'un POST
-                      envoyé directement sur l'URL du webhook n'a pas.
-       Rien n'est supprimé dans le navigateur : la décision appartient au
-       workflow. Sinon un remplissage automatique malheureux ferait
-       disparaître un vrai message sans que personne le sache. */
-    var HP_SECRET    = 'bmdata-contact-v1';
-    var hpField      = form.querySelector('#website');
-    var loadedAt     = Date.now();
-    var typingFrom   = 0;
-    var interactions = 0;
-
-    /* FNV-1a 32 bits : quelques lignes à reproduire à l'identique dans n8n. */
-    function hpToken(ts) {
-      var s = HP_SECRET + ':' + ts;
-      var h = 0x811c9dc5;
-      for (var i = 0; i < s.length; i++) {
-        h = Math.imul(h ^ s.charCodeAt(i), 0x01000193) >>> 0;
-      }
-      return h.toString(36);
-    }
-
-    /* Un robot qui affecte .value ne déclenche aucun de ces événements. */
-    ['keydown', 'pointerdown', 'paste', 'input', 'change'].forEach(function (type) {
-      form.addEventListener(type, function (ev) {
-        if (ev.target === hpField) return;
-        if (!typingFrom) typingFrom = Date.now();
-        if (interactions < 500) interactions++;
-      }, true);
-    });
-
-    function antispamSignals() {
-      var now = Date.now();
-      return {
-        hp:           hpField ? hpField.value.trim() : '',
-        ts:           loadedAt,
-        token:        hpToken(loadedAt),
-        page_ms:      now - loadedAt,
-        typing_ms:    typingFrom ? now - typingFrom : 0,
-        interactions: interactions
-      };
-    }
+    var antispamSignals = bmdAntispam(form, form.querySelector('#website'));
 
     /* Le message renvoyé par n8n est inséré en HTML : on l'échappe. */
     function escHtml(str) {
@@ -1320,15 +1283,6 @@ if (document.querySelector('.page-contact')) {
       }
     }
 
-    function selectedOption(select) {
-      return select.selectedIndex > -1 ? select.options[select.selectedIndex] : null;
-    }
-
-    function selectedLabel(select) {
-      var opt = selectedOption(select);
-      return (select.value && opt) ? opt.textContent.trim() : '';
-    }
-
     function setSending(on) {
       sending = on;
       submitBtn.disabled = on;
@@ -1342,9 +1296,6 @@ if (document.querySelector('.page-contact')) {
       var body =
         'Nom : ' + payload.full_name + '\n' +
         'Email : ' + payload.email + '\n' +
-        (payload.phone ? 'Téléphone : ' + payload.phone + '\n' : '') +
-        (payload.company ? 'Entreprise : ' + payload.company + '\n' : '') +
-        (payload.company_size_label ? 'Taille : ' + payload.company_size_label + '\n' : '') +
         (payload.subject_label ? 'Sujet : ' + payload.subject_label + '\n' : '') +
         '\nDemande :\n' + (payload.message || '(non précisée)');
       return 'mailto:contact@bmdata.fr?subject=' + encodeURIComponent(subject) +
@@ -1411,17 +1362,13 @@ if (document.querySelector('.page-contact')) {
       var firstEl = form.querySelector('#firstname');
       var lastEl  = form.querySelector('#lastname');
       var emailEl = form.querySelector('#email');
-      var sizeEl  = form.querySelector('#company_size');
       var servEl  = form.querySelector('#service');
 
       var firstname = firstEl.value.trim();
       var lastname  = lastEl.value.trim();
       var email     = emailEl.value.trim();
-      var phone     = form.querySelector('#phone').value.trim();
-      var company   = form.querySelector('#company').value.trim();
       var message   = form.querySelector('#message').value.trim();
 
-      var sizeOpt = sizeEl.value ? selectedOption(sizeEl) : null;
       var signals = antispamSignals();
 
       var payload = {
@@ -1429,13 +1376,14 @@ if (document.querySelector('.page-contact')) {
         last_name:          lastname,
         full_name:          firstname + ' ' + lastname,
         email:              email,
-        phone:              phone,
-        company:            company,
-        company_size:       sizeEl.value,
-        company_size_label: selectedLabel(sizeEl),
-        employees:          sizeOpt ? Number(sizeOpt.getAttribute('data-employees')) : null,
+        /* Champs retirés du formulaire, gardés vides : le workflow n8n les attend */
+        phone:              '',
+        company:            '',
+        company_size:       '',
+        company_size_label: '',
+        employees:          null,
         subject:            servEl.value,
-        subject_label:      selectedLabel(servEl),
+        subject_label:      servEl.dataset.label || '',
         message:            message,
         lead_source:        'Site web bmdata.fr',
         page_url:           window.location.href,
@@ -2004,7 +1952,7 @@ if (document.getElementById('postArticle')) {
 (function () {
   'use strict';
 
-  var TOTAL_STEPS   = 7;   // 6 axes + 1 coordonnées
+  var TOTAL_STEPS   = 6;   // un axe par étape, le résultat s'affiche aussitôt après
   var CIRCUMFERENCE = 326.7;
 
   var AXES_LABELS = [
@@ -2067,6 +2015,9 @@ if (document.getElementById('postArticle')) {
       ]
     }
   ];
+
+  /* Mêmes teintes, assombries : lisibles en petit texte sur fond clair */
+  var TEXT_COLORS = { '#f59e0b': '#92400e', '#3b82f6': '#1d4ed8', '#6677ff': '#4338ca', '#2bd48f': '#0b6b52' };
 
   /* Seuils par axe (score 0-100) */
   var AXIS_LEVELS = [
@@ -2145,7 +2096,13 @@ if (document.getElementById('postArticle')) {
     var nextBtn = e.target.closest('.btn-quiz-next');
     if (nextBtn) {
       var next = parseInt(nextBtn.dataset.next, 10);
-      if (validateStep(currentStep)) showStep(next);
+      if (!validateStep(currentStep)) return;
+      if (currentStep === TOTAL_STEPS) {
+        displayResults(calcScores());
+        document.dispatchEvent(new CustomEvent('bmdata:quiz-done'));
+      } else {
+        showStep(next);
+      }
       return;
     }
 
@@ -2159,7 +2116,7 @@ if (document.getElementById('postArticle')) {
 
   /* ── Validation d'une étape ── */
   function validateStep(stepNum) {
-    if (typeof stepNum !== 'number' || stepNum > 6) return true;
+    if (typeof stepNum !== 'number' || stepNum > TOTAL_STEPS) return true;
     var step = quizWrapper.querySelector('[data-step="' + stepNum + '"]');
     if (!step) return true;
     var missing = [];
@@ -2273,7 +2230,7 @@ if (document.getElementById('postArticle')) {
     var desc  = document.getElementById('qr-level-desc');
     if (badge) {
       badge.textContent = level.badge;
-      badge.style.cssText = 'background:' + level.color + '22;color:' + level.color + ';border-color:' + level.color + '55';
+      badge.style.cssText = 'background:' + level.color + '22;color:' + TEXT_COLORS[level.color] + ';border-color:' + level.color + '55';
     }
     if (name) name.textContent = level.name;
     if (desc) desc.textContent = level.desc;
@@ -2286,10 +2243,10 @@ if (document.getElementById('postArticle')) {
         return '<div class="qr-axe-item">' +
           '<div class="qr-axe-header">' +
             '<span class="qr-axe-name">' + AXES_LABELS[i] + '</span>' +
-            '<span class="qr-axe-score" style="color:' + al.color + '">' + s + '%</span>' +
+            '<span class="qr-axe-score" style="color:' + TEXT_COLORS[al.color] + '">' + s + '%</span>' +
           '</div>' +
           '<div class="qr-axe-bar"><div class="qr-axe-fill" style="width:' + s + '%;background:' + al.color + '"></div></div>' +
-          '<span class="qr-axe-level" style="color:' + al.color + '">' + al.label + '</span>' +
+          '<span class="qr-axe-level" style="color:' + TEXT_COLORS[al.color] + '">' + al.label + '</span>' +
         '</div>';
       }).join('');
     }
@@ -2323,8 +2280,11 @@ if (document.getElementById('postArticle')) {
     requestAnimationFrame(step);
   }
 
-  /* ── Soumission du formulaire ── */
-  var quizForm = document.getElementById('quiz-form');
+  /* ── Envoi du résultat par email (facultatif, le score est déjà affiché) ── */
+  var quizForm  = document.getElementById('quiz-form');
+  var quizSent  = document.getElementById('quiz-sent');
+  var antispamSignals = bmdAntispam(quizWrapper, quizForm && quizForm.querySelector('[name="website"]'));
+  var sendLabel = 'Recevoir mon résultat';
   if (quizForm) {
     quizForm.addEventListener('submit', function (e) {
       e.preventDefault();
@@ -2364,15 +2324,16 @@ if (document.getElementById('postArticle')) {
       var webhook = window.QUIZ_CONFIG && window.QUIZ_CONFIG.webhook;
 
       submitBtn.disabled = true;
-      submitBtn.textContent = 'Calcul en cours…';
+      submitBtn.textContent = 'Envoi en cours…';
 
       var payload = {
         firstname:    quizForm.querySelector('[name="firstname"]').value.trim(),
         lastname:     quizForm.querySelector('[name="lastname"]').value.trim(),
         email:          emailVal,
         company:        quizForm.querySelector('[name="company"]').value.trim(),
-        sector:         quizForm.querySelector('[name="sector"]').value,
-        company_size:   quizForm.querySelector('[name="company_size"]').value,
+        /* Champs retirés du formulaire, gardés vides : le workflow n8n les attend */
+        sector:         '',
+        company_size:   '',
         total_score:    scores.total,
         max_score:    100,
         level_badge:  level.badge,
@@ -2382,22 +2343,23 @@ if (document.getElementById('postArticle')) {
         }),
         recommendations: level.reco,
         submitted_at: new Date().toISOString(),
-        source:       window.location.href
+        source:       window.location.href,
+        antispam:     antispamSignals()
       };
 
-      /* Envoi raté : le score reste affiché, mais on ne laisse pas croire que l'email est parti */
       function finish(failed) {
-        displayResults(scores);
-        var results = document.getElementById('step-results');
-        var old = results && results.querySelector('.quiz-send-error');
-        if (old) old.remove();
-        if (!failed || !results) return;
-        var note = document.createElement('p');
-        note.className = 'quiz-send-error';
-        note.setAttribute('role', 'alert');
-        note.innerHTML = 'Votre score est bien calculé, mais son envoi par email a échoué. ' +
-          '<a href="mailto:contact@bmdata.fr?subject=' + encodeURIComponent('Mon diagnostic data : ' + scores.total + ' %') + '">Écrivez-moi directement</a> et je vous réponds avec mes conseils.';
-        results.insertBefore(note, results.firstChild);
+        submitBtn.disabled = false;
+        submitBtn.textContent = sendLabel;
+        if (failed) {
+          errorEl.innerHTML = 'L\'envoi a échoué. Merci de réessayer dans un instant, ou de ' +
+            '<a href="mailto:contact@bmdata.fr?subject=' + encodeURIComponent('Mon diagnostic data : ' + scores.total + ' %') + '">m\'écrire directement par email</a>.';
+          errorEl.style.display = 'block';
+          errorEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          return;
+        }
+        quizForm.style.display = 'none';
+        quizSent.hidden = false;
+        quizSent.focus({ preventScroll: true });
       }
 
       if (webhook) {
@@ -2413,7 +2375,7 @@ if (document.getElementById('postArticle')) {
           finish(true);
         });
       } else {
-        finish();
+        finish(true);
       }
     });
   }
@@ -2427,11 +2389,9 @@ if (document.getElementById('postArticle')) {
       quizWrapper.querySelectorAll('input[type="radio"]').forEach(function (r) { r.checked = false; });
       if (quizForm) {
         quizForm.reset();
-        var submitBtn = document.getElementById('quiz-submit');
-        if (submitBtn) {
-          submitBtn.disabled = false;
-          submitBtn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg> Obtenir mon score';
-        }
+        quizForm.style.display = '';
+        quizSent.hidden = true;
+        document.getElementById('quiz-error').style.display = 'none';
       }
       var ringFill = document.getElementById('qr-ring-fill');
       if (ringFill) ringFill.style.strokeDashoffset = CIRCUMFERENCE;

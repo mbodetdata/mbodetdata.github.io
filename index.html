@@ -105,7 +105,7 @@ Moins de tâches manuelles,<br>plus <span class="accent">de temps pour votre act
 </section>
 
 <!-- ═══════════════════════════════════ QUIZ TEASER ═══════════════════════════════════ -->
-<section class="section section--quiz-teaser" aria-label="Diagnostic de maturité data">
+<section class="section section--quiz-teaser" aria-label="Diagnostic gratuit">
   <div class="container">
     <div class="quiz-teaser-band">
       <div class="quiz-teaser-left">
@@ -113,12 +113,37 @@ Moins de tâches manuelles,<br>plus <span class="accent">de temps pour votre act
           <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
           Diagnostic gratuit · 3 min
         </span>
-        <p class="quiz-teaser-text">Vous vous reconnaissez dans ces situations ? <strong>Évaluez votre niveau de maturité data en 15 questions</strong> et obtenez des recommandations personnalisées.</p>
+        <p class="quiz-teaser-text">Vous vous reconnaissez ? <strong>Repérez en 15 questions simples ce qui vous fait perdre du temps</strong>, et par quoi commencer. Le résultat s'affiche tout de suite, sans donner votre email.</p>
       </div>
       <a href="{{ '/score-maturite-data/' | relative_url }}" class="quiz-teaser-cta">
         Faire le diagnostic gratuit
         <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
       </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════ AVANT / APRÈS ═══════════════════════════════════ -->
+<section class="section" aria-labelledby="concrete-title">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Avant, après</span>
+      <h2 id="concrete-title">{{ h.concrete.title }}</h2>
+      <p>{{ h.concrete.subtitle }}</p>
+    </div>
+    <div class="grid grid-duo">
+      {% for item in h.concrete.items %}
+      <div class="ba-card fade-up">
+        <p class="ba-card__before"><span class="ba-card__label">Avant</span>{{ item.before }}</p>
+        <p class="ba-card__after"><span class="ba-card__label">Après</span>{{ item.after }}</p>
+        <a class="ba-card__link" href="{{ item.link_url | relative_url }}">{{ item.link_label }}&nbsp;→</a>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="ba-note">{{ h.concrete.note }}</p>
+    <div class="ba-cta">
+      <p class="ba-cta__title">{{ h.concrete.cta_title }}</p>
+      <a href="{{ h.concrete.cta_url | relative_url }}" class="btn btn-gold btn-lg" data-track="cta-contact">{{ h.concrete.cta_label }}</a>
     </div>
   </div>
 </section>

@@ -130,15 +130,9 @@ body_class: "page-services"
             </div>
             {% endif %}
 
-            <div class="svc-card__bottom">
-              {% if s.tools %}
-              <div class="svc-card__tools" aria-label="Outils utilisés">
-                {% for t in s.tools %}
-                <span class="svc-badge-tool">{{ t }}</span>
-                {% endfor %}
-              </div>
-              {% endif %}
+            {% include components/prix.html id=s.id %}
 
+            <div class="svc-card__bottom">
               <a href="{{ s.cta.url | relative_url }}" class="btn btn-primary svc-card__cta">
                 {{ s.cta.label }}
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
@@ -150,6 +144,10 @@ body_class: "page-services"
                 {% assign need = d.intro.needs | where: "url", s.detail_url | first %}{{ need.label | default: "Voir le détail de la prestation" }}
                 <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </a>
+              {% endif %}
+
+              {% if s.tools %}
+              <p class="svc-card__tools"><span>Outils que j'utilise :</span> {{ s.tools | join: ", " }}</p>
               {% endif %}
             </div>
 
@@ -187,7 +185,7 @@ body_class: "page-services"
 
     </div>
 
-    <p class="svc-needs__more">Pour approfondir avant d'en discuter : le guide pour <a href="{{ '/blog/automatiser-ses-reportings-guide-pratique/' | relative_url }}">automatiser ses reportings pas à pas</a> détaille les cinq niveaux, du Power Query à l'automatisation complète des flux. Côté pilotage, <a href="{{ '/blog/tableau-de-bord-comment-piloter-son-activite/' | relative_url }}">choisir les bons indicateurs</a> vient avant le choix de l'outil, et <a href="{{ '/blog/architecture-data-PME/' | relative_url }}">structurer une architecture data de PME</a> s'adresse à ceux dont les sources se multiplient.</p>
+    <p class="svc-needs__more">Envie d'en lire plus avant d'en discuter ? Trois guides : <a href="{{ '/blog/automatiser-ses-reportings-guide-pratique/' | relative_url }}">automatiser ses reportings pas à pas</a>, <a href="{{ '/blog/tableau-de-bord-comment-piloter-son-activite/' | relative_url }}">choisir les bons indicateurs</a>, et <a href="{{ '/blog/architecture-data-PME/' | relative_url }}">structurer une architecture data de PME</a> quand les fichiers et les logiciels se multiplient.</p>
   </div>
 </section>
 

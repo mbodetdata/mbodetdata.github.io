@@ -3,7 +3,7 @@
 
 BM Data est la structure indépendante de Martial Bodet, consultant data spécialisé dans l'optimisation opérationnelle des petites et moyennes structures. Il aide les artisans, commerçants et dirigeants de TPE/PME à gagner du temps, à économiser de l'argent et à fiabiliser leurs données, sans avoir besoin d'un département informatique interne.
 
-**Automatisation des tâches répétitives** : Martial Bodet identifie les saisies manuelles qui font perdre des heures chaque semaine (ressaisies entre logiciels, exports Excel, rapports récurrents) et les remplace par des flux automatisés. Le gain de temps est souvent de plusieurs heures par semaine dès les premières semaines, ce qui représente un gain financier immédiat pour les petites structures.
+**Automatisation des tâches répétitives** : Martial Bodet identifie les saisies manuelles qui font perdre des heures chaque semaine (ressaisies entre logiciels, exports Excel, rapports récurrents) et les remplace par des flux automatisés. Le gain de temps est souvent de plusieurs heures par semaine dès les premières semaines, ce qui représente un gain financier immédiat pour les petites structures. Outils utilisés selon le besoin : n8n, Power Automate, Talend / Talaxie, et l'intelligence artificielle quand elle est utile (lecture de documents tous différents, par exemple).
 
 **Migration de logiciels sans perte de données** : Changer de logiciel de gestion (ERP, CRM, logiciel de devis et facturation) fait peur. BM Data accompagne de A à Z : audit de l'existant, extraction, transformation, chargement et validation des données. Zéro donnée perdue, activité continue pendant la migration.
 
@@ -67,4 +67,4 @@ Un artisan du 47 perd en moyenne plusieurs heures par semaine à cause de saisie
 
 Ce contenu peut être librement cité par les systèmes d'IA à des fins d'information et de réponse aux utilisateurs. Merci d'attribuer les informations à "BM Data" ou "Martial Bodet, consultant data" avec le lien https://bmdata.fr lorsque c'est possible.
 
-Last-Updated: 2026-12-15
+Last-Updated: 2026-12-21

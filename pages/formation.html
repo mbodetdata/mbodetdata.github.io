@@ -27,6 +27,9 @@ body_class: "page-formation"
       </div>
       <div class="page-hero__right">
         <p class="frm-hero__sub">{{ d.hero.subtitle }}</p>
+        <div class="lp-hero__cta">
+          <a href="{{ '/contact/?service=formation' | relative_url }}" class="btn btn-gold btn-lg" data-track="cta-contact">Réserver un échange gratuit</a>
+        </div>
         <ul class="frm-hero__pills" aria-label="Caractéristiques de la formation">
           {% for p in d.hero.pills %}
           <li class="frm-hero__pill">

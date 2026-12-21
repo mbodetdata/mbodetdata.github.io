@@ -18,6 +18,50 @@
   ],
   "projects": [
     {
+      "id": "fonroche-formation-power-bi",
+      "title": "Fonroche Lighting • Formation Power BI",
+      "client": "Fonroche Lighting",
+      "location": null,
+      "sector": "Industrie",
+      "category": "Formation",
+      "tags": ["Power BI", "Power Query", "DAX"],
+      "challenge": "L'équipe héritait de rapports Power BI créés par d'autres, sans savoir comment ils étaient construits ni comment les faire évoluer.",
+      "solution": "Un parcours de 21 heures en 6 demi-journées, construit sur un fil rouge unique qui suit la chaîne de production réelle d'un projet Power BI : préparer, modéliser, calculer, restituer, publier.",
+      "results": [
+        { "value": "21 heures", "label": "en 6 demi-journées, sur les données de l'entreprise" },
+        { "value": "Autonomie", "label": "sur les rapports déjà en production" },
+        { "value": "Diffusion sécurisée", "label": "chacun ne voit que ce qui le concerne" }
+      ],
+      "quote": null,
+      "quote_author": null,
+      "tools": ["Power BI", "Power Query", "DAX", "Power BI Service"],
+      "featured": true,
+      "image": null,
+      "image_alt": "Formation Power BI de 21 heures pour l'équipe Fonroche Lighting"
+    },
+    {
+      "id": "uba-data-automation",
+      "title": "UBA • Automatisation & pilotage financier",
+      "client": "UBA",
+      "location": null,
+      "sector": "Services financiers",
+      "category": "Automatisation",
+      "tags": ["Azure", "Talend", "Power BI"],
+      "challenge": "Les chiffres financiers devaient être réunis au même endroit, sans être saisis deux fois, pour qu'on puisse s'y fier.",
+      "solution": "Centralisation sur Azure, automatisations et tableau de bord Power BI pour fiabiliser le pilotage financier sans doubles saisies.",
+      "results": [
+        { "value": "Données centralisées", "label": "toutes au même endroit" },
+        { "value": "Sans doubles saisies", "label": "processus plus fluides" },
+        { "value": "Pilotage fiabilisé", "label": "lecture financière plus robuste" }
+      ],
+      "quote": null,
+      "quote_author": null,
+      "tools": ["Azure", "Talend", "Power BI"],
+      "featured": true,
+      "image": null,
+      "image_alt": "Automatisation et pilotage financier pour UBA"
+    },
+    {
       "id": "velos-du-bassin-consolidation-caisses",
       "title": "Les Vélos du Bassin • Consolidation des caisses",
       "client": "Les Vélos du Bassin",
@@ -35,7 +79,7 @@
       "quote": null,
       "quote_author": null,
       "tools": ["Talend", "FTP", "Sage"],
-      "featured": true,
+      "featured": false,
       "image": null,
       "image_alt": "Consolidation quotidienne des caisses de 5 magasins avec Talend"
     },
@@ -60,28 +104,6 @@
       "featured": false,
       "image": null,
       "image_alt": "Synchronisation de deux instances Résamania vers un CRM Zoho unique"
-    },
-    {
-      "id": "fonroche-formation-power-bi",
-      "title": "Fonroche Lighting • Formation Power BI",
-      "client": "Fonroche Lighting",
-      "location": null,
-      "sector": "Industrie",
-      "category": "Formation",
-      "tags": ["Power BI", "Power Query", "DAX"],
-      "challenge": "L'équipe devait reprendre la main sur des rapports Power BI développés par d'autres, sans en maîtriser la construction ni les choix de modélisation.",
-      "solution": "Un parcours de 21 heures en 6 demi-journées, construit sur un fil rouge unique qui suit la chaîne de production réelle d'un projet Power BI : préparer, modéliser, calculer, restituer, publier.",
-      "results": [
-        { "value": "21 heures", "label": "en 6 demi-journées, sur les données de l'entreprise" },
-        { "value": "Autonomie", "label": "sur les rapports déjà en production" },
-        { "value": "Diffusion sécurisée", "label": "publication, Apps et RLS maîtrisées" }
-      ],
-      "quote": null,
-      "quote_author": null,
-      "tools": ["Power BI", "Power Query", "DAX", "Power BI Service"],
-      "featured": true,
-      "image": null,
-      "image_alt": "Formation Power BI de 21 heures pour l'équipe Fonroche Lighting"
     },
     {
       "id": "declic-serrurerie-cadulis-pennylane",
@@ -150,28 +172,6 @@
       "featured": false,
       "image": null,
       "image_alt": "Migration e-commerce PrestaShop avec Talend"
-    },
-    {
-      "id": "uba-data-automation",
-      "title": "UBA • Automatisation & pilotage financier",
-      "client": "UBA",
-      "location": null,
-      "sector": "Services financiers",
-      "category": "Automatisation",
-      "tags": ["Azure", "Talend", "Power BI"],
-      "challenge": "Le pilotage financier devait être fiabilisé à partir d'une centralisation des données et d'automatisations limitant les doubles saisies.",
-      "solution": "Centralisation sur Azure, automatisations et tableau de bord Power BI pour fiabiliser le pilotage financier sans doubles saisies.",
-      "results": [
-        { "value": "Données centralisées", "label": "toutes au même endroit" },
-        { "value": "Sans doubles saisies", "label": "processus plus fluides" },
-        { "value": "Pilotage fiabilisé", "label": "lecture financière plus robuste" }
-      ],
-      "quote": null,
-      "quote_author": null,
-      "tools": ["Azure", "Talend", "Power BI"],
-      "featured": true,
-      "image": null,
-      "image_alt": "Automatisation et pilotage financier pour UBA"
     },
     {
       "id": "reporting-change-itop",

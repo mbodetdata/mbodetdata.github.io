@@ -78,7 +78,7 @@
     "sector": "Serrurerie & dépannage",
     "category": "Connexion d'outils",
     "tags": ["Cadulis", "Pennylane", "Webhook"],
-    "featured": true,
+    "featured": false,
     "image": null,
     "image_alt": "Interconnexion Cadulis vers Pennylane déclenchée par webhook",
     "challenge": "Chaque intervention planifiée dans Cadulis était recopiée à la main dans l'outil de facturation. Une heure par jour, et le risque d'erreur de copier-coller qui va avec.",
@@ -455,14 +455,14 @@
       { "url": "/interconnexion-logiciels/", "label": "Interconnexion de logiciels : la prestation" },
       { "url": "/blog/architecture-data-PME/", "label": "Structurer une architecture data de PME" },
       { "url": "/blog/API-et-Webhook-talaxie-esb/", "label": "API vs Webhook : comprendre la différence" },
-      { "url": "/portfolio/uba-data-automation.html", "label": "UBA • Data & Automatisation (Azure)" },
+      { "url": "/portfolio/uba-data-automation.html", "label": "UBA • Automatisation & pilotage financier" },
       { "url": "/portfolio/active-square-resamania-zoho-crm.html", "label": "Active Square • Résamania vers Zoho CRM" }
     ]
   },
   {
     "id": "uba-data-automation",
     "link": "/portfolio/uba-data-automation.html",
-    "title": "UBA • Data & Automatisation (Azure)",
+    "title": "UBA • Automatisation & pilotage financier",
     "client": "UBA",
     "sector": "Services financiers",
     "category": "Automatisation",
@@ -502,7 +502,7 @@
     "sector": "Location de vélos",
     "category": "Automatisation",
     "tags": ["Talend", "FTP", "Sage"],
-    "featured": true,
+    "featured": false,
     "image": null,
     "image_alt": "Consolidation quotidienne des caisses de 5 magasins avec Talend",
     "challenge": "Cinq magasins, cinq exports de caisse et plus aucune vue comptable consolidée depuis le mois de mars. Les fichiers ne pouvaient pas être intégrés en l'état par la comptabilité.",
@@ -530,7 +530,7 @@
       { "url": "/tableaux-de-bord/", "label": "Tableaux de bord de pilotage : la prestation" },
       { "url": "/blog/automatiser-ses-reportings-guide-pratique/", "label": "Automatiser ses reportings : guide pratique" },
       { "url": "/blog/ressaisies-tpe-pme-cout-cache/", "label": "Le coût caché des ressaisies en TPE/PME" },
-      { "url": "/portfolio/uba-data-automation.html", "label": "UBA • Data & Automatisation (Azure)" }
+      { "url": "/portfolio/uba-data-automation.html", "label": "UBA • Automatisation & pilotage financier" }
     ]
   }
 ]

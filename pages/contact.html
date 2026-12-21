@@ -64,8 +64,8 @@ body_class: "page-contact"
           <span>Contact</span>
         </nav>
         <h1 class="ch-title" id="contact-h1">
-          Parlons de votre<br>
-          <span class="grad">projet data</span>
+          Dites-moi ce qui vous<br>
+          <span class="grad">fait perdre du temps</span>
         </h1>
       </div>
       <div class="page-hero__right">
@@ -95,6 +95,79 @@ body_class: "page-contact"
 <!-- ═══════════════════════ MAIN SECTION ═══════════════════════ -->
 <section class="contact-main" id="contact-form-section" aria-label="Formulaire de contact">
   <div class="container">
+
+    <!-- Formulaire et agenda, visibles ensemble -->
+    <div class="contact-duo">
+      <div class="action-card fade-up" id="formulaire">
+        <div class="action-card__body">
+          <h2 class="action-card__title">Écrivez-moi</h2>
+          <p class="action-card__sub">Quatre champs, une réponse sous 24 h ouvrées.</p>
+        <div class="pf-error" id="pf-error" role="alert"></div>
+        <div class="pf-success" id="pf-success" aria-live="polite">
+          <div class="pf-success-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+          </div>
+          <div class="pf-success__title">Message envoyé !</div>
+          <p id="pf-success-text">{{ d.form.success_message }}</p>
+        </div>
+        <form id="contact-form" action="https://n8n.bmdata.fr/webhook/formulaire-contact" method="POST" novalidate aria-label="Formulaire de contact BM Data">
+          <div class="pf-row">
+            <div>
+              <label class="pf-label" for="firstname">Prénom <span class="req" aria-label="obligatoire">*</span></label>
+              <input type="text" id="firstname" name="firstname" class="pf-input" placeholder="Jean" required aria-required="true" autocomplete="given-name">
+            </div>
+            <div>
+              <label class="pf-label" for="lastname">Nom <span class="req" aria-label="obligatoire">*</span></label>
+              <input type="text" id="lastname" name="lastname" class="pf-input" placeholder="Dupont" required aria-required="true" autocomplete="family-name">
+            </div>
+          </div>
+          <div class="pf-group">
+            <label class="pf-label" for="email">Adresse email <span class="req" aria-label="obligatoire">*</span></label>
+            <input type="email" id="email" name="email" class="pf-input" placeholder="jean@exemple.fr" required aria-required="true" autocomplete="email">
+          </div>
+          <div class="pf-group">
+            <label class="pf-label" for="message">Votre demande <span class="pf-opt">facultatif</span></label>
+            <textarea id="message" name="message" class="pf-textarea" placeholder="Qu'est-ce qui vous prend trop de temps aujourd'hui ? Laissez votre numéro si vous préférez être rappelé."></textarea>
+          </div>
+          <!-- Sujet : rempli par main.js quand le visiteur vient d'une page de prestation (?service=, ?audit=1) -->
+          <input type="hidden" id="service" name="service" value="">
+          <!-- Piège à robots : un humain ne voit pas ce champ et ne le remplit jamais. -->
+          <div class="pf-hp" aria-hidden="true">
+            <label for="website">Ne pas remplir ce champ</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+          <button type="submit" class="pf-submit" id="pf-submit">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <line x1="22" y1="2" x2="11" y2="13"/>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+            </svg>
+            <span class="pf-submit-label">{{ d.form.submit_label }}</span>
+          </button>
+          <p class="pf-privacy">{{ d.form.privacy_notice }}</p>
+        </form>
+        </div>
+      </div>
+
+      <aside class="booking-card fade-up" aria-labelledby="booking-title">
+        <h2 class="booking-card__title" id="booking-title">Ou réservez un créneau</h2>
+        <p>Un échange de 30 minutes, en visio ou par téléphone. Vous me montrez ce qui vous prend du temps, je vous dis si ça peut s'automatiser.</p>
+        <button class="btn-book open-booking" type="button" data-track="click-calendly">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+            <line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/>
+            <line x1="3" y1="10" x2="21" y2="10"/>
+          </svg>
+          Ouvrir l'agenda
+        </button>
+        <ul class="booking-card__list">
+          <li>Gratuit et sans engagement</li>
+          <li>Sans jargon</li>
+          <li>Si une fonction de votre logiciel suffit, je vous le dis</li>
+        </ul>
+      </aside>
+    </div>
 
     <!-- Contact cards -->
     <div class="cc-cards fade-up" aria-label="Informations de contact">
@@ -146,154 +219,6 @@ body_class: "page-contact"
         <svg class="cc-card__arrow" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
       </a>
 
-    </div>
-
-    <!-- Action card -->
-    <div class="contact-center">
-      <div class="action-card fade-up">
-        <div class="action-tabs" role="tablist" aria-label="Choisir un mode de contact">
-          <button class="action-tab active" id="tab-book" role="tab" aria-selected="true" aria-controls="panel-book" type="button">
-            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
-              <line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/>
-              <line x1="3" y1="10" x2="21" y2="10"/>
-            </svg>
-            <span class="tab-text">Réserver un créneau</span>
-          </button>
-          <button class="action-tab" id="tab-form" role="tab" aria-selected="false" aria-controls="panel-form" type="button" tabindex="-1">
-            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-              <polyline points="22,6 12,13 2,6"/>
-            </svg>
-            <span class="tab-text">Envoyer un message</span>
-          </button>
-        </div>
-
-        <!-- PANEL RÉSERVATION -->
-        <div class="tab-panel active" id="panel-book" role="tabpanel" aria-labelledby="tab-book">
-          <div class="booking-panel">
-            <div class="booking-illus" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--color-blue)" stroke-width="1.5">
-                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
-                <line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/>
-                <line x1="3" y1="10" x2="21" y2="10"/>
-                <circle cx="8" cy="15" r="1" fill="currentColor"/>
-                <circle cx="12" cy="15" r="1" fill="currentColor"/>
-                <circle cx="16" cy="15" r="1" fill="currentColor"/>
-              </svg>
-            </div>
-            <h2>Choisissez votre créneau</h2>
-            <p>Réservez directement dans mon agenda en ligne. Échange de 30 minutes, visio ou téléphone, à votre convenance.</p>
-            <button class="btn-book open-booking" type="button" data-track="click-calendly">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
-                <line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/>
-                <line x1="3" y1="10" x2="21" y2="10"/>
-              </svg>
-              Ouvrir l'agenda
-            </button>
-            <div class="booking-badges">
-              <div class="bk-badge">
-                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                30 minutes
-              </div>
-              <div class="bk-badge">
-                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Gratuit
-              </div>
-              <div class="bk-badge">
-                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Sans engagement
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- PANEL FORMULAIRE -->
-        <div class="tab-panel" id="panel-form" role="tabpanel" aria-labelledby="tab-form">
-          <div class="pf-error" id="pf-error" role="alert"></div>
-          <div class="pf-success" id="pf-success" aria-live="polite">
-            <div class="pf-success-icon" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
-                <polyline points="20 6 9 17 4 12"/>
-              </svg>
-            </div>
-            <div class="pf-success__title">Message envoyé !</div>
-            <p id="pf-success-text">{{ d.form.success_message }}</p>
-          </div>
-          <form id="contact-form" action="https://n8n.bmdata.fr/webhook/formulaire-contact" method="POST" novalidate aria-label="Formulaire de contact BM Data">
-            <div class="pf-row">
-              <div>
-                <label class="pf-label" for="firstname">Prénom <span class="req" aria-label="obligatoire">*</span></label>
-                <input type="text" id="firstname" name="firstname" class="pf-input" placeholder="Jean" required aria-required="true" autocomplete="given-name">
-              </div>
-              <div>
-                <label class="pf-label" for="lastname">Nom <span class="req" aria-label="obligatoire">*</span></label>
-                <input type="text" id="lastname" name="lastname" class="pf-input" placeholder="Dupont" required aria-required="true" autocomplete="family-name">
-              </div>
-            </div>
-            <div class="pf-row">
-              <div>
-                <label class="pf-label" for="email">Adresse email <span class="req" aria-label="obligatoire">*</span></label>
-                <input type="email" id="email" name="email" class="pf-input" placeholder="jean@exemple.fr" required aria-required="true" autocomplete="email">
-              </div>
-              <div>
-                <label class="pf-label" for="phone">Téléphone <span class="pf-opt">facultatif</span></label>
-                <input type="tel" id="phone" name="phone" class="pf-input" placeholder="06 XX XX XX XX" autocomplete="tel">
-              </div>
-            </div>
-            <div class="pf-row">
-              <div>
-                <label class="pf-label" for="company">Entreprise <span class="pf-opt">facultatif</span></label>
-                <input type="text" id="company" name="company" class="pf-input" placeholder="Votre société" autocomplete="organization">
-              </div>
-              <div>
-                <label class="pf-label" for="company_size">Taille de l'entreprise <span class="pf-opt">facultatif</span></label>
-                <select id="company_size" name="company_size" class="pf-select">
-                  <option value="">Choisir</option>
-                  <option value="1" data-employees="1">Indépendant / 1 personne</option>
-                  <option value="2-9" data-employees="5">2 à 9 salariés</option>
-                  <option value="10-49" data-employees="25">10 à 49 salariés</option>
-                  <option value="50-249" data-employees="100">50 à 249 salariés</option>
-                  <option value="250+" data-employees="250">250 salariés et plus</option>
-                </select>
-              </div>
-            </div>
-            <div class="pf-group">
-              <label class="pf-label" for="service">Sujet de votre demande <span class="pf-opt">facultatif</span></label>
-              <select id="service" name="service" class="pf-select">
-                <option value="">Choisir un sujet</option>
-                <option value="tableau-de-bord">Tableau de bord de pilotage</option>
-                <option value="automatisation">Automatisation des reportings</option>
-                <option value="analyse">Analyse de données</option>
-                <option value="strategie">Stratégie et gouvernance</option>
-                <option value="formation">Formation</option>
-                <option value="interconnexion">Interconnexion de logiciels</option>
-                <option value="migration">Migration et intégration</option>
-                <option value="audit">Audit gratuit</option>
-                <option value="autre">Autre / Je ne sais pas encore</option>
-              </select>
-            </div>
-            <div class="pf-group">
-              <label class="pf-label" for="message">Votre demande <span class="pf-opt">facultatif</span></label>
-              <textarea id="message" name="message" class="pf-textarea" placeholder="Décrivez brièvement votre situation ou votre question…"></textarea>
-            </div>
-            <!-- Piège à robots : un humain ne voit pas ce champ et ne le remplit jamais. -->
-            <div class="pf-hp" aria-hidden="true">
-              <label for="website">Ne pas remplir ce champ</label>
-              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
-            </div>
-            <button type="submit" class="pf-submit" id="pf-submit">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                <line x1="22" y1="2" x2="11" y2="13"/>
-                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
-              </svg>
-              <span class="pf-submit-label">{{ d.form.submit_label }}</span>
-            </button>
-            <p class="pf-privacy">{{ d.form.privacy_notice }}</p>
-          </form>
-        </div>
-      </div>
     </div>
 
   </div>

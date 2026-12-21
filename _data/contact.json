@@ -5,7 +5,7 @@
   },
   "hero": {
     "eyebrow": "Contact",
-    "title": "Parlons de votre projet",
+    "title": "Dites-moi ce qui vous fait perdre du temps",
     "subtitle": "Choisissez un créneau dans mon agenda ou écrivez-moi en quelques lignes. Le premier échange est gratuit, sans engagement, et je réponds sous 24 h ouvrées."
   },
   "intro": {
@@ -61,50 +61,6 @@
         "type": "email",
         "required": true,
         "placeholder": "jean.dupont@exemple.fr"
-      },
-      {
-        "id": "phone",
-        "label": "Téléphone",
-        "type": "tel",
-        "required": false,
-        "placeholder": "06 XX XX XX XX"
-      },
-      {
-        "id": "company",
-        "label": "Entreprise",
-        "type": "text",
-        "required": false,
-        "placeholder": "Votre société"
-      },
-      {
-        "id": "company_size",
-        "label": "Taille de l'entreprise",
-        "type": "select",
-        "required": false,
-        "options": [
-          "Indépendant / 1 personne",
-          "2 à 9 salariés",
-          "10 à 49 salariés",
-          "50 à 249 salariés",
-          "250 salariés et plus"
-        ]
-      },
-      {
-        "id": "service",
-        "label": "Sujet de votre demande",
-        "type": "select",
-        "required": false,
-        "options": [
-          "Tableau de bord de pilotage",
-          "Automatisation des reportings",
-          "Analyse de données",
-          "Stratégie et gouvernance",
-          "Formation",
-          "Interconnexion de logiciels",
-          "Migration et intégration",
-          "Audit gratuit",
-          "Autre / Je ne sais pas encore"
-        ]
       },
       {
         "id": "message",

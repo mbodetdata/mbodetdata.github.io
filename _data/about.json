@@ -6,7 +6,7 @@
   "hero": {
     "eyebrow": "À propos",
     "title": "Martial Bodet : j'aide les TPE et PME à mieux exploiter leurs données",
-    "subtitle": "Pas de jargon, pas d'usine à gaz. Des solutions concrètes pour gagner du temps, fiabiliser vos chiffres et mieux piloter votre activité.",
+    "subtitle": "Pas de jargon, pas d'usine à gaz. Des solutions concrètes pour gagner du temps et avoir enfin des chiffres justes.",
     "image": "/assets/img/Photo_profil-960.webp",
     "image_alt": "Martial Bodet, consultant data BM Data à Agen"
   },
@@ -45,7 +45,7 @@
   },
 "expertise": {
   "title": "Domaines d'intervention",
-  "intro": "Je travaille sur quatre axes principaux : automatisation des tâches répétitives, interconnexion de logiciels, migration et consolidation de données, mise en place de reportings et tableaux de bord. La liste ci-dessous détaille les outils maîtrisés, mais l'essentiel reste le résultat, pas la technologie.",
+  "intro": "Je fais quatre choses : automatiser les tâches répétitives, connecter vos logiciels, reprendre vos données quand vous changez d'outil, et construire vos tableaux de bord. La liste ci-dessous détaille mes outils, mais l'essentiel reste le résultat, pas la technologie.",
   "categories": [
     {
       "name": "Automatisation & intégration",

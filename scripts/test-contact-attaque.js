@@ -35,7 +35,6 @@ const CHAMPS = {
   '#firstname': 'Marc',
   '#lastname':  'Dubois',
   '#email':     'marc.dubois@exemple.fr',
-  '#company':   'Dubois SARL',
   '#message':   'Bonjour, je souhaite un devis pour un tableau de bord.'
 };
 const TOUS_CHAMPS = '#contact-form input[type=text], #contact-form input[type=email], #contact-form textarea';
@@ -106,7 +105,6 @@ async function soumettre(browser, remplir, attente) {
   captured = [];
   const page = await browser.newPage();
   await page.goto(URL_BENCH);
-  await page.click('#tab-form');
   const extra = await remplir(page);
   if (attente) await attendre(page, attente);
   await page.click('#pf-submit');
@@ -121,7 +119,7 @@ async function run() {
   monterBanc();
   await new Promise(r => server.listen(0, '127.0.0.1', r));
   URL_BENCH = `http://127.0.0.1:${server.address().port}/`;
-  const browser = await chromium.launch();
+  const browser = await chromium.launch(process.env.CANAL ? { channel: process.env.CANAL } : {});
 
   /* ═══ 1. Envoi direct, sans navigateur ═══ */
   {
@@ -220,7 +218,6 @@ async function run() {
   {
     const page = await browser.newPage();
     await page.goto(URL_BENCH);
-    await page.click('#tab-form');
     const hp = page.locator('#website');
     const box = await hp.boundingBox();
     const remplissable = await hp.isVisible();

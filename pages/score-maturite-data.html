@@ -69,7 +69,7 @@ window.QUIZ_DATA = { axes: [
         <div class="qp-track">
           <div class="qp-fill" id="qp-fill"></div>
         </div>
-        <div class="qp-label" id="qp-label">Étape 1 sur 7</div>
+        <div class="qp-label" id="qp-label">Étape 1 sur 6</div>
       </div>
 
       <!-- ── ÉTAPES QUESTIONS (générées depuis _data/score-maturite-questions.json) ── -->
@@ -125,85 +125,6 @@ window.QUIZ_DATA = { axes: [
       </div>
       {% endfor %}
 
-      <!-- ── ÉTAPE 7 : Coordonnées ── -->
-      <div class="quiz-step" id="step-7" data-step="7" role="group" aria-labelledby="step7-title">
-        <div class="quiz-step__header">
-          <div class="quiz-step__axe">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-            Dernière étape
-          </div>
-          <h2 class="quiz-step__title" id="step7-title">Où envoyer votre résultat&nbsp;?</h2>
-          <p class="quiz-step__sub">Votre nom et votre email suffisent. Votre score s'affiche juste après et vous le recevez aussi par email, avec des conseils adaptés à votre situation.</p>
-        </div>
-
-        <div class="quiz-error" id="quiz-error" role="alert"></div>
-
-        <form id="quiz-form" novalidate aria-label="Formulaire de contact pour le score de maturité data">
-
-          <div class="pf-row">
-            <div class="pf-group">
-              <label class="pf-label" for="quiz-firstname">Prénom <span class="req" aria-label="obligatoire">*</span></label>
-              <input type="text" id="quiz-firstname" name="firstname" class="pf-input" placeholder="Jean" required aria-required="true" autocomplete="given-name">
-            </div>
-            <div class="pf-group">
-              <label class="pf-label" for="quiz-name">Nom <span class="req" aria-label="obligatoire">*</span></label>
-              <input type="text" id="quiz-name" name="lastname" class="pf-input" placeholder="Dupont" required aria-required="true" autocomplete="family-name">
-            </div>
-            <div class="pf-group">
-              <label class="pf-label" for="quiz-company">Entreprise</label>
-              <input type="text" id="quiz-company" name="company" class="pf-input" placeholder="Votre société (facultatif)" autocomplete="organization">
-            </div>
-          </div>
-          <div class="pf-row">
-            <div class="pf-group">
-              <label class="pf-label" for="quiz-email">Adresse email <span class="req" aria-label="obligatoire">*</span></label>
-              <input type="email" id="quiz-email" name="email" class="pf-input" placeholder="jean@exemple.fr" required aria-required="true" autocomplete="email">
-            </div>
-            <div class="pf-group">
-              <label class="pf-label" for="quiz-sector">Secteur d'activité</label>
-              <select id="quiz-sector" name="sector" class="pf-select">
-                <option value="">Choisir</option>
-                <option value="industrie">Industrie / Production</option>
-                <option value="commerce">Commerce / Distribution</option>
-                <option value="services">Services aux entreprises</option>
-                <option value="sante">Santé / Médico-social</option>
-                <option value="batiment">Bâtiment / BTP</option>
-                <option value="logistique">Transport / Logistique</option>
-                <option value="agroalimentaire">Agroalimentaire</option>
-                <option value="autre">Autre</option>
-              </select>
-            </div>
-          </div>
-          <div class="pf-group">
-            <label class="pf-label" for="quiz-size">Taille de votre entreprise</label>
-            <select id="quiz-size" name="company_size" class="pf-select">
-              <option value="">Choisir</option>
-              <option value="1-5">1 à 5 salariés</option>
-              <option value="6-20">6 à 20 salariés</option>
-              <option value="21-50">21 à 50 salariés</option>
-              <option value="51-200">51 à 200 salariés</option>
-              <option value="200+">Plus de 200 salariés</option>
-            </select>
-          </div>
-
-          <label class="quiz-consent">
-            <input type="checkbox" id="quiz-consent" name="consent" required aria-required="true">
-            <span>J'accepte que BM Data utilise mes coordonnées pour m'envoyer mon score et me recontacter. <a href="{{ '/politique-de-confidentialite/' | relative_url }}" target="_blank">Politique de confidentialité</a>.</span>
-          </label>
-
-          <div class="quiz-nav quiz-nav--submit">
-            <button class="btn-quiz-prev" data-prev="6" type="button">
-              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
-              Précédent
-            </button>
-            <button type="submit" class="btn-quiz-submit" id="quiz-submit">
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-              Obtenir mon score
-            </button>
-          </div>
-        </form>
-      </div>
-
       <!-- ── RÉSULTATS ── -->
       <div class="quiz-step" id="step-results" data-step="results" role="region" aria-labelledby="qr-level-name">
         <div class="quiz-results">
@@ -235,6 +156,46 @@ window.QUIZ_DATA = { axes: [
           <!-- Recommandations -->
           <div class="qr-reco" id="qr-reco">
             <!-- généré par JS -->
+          </div>
+
+          <!-- Résultat par email, facultatif -->
+          <div class="qr-mail">
+            <h3 class="qr-mail__title">Recevoir ce résultat par email</h3>
+            <p class="qr-mail__text">Pratique pour le garder ou en parler avec votre équipe. Vous pouvez aussi vous arrêter là.</p>
+            <div class="quiz-error" id="quiz-error" role="alert"></div>
+            <form id="quiz-form" novalidate aria-label="Recevoir le résultat du diagnostic par email">
+              <div class="pf-row">
+                <div>
+                  <label class="pf-label" for="quiz-firstname">Prénom <span class="req" aria-label="obligatoire">*</span></label>
+                  <input type="text" id="quiz-firstname" name="firstname" class="pf-input" placeholder="Jean" required aria-required="true" autocomplete="given-name">
+                </div>
+                <div>
+                  <label class="pf-label" for="quiz-name">Nom <span class="req" aria-label="obligatoire">*</span></label>
+                  <input type="text" id="quiz-name" name="lastname" class="pf-input" placeholder="Dupont" required aria-required="true" autocomplete="family-name">
+                </div>
+              </div>
+              <div class="pf-row">
+                <div>
+                  <label class="pf-label" for="quiz-email">Adresse email <span class="req" aria-label="obligatoire">*</span></label>
+                  <input type="email" id="quiz-email" name="email" class="pf-input" placeholder="jean@exemple.fr" required aria-required="true" autocomplete="email">
+                </div>
+                <div>
+                  <label class="pf-label" for="quiz-company">Entreprise <span class="pf-opt">facultatif</span></label>
+                  <input type="text" id="quiz-company" name="company" class="pf-input" placeholder="Votre société" autocomplete="organization">
+                </div>
+              </div>
+              <!-- Piège à robots : un humain ne voit pas ce champ et ne le remplit jamais. -->
+              <div class="pf-hp" aria-hidden="true">
+                <label for="quiz-website">Ne pas remplir ce champ</label>
+                <input type="text" id="quiz-website" name="website" tabindex="-1" autocomplete="off">
+              </div>
+              <label class="quiz-consent">
+                <input type="checkbox" id="quiz-consent" name="consent" required aria-required="true">
+                <span>J'accepte que BM Data utilise mes coordonnées pour m'envoyer mon résultat et me recontacter. <a href="{{ '/politique-de-confidentialite/' | relative_url }}" target="_blank">Politique de confidentialité</a>.</span>
+              </label>
+              <button type="submit" class="btn-quiz-submit" id="quiz-submit">Recevoir mon résultat</button>
+            </form>
+            <p class="qr-mail__sent" id="quiz-sent" role="status" tabindex="-1" hidden>C'est envoyé. Votre résultat arrive dans votre boîte email d'ici quelques minutes. Pensez à regarder dans les indésirables.</p>
           </div>
 
           <!-- CTA -->
@@ -288,7 +249,7 @@ window.QUIZ_DATA = { axes: [
         </div>
         <div class="lp-faq__item">
           <dt>Est-ce vraiment gratuit&nbsp;?</dt>
-          <dd>Oui, gratuit et sans engagement. À la dernière étape, je vous demande simplement votre nom et votre adresse email : votre résultat s'affiche à l'écran et vous le recevez aussi par email, avec des conseils adaptés à votre situation.</dd>
+          <dd>Oui, gratuit et sans engagement. Votre résultat et mes conseils s'affichent dès la dernière question, sans rien demander en échange. Si vous voulez les garder, vous pouvez ensuite les recevoir par email.</dd>
         </div>
         <div class="lp-faq__item">
           <dt>Combien de temps faut-il pour le remplir&nbsp;?</dt>

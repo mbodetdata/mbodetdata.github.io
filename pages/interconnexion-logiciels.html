@@ -29,6 +29,9 @@ body_class: "page-interconnexion"
       </div>
       <div class="page-hero__right">
         <p class="svc-hero__sub">{{ d.hero.subtitle }}</p>
+        <div class="lp-hero__cta">
+          <a href="{{ '/contact/?service=interconnexion' | relative_url }}" class="btn btn-gold btn-lg" data-track="cta-contact">Réserver un échange gratuit</a>
+        </div>
         <ul class="frm-hero__pills" aria-label="Points clés">
           {% for p in d.hero.pills %}
           <li class="frm-hero__pill">
@@ -183,6 +186,7 @@ body_class: "page-interconnexion"
       <span class="section-eyebrow">Déroulé</span>
       <h2 id="interco-process">{{ d.process.title }}</h2>
       <p>{{ d.process.subtitle }}</p>
+      {% include components/prix.html id="interconnexion" %}
     </div>
 
     <div class="svc-process">

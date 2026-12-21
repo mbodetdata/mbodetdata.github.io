@@ -6,26 +6,26 @@
   "hero": {
     "eyebrow": "Services",
     "title": "Des solutions simples pour automatiser, connecter, migrer et mieux suivre vos chiffres",
-    "subtitle": "BM Data aide les TPE et PME à réduire les tâches manuelles, faciliter les changements d’outils et mettre en place des reportings clairs, sans jargon technique."
+    "subtitle": "BM Data aide les TPE et PME à réduire les tâches manuelles, faciliter les changements d’outils et suivre leurs chiffres dans des tableaux de bord clairs, sans jargon technique."
   },
   "intro": {
     "title": "Des services pensés pour les TPE et PME",
-    "text": "Chaque entreprise a ses habitudes, ses outils et ses contraintes. Mon rôle est de proposer des solutions concrètes, adaptées à votre fonctionnement, pour vous faire gagner du temps, fiabiliser vos informations et simplifier votre quotidien.",
+    "text": "Chaque entreprise a ses habitudes, ses outils et ses contraintes. Mon rôle est de proposer des solutions concrètes, adaptées à votre fonctionnement, pour vous faire gagner du temps et simplifier votre quotidien.",
     "needs_title": "Certains besoins reviennent si souvent qu'ils ont leur propre page",
     "needs": [
       {
         "url": "/automatisation-donnees/",
-        "label": "Automatiser un traitement répétitif",
+        "label": "Tout savoir sur l'automatisation",
         "text": "Le même export, le même nettoyage, le même envoi, toutes les semaines."
       },
       {
         "url": "/interconnexion-logiciels/",
-        "label": "Faire communiquer vos logiciels",
+        "label": "Comment faire communiquer vos logiciels",
         "text": "La même information ressaisie à la main d'un outil à l'autre."
       },
       {
         "url": "/migration-donnees/",
-        "label": "Reprendre vos données lors d'un changement de logiciel",
+        "label": "Comment se passe la reprise de vos données",
         "text": "Un nouvel outil, et des années d'historique à ne pas perdre."
       },
       {
@@ -38,21 +38,23 @@
   "services": [
     {
       "id": "automatisations",
+      "price_from": null,
       "icon": "automatisation",
       "number": "01",
-      "title": "Automatisations",
+      "title": "Automatiser les tâches répétitives",
       "subtitle": "Moins de tâches manuelles, moins d’erreurs, plus de temps",
-      "description": "Vous passez du temps à copier, coller, mettre à jour des fichiers ou refaire les mêmes actions chaque semaine ? Je mets en place des automatisations simples pour éviter les manipulations répétitives et rendre vos traitements plus fiables.",
+      "description": "Vous passez du temps à copier, coller, mettre à jour des fichiers ou refaire les mêmes actions chaque semaine ? Je mets en place des automatisations simples pour que ces manipulations se fassent toutes seules, à l’heure et sans erreur.",
       "benefits": [
         "Réduction des copier-coller et des ressaisies",
         "Moins d’erreurs manuelles",
         "Gain de temps au quotidien",
-        "Traitements plus réguliers et plus fiables"
+        "Un travail fait à l’heure, même en votre absence"
       ],
       "tools": [
         "Talend",
         "Talaxie",
         "Python",
+        "n8n",
         "Power Automate",
         "API"
       ],
@@ -66,9 +68,10 @@
     },
     {
       "id": "interconnexion",
+      "price_from": null,
       "icon": "interconnexion",
       "number": "02",
-      "title": "Interconnexion de logiciels",
+      "title": "Connecter vos logiciels entre eux",
       "subtitle": "Vos outils se parlent, vous arrêtez de recopier",
       "description": "Un devis dans un outil, une facture dans un autre, un fichier Excel pour recoller le tout : la même information circule à la main. Je fais communiquer vos logiciels entre eux, sans remplacer ce qui fonctionne déjà.",
       "benefits": [
@@ -94,10 +97,11 @@
     },
     {
       "id": "migration",
+      "price_from": null,
       "icon": "migration",
       "number": "03",
-      "title": "Migration de données",
-      "subtitle": "Changez d’outil sans perdre vos informations",
+      "title": "Changer de logiciel sans perdre vos données",
+      "subtitle": "La migration de données, préparée et vérifiée",
       "description": "Vous changez de logiciel, vous regroupez vos données ou vous souhaitez repartir sur une base plus propre ? Je vous accompagne pour transférer vos informations de façon sécurisée, claire et progressive, sans repartir de zéro.",
       "benefits": [
         "Reprise des données existantes",
@@ -121,15 +125,16 @@
     },
     {
       "id": "reporting",
+      "price_from": null,
       "icon": "dashboard",
       "number": "04",
-      "title": "Reporting",
+      "title": "Suivre vos chiffres sur un tableau de bord",
       "subtitle": "Des chiffres clairs, au bon endroit, au bon moment",
-      "description": "Je mets en place des reportings simples et lisibles pour vous aider à retrouver rapidement les bonnes informations. Fini les fichiers dispersés et les rapports bricolés à la main : vous disposez d’une vue claire sur les chiffres importants pour votre activité.",
+      "description": "Fini les fichiers dispersés et les rapports bricolés à la main. Je construis un tableau de bord simple, qui se met à jour tout seul et montre les chiffres importants pour votre activité.",
       "benefits": [
         "Informations plus faciles à retrouver",
-        "Reportings plus clairs et plus lisibles",
-        "Mise à jour simplifiée des chiffres",
+        "Des tableaux clairs, lisibles en deux minutes",
+        "Des chiffres mis à jour automatiquement",
         "Meilleure visibilité sur l’activité"
       ],
       "tools": [
@@ -138,7 +143,7 @@
         "Talend",
         "Talaxie"
       ],
-      "target": "TPE et PME qui veulent suivre leur activité avec des reportings simples",
+      "target": "TPE et PME qui veulent suivre leur activité sans y passer la journée",
       "example": "Un responsable commercial cherchait ses chiffres dans 3 fichiers différents à chaque fin de semaine. Après : un tableau de bord actualisé automatiquement, avec les indicateurs qui comptent, lisible en 2 minutes.",
       "cta": {
         "label": "Parler de mon projet",

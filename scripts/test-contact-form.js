@@ -1,5 +1,5 @@
-/* Test fonctionnel du formulaire de contact et de son anti-spam, via jsdom.
-   Charge le vrai pages/contact.html et le vrai assets/js/main.js.
+/* Test fonctionnel des formulaires (contact et diagnostic) et de leur anti-spam, via jsdom.
+   Charge les vraies pages et le vrai assets/js/main.js.
 
    Usage :  npm install jsdom  puis  node scripts/test-contact-form.js .
    Le verdict n8n vient de scripts/antispam-verdict.js, copie de reference unique. */
@@ -18,13 +18,26 @@ const SITE = process.argv[2] || '.';
 const read = p => fs.readFileSync(path.join(SITE, p), 'utf8');
 
 /* --- HTML : on retire le front matter, les balises Liquid et les canvas --- */
-let page = read('pages/contact.html');
-page = page.replace(/^---[\s\S]*?---\n/, '');
-page = page.replace(/\{%[\s\S]*?%\}/g, '').replace(/\{\{[\s\S]*?\}\}/g, 'texte');
-page = page.replace(/<canvas[\s\S]*?<\/canvas>/g, '');
+function pageHtml(file, bodyClass) {
+  const page = read(file)
+    .replace(/^---[\s\S]*?---\r?\n/, '')
+    .replace(/<script>[\s\S]*?<\/script>/g, '')
+    .replace(/\{%[\s\S]*?%\}/g, '').replace(/\{\{[\s\S]*?\}\}/g, 'texte')
+    .replace(/<canvas[\s\S]*?<\/canvas>/g, '');
+  return `<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"></head>
+<body class="${bodyClass}">${page}</body></html>`;
+}
+const html = pageHtml('pages/contact.html', 'page-contact');
 
-const html = `<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"></head>
-<body class="page-contact">${page}</body></html>`;
+/* Diagnostic : les etapes sont generees par Jekyll, on les refait depuis le meme JSON */
+const quizData = JSON.parse(read('_data/score-maturite-questions.json'));
+const quizSteps = quizData.axes.map((axe, i) => `<div class="quiz-step" data-step="${i + 1}"><h2>${axe.step_title}</h2>` +
+  axe.questions.map(q => `<fieldset class="quiz-fieldset"><legend class="quiz-question">${q.text}</legend><div class="quiz-answers">` +
+    q.answers.map(r => `<label class="qa-option" data-q="${q.id}" data-val="${r.value}"><input type="radio" name="q${q.id}"></label>`).join('') +
+    '</div></fieldset>').join('') +
+  `<button class="btn-quiz-next" data-next="${i + 2}" type="button">Suivant</button></div>`).join('');
+const quizHtml = pageHtml('pages/score-maturite-data.html', 'page-quiz')
+  .replace(/<div class="quiz-step[^"]*" id="step-texte"[\s\S]*?(?=<!-- ── RÉSULTATS)/, quizSteps);
 
 const results = [];
 function check(name, cond, detail) {
@@ -37,10 +50,10 @@ const { HP_SECRET, hpToken, verdict } = require('./antispam-verdict');
 const n8nToken = hpToken;
 const n8nVerdict = body => { const v = verdict(body); return { spam: v.spam, reasons: v.spam_reasons }; };
 
-function boot() {
+function boot(source = html, url = 'https://bmdata.fr/contact/') {
   const vc = new VirtualConsole();
   vc.on('jsdomError', e => { if (!/Not implemented/.test(e.message)) console.error('DOM ERROR:', e.message); });
-  const dom = new JSDOM(html, { runScripts: 'outside-only', virtualConsole: vc, url: 'https://bmdata.fr/contact/' });
+  const dom = new JSDOM(source, { runScripts: 'outside-only', virtualConsole: vc, url });
   const w = dom.window;
 
   w.matchMedia = () => ({ matches: false, addListener() {}, removeListener() {}, addEventListener() {}, removeEventListener() {} });
@@ -58,6 +71,8 @@ function boot() {
   };
   w.AbortController = class { constructor() { this.signal = {}; } abort() {} };
 
+  w.QUIZ_CONFIG = { webhook: 'https://n8n.bmdata.fr/webhook/score-maturite' };
+  w.QUIZ_DATA = quizData;
   w.eval(read('assets/js/main.js'));
   return { w, d: w.document, calls };
 }
@@ -82,6 +97,10 @@ const tick = () => new Promise(r => setTimeout(r, 30));
     check('1. honeypot hors ordre de tabulation', d.getElementById('website').getAttribute('tabindex') === '-1');
     check('1. honeypot sans autocomplete', d.getElementById('website').getAttribute('autocomplete') === 'off');
     check('1. honeypot non requis', !d.getElementById('website').hasAttribute('required'));
+
+    const visibles = [...form.querySelectorAll('input:not([type=hidden]), select, textarea')].filter(e => !e.closest('.pf-hp'));
+    check('1. quatre champs visibles', visibles.length === 4, visibles.map(e => e.id).join(', '));
+    check('1. aucun onglet a ouvrir', !d.querySelector('[role=tab]'));
 
     type(w, d.getElementById('firstname'), 'Jean');
     type(w, d.getElementById('lastname'), 'Dupont');
@@ -114,7 +133,7 @@ const tick = () => new Promise(r => setTimeout(r, 30));
   {
     const { w, d, calls } = boot();
     const form = d.getElementById('contact-form');
-    ['firstname', 'lastname', 'company'].forEach(id => { d.getElementById(id).value = 'Spam'; });
+    ['firstname', 'lastname'].forEach(id => { d.getElementById(id).value = 'Spam'; });
     d.getElementById('email').value = 'spam@casino-bot.xyz';
     d.getElementById('message').value = 'Cheap SEO backlinks';
     d.getElementById('website').value = 'http://spam.example';
@@ -193,6 +212,72 @@ const tick = () => new Promise(r => setTimeout(r, 30));
     check('5. panne webhook : message affiche', err.style.display === 'block');
     check('5. panne webhook : repli mailto propose', /mailto:contact@bmdata\.fr/.test(err.innerHTML), err.textContent.slice(0, 60));
     check('5. panne webhook : bouton reactive', !d.getElementById('pf-submit').disabled);
+  }
+
+  /* ═══ 6. Sujet deduit du lien d'arrivee ═══ */
+  {
+    const cas = { '?service=formation': 'formation', '?service=automatisations': 'automatisation', '?service=reporting': 'tableau-de-bord',
+      '?audit=1': 'audit', '?service=inconnu': '', '?service=constructor': '', '': '' };
+    for (const [q, attendu] of Object.entries(cas)) {
+      const { d } = boot(html, 'https://bmdata.fr/contact/' + q);
+      const v = d.getElementById('service').value;
+      check('6. sujet pour « ' + (q || 'sans parametre') + ' »', v === attendu, v || 'vide');
+    }
+    const { w, d, calls } = boot(html, 'https://bmdata.fr/contact/?service=migration');
+    ['firstname', 'lastname'].forEach(id => type(w, d.getElementById(id), 'Test'));
+    type(w, d.getElementById('email'), 'a@b.fr');
+    submit(w, d.getElementById('contact-form'));
+    const b = calls[0].body;
+    check('6. sujet transmis en clair', b.subject === 'migration' && b.subject_label === 'Migration et intégration', b.subject_label);
+    check('6. cles attendues par n8n toujours presentes', ['phone', 'company', 'company_size', 'employees'].every(k => k in b));
+  }
+
+  /* ═══ 7. Diagnostic : score d'abord, email ensuite ═══ */
+  {
+    const { w, d, calls } = boot(quizHtml, 'https://bmdata.fr/score-maturite-data/');
+    let fini = 0, envoye = 0;
+    d.addEventListener('bmdata:quiz-done', () => fini++);
+    d.addEventListener('bmdata:quiz-sent', () => envoye++);
+    const suivant = n => d.querySelector(`[data-step="${n}"] .btn-quiz-next`).click();
+    const resultats = d.getElementById('step-results');
+
+    suivant(1);
+    check('7. impossible de passer sans repondre', d.querySelector('[data-step="1"]').classList.contains('active'));
+    for (let n = 1; n <= 6; n++) {
+      d.querySelectorAll(`[data-step="${n}"] .quiz-answers`).forEach(g => {
+        const o = g.querySelectorAll('.qa-option')[1];
+        o.dispatchEvent(new w.Event('pointerdown', { bubbles: true }));
+        o.click();
+      });
+      suivant(n);
+    }
+    check('7. resultat affiche apres la derniere question', resultats.classList.contains('active') && fini === 1);
+    check('7. aucun envoi avant d avoir demande l email', calls.length === 0);
+    check('7. conseils affiches', d.querySelectorAll('.qr-reco-item').length === 4);
+    check('7. six themes notes', d.querySelectorAll('.qr-axe-item').length === 6);
+
+    const f = d.getElementById('quiz-form');
+    submit(w, f);
+    check('7. champs manquants signales', d.getElementById('quiz-error').style.display === 'block' && calls.length === 0, d.getElementById('quiz-error').textContent);
+    type(w, d.getElementById('quiz-firstname'), 'Jean');
+    type(w, d.getElementById('quiz-name'), 'Dupont');
+    type(w, d.getElementById('quiz-email'), 'jean@exemple.fr');
+    d.getElementById('quiz-consent').checked = true;
+    submit(w, f);
+    const b = calls[0].body;
+    check('7. score et themes transmis', typeof b.total_score === 'number' && b.axes.length === 6, b.total_score + ' %');
+    check('7. signaux anti-spam transmis', n8nToken(b.antispam.ts) === b.antispam.token && b.antispam.interactions >= 3, b.antispam.interactions + ' interactions');
+    check('7. bouton bloque pendant l envoi', d.getElementById('quiz-submit').disabled);
+
+    calls[0].reject(new Error('reseau'));
+    await tick();
+    check('7. echec annonce, formulaire toujours la', /mailto:/.test(d.getElementById('quiz-error').innerHTML) && f.style.display !== 'none' && !envoye);
+    submit(w, f);
+    calls[1].resolve({ ok: true, status: 200 });
+    await tick();
+    check('7. confirmation affichee apres reprise', !d.getElementById('quiz-sent').hidden && f.style.display === 'none' && envoye === 1);
+    d.getElementById('btn-restart').click();
+    check('7. recommencer remet tout a zero', d.querySelector('[data-step="1"]').classList.contains('active') && d.getElementById('quiz-sent').hidden && f.style.display === '');
   }
 
   const failed = results.filter(r => !r.ok);

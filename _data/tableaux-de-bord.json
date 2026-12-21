@@ -41,7 +41,7 @@
       },
       {
         "icon": "users",
-        "title": "Le reporting dépend d'une seule personne",
+        "title": "Vos chiffres dépendent d'une seule personne",
         "text": "Le fichier est sur son poste, les formules dans sa tête. Quand elle est absente, il n'y a plus de chiffres."
       },
       {
@@ -92,7 +92,7 @@
         "items": ["Talend", "Talaxie", "Power Query", "SQL", "Python"]
       },
       {
-        "label": "Restitution",
+        "label": "Affichage des chiffres",
         "items": ["Power BI", "Looker Studio", "Metabase", "Excel"]
       },
       {
@@ -103,8 +103,8 @@
     "note": "Si un classeur Excel bien construit et alimenté automatiquement répond à votre besoin, je vous le dirai plutôt que de vous faire payer une licence de plus."
   },
   "cases": {
-    "title": "Des tableaux de bord en production",
-    "subtitle": "Du suivi opérationnel temps réel à la consolidation comptable de cinq magasins.",
+    "title": "Des tableaux de bord utilisés tous les jours",
+    "subtitle": "Du suivi d'activité en direct aux chiffres regroupés de cinq magasins.",
     "ids": [
       "reporting-change-itop",
       "dashboardtv-operations",
@@ -134,7 +134,7 @@
       {
         "number": "4",
         "title": "Ça tourne, et vous savez le faire vivre",
-        "description": "Mise en production, actualisation automatique, et prise en main pour que vous puissiez ajuster un filtre ou ajouter un indicateur sans redemander un devis."
+        "description": "Mise en service, mise à jour automatique, et prise en main pour que vous puissiez ajuster un filtre ou ajouter un indicateur sans redemander un devis."
       }
     ]
   },
