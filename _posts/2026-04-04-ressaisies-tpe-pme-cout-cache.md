@@ -4,6 +4,7 @@ title: "Double saisie en PME : comment la supprimer, étape par étape"
 seo_title: "Comment supprimer la double saisie dans une PME ?"
 description: "Vos équipes retapent la même information dans deux logiciels ? Voici comment supprimer la double saisie en 5 étapes, sans changer d'outils, et ce qu'elle vous coûte."
 date: 2026-04-06
+last_modified_at: 2026-12-22
 categories: [automatisation, productivite]
 tags: [double saisie, ressaisie, copier coller, automatisation TPE PME, fichiers Excel, gain de temps, erreurs de saisie, outils de gestion, digitalisation PME, tableau de suivi]
 author: "Martial Bodet"
@@ -85,7 +86,7 @@ Il faut quelques vérifications pour savoir laquelle s'applique à vous. C'est c
 
 **Les Vélos du Bassin.** Cinq magasins, donc cinq fichiers de caisse à regrouper pour la comptabilité. Aujourd'hui, un traitement s'en charge chaque jour : il envoie un fichier prêt pour la comptabilité, et un tableau de suivi par magasin. [Voir le projet Les Vélos du Bassin](/portfolio/velos-du-bassin-consolidation-caisses.html).
 
-Dans les deux cas, les logiciels sont restés les mêmes.
+Dans les deux cas, les logiciels sont restés les mêmes. Vous pouvez aussi lire [les avis des clients](/temoignages/).
 
 ## Ce que la double saisie vous coûte vraiment
 
@@ -127,7 +128,7 @@ Quelques jours pour un lien simple. Ce qui prend du temps, c'est surtout de se m
 
 ### Combien ça coûte ?
 
-Cela dépend de vos logiciels et du nombre d'informations à faire circuler. Un premier échange de 30 minutes, gratuit, suffit souvent à savoir si c'est faisable. Le prix vous est annoncé avant de commencer.
+Cela dépend de vos logiciels et du nombre d'informations à faire circuler. Un premier échange de 30 minutes, gratuit, suffit souvent à savoir si c'est faisable. Le prix vous est annoncé avant de commencer. Les autres questions sur le déroulement et les délais ont leur réponse dans la [foire aux questions](/faq/).
 
 ### Par quoi commencer si on ne sait pas quoi automatiser ?
 

@@ -17,7 +17,7 @@ category_label: Sécurité
 Dans le premier article, on a fait le ménage : on a enfin arrêté de stocker des mots de passe en clair dans un projet Talend/Talaxie grâce à un masquage “hygiène” en Base64.
 
 >Si tu l’as raté, commence ici avant d'aller plus loin :       
->➡️ [Article 1/2 - Base64](https://bmdata.fr/blog/chiffrer-des-mots-de-passe-base64/)
+>➡️ [Article 1/2 - Base64](/blog/chiffrer-des-mots-de-passe-base64/)
 
 Mais soyons clairs : Base64, c’est uniquement une manière de *retirer visuellement le mot de passe du projet*.  
 C’est pédagogique, utile, minimal… mais ça ne protège **rien** si quelqu’un met la main sur la chaîne encodée.

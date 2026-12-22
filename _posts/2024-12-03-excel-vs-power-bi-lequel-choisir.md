@@ -193,7 +193,7 @@ Une première version exploitable se voit en quelques jours quand les données s
 
 ### Et si je ne sais pas encore ce dont j'ai besoin ?
 
-C'est normal, et c'est même le cas le plus fréquent. La question "quel outil ?" vient après la question "que veux-je pouvoir décider ?". C'est justement le cadrage que je fais au début d'une mission [tableau de bord](/tableaux-de-bord/). Et si votre équipe doit ensuite tenir l'outil elle-même, c'est une [formation Power BI sur vos propres données](/formation/) qu'il faut viser plutôt qu'une mission.
+C'est normal, et c'est même le cas le plus fréquent. La question "quel outil ?" vient après la question "que veux-je pouvoir décider ?". C'est justement le cadrage que je fais au début d'une mission [tableau de bord](/tableaux-de-bord/). Et si votre équipe doit ensuite tenir l'outil elle-même, c'est une [formation Power BI sur vos propres données](/formation/) qu'il faut viser plutôt qu'une mission. C'est ce qu'a fait [l'équipe de Fonroche Lighting](/portfolio/fonroche-formation-power-bi.html), en six demi-journées.
 
 ## Sources
 

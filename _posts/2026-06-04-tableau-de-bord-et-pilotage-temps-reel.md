@@ -4,6 +4,7 @@ title: "Tableau de bord en temps réel pour PME : ce que ça change, et par où 
 seo_title: "Tableau de bord temps réel pour PME : par où commencer ?"
 description: "Vos chiffres datent toujours de la semaine dernière ? Ce qu'un tableau de bord connecté change pour un dirigeant, ce qu'il demande, et combien il coûte."
 date: 2026-05-29
+last_modified_at: 2026-12-22
 categories: [reporting, pilotage]
 tags: [tableau de bord, PME, reporting, pilotage, données]
 author: "Martial Bodet"
@@ -106,7 +107,7 @@ Le bon tableau de bord d'un dirigeant PME tient généralement sur 10 à 15 indi
 
 **Le niveau prévisionnel** : commandes à venir, pipeline commercial, besoins en trésorerie sur 60 jours. Ce sont les indicateurs qui vous permettent d'agir avant que le problème arrive. Et on peut aller plus loin : [simuler l'impact d'une décision avant de la prendre](/blog/vos-rapports-bi-ne-doivent-pas-etre-une-photo-du-passe/).
 
-France Num résume bien l'enjeu : les indicateurs de performance sont des "instruments de bord qui permettent de piloter l'activité avec précision, d'anticiper les virages et d'éviter les sorties de route" [3]. Encore faut-il choisir les bons, pas les plus nombreux.
+France Num résume bien l'enjeu : les indicateurs de performance sont des "instruments de bord qui permettent de piloter l'activité avec précision, d'anticiper les virages et d'éviter les sorties de route" [3]. Encore faut-il choisir les bons, pas les plus nombreux. Si vous partez de zéro, commencez par [les 5 indicateurs qui comptent pour une PME](/blog/tableau-de-bord-comment-piloter-son-activite/).
 
 La vraie valeur d'un tableau de bord, ce n'est pas d'afficher des chiffres, c'est de vous donner 10 minutes d'avance sur la réalité.
 
@@ -201,7 +202,7 @@ Le Baromètre Bpifrance 2026 le confirme : la trésorerie et la visibilité sur 
 
 La vraie question n'est pas "est-ce que j'en ai besoin ?", si vous avez lu jusqu'ici, vous avez probablement déjà la réponse. La vraie question, c'est : par où commencer sérieusement, avec les bons indicateurs, les bonnes sources, et la garantie que ça tienne dans le temps ? C'est exactement le périmètre de la prestation [tableaux de bord de pilotage](/tableaux-de-bord/).
 
-À quoi ça ressemble une fois en place ? L'étude de cas [pilotage temps réel des opérations DashboardTV](/portfolio/dashboardtv-operations.html), réalisée avant la création de BM Data, montre une collecte multi-sources consolidée dans un tableau de bord suivi au quotidien, sans ressaisie.
+À quoi ça ressemble une fois en place ? L'étude de cas [pilotage temps réel des opérations DashboardTV](/portfolio/dashboardtv-operations.html), réalisée avant la création de BM Data, montre une collecte multi-sources consolidée dans un tableau de bord suivi au quotidien, sans ressaisie. Autre exemple de la même période : [le suivi des délais d’une équipe support](/portfolio/reporting-change-itop.html), branché sur le logiciel que l’équipe utilisait déjà.
 
 
 ---

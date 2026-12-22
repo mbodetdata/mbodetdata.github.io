@@ -4,6 +4,7 @@ title: "Migration de Talend Open Studio vers Talaxie : guide complet en 8 étape
 seo_title: "Migration Talend vers Talaxie : guide complet en 8 étapes"
 description: "Guide complet et pratique pour migrer vos projets Talend Open Studio vers Talaxie en toute sécurité. Étapes, bonnes pratiques et conseils techniques."
 date: 2025-10-07
+last_modified_at: 2026-12-22
 categories: [talend-talaxie, migration-donnees]
 tags: [Talend, Talaxie, Migration, ETL, Open Source, Data Integration]
 author: "Martial Bodet"
@@ -12,6 +13,10 @@ image: "/assets/img/blog/2-Migration_Talend_Talaxie/migration-talend-talaxie.web
 active: true
 parent_category: talend-talaxie
 category_label: Talaxie / Talend
+answer_q: "Comment passer de Talend Open Studio à Talaxie ?"
+answer: "Partez d'un projet Talend en version 7.3.1 au minimum. Faites l'inventaire de vos jobs, exportez-les avec leurs dépendances, puis importez l'archive dans Talaxie, qui convertit le projet à l'ouverture. Activez ensuite Java 17, vérifiez le référentiel et comparez les résultats avec l'ancien outil avant de basculer."
+answer_url: "/portfolio/migration-talend-oss-talaxie.html"
+answer_label: "Voir un cas de passage à Talaxie"
 ---
 
 Depuis janvier 2024, la version **open source de Talend Open Studio (TOS)** n’évolue plus.  
@@ -28,7 +33,7 @@ Migrer vers Talaxie permet donc de conserver vos projets actuels tout en bénéf
 - d’une compatibilité avec les versions récentes de **Java (11 / 17)**,  
 - et d’améliorations continues de l’outil par la communauté.  
 
-Si vous découvrez Talend et ses différents studios (DI, BD, ESB, Data Prep, Data Quality), je vous invite à lire d’abord [cet article de présentation](https://bmdata.fr/blog/talend-studios/).  
+Si vous découvrez Talend et ses différents studios (DI, BD, ESB, Data Prep, Data Quality), je vous invite à lire d’abord [cet article de présentation](/blog/talend-studios/).  
 
 Ce guide propose ensuite une démarche en **8 étapes claires** pour effectuer la migration en douceur et sécuriser vos projets pour l’avenir.  
 Dans ce tutoriel, nous prendrons un **cas simple** : un **job unique** utilisant un **groupe de contextes**.  
@@ -119,6 +124,8 @@ Assurez-vous que tous les éléments du projet ont bien été repris :
 - Exécutez chaque job directement dans Talaxie.  
 - Vérifiez les logs d’exécution (erreurs de dépendances, compatibilité Java).  
 - Comparez les résultats avec Talend pour garantir la **non-régression**.
+
+C’est l’étape à ne jamais raccourcir. Sur une [migration de données médicales](/portfolio/eiffage-migration-medicale.html) menée avant BM Data, on comparait ce qui était arrivé avec ce qui était parti : le même réflexe vaut pour vos jobs.
 
 ---
 

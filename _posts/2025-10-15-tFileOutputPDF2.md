@@ -30,7 +30,7 @@ Ce guide explique comment :
 > 💡 **Astuce : Compatibilité Talaxie**  
 > Ce composant fonctionne parfaitement sous **Talaxie**, le fork open source de Talend.  
 > Si vous migrez ou prévoyez de le faire, consultez :  
-> [Migrer Talend vers Talaxie →](https://bmdata.fr/blog/migration-talend-vers-talaxie/)
+> [Migrer Talend vers Talaxie →](/blog/migration-talend-vers-talaxie/)
 
 <!--more-->
 
@@ -206,5 +206,5 @@ Cette approche ouvre la voie à des exports automatiques, des rapports quotidien
 ### Ressources
 
 - Archive GitHub des composants : [TalendExchange/Components](https://github.com/TalendExchange/Components)  
-- Migration Talend vers Talaxie : [bmdata.fr/blog/migration-talend-vers-talaxie](https://bmdata.fr/blog/migration-talend-vers-talaxie/)
+- Migration Talend vers Talaxie : [bmdata.fr/blog/migration-talend-vers-talaxie](/blog/migration-talend-vers-talaxie/)
 - Lien github vers le projet demo :[Projet demo](https://github.com/mbodetdata/BMDATA_Blog-tFileOutputPDF2)

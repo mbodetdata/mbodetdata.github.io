@@ -4,6 +4,7 @@ title: "Changer de logiciel sans perdre ses données : les erreurs que font beau
 seo_title: "Changer de logiciel sans perdre ses données : pièges des PME"
 description: "Changer de logiciel sans perdre vos données : les erreurs qui coûtent cher aux PME et la méthode simple pour migrer sereinement, sans arrêter l'activité."
 date: 2026-04-24
+last_modified_at: 2026-12-22
 categories: [migration-donnees, conseils-dirigeants]
 tags: [migration données, changement logiciel, PME, ERP, CRM]
 author: "Martial Bodet"
@@ -102,6 +103,8 @@ Concrètement :
 - la transition entre ancien et nouveau système
 - la correction des écarts
 - l’accompagnement des équipes
+
+Deux projets menés avant BM Data montrent ce que cela donne : [un changement d’application où chaque lot de données était contrôlé avant et après](/portfolio/media-participations-migration.html), et [le transfert de données médicales sensibles](/portfolio/eiffage-migration-medicale.html).
 
 Ce cadre change tout.
 

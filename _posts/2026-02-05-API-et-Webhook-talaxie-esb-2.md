@@ -26,7 +26,7 @@ Dans la **partie 1**, tu as mis en place la réception d’un webhook sécurisé
 Bref : tu sais **recevoir** un webhook et valider son intégrité.
 
 👉 Si tu n’as pas suivi la partie 1, fais-la avant de continuer :  
-[API vs Webhook : comprendre la différence et implémenter un webhook sécurisé avec Talaxie](https://bmdata.fr/blog/API-et-Webhook-talaxie-esb/)
+[API vs Webhook : comprendre la différence et implémenter un webhook sécurisé avec Talaxie](/blog/API-et-Webhook-talaxie-esb/)
 
 📦 Workspace (projet) disponible ici : [https://github.com/mbodetdata/BMDATA_Blog-webhook](https://github.com/mbodetdata/BMDATA_Blog-webhook)
 

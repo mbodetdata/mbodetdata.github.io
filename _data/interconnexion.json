@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Connecter vos logiciels entre eux, TPE et PME",
-    "description": "Vos outils ne communiquent pas et vous ressaisissez les mêmes informations ? J'interconnecte vos logiciels métier, CRM, ERP et facturation, avec Talend, n8n, Power Automate, une API ou un webhook. Devis gratuit sous 24 h."
+    "title": "Interconnexion de logiciels pour TPE et PME",
+    "description": "Vos logiciels ne se parlent pas et vous retapez tout ? Je les relie entre eux, sans les remplacer : gestion, facturation, CRM, ERP. Devis gratuit sous 24 h."
   },
   "hero": {
     "eyebrow": "Interconnexion de logiciels",

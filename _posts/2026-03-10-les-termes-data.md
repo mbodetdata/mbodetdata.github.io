@@ -974,11 +974,11 @@ Et côté entreprise, sans jargon :
 
 ### Sources BMData
 
-- [BMData : Accueil](https://bmdata.fr/)
-- [BMData : Prestations](https://bmdata.fr/services/)
-- [BMData : Réalisations data & automatisation](https://bmdata.fr/realisations/)
-- [BMData, Talend/Talaxie : comment les entreprises automatisent leurs données sans infrastructure complexe](https://bmdata.fr/blog/utilisation-talend/)
-- [BMData, API vs Webhook : comprendre la différence et implémenter un webhook sécurisé avec Talaxie](https://bmdata.fr/blog/API-et-Webhook-talaxie-esb/)
-- [BMData, Talaxie : sécuriser l’entrée du pipeline avec tSchemaComplianceCheck](https://bmdata.fr/blog/tSchemaComplianceCheck/)
-- [BMData, Talaxie : bien configurer tWriteJSONField et le JSON Tree](https://bmdata.fr/blog/tWriteJSONField/)
-- [BMData, Migration de Talend Open Studio vers Talaxie : guide complet en 8 étapes](https://bmdata.fr/blog/migration-talend-vers-talaxie/)
+- [BMData : Accueil](/)
+- [BMData : Prestations](/services/)
+- [BMData : Réalisations data & automatisation](/realisations/)
+- [BMData, Talend/Talaxie : comment les entreprises automatisent leurs données sans infrastructure complexe](/blog/utilisation-talend/)
+- [BMData, API vs Webhook : comprendre la différence et implémenter un webhook sécurisé avec Talaxie](/blog/API-et-Webhook-talaxie-esb/)
+- [BMData, Talaxie : sécuriser l’entrée du pipeline avec tSchemaComplianceCheck](/blog/tSchemaComplianceCheck/)
+- [BMData, Talaxie : bien configurer tWriteJSONField et le JSON Tree](/blog/tWriteJSONField/)
+- [BMData, Migration de Talend Open Studio vers Talaxie : guide complet en 8 étapes](/blog/migration-talend-vers-talaxie/)

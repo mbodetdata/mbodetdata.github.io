@@ -4,6 +4,7 @@ title: "Talend et Talaxie : à quoi ça sert, concrètement ?"
 seo_title: "À quoi sert Talend ? 4 usages concrets en entreprise"
 description: "Relier des logiciels, automatiser des tâches, préparer une migration, surveiller les échanges : à quoi servent Talend et Talaxie, avec des exemples réels."
 date: 2025-11-03
+last_modified_at: 2026-12-22
 categories: [talend-talaxie, automatisation]
 tags: [Talend, Talaxie, ETL, Automatisation, Entreprises, Data, Intégration]
 author: "Martial Bodet"
@@ -43,7 +44,7 @@ Vous êtes dirigeant et vous voulez d’abord comprendre le principe, sans entre
 > **Expérience antérieure, avant BM Data : SOFIPEL (interconnexion KeplerVo)**  
 > **Contexte :** données éparses issues de plusieurs garages et applications métiers.  
 > **Mise en place :** collecte via **API KeplerVo**, intégration dans **MySQL** et modélisation analytique.  
-> **Résultat :** une **vue consolidée du parc automobile**, un suivi précis des coûts et une aide à la décision fiable.
+> **Résultat :** une **vue consolidée du parc automobile**, un suivi précis des coûts et une aide à la décision fiable. [Voir le projet SOFIPEL](/portfolio/sofipel-interconnexion-keplervo.html)
 
 ---
 
@@ -55,7 +56,7 @@ Talend exécute ces jobs de manière régulière (toutes les nuits, chaque heure
 > **Exemple client : UBA (Data & automatisations Azure)**  
 > **Contexte :** pilotage financier dispersé entre plusieurs systèmes et fichiers Excel.  
 > **Mise en place :** flux Talend connectés à une base **Azure** pour automatiser répartitions, suivis de caisse et virements.  
-> **Résultat :** processus quotidiens accélérés, **moins d’erreurs**, et une vision de trésorerie consolidée dans Power BI.
+> **Résultat :** processus quotidiens accélérés, **moins d’erreurs**, et une vision de trésorerie consolidée dans Power BI. [Voir le projet UBA](/portfolio/uba-data-automation.html)
 
 ---
 
@@ -71,7 +72,7 @@ Talend permet de :
 > **Expérience antérieure, avant BM Data : Frère-Loup (migration e-commerce)**  
 > **Contexte :** changement de site PrestaShop avec conservation intégrale des produits, commandes et clients.  
 > **Mise en place :** audit des données clés, transformation et alimentation automatisée via **API PrestaShop**.  
-> **Résultat :** **migration fluide et sans perte**, mise en production rapide et continuité d’activité e-commerce assurée.
+> **Résultat :** **migration fluide et sans perte**, mise en production rapide et continuité d’activité e-commerce assurée. [Voir la migration Frère-Loup](/portfolio/frele-loup-migration-prestashop.html)
 
 ---
 
@@ -84,7 +85,7 @@ Les entreprises gagnent ainsi en **proactivité** et en fiabilité opérationnel
 > **Expérience antérieure, avant BM Data : ACSEP (supervision EDI & interfaçage WMS/TMS)**  
 > **Contexte :** flux critiques entre systèmes Reflex, IzyPro et TMS OneWorld à fiabiliser.  
 > **Mise en place :** intégrations EDI standardisées, **alertes automatiques** et supervision centralisée des échanges.  
-> **Résultat :** diminution des incidents, **interopérabilité renforcée** et meilleure réactivité des équipes support.
+> **Résultat :** diminution des incidents, **interopérabilité renforcée** et meilleure réactivité des équipes support. [Voir les échanges autour du WMS Reflex](/portfolio/edi-wms-reflex.html)
 
 ---
 
@@ -99,7 +100,7 @@ tout en apportant des mises à jour techniques (Java 17+, PostgreSQL 15, support
 > **Expérience antérieure, avant BM Data : ACSEP (migration Talend OS → Talaxie)**  
 > **Contexte :** sécuriser le socle d’intégration interne face à l’arrêt de Talend Open Source.  
 > **Mise en place :** cadrage de l’architecture cible, analyse des dépendances et migration progressive vers **Talaxie**.  
-> **Résultat :** **continuité garantie**, réduction du risque d’obsolescence et plateforme d’intégration durable.
+> **Résultat :** **continuité garantie**, réduction du risque d’obsolescence et plateforme d’intégration durable. [Voir l’étude de passage à Talaxie](/portfolio/migration-talend-oss-talaxie.html)
 
 ---
 
@@ -131,4 +132,4 @@ C’est la mécanique à l’œuvre dans l’étude de cas, antérieure à BM Da
 ---
 
 > Vous souhaitez identifier ce qui peut être automatisé dans votre entreprise ?  
-> **Prenez rendez-vous dès maintenant** pour cartographier vos flux et définir les gains rapides.
+> [Prenez rendez-vous](/contact/?service=automatisations) : 30 minutes, gratuites, pour repérer par où commencer.
