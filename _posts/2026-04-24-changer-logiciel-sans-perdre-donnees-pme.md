@@ -20,6 +20,17 @@ cta_title: "Vous changez de logiciel ?"
 cta_sub: "Dites-moi d'où vous partez et vers quel outil. Je vous dis ce qui peut être repris, et ce qu'il faut préparer."
 cta_label: "Parler de mon changement d'outil"
 cta_url: "/contact/?service=migration"
+test_intro: "Cochez ce qui correspond à votre changement de logiciel :"
+test_min: 3
+test_low: "Votre changement paraît simple. Faites tout de même un essai complet avant de basculer."
+test_high: "Ce n'est pas une simple opération technique. Votre migration mérite d'être préparée et vérifiée étape par étape."
+test_label: "Parler de mon changement d'outil"
+test_items:
+  - "Nous avons beaucoup de données à reprendre."
+  - "Elles sont réparties dans plusieurs outils ou fichiers."
+  - "J'ai des doutes sur leur qualité."
+  - "Notre activité s'arrête si le logiciel ne fonctionne pas."
+  - "Une seule personne comprend vraiment ces données."
 ---
 
 C'est une situation fréquente dans les PME : vous avez trouvé un meilleur logiciel pour votre comptabilité, votre CRM ou votre ERP. Vous êtes prêt à franchir le pas.
@@ -154,16 +165,7 @@ Mais c’est structurant.
 
 ## Test rapide : où en êtes-vous
 
-Si vous répondez oui à au moins trois de ces questions, votre migration mérite d’être cadrée :
-
-1. Vous avez un volume important de données  
-2. Vos données sont réparties dans plusieurs outils  
-3. Vous avez des doutes sur leur qualité  
-4. Votre activité dépend fortement du logiciel actuel  
-5. Une seule personne comprend vraiment les données  
-
-Trois oui ?  
-Vous êtes face à un projet structurant, pas à une simple opération technique.
+{% include components/test-rapide.html %}
 
 ## Quand se faire accompagner ?
 

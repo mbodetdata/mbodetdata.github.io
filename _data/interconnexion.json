@@ -161,6 +161,14 @@
         "a": "Non, et c'est justement l'intérêt. Une interconnexion se construit autour de vos outils existants. Changer de logiciel est un autre chantier, plus lourd, qui ne se justifie que si l'outil lui-même ne convient plus."
       },
       {
+        "q": "Pouvez-vous connecter un ERP ou un logiciel de production (MES) ?",
+        "a": "Oui, si le logiciel permet de lire ou d'écrire ses données : par une API, un accès à sa base ou de simples fichiers déposés à heure fixe. C'est la première chose que je vérifie, avec vous et l'éditeur. S'il n'y a aucune porte d'entrée, je vous le dis avant tout devis."
+      },
+      {
+        "q": "Peut-on réunir tous nos outils sur une seule plateforme ?",
+        "a": "Oui, mais ce n'est pas toujours la bonne réponse. Remplacer tous vos logiciels par un seul coûte cher et bouscule tout le monde. Dans la plupart des cas, il vaut mieux garder les outils qui conviennent et les relier : chacun continue à travailler dans le sien, et l'information circule toute seule."
+      },
+      {
         "q": "Et si notre logiciel n'a pas d'API ?",
         "a": "C'est le cas le plus fréquent en TPE et PME, et ce n'est presque jamais bloquant. Il reste en général un export programmable, une base de données accessible, ou un fichier déposé automatiquement quelque part. C'est suffisant pour construire un flux fiable."
       },

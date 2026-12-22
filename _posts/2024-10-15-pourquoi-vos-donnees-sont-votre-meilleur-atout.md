@@ -16,6 +16,14 @@ last_modified_at: 2026-10-01
 category: "Stratégie data"
 read_time: "8 min"
 image_alt: "Un dirigeant de PME devant un tableau de bord de données"
+answer_q: "Par où commencer avec ses données dans une PME ?"
+answer: "Par ce qui vous fait perdre du temps chaque semaine, pas par un outil. Dans une petite entreprise, quatre chantiers reviennent presque toujours : arrêter de recopier les mêmes informations, faire tourner seules les tâches répétitives, voir ses chiffres clairement, et changer de logiciel sans perdre son historique. Choisissez-en un seul pour commencer."
+answer_url: "/score-maturite-data/"
+answer_label: "Trouver mon point de départ en 3 minutes"
+cta_title: "Vous ne savez pas par quoi commencer ?"
+cta_sub: "C'est le cas le plus fréquent. Racontez-moi une semaine ordinaire : je vous dis par quoi je commencerais."
+cta_label: "En parler 30 minutes"
+cta_url: "/contact/?service=automatisations"
 ---
 
 *Article mis à jour le 1er octobre 2026 : les 4 chantiers par lesquels commencer, avec des exemples réels, et une FAQ.*

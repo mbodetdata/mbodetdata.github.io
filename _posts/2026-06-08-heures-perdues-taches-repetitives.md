@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Tâches répétitives en PME : combien d'heures et d'argent perdez-vous vraiment chaque semaine ?"
-seo_title: "Tâches répétitives en PME : combien vous coûtent-elles ?"
-description: "Ressaisies, relances manuelles, exports Excel : une PME de 10 personnes perd jusqu'à 28 000€/an. Voici comment mesurer et réduire cette hémorragie silencieuse."
+title: "Tâches répétitives en PME : calculez ce qu'elles vous coûtent"
+seo_title: "Tâches répétitives en PME : calculez leur coût réel"
+description: "Une heure par jour, c'est 240 heures et au moins 6 000 € par an. Calculez en une minute ce que vous coûte une tâche répétitive, et voyez comment la réduire."
 date: 2026-06-05
 categories: [automatisation, productivite]
 tags: [tâches répétitives, automatisation PME, gain de temps, ressaisie, flux de données]
@@ -20,11 +20,28 @@ cta_title: "Quelle tâche vous fait perdre le plus de temps ?"
 cta_sub: "Décrivez-la-moi en deux phrases. Je vous dis si elle peut se faire toute seule, et si ça vaut le coup."
 cta_label: "Décrire ma tâche"
 cta_url: "/contact/?service=automatisations"
+test_intro: "Cochez ce qui se passe chez vous :"
+test_min: 3
+test_low: "Peu de tâches répétitives, ou bien réglées. Chiffrez tout de même celle que vous avez cochée."
+test_high: "Vous perdez sans doute plus d'heures, et plus d'argent, que vous ne le pensez."
+test_label: "Décrire ma tâche"
+test_items:
+  - "Chaque semaine, des informations sont recopiées d'un logiciel à un autre."
+  - "Les relances de factures ou de devis se font à la main."
+  - "Quelqu'un prépare un rapport récurrent à partir d'exports."
+  - "J'ai déjà découvert une erreur due à une mauvaise recopie."
+  - "J'aurais du mal à expliquer une de nos tâches, de bout en bout, à quelqu'un de nouveau."
+last_modified_at: 2026-12-22
 ---
 
-Commençons par un cas réel.
+{% include components/calculateur.html level=2 %}
 
-Un cas que j'ai accompagné : un client proche de Bordeaux gérant la répartition des revenus entre ses membres, des professionnels partageant les recettes de leur activité commune. Chaque jour, trois sources de données arrivaient séparément : la comptabilité des caisses issue de deux outils de réservation différents, le relevé des prestations effectuées, et la liste des membres présents ce jour-là. 
+*Article mis à jour le 22 décembre 2026 : un calculateur pour chiffrer vos propres tâches.*
+{: .post-maj}
+
+## Un cas réel : plus d'une heure par jour
+
+J'ai accompagné un client proche de Bordeaux qui gère la répartition des revenus entre ses membres, des professionnels partageant les recettes de leur activité commune. Chaque jour, trois sources de données arrivaient séparément : la comptabilité des caisses issue de deux outils de réservation différents, le relevé des prestations effectuées, et la liste des membres présents ce jour-là. 
 Chaque jour, quelqu'un croisait ces fichiers à la main, pour identifier qui avait travaillé, calculer la part de chacun, et préparer les écritures comptables. 
 Puis tous les quinze jours, le calcul était figé, un récapitulatif préparé, et les virements effectués manuellement à chaque membre.
 
@@ -52,12 +69,7 @@ Dans le cas de ce client, la projection est simple :
 En valorisant ces heures au coût horaire chargé d'un collaborateur (25 à 50€/h en PME), on arrive à **6 000 à 12 000 euros par an**, pour une seule tâche, chez une seule personne. 
 Sans compter les erreurs de calcul possibles, les retards de versement, le temps passé à les corriger.
 
-Voici comment faire ce calcul pour votre entreprise :
-
-1. Listez les tâches répétitives de votre semaine : ressaisies entre logiciels, exports manuels, relances clients, rapports construits à la main.
-2. Estimez le nombre d'heures cumulées par semaine, tous collaborateurs concernés.
-3. Multipliez par le coût horaire chargé.
-4. Multipliez par 48 semaines ouvrées.
+Le calculateur en haut de page fait la même opération avec vos chiffres. Refaites-le pour chaque tâche qui revient souvent, puis additionnez : c'est le total qui surprend.
 
 Les données disponibles confirment ces ordres de grandeur. 
 Selon Sage, les PME françaises consacrent en moyenne **6 heures par semaine** à des tâches administratives sans valeur ajoutée [1]. 
@@ -97,7 +109,7 @@ Le dirigeant ne les voit pas directement, il voit les résultats, pas le chemin 
 
 Il y a aussi une résistance légitime : "Et si j'automatise quelque chose qui change ? Je vais perdre plus de temps à maintenir ça qu'à le faire à la main." 
 Cette objection n'est pas infondée. Elle pointe vers quelque chose d'important : 
-l'automatisation n'est utile que si elle s'applique à un processus stable, documenté, et compris.
+l'automatisation n'est utile que si elle s'applique à une façon de faire stable, écrite et comprise.
 
 > Automatiser un processus flou, c'est industrialiser une inefficacité. Ce n'est pas un gain, c'est un problème à plus grande vitesse.
 
@@ -125,7 +137,7 @@ Ce travail de cadrage, c'est lui qui a permis que l'automatisation soit fiable d
 
 Quand une automatisation dysfonctionne, ce n'est presque jamais l'outil qui est en cause. C'est ce qu'on n'a pas anticipé au moment de la concevoir.
 
-**Les règles métier implicites.** Dans ce cas, la règle de répartition entre membres n'était pas triviale elle dépendait du type de prestation, de la présence effective, et d'autres paramètres métier. 
+**Les règles métier implicites.** Dans ce cas, la règle de répartition entre membres n'était pas simple : elle dépendait du type de prestation, de la présence effective, et d'autres paramètres métier. 
 Ces règles existaient dans les têtes et dans les habitudes. Les documenter avant d'automatiser a été une étape essentielle.
 
 **La maintenance dans le temps.** Un flux automatisé, ce n'est pas "configuré une fois, oublié pour toujours". Si l'un de vos outils change d'interface ou met à jour son API, le connecteur peut casser. Si votre processus évolue, l'automatisation doit évoluer aussi. 
@@ -140,13 +152,7 @@ Avant d'automatiser, la question à se poser est simple : les données que ce pr
 
 ## Test rapide
 
-Si vous répondez oui à au moins 3 de ces questions, vous perdez probablement plus d'heures, et donc plus d'argent, que vous ne le pensez.
-
-1. Avez-vous des données qui transitent manuellement entre au moins deux logiciels différents chaque semaine ?
-2. Vos relances clients (factures, devis, suivi) se font-elles encore à la main, même partiellement ?
-3. Construisez-vous des tableaux de bord ou rapports récurrents à partir de données que vous exportez manuellement ?
-4. Avez-vous déjà découvert une erreur causée par une ressaisie, une donnée mal copiée, un montant incorrect, un contact mal mis à jour ?
-5. Serait-il difficile, aujourd'hui, d'expliquer précisément à quelqu'un de nouveau comment fonctionne un de vos processus récurrents, de bout en bout ?
+{% include components/test-rapide.html %}
 
 ---
 
@@ -160,7 +166,7 @@ L'automatisation de processus simples et bien isolés peut parfaitement être ex
 
 **Des données sensibles impliquées.** Clients, finances, RH, données de paiement, dès que vous traitez des informations sensibles, la conformité RGPD n'est pas optionnelle. Le choix de l'outil, de l'hébergement, des droits d'accès doit être réfléchi en amont, pas rattrapé après.
 
-**Un besoin de fiabilité continue.** Si l'automatisation doit fonctionner sans surveillance régulière,traiter des données la nuit, générer des virements, envoyer des récapitulatifs automatiques, la tolérance aux bugs est nulle. Il faut une architecture qui tient, pas un prototype.
+**Un besoin de fiabilité continue.** Si l'automatisation doit fonctionner sans surveillance régulière (traiter des données la nuit, générer des virements, envoyer des récapitulatifs), la tolérance aux bugs est nulle. Il faut une architecture qui tient, pas un prototype.
 
 **L'envie de ne pas dépendre d'une seule personne.** Une automatisation durable, c'est une automatisation que plusieurs personnes dans votre équipe comprennent et peuvent maintenir.
 

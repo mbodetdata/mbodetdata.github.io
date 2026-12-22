@@ -1,0 +1,17 @@
+{% comment %}
+  Test rapide d'un article : cases à cocher, verdict immédiat, lien vers le contact.
+  Données dans l'en-tête de l'article : test_intro, test_items, test_min, test_low, test_high.
+  Le bouton reprend cta_label et cta_url. Sans JavaScript, la règle de lecture reste affichée.
+{% endcomment %}{% if page.test_items %}<div class="test-box" data-test data-min="{{ page.test_min }}" data-title="{{ page.title | strip_html | escape }}">
+<fieldset class="test-box__set">
+<legend class="test-box__intro">{{ page.test_intro }}</legend>
+{% for item in page.test_items %}<label class="test-box__item"><input type="checkbox"><span>{{ item }}</span></label>
+{% endfor %}</fieldset>
+<div class="test-box__result" aria-live="polite">
+<p data-test-rule>À partir de {{ page.test_min }} cases cochées : {{ page.test_high }}</p>
+<p class="test-box__count" data-test-count hidden></p>
+<p data-test-low hidden>{{ page.test_low }}</p>
+<p data-test-high hidden>{{ page.test_high }}</p>
+</div>
+<a class="btn btn-gold test-box__btn" href="{{ page.cta_url | default: '/contact/' | relative_url }}" data-track="cta-test" data-test-link>{{ page.test_label | default: "En parler, c'est gratuit" }}</a>
+</div>{% endif %}

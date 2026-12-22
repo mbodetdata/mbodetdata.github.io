@@ -12,6 +12,17 @@ image: "/assets/img/blog/26-ia-la-cerise-sur-le-gateau/logo_1024.webp"
 active: true
 parent_category: data
 category_label: Intelligence artificielle
+test_intro: "Cochez ce qui se passe chez vous :"
+test_min: 3
+test_low: "Vos bases sont plutôt saines. Vous pouvez essayer l'IA sur une tâche précise et limitée."
+test_high: "Vos bases sont encore trop fragiles pour que l'IA vous aide vraiment. Commencez par elles."
+test_label: "En parler 30 minutes"
+test_items:
+  - "Mes données clients ou produits existent dans plusieurs outils qui ne se mettent pas à jour entre eux."
+  - "Deux personnes de l'équipe donnent parfois des chiffres différents pour la même question."
+  - "Nos façons de faire ne sont écrites nulle part : elles sont dans les têtes."
+  - "Nous passons par des exports et des imports à la main pour rassembler l'information."
+  - "Aucun tableau de bord n'est regardé par tout le monde au même moment."
 ---
 
 Laurent est un dirigeant de PME industrielle en Lot-et-Garonne qui a décidé début 2025 d'intégrer l'IA dans son pilotage. 
@@ -157,13 +168,7 @@ Et chaque couche construite a de la valeur en elle-même indépendamment de l'IA
 
 ## Test rapide : vos fondations sont-elles prêtes pour l'IA ?
 
-Si vous répondez oui à au moins 3 de ces questions, vous avez probablement des fondations trop fragiles pour tirer profit de l'IA aujourd'hui.
-
-1. Vos données clients ou produits existent dans plusieurs outils sans synchronisation automatique entre eux ?
-2. Il arrive que deux personnes de votre équipe donnent des chiffres différents sur le même indicateur (CA, stock, marge) ?
-3. Vos process métier ne sont pas formellement documentés, ils "vivent" dans la tête de vos collaborateurs ?
-4. Vos outils de gestion ne sont pas interconnectés : vous faites des exports/imports manuels pour consolider l'information ?
-5. Vous n'avez pas de tableau de bord régulier avec des indicateurs stables que tout le monde regarde au même moment ?
+{% include components/test-rapide.html %}
 
 ---
 

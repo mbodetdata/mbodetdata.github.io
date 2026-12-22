@@ -20,6 +20,17 @@ cta_title: "Quels chiffres aimeriez-vous voir chaque matin ?"
 cta_sub: "Dites-moi ce que vous suivez aujourd'hui, et où sont vos informations. Je vous dis ce qu'on peut afficher automatiquement."
 cta_label: "Parler de mon tableau de bord"
 cta_url: "/contact/?service=reporting"
+test_intro: "Cochez ce qui vous arrive :"
+test_min: 3
+test_low: "Votre suivi tient la route. Le point coché peut sans doute se régler sans tout revoir."
+test_high: "Vous avez beaucoup à gagner d'un tableau de bord branché sur vos outils."
+test_label: "Parler de mon tableau de bord"
+test_items:
+  - "Je rassemble des données à la main dans Excel chaque semaine."
+  - "J'ai déjà pris une décision importante sur des chiffres qui se sont révélés faux ou incomplets."
+  - "Mes ventes, mes stocks et ma trésorerie sont dans des outils qui ne communiquent pas."
+  - "Je ne peux pas dire en deux minutes comment se passe le mois."
+  - "J'ai déjà vu trop tard un retard client, une marge qui baisse ou un stock vide."
 ---
 
 C'est un lundi matin ordinaire. 
@@ -123,13 +134,7 @@ Démarrer seul sur ce sujet, c'est possible. Tenir dans le temps, avec des donn�
 
 ## Test rapide
 
-Si vous répondez oui à au moins 3 de ces questions, vous avez probablement tout à gagner d'un tableau de bord mieux structuré :
-
-- Vous consolidez des données à la main dans Excel chaque semaine (copier-coller, import manuel) ?
-- Vous avez parfois pris une décision importante sur la base de chiffres qui s'avéraient inexacts ou incomplets ?
-- Vos données de vente, de stock et de trésorerie sont dans trois outils différents qui ne communiquent pas ?
-- Vous avez du mal à répondre en moins de 2 minutes à "comment se passe le mois ?" sans ouvrir plusieurs fichiers ?
-- Vous avez déjà manqué un signal d'alerte (retard client, marge qui dérive, stock critique) parce que vous l'avez vu trop tard ?
+{% include components/test-rapide.html %}
 
 ---
 

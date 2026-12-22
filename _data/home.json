@@ -1,30 +1,49 @@
 {
-"hero": {
-  "eyebrow": "Automatisation · Changement d’outil · Tableaux de bord",
-  "title": "Gagnez du temps et voyez plus clair dans votre activité",
-"subtitle": "BM Data aide les TPE et PME à automatiser les tâches répétitives, simplifier les changements d’outils et mettre en place des tableaux de bord clairs pour mieux suivre leur activité.",
-"slogan": ["La bonne donnée,", "Au bon endroit,", "Au bon moment."],
-  "cta_primary": {
-    "label": "Réserver un échange gratuit",
-    "url": "/contact/"
+  "hero": {
+    "eyebrow": "Automatisation · Changement d’outil · Tableaux de bord",
+    "title": "Gagnez du temps et voyez plus clair dans votre activité",
+    "subtitle": "BM Data aide les TPE et PME à automatiser les tâches répétitives, simplifier les changements d’outils et mettre en place des tableaux de bord clairs pour mieux suivre leur activité.",
+    "slogan": [
+      "La bonne donnée,",
+      "Au bon endroit,",
+      "Au bon moment."
+    ],
+    "cta_primary": {
+      "label": "Réserver un échange gratuit",
+      "url": "/contact/"
+    },
+    "cta_secondary": {
+      "label": "Découvrir les services",
+      "url": "/services/"
+    },
+    "trust_indicators": [
+      "Réponse sous 24 h",
+      "Premier échange offert",
+      "Sans jargon technique"
+    ]
   },
-  "cta_secondary": {
-    "label": "Découvrir les services",
-    "url": "/services/"
-  },
-  "trust_indicators": [
-    "Réponse sous 24 h",
-    "Premier échange offert",
-    "Sans jargon technique"
-  ]
-},
   "stats": [
-    { "value": "5+", "label": "Années d'expérience", "icon": "calendar" },
-    { "value": "15+", "label": "Projets réalisés",     "icon": "chart" },
-    { "value": "France", "label": "Interventions à distance",  "icon": "star" },
-    { "value": "24 h", "label": "Délai de réponse",    "icon": "clock" }
+    {
+      "value": "5+",
+      "label": "Années d'expérience",
+      "icon": "calendar"
+    },
+    {
+      "value": "15+",
+      "label": "Projets réalisés",
+      "icon": "chart"
+    },
+    {
+      "value": "France",
+      "label": "Interventions à distance",
+      "icon": "star"
+    },
+    {
+      "value": "24 h",
+      "label": "Délai de réponse",
+      "icon": "clock"
+    }
   ],
-
   "problems": {
     "title": "Ces situations vous parlent ?",
     "subtitle": "Beaucoup de TPE/PME perdent du temps à cause d'outils mal connectés et de tâches encore trop manuelles.",
@@ -59,7 +78,6 @@
       }
     ]
   },
-
   "concrete": {
     "title": "Concrètement, ça change quoi ?",
     "subtitle": "Quatre exemples tirés de vrais projets.",
@@ -94,7 +112,6 @@
     "cta_label": "En parler 30 minutes, c'est gratuit",
     "cta_url": "/contact/"
   },
-
   "services_intro": {
     "title": "Comment BM Data peut vous aider",
     "subtitle": "Quatre façons de vous rendre du temps, selon ce qui vous freine aujourd'hui.",
@@ -105,57 +122,57 @@
     "alt_url": "/formation/"
   },
   "services_featured": [
-  {
-    "icon": "automatisation",
-    "title": "Automatiser les tâches répétitives",
-    "description": "Réduisez les copier-coller, les mises à jour manuelles et les risques d’erreur grâce à des automatisations simples et adaptées à votre fonctionnement.",
-    "url": "/automatisation-donnees/"
-  },
-  {
-    "icon": "interconnexion",
-    "title": "Connecter vos logiciels entre eux",
-    "description": "Un devis dans un outil, une facture dans un autre : je fais communiquer vos logiciels pour que chaque information ne soit saisie qu’une seule fois.",
-    "url": "/interconnexion-logiciels/"
-  },
-  {
-    "icon": "migration",
-    "title": "Changer de logiciel sans perdre vos données",
-    "description": "Clients, factures, historique : tout est repris proprement dans le nouvel outil. C’est ce qu’on appelle une migration de données.",
-    "url": "/migration-donnees/"
-  },
-  {
-    "icon": "dashboard",
-    "title": "Suivre vos chiffres sans effort",
-    "description": "Des tableaux de bord faciles à lire, à jour tout seuls, avec seulement les chiffres qui comptent pour votre activité.",
-    "url": "/tableaux-de-bord/"
-  }
-],
-"why": {
-  "title": "Pourquoi choisir BM Data ?",
-  "subtitle": "Un accompagnement simple, concret et adapté aux réalités des TPE et PME.",
-  "items": [
     {
-      "icon": "local",
-      "title": "Proche de votre réalité",
-      "description": "Basé à Agen, j’accompagne les entreprises du territoire avec une approche pratique, sur place ou à distance selon vos besoins."
+      "icon": "automatisation",
+      "title": "Automatiser les tâches répétitives",
+      "description": "Réduisez les copier-coller, les mises à jour manuelles et les risques d’erreur grâce à des automatisations simples et adaptées à votre fonctionnement.",
+      "url": "/automatisation-donnees/"
     },
     {
-      "icon": "language",
-      "title": "Un discours clair et compréhensible",
-      "description": "Pas de jargon inutile : je vous explique les choses simplement pour que vous compreniez les enjeux, les solutions et les résultats."
+      "icon": "interconnexion",
+      "title": "Connecter vos logiciels entre eux",
+      "description": "Un devis dans un outil, une facture dans un autre : je fais communiquer vos logiciels pour que chaque information ne soit saisie qu’une seule fois.",
+      "url": "/interconnexion-logiciels/"
     },
     {
-      "icon": "target",
-      "title": "Des solutions utiles au quotidien",
-      "description": "L’objectif n’est pas de faire compliqué, mais de vous faire gagner du temps et de vous donner des chiffres justes."
+      "icon": "migration",
+      "title": "Changer de logiciel sans perdre vos données",
+      "description": "Clients, factures, historique : tout est repris proprement dans le nouvel outil. C’est ce qu’on appelle une migration de données.",
+      "url": "/migration-donnees/"
     },
     {
-      "icon": "scale",
-      "title": "Pensé pour les petites structures",
-      "description": "Mes accompagnements sont adaptés à la taille de votre entreprise, à votre budget et à vos priorités, sans usine à gaz ni solution surdimensionnée."
+      "icon": "dashboard",
+      "title": "Suivre vos chiffres sans effort",
+      "description": "Des tableaux de bord faciles à lire, à jour tout seuls, avec seulement les chiffres qui comptent pour votre activité.",
+      "url": "/tableaux-de-bord/"
     }
-  ]
-},
+  ],
+  "why": {
+    "title": "Pourquoi choisir BM Data ?",
+    "subtitle": "Un accompagnement simple, concret et adapté aux réalités des TPE et PME.",
+    "items": [
+      {
+        "icon": "local",
+        "title": "Proche de votre réalité",
+        "description": "Basé à Agen, j’accompagne les entreprises du territoire avec une approche pratique, sur place ou à distance selon vos besoins."
+      },
+      {
+        "icon": "language",
+        "title": "Un discours clair et compréhensible",
+        "description": "Pas de jargon inutile : je vous explique les choses simplement pour que vous compreniez les enjeux, les solutions et les résultats."
+      },
+      {
+        "icon": "target",
+        "title": "Des solutions utiles au quotidien",
+        "description": "L’objectif n’est pas de faire compliqué, mais de vous faire gagner du temps et de vous donner des chiffres justes."
+      },
+      {
+        "icon": "scale",
+        "title": "Pensé pour les petites structures",
+        "description": "Mes accompagnements sont adaptés à la taille de votre entreprise, à votre budget et à vos priorités, sans usine à gaz ni solution surdimensionnée."
+      }
+    ]
+  },
   "realisations_intro": {
     "title": "Quelques projets récents",
     "subtitle": "Des missions concrètes menées pour des TPE et PME : connexion d'outils, automatisation, pilotage et formation.",
@@ -179,5 +196,41 @@
       "label": "Faire le diagnostic gratuit",
       "url": "/score-maturite-data/"
     }
+  },
+  "guides": {
+    "title": "Vous préférez d'abord comprendre ?",
+    "subtitle": "Les questions que se posent les dirigeants, avec des réponses simples et des chiffres.",
+    "items": [
+      {
+        "question": "Combien me coûtent les tâches répétitives ?",
+        "answer": "Un calculateur donne le résultat en une minute.",
+        "url": "/blog/heures-perdues-taches-repetitives/"
+      },
+      {
+        "question": "Quels indicateurs suivre pour piloter ma PME ?",
+        "answer": "Cinq suffisent. Lesquels, et comment les calculer.",
+        "url": "/blog/tableau-de-bord-comment-piloter-son-activite/"
+      },
+      {
+        "question": "Excel ou Power BI ?",
+        "answer": "Un test, et le vrai coût sur un an.",
+        "url": "/blog/excel-vs-power-bi-lequel-choisir/"
+      },
+      {
+        "question": "Comment automatiser un rapport Excel ?",
+        "answer": "Cinq niveaux, du plus simple au plus complet.",
+        "url": "/blog/automatiser-ses-reportings-guide-pratique/"
+      },
+      {
+        "question": "Est-ce le bon moment pour automatiser ?",
+        "answer": "Les cinq signes qu'une tâche est prête.",
+        "url": "/blog/automatisation-pme-bon-moment/"
+      },
+      {
+        "question": "Par où commencer avec mes données ?",
+        "answer": "Quatre chantiers couvrent presque tout.",
+        "url": "/blog/pourquoi-vos-donnees-sont-votre-meilleur-atout/"
+      }
+    ]
   }
 }

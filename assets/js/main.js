@@ -859,6 +859,8 @@
   document.addEventListener('bmdata:form-sent', function () { gcTrack('form-submit'); });
   document.addEventListener('bmdata:quiz-done', function () { gcTrack('diagnostic-termine'); });
   document.addEventListener('bmdata:quiz-sent', function () { gcTrack('diagnostic-submit'); });
+  document.addEventListener('bmdata:test-done', function () { gcTrack('test-rapide'); });
+  document.addEventListener('bmdata:calc-used', function () { gcTrack('calculateur'); });
 
   /* ── Scroll depth ── */
   var scrollReached = {};
@@ -2523,3 +2525,67 @@ if (document.getElementById('postArticle')) {
   }, { rootMargin: '600px 0px' });
   io.observe(anchor);
 }());
+
+/* ═══ Test rapide et calculateur ═══
+   Rien n'est envoyé. Si le visiteur clique sur le bouton, son résultat est gardé dans l'onglet
+   et préremplit le message du formulaire de contact : il peut le modifier ou l'effacer. */
+(function () {
+  'use strict';
+  var NOTE = 'bmdata-note';
+  function keep(text) { try { sessionStorage.setItem(NOTE, text); } catch (e) { /* stockage bloqué */ } }
+  function euros(n) { return Math.round(n).toLocaleString('fr-FR'); }
+
+  document.querySelectorAll('[data-test]').forEach(function (box) {
+    var boxes = box.querySelectorAll('input[type="checkbox"]');
+    var min = parseInt(box.dataset.min, 10) || 3;
+    var part = function (name) { return box.querySelector('[data-test-' + name + ']'); };
+    var done = false;
+    function checked() { return Array.prototype.filter.call(boxes, function (b) { return b.checked; }); }
+    box.addEventListener('change', function () {
+      var n = checked().length;
+      part('rule').hidden = n > 0;
+      part('count').hidden = n === 0;
+      part('count').textContent = n + ' sur ' + boxes.length;
+      part('low').hidden = n === 0 || n >= min;
+      part('high').hidden = n < min;
+      if (!done && n >= min) { done = true; document.dispatchEvent(new CustomEvent('bmdata:test-done')); }
+    });
+    part('link').addEventListener('click', function () {
+      var list = checked().map(function (b) { return '- ' + b.parentNode.textContent.trim(); });
+      if (list.length) keep('J\'ai fait le test de l\'article « ' + box.dataset.title + ' ». Je me reconnais dans :\n' + list.join('\n') + '\n\n');
+    });
+  });
+
+  document.querySelectorAll('[data-calc]').forEach(function (box) {
+    var part = function (name) { return box.querySelector('[data-calc-' + name + ']'); };
+    var used = false, last = '';
+    function num(name) {
+      var el = part(name), v = parseFloat(el.value);
+      return isFinite(v) && v > 0 ? Math.min(v, parseFloat(el.max)) : 0;
+    }
+    function compute() {
+      var hours = num('min') / 60 * parseInt(part('freq').value, 10) * num('pers');
+      var cost = hours * num('cost');
+      part('hours').textContent = euros(hours);
+      part('euros').textContent = euros(cost);
+      var weeks = Math.round(hours / 35);
+      part('note').textContent = weeks >= 2 ? 'Soit environ ' + weeks + ' semaines de travail à 35 heures.'
+        : 'Une petite tâche. Additionnez les autres : c\'est l\'ensemble qui pèse.';
+      last = 'Une tâche me prend ' + num('min') + ' minutes, ' + part('freq').selectedOptions[0].text.toLowerCase() +
+        ' (personnes concernées : ' + num('pers') + '), soit environ ' + euros(hours) + ' heures et ' + euros(cost) + ' € par an.\nIl s\'agit de : ';
+    }
+    box.addEventListener('input', function () {
+      compute();
+      if (!used) { used = true; document.dispatchEvent(new CustomEvent('bmdata:calc-used')); }
+    });
+    part('link').addEventListener('click', function () { if (used) keep(last); });
+  });
+
+  var message = document.getElementById('message');
+  if (message && !message.value) {
+    try {
+      var note = sessionStorage.getItem(NOTE);
+      if (note) { message.value = note; sessionStorage.removeItem(NOTE); }
+    } catch (e) { /* stockage bloqué */ }
+  }
+})();

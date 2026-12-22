@@ -16,6 +16,17 @@ cta_title: "Quelle décision aimeriez-vous pouvoir tester ?"
 cta_sub: "Une remise, un prix, un produit à arrêter : dites-moi laquelle. Je vous dis si votre tableau de bord peut y répondre."
 cta_label: "Parler de mon tableau de bord"
 cta_url: "/contact/?service=reporting"
+test_intro: "Cochez ce qui vous arrive :"
+test_min: 3
+test_low: "Votre tableau de bord vous aide déjà à décider. Gardez-le simple."
+test_high: "Votre tableau de bord devrait pouvoir tester une décision avant que vous la preniez."
+test_label: "Parler de ma décision"
+test_items:
+  - "Je refais le calcul à la main dans Excel chaque fois qu'on me demande « et si on faisait ça ? »."
+  - "Deux personnes qui calculent la même marge trouvent parfois des résultats différents."
+  - "J'hésite à lancer une remise parce que je ne sais pas ce qu'elle va me coûter."
+  - "Je garde des produits ou des services sans savoir ce qu'ils me coûtent réellement."
+  - "Mon tableau de bord montre ce qui s'est passé, jamais ce qui pourrait se passer."
 ---
 
 "Les tableaux de bord, c'est bien joli, mais c'est figé."
@@ -100,13 +111,7 @@ L'outil n'est jamais la difficulté. C'est la manière dont vos règles métier 
 
 ## Test rapide : votre pilotage vous aide-t-il vraiment à décider ?
 
-Si vous répondez **oui à au moins 3 de ces questions**, votre reporting mérite d'évoluer.
-
-1. Vous recalculez à la main dans Excel chaque fois qu'on vous demande "et si on faisait ça ?"
-2. Deux personnes qui refont le même calcul de marge arrivent parfois à des résultats différents ?
-3. Vous hésitez à lancer une remise ou une promotion parce que vous ne savez pas précisément ce qu'elle va vous coûter ?
-4. Vous gardez des produits ou services au catalogue sans savoir ce qu'ils vous coûtent réellement aujourd'hui ?
-5. Votre tableau de bord actuel vous montre uniquement ce qui s'est passé, jamais ce qui pourrait se passer ?
+{% include components/test-rapide.html %}
 
 ## Quand se faire accompagner ?
 

@@ -16,8 +16,8 @@
 
 <!-- Title -->
 {% if page.url == "/" %}
-<title>{{ g.site_name }} : {{ g.baseline }}</title>
-{% elsif page.layout == "post" or title_end == g.site_name %}
+<title>{{ page_title }}</title>
+{% elsif page.layout == "post" or page.project_link or title_end == g.site_name %}
 <title>{{ page_title }}</title>
 {% else %}
 <title>{{ page_title }} | {{ g.site_name }}</title>
@@ -59,7 +59,7 @@
 <meta name="twitter:image"       content="{{ page_image | absolute_url }}">
 
 <!-- Author -->
-<meta name="author" content="{{ g.contact.email }}">
+<meta name="author" content="{{ page.author | default: site.author.name }}">
 
 <!-- Langue -->
 <meta name="language" content="fr">

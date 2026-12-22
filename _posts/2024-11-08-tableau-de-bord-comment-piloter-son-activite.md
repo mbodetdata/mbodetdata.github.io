@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Indicateurs clés d'une PME : lesquels suivre dans votre tableau de bord ?"
-seo_title: "Indicateurs clés (KPI) d'une PME : lesquels suivre ?"
+title: "Quels indicateurs suivre pour piloter une PME ? Les 5 qui comptent"
+seo_title: "Quels indicateurs suivre pour piloter une PME ? 5 KPI"
 description: "Quels indicateurs suivre dans le tableau de bord d'une PME ? Les KPI essentiels par domaine, comment les calculer et comment choisir les 5 qui comptent."
 date: 2024-11-08
 categories: [reporting, pilotage]
@@ -12,7 +12,7 @@ image: "/assets/img/blog/17-tableau-de-bord-pilotage/logo_1024.webp"
 active: true
 parent_category: data
 category_label: "Tableaux de bord"
-last_modified_at: 2026-10-01
+last_modified_at: 2026-12-22
 category: "Tableaux de bord"
 read_time: "10 min"
 image_alt: "Tableau de bord de pilotage d'activité sur écran"
@@ -24,9 +24,20 @@ cta_title: "Quels chiffres vous aideraient à décider ?"
 cta_sub: "Dites-moi ce que vous suivez aujourd'hui, et où sont vos informations. On choisit ensemble les cinq qui comptent."
 cta_label: "Parler de mes indicateurs"
 cta_url: "/contact/?service=reporting"
+test_intro: "Cochez ce qui vous ressemble :"
+test_min: 2
+test_low: "Vos indicateurs font déjà leur travail. Corrigez le point que vous avez coché, et gardez le reste tel quel."
+test_high: "Vos indicateurs méritent d'être revus. Repartez des décisions que vous prenez chaque semaine, et gardez cinq chiffres."
+test_label: "Choisir mes cinq chiffres"
+test_items:
+  - "Je ne peux pas citer de mémoire les cinq chiffres que je regarde chaque semaine."
+  - "Certains de mes chiffres ne m'ont jamais fait prendre une décision."
+  - "Mon comptable et mon commercial ne donnent pas le même chiffre d'affaires du mois."
+  - "Quelqu'un doit préparer mes indicateurs à la main."
+  - "Je découvre les problèmes de marge ou de trésorerie après la clôture du mois."
 ---
 
-*Article mis à jour le 1er octobre 2026 : liste des indicateurs clés par domaine, formules de calcul et indicateurs par type d'activité.*
+*Article mis à jour le 22 décembre 2026 : un exemple de tableau de bord commenté, et un test pour savoir si vos indicateurs sont les bons.*
 {: .post-maj}
 
 Imaginez que vous conduisez une voiture... avec le pare-brise recouvert. Vous avancez en regardant par le rétroviseur, c'est-à-dire en vous basant uniquement sur ce qui s'est passé avant. C'est exactement ce que font la plupart des dirigeants de PME qui gèrent leur activité sans tableau de bord.
@@ -124,7 +135,7 @@ Les grands indicateurs se retrouvent partout, mais chaque métier a ses priorit�
 Plus n'est pas mieux. J'ai vu des tableaux de bord avec 80 métriques. Résultat : personne ne les lit. Commencez avec 5 à 10 indicateurs vraiment essentiels.
 
 **Erreur n°2 : Confondre chiffres et conclusions**
-Un chiffre seul ne dit rien. "Votre CA est de 250 000 €" ne vous aide pas à décider. "Votre CA est de 250 000 €, soit -8 % par rapport à l'an dernier, principalement dû à la perte de 3 clients majeurs" : là, vous avez quelque chose d'actionnable. Un bon indicateur se compare toujours à quelque chose : un objectif, le mois précédent, l'an dernier.
+Un chiffre seul ne dit rien. "Votre CA est de 250 000 €" ne vous aide pas à décider. "Votre CA est de 250 000 €, soit -8 % par rapport à l'an dernier, principalement dû à la perte de 3 clients majeurs" : là, vous avez quelque chose d'actionnable. Un bon indicateur se compare toujours à quelque chose : un objectif, le mois précédent, l'an dernier.
 
 **Erreur n°3 : Construire pour la beauté plutôt que pour l'usage**
 Un tableau de bord doit être utile d'abord. Un design clair et lisible aide, mais les fioritures graphiques sans valeur informative sont une perte de temps.
@@ -141,6 +152,22 @@ Si vous partez de zéro, voici une base qui convient à la majorité des PME :
 
 Cinq chiffres, mis à jour automatiquement, consultés chaque lundi matin. Vous ajouterez le reste quand ces cinq-là seront devenus un réflexe.
 
+## À quoi ça ressemble, un lundi matin
+
+Prenons une entreprise de services de douze personnes. Les chiffres sont inventés pour l'exemple. Ce qui compte, c'est la façon de les lire.
+
+| Indicateur | Ce lundi | Comparé à | Ce que ça veut dire | La décision |
+|---|---|---|---|---|
+| Chiffre d'affaires du mois | 62 000 € | Objectif à date : 60 000 € | Le mois est dans les clous | Rien à faire |
+| Marge brute | 41 % | 46 % le mois dernier | On vend autant, mais on gagne moins | Regarder les deux derniers gros chantiers |
+| Trésorerie à 30 jours | 18 000 € | Seuil fixé : 25 000 € | Ça passe, sans marge de sécurité | Repousser un achat |
+| Factures en retard | 23 000 € | 9 000 € le mois dernier | L'argent est gagné, mais pas encaissé | Appeler trois clients ce matin |
+| Interventions à l'heure | 88 % | Objectif : 95 % | Des clients commencent à attendre | Revoir le planning de jeudi |
+
+Regardez la première ligne : si ce dirigeant ne suivait que son chiffre d'affaires, il penserait que tout va bien. Ce sont les quatre autres lignes qui lui disent quoi faire de sa matinée.
+
+C'est aussi pour ça que chaque chiffre est comparé à quelque chose. **18 000 € en banque, ce n'est ni bien ni mal. 18 000 € quand on s'est fixé un minimum de 25 000 €, c'est une décision à prendre.**
+
 ## Quel outil choisir ?
 
 Voici ma recommandation selon votre situation :
@@ -156,13 +183,7 @@ Le meilleur outil est celui que vous utiliserez. Pas le plus cher, pas le plus s
 
 ## Test rapide : vos indicateurs sont-ils les bons ?
 
-Si vous répondez non à au moins 2 de ces questions, vos indicateurs méritent d'être revus :
-
-1. Pouvez-vous citer de mémoire les 5 chiffres que vous regardez chaque semaine ?
-2. Chacun de ces chiffres vous a-t-il déjà fait prendre une décision ?
-3. Votre comptable et votre commercial donnent-ils le même chiffre d'affaires du mois ?
-4. Vos indicateurs se mettent-ils à jour sans que quelqu'un les prépare ?
-5. Voyez-vous un problème de trésorerie ou de marge avant la clôture du mois ?
+{% include components/test-rapide.html %}
 
 {% include components/cta-diagnostic.html %}
 

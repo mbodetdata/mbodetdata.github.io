@@ -21,6 +21,17 @@ cta_title: "Vos logiciels sont-ils prêts pour septembre 2027 ?"
 cta_sub: "Dites-moi avec quels outils vous facturez. Je vous dis ce qu'il manque pour que vos factures partent sans ressaisie."
 cta_label: "Faire le point"
 cta_url: "/contact/?service=interconnexion"
+test_intro: "Cochez ce qui se passe chez vous :"
+test_min: 3
+test_low: "Vous êtes plutôt en avance. Réglez le point coché avec votre expert-comptable ou votre éditeur."
+test_high: "Votre situation mérite un point rapide, tant qu'il reste du temps avant septembre 2027."
+test_label: "Faire le point en 30 minutes"
+test_items:
+  - "Je ne sais pas avec certitude par quelle plateforme agréée je reçois mes factures fournisseurs."
+  - "Mes factures reçues sont encore ressaisies ou téléchargées à la main pour la comptabilité."
+  - "Le SIREN de mes clients professionnels n'est pas toujours renseigné dans mon outil de facturation."
+  - "Mes devis, mes fiches clients et mes factures sont dans des outils qui ne communiquent pas."
+  - "Une seule personne sait comment les informations passent d'un outil à l'autre."
 ---
 
 *Article mis à jour le 1er octobre 2026, un mois après l'entrée en vigueur de l'obligation de réception.*
@@ -117,15 +128,7 @@ C'est exactement le genre de situation que [les données bien structurées perme
 
 ## Test rapide : êtes-vous prêt pour septembre 2027 ?
 
-Si vous répondez oui à au moins 3 de ces questions, votre situation mérite un point rapide, tant que vous avez encore le temps :
-
-1. Vous ne savez pas avec certitude par quelle plateforme agréée vous recevez vos factures fournisseurs ?
-2. Vos factures reçues sont-elles encore ressaisies ou téléchargées manuellement en comptabilité ?
-3. Le SIREN de vos clients professionnels n'est-il pas systématiquement renseigné dans votre outil de facturation ?
-4. Vos devis, vos fiches clients et vos factures vivent-ils dans des outils différents qui ne se synchronisent pas ?
-5. Une seule personne dans l'équipe "sait" comment les données passent d'un outil à l'autre ?
-
-**3 oui ou plus ?** [Prenons 30 minutes ensemble](/score-maturite-data/){: .btn-inline} c'est gratuit, et ça vous évitera de mauvaises surprises à l'été 2027.
+{% include components/test-rapide.html %}
 
 ## Quand se faire accompagner ?
 

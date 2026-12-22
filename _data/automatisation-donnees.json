@@ -90,15 +90,33 @@
     "groups": [
       {
         "label": "Pour préparer les données",
-        "items": ["Talend", "Talaxie", "Python", "SQL", "Power Query"]
+        "items": [
+          "Talend",
+          "Talaxie",
+          "Python",
+          "SQL",
+          "Power Query"
+        ]
       },
       {
         "label": "Pour enchaîner les étapes",
-        "items": ["n8n", "Power Automate", "Node-RED", "Tâches planifiées"]
+        "items": [
+          "n8n",
+          "Power Automate",
+          "Node-RED",
+          "Tâches planifiées"
+        ]
       },
       {
         "label": "Pour recevoir et envoyer",
-        "items": ["API REST", "Webhook", "FTP / SFTP", "E-mail", "Excel", "CSV"]
+        "items": [
+          "API REST",
+          "Webhook",
+          "FTP / SFTP",
+          "E-mail",
+          "Excel",
+          "CSV"
+        ]
       }
     ],
     "note": "Il arrive qu'une fonction native de votre logiciel fasse déjà le travail, ou qu'un export programmé suffise. Quand c'est le cas, je vous le dis : ça ne me fait pas de mission, mais ça vous fait une dépendance de moins."
@@ -142,6 +160,10 @@
   "faq": {
     "title": "Questions fréquentes",
     "items": [
+      {
+        "q": "Quelles tâches peut-on automatiser dans une PME ?",
+        "a": "Celles qui reviennent souvent et suivent toujours les mêmes règles : récupérer des exports, regrouper des fichiers, créer des brouillons de facture, relancer des devis, envoyer un rapport à heure fixe, recopier des contacts dans un logiciel. En revanche, une tâche qui demande un vrai jugement reste chez vous : l'automatisation la prépare, vous décidez."
+      },
       {
         "q": "Faut-il automatiser dès maintenant ?",
         "a": "Pas forcément. Un processus qui change encore tous les mois n'est pas prêt à être figé dans un traitement. En revanche, une manipulation stable depuis un an et répétée chaque semaine est mûre : le calcul est vite fait entre le temps qu'elle coûte et ce qu'elle coûterait à automatiser."

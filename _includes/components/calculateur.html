@@ -1,0 +1,25 @@
+{% comment %}
+  Calculateur : ce que coûte une tâche répétitive sur un an.
+  Usage : {% include components/calculateur.html level=2 %}  (level : niveau du titre, 3 par défaut)
+  Base de calcul : 5 jours par semaine, 48 semaines ou 12 mois travaillés, comme dans l'article.
+  Rien n'est envoyé : tout se calcule dans la page. Sans JavaScript, l'exemple reste lisible.
+{% endcomment %}{% assign lvl = include.level | default: 3 %}<div class="calc-box" data-calc>
+<h{{ lvl }} class="calc-box__title no_toc">Calculez ce que vous coûte une tâche</h{{ lvl }}>
+<p class="calc-box__sub">Pensez à une tâche que vous refaites souvent : recopier des commandes, préparer un rapport, relancer des clients.</p>
+<div class="calc-box__grid">
+<div class="calc-box__fields">
+<label class="calc-box__field"><span>Durée à chaque fois, en minutes</span><input type="number" inputmode="numeric" min="1" max="600" value="60" data-calc-min></label>
+<label class="calc-box__field"><span>À quel rythme ?</span><select data-calc-freq><option value="240">Chaque jour travaillé</option><option value="480">Deux fois par jour</option><option value="96">Deux fois par semaine</option><option value="48">Chaque semaine</option><option value="12">Chaque mois</option></select></label>
+<label class="calc-box__field"><span>Combien de personnes la font ?</span><input type="number" inputmode="numeric" min="1" max="200" value="1" data-calc-pers></label>
+<label class="calc-box__field"><span>Coût d'une heure de travail, en euros</span><input type="number" inputmode="numeric" min="10" max="300" value="25" data-calc-cost><small>Charges comprises. Souvent entre 25 et 50 € en PME.</small></label>
+</div>
+<div class="calc-box__out" aria-live="polite">
+<p class="calc-box__label">Sur un an, cette tâche vous prend</p>
+<p class="calc-box__big"><span data-calc-hours>240</span> heures</p>
+<p class="calc-box__label">et vous coûte</p>
+<p class="calc-box__big calc-box__big--money"><span data-calc-euros>6 000</span> €</p>
+<p class="calc-box__note" data-calc-note>Soit environ 7 semaines de travail à 35 heures.</p>
+<a class="btn btn-gold calc-box__btn" href="{{ '/contact/?service=automatisations' | relative_url }}" data-track="cta-calculateur" data-calc-link>Voir si elle peut se faire toute seule</a>
+</div>
+</div>
+</div>

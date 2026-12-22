@@ -89,15 +89,33 @@
     "groups": [
       {
         "label": "Préparation des données",
-        "items": ["Talend", "Talaxie", "Power Query", "SQL", "Python"]
+        "items": [
+          "Talend",
+          "Talaxie",
+          "Power Query",
+          "SQL",
+          "Python"
+        ]
       },
       {
         "label": "Affichage des chiffres",
-        "items": ["Power BI", "Looker Studio", "Metabase", "Excel"]
+        "items": [
+          "Power BI",
+          "Looker Studio",
+          "Metabase",
+          "Excel"
+        ]
       },
       {
         "label": "Sources courantes",
-        "items": ["ERP", "CRM", "Caisse", "Comptabilité", "API", "Fichiers CSV"]
+        "items": [
+          "ERP",
+          "CRM",
+          "Caisse",
+          "Comptabilité",
+          "API",
+          "Fichiers CSV"
+        ]
       }
     ],
     "note": "Si un classeur Excel bien construit et alimenté automatiquement répond à votre besoin, je vous le dirai plutôt que de vous faire payer une licence de plus."
@@ -144,6 +162,14 @@
       {
         "q": "Power BI ou Excel : lequel choisir ?",
         "a": "Cela dépend surtout du nombre de sources à croiser et du nombre de personnes qui consultent. Excel reste très bien pour un besoin isolé et une poignée d'utilisateurs. Power BI prend l'avantage dès qu'il faut croiser plusieurs sources, rafraîchir automatiquement et diffuser à plusieurs personnes avec des droits différents."
+      },
+      {
+        "q": "Un outil sur mesure est-il réservé aux grandes entreprises ?",
+        "a": "Non. Pour une PME, « sur mesure » veut dire quelques chiffres choisis avec vous, branchés sur vos logiciels, dans un outil du marché comme Power BI, Looker Studio ou Metabase. On ne développe pas un logiciel : on règle un outil existant pour qu'il réponde à vos questions."
+      },
+      {
+        "q": "Peut-on suivre sa marge en temps réel ?",
+        "a": "Oui, à condition que les coûts soient enregistrés quelque part au fil de l'eau : achats, heures passées, frais. Le chiffre d'affaires se suit facilement au jour le jour. Pour la marge, on commence par vérifier d'où viennent les coûts. Une mise à jour chaque matin suffit souvent pour réagir à temps."
       },
       {
         "q": "Vous êtes intégrateur ou revendeur Power BI ?",

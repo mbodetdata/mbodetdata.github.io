@@ -12,7 +12,7 @@ image: "/assets/img/blog/15-automatiser-ses-reportings-guide-pratique/logo_1024.
 active: true
 parent_category: data
 category_label: "Automatisation"
-last_modified_at: 2026-10-01
+last_modified_at: 2026-12-22
 category: "Automatisation"
 read_time: "10 min"
 image_alt: "Automatisation des reportings dans une PME"
@@ -24,9 +24,20 @@ cta_title: "Quel rapport vous prend le plus de temps ?"
 cta_sub: "Montrez-moi celui que vous préparez à la main. Je vous dis comment le recevoir tout prêt."
 cta_label: "Parler de mon rapport"
 cta_url: "/contact/?service=automatisations"
+test_intro: "Pensez à un rapport précis, puis cochez :"
+test_min: 3
+test_low: "Ce rapport peut rester manuel. Refaites le test avec celui qui vous agace le plus."
+test_high: "Ce rapport est un bon candidat, l'automatiser a de fortes chances d'être rentable."
+test_label: "Parler de ce rapport"
+test_items:
+  - "Il est préparé chaque semaine ou chaque mois, toujours de la même façon."
+  - "Sa préparation prend plus d'une heure."
+  - "Il faut copier des données depuis plusieurs fichiers ou logiciels."
+  - "Une seule personne sait le préparer."
+  - "J'ai déjà découvert une erreur après l'avoir envoyé."
 ---
 
-*Article mis à jour le 1er octobre 2026 : calcul du temps perdu, exemples réels, outils d'automatisation actuels et FAQ.*
+*Article mis à jour le 22 décembre 2026 : un test pour savoir quel rapport automatiser en premier.*
 {: .post-maj}
 
 Chaque lundi matin, des milliers de responsables dans des PME françaises font la même chose : ils ouvrent plusieurs fichiers Excel, copient des chiffres d'un tableau à l'autre, relancent des formules qui n'ont pas marché, et passent 2 à 4 heures à préparer un reporting qui aurait pu se faire automatiquement.
@@ -120,13 +131,7 @@ Une automatisation que vous seul savez faire fonctionner tombe en panne dès que
 
 ## Test rapide : votre reporting mérite-t-il d'être automatisé ?
 
-Si vous répondez oui à au moins 3 de ces questions, l'automatisation sera rentable :
-
-1. Le même rapport est-il préparé chaque semaine ou chaque mois, de la même façon ?
-2. Sa préparation prend-elle plus d'une heure ?
-3. Faut-il copier des données depuis plusieurs fichiers ou logiciels ?
-4. Une seule personne sait-elle le préparer ?
-5. Vous est-il déjà arrivé de découvrir une erreur après l'avoir diffusé ?
+{% include components/test-rapide.html %}
 
 {% include components/cta-diagnostic.html %}
 

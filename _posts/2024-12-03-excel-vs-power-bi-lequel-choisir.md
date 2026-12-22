@@ -12,7 +12,7 @@ image: "/assets/img/blog/16-excel-vs-power-bi-lequel-choisir/logo_1024.webp"
 active: true
 parent_category: data
 category_label: "Outils"
-last_modified_at: 2026-10-01
+last_modified_at: 2026-12-22
 category: "Outils"
 read_time: "8 min"
 image_alt: "Comparaison Excel et Power BI pour une PME"
@@ -24,9 +24,21 @@ cta_title: "Rester sur Excel ou passer à Power BI ?"
 cta_sub: "Montrez-moi votre fichier actuel. Si Excel suffit, je vous le dis."
 cta_label: "Avoir un avis"
 cta_url: "/contact/?service=reporting"
+test_intro: "Cochez ce qui se passe chez vous :"
+test_min: 3
+test_low: "Restez sur Excel. Une mise en ordre, ou une mise à jour automatique du fichier, suffira sans doute."
+test_high: "Excel vous coûte probablement plus qu'il ne vous aide. Un outil comme Power BI mérite d'être étudié."
+test_label: "Avoir un avis sur mon fichier"
+test_items:
+  - "Préparer les chiffres me prend plus de temps que les lire."
+  - "Mes données viennent d'au moins trois logiciels ou fichiers différents."
+  - "Le fichier est lent, ou il plante."
+  - "Il existe plusieurs versions du « bon » fichier."
+  - "Plusieurs personnes consultent les chiffres, et chacune ne devrait voir que les siens."
+  - "Une seule personne sait comment le fichier fonctionne."
 ---
 
-*Article mis à jour le 1er octobre 2026 : tarifs actualisés, signes d'alerte, coût réel et étapes pour passer d'Excel à Power BI.*
+*Article mis à jour le 22 décembre 2026 : un test pour savoir si Excel vous suffit encore, et un calcul complet du coût sur un an.*
 {: .post-maj}
 
 "Est-ce que je dois passer à Power BI ?" C'est probablement la question qu'on me pose le plus souvent. Et ma réponse n'est jamais "oui" ou "non". Elle est toujours : **ça dépend.**
@@ -54,12 +66,16 @@ Passer à Power BI n'est pas une question de taille d'entreprise. C'est une ques
 
 1. **Vous passez plus de temps à préparer les chiffres qu'à les lire.** Exports, copier-coller, mise en forme : chaque début de mois, la même demi-journée disparaît.
 2. **Vos données viennent de plusieurs logiciels.** Gestion commerciale, comptabilité, CRM, caisse : croiser tout ça dans Excel, c'est possible, mais chaque mise à jour devient une opération à risque.
-3. **Le fichier ralentit, plante ou dépasse les limites.** Une feuille Excel s'arrête à 1 048 576 lignes [2]. Bien avant ça, les formules en cascade rendent le classeur pénible à ouvrir.
+3. **Le fichier ralentit, plante ou dépasse les limites.** Une feuille Excel s'arrête à 1 048 576 lignes [2]. Bien avant ça, les formules en cascade rendent le classeur pénible à ouvrir.
 4. **Il existe plusieurs versions du "bon" fichier.** "Tableau_CA_v3_final_OK.xlsx" circule par mail, et personne ne sait plus laquelle est à jour.
 5. **Plusieurs personnes doivent voir les mêmes chiffres, mais pas tous les chiffres.** Le commercial ne doit voir que son secteur, le dirigeant doit tout voir. Dans Excel, ça veut dire autant de fichiers que de personnes.
 6. **Une seule personne sait comment le fichier fonctionne.** Les formules sont dans sa tête. Quand elle est en congés, il n'y a plus de reporting.
 
 Ce sont exactement les situations qu'on retrouve derrière [les tâches répétitives qui coûtent des heures chaque semaine](/blog/heures-perdues-taches-repetitives/).
+
+## Test rapide : Excel vous suffit-il encore ?
+
+{% include components/test-rapide.html %}
 
 ## Ce que Power BI apporte de différent
 
@@ -82,9 +98,9 @@ Power BI n'est pas "un meilleur Excel". Ce sont deux outils différents qui rép
 | Critère | Excel | Power BI |
 |---|---|---|
 | Courbe d'apprentissage | Faible (si déjà connu) | Modérée |
-| Coût | Inclus dans Microsoft 365 | Desktop gratuit, Pro à 12,10 € HT/mois/utilisateur [1] |
+| Coût | Inclus dans Microsoft 365 | Desktop gratuit, Pro à 12,10 € HT/mois/utilisateur [1] |
 | Collaboration | Limitée (fichiers partagés) | Native (rapports en ligne) |
-| Volume de données | 1 048 576 lignes par feuille | Plusieurs millions de lignes |
+| Volume de données | 1 048 576 lignes par feuille | Plusieurs millions de lignes |
 | Droits par utilisateur | Non (un fichier par personne) | Oui |
 | Visualisations | Correctes | Excellentes |
 | Flexibilité de calcul | Excellente | Bonne |
@@ -94,16 +110,26 @@ Power BI n'est pas "un meilleur Excel". Ce sont deux outils différents qui rép
 
 C'est la question qui suit toujours. Il y a deux parties : les licences, et le projet.
 
-**Les licences.** Power BI Desktop, l'outil qui sert à construire les rapports, est gratuit. Mais dès que vous voulez **partager** un rapport en ligne, chaque personne qui le crée ou le consulte a besoin d'une licence payante : 12,10 € HT par mois et par utilisateur pour Power BI Pro, depuis la hausse de tarifs d'avril 2025 [1]. Pour une PME où cinq personnes consultent les chiffres, comptez donc environ 60 € HT par mois. Et si votre entreprise a déjà un abonnement Microsoft 365 E5, Power BI Pro est inclus : vérifiez avant d'acheter.
+**Les licences.** Power BI Desktop, l'outil qui sert à construire les rapports, est gratuit. Mais dès que vous voulez **partager** un rapport en ligne, chaque personne qui le crée ou le consulte a besoin d'une licence payante : 12,10 € HT par mois et par utilisateur pour Power BI Pro, depuis la hausse de tarifs d'avril 2025 [1]. Pour une PME où cinq personnes consultent les chiffres, comptez donc environ 60 € HT par mois. Et si votre entreprise a déjà un abonnement Microsoft 365 E5, Power BI Pro est inclus : vérifiez avant d'acheter.
 
 **Le projet.** C'est là que se joue l'essentiel du budget. Un tableau de bord ne se résume pas à des graphiques : il faut aller chercher les données dans vos logiciels, les nettoyer, poser des règles de calcul que tout le monde accepte, et automatiser la mise à jour. Selon le nombre de sources et leur état, c'est quelques jours à quelques semaines de travail.
+
+**Le calcul à faire avant de décider.** Comparez ce que coûte Power BI sur un an à ce que vous coûte le fichier actuel :
+
+| Sur un an | Rester sur le fichier actuel | Passer à Power BI |
+|---|---|---|
+| Licences, pour 5 personnes | 0 € de plus | Environ 730 € HT (5 × 12,10 € × 12 mois) |
+| Préparation des chiffres | Exemple : 3 h par semaine à 35 €, soit environ 5 000 € | Presque rien une fois la mise à jour automatisée |
+| Mise en place | 0 € | De quelques jours à quelques semaines de travail, une seule fois |
+
+Avec trois heures par semaine, le projet se défend. Avec vingt minutes, gardez votre fichier. Remplacez ces trois heures par les vôtres : c'est ce chiffre qui décide, pas la liste des fonctions.
 
 J'ai vu des entreprises dépenser des milliers d'euros en Power BI alors qu'un Excel mieux organisé aurait suffi. Et j'ai vu des entreprises s'acharner sur Excel alors que Power BI leur aurait économisé des dizaines d'heures par mois. Les deux erreurs coûtent cher.
 
 ## Ma recommandation selon votre situation
 
 **Restez sur Excel si :**
-- Vous avez moins de 50 000 lignes de données
+- Vous avez moins de 50 000 lignes de données
 - Vous êtes le seul à utiliser les rapports
 - Votre équipe est déjà à l'aise avec Excel
 - Vous n'avez pas besoin de données mises à jour en continu
@@ -144,7 +170,7 @@ Ne changez pas d'outil parce que "Power BI c'est mieux". Changez d'outil parce q
 
 - **Excel n'est pas le problème** : un Excel bien structuré et alimenté automatiquement suffit à beaucoup de PME.
 - **Power BI devient utile** quand les sources se multiplient, que plusieurs personnes consultent, et que la mise à jour manuelle coûte des heures.
-- **Le coût des licences est faible** (12,10 € HT par utilisateur et par mois pour partager). L'essentiel du budget, c'est la préparation des données.
+- **Le coût des licences est faible** (12,10 € HT par utilisateur et par mois pour partager). L'essentiel du budget, c'est la préparation des données.
 - **Passer d'Excel à Power BI se fait progressivement** : on commence sur vos fichiers existants, on remonte vers les logiciels sources ensuite.
 
 ## FAQ
@@ -155,7 +181,7 @@ Non. Dans la plupart des PME, les deux cohabitent : Power BI pour les tableaux d
 
 ### Power BI est-il gratuit ?
 
-En partie. Power BI Desktop, qui sert à construire les rapports, est gratuit. Mais pour partager un rapport en ligne avec d'autres personnes, chacune doit avoir une licence payante, Power BI Pro dans la plupart des cas (12,10 € HT par mois et par utilisateur) [1].
+En partie. Power BI Desktop, qui sert à construire les rapports, est gratuit. Mais pour partager un rapport en ligne avec d'autres personnes, chacune doit avoir une licence payante, Power BI Pro dans la plupart des cas (12,10 € HT par mois et par utilisateur) [1].
 
 ### Faut-il savoir programmer pour utiliser Power BI ?
 
@@ -171,6 +197,6 @@ C'est normal, et c'est même le cas le plus fréquent. La question "quel outil ?
 
 ## Sources
 
-[1] [Power BI Formation – Prix Power BI 2026 : licences et tarifs officiels](https://www.powerbi-formation.com/post/prix-power-bi) Power BI Pro à 12,10 € HT et Premium Per User à 20,80 € HT par utilisateur et par mois, hausse d'avril 2025, licence payante requise pour partager. Tarifs à confirmer sur la [page officielle Microsoft](https://www.microsoft.com/fr-fr/power-platform/products/power-bi/pricing) avant de budgéter.
+[1] [Power BI Formation – Prix Power BI 2026 : licences et tarifs officiels](https://www.powerbi-formation.com/post/prix-power-bi) Power BI Pro à 12,10 € HT et Premium Per User à 20,80 € HT par utilisateur et par mois, hausse d'avril 2025, licence payante requise pour partager. Tarifs à confirmer sur la [page officielle Microsoft](https://www.microsoft.com/fr-fr/power-platform/products/power-bi/pricing) avant de budgéter.
 
-[2] [Microsoft – Spécifications et limites d'Excel](https://support.microsoft.com/fr-fr/office/sp%C3%A9cifications-et-limites-de-microsoft-excel-1672b34d-7043-467e-8e27-269d656771c3) Une feuille de calcul est limitée à 1 048 576 lignes.
+[2] [Microsoft – Spécifications et limites d'Excel](https://support.microsoft.com/fr-fr/office/sp%C3%A9cifications-et-limites-de-microsoft-excel-1672b34d-7043-467e-8e27-269d656771c3) Une feuille de calcul est limitée à 1 048 576 lignes.

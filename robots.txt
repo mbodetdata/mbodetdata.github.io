@@ -1,32 +1,5 @@
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-# Crawlers IA pour la recherche — autorisés (citabilité et visibilité dans les réponses IA)
-User-agent: GPTBot
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: GoogleOther
-Allow: /
-
-# Bots d'entraînement uniquement — bloqués
-User-agent: CCBot
-Disallow: /
-
-User-agent: anthropic-ai
-Disallow: /
-
+# Tous les moteurs de recherche et assistants IA sont les bienvenus
+# (Google, Bing, ChatGPT, Claude, Perplexity, Mistral...).
 User-agent: *
 Allow: /
 

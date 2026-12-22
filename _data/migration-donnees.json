@@ -89,15 +89,34 @@
     "groups": [
       {
         "label": "Pour extraire et remettre en forme",
-        "items": ["Talend", "Talaxie", "SQL", "Python", "Scripts sur mesure"]
+        "items": [
+          "Talend",
+          "Talaxie",
+          "SQL",
+          "Python",
+          "Scripts sur mesure"
+        ]
       },
       {
         "label": "Bases et fichiers repris",
-        "items": ["Oracle", "MySQL", "PostgreSQL", "MongoDB", "CSV", "XML", "JSON"]
+        "items": [
+          "Oracle",
+          "MySQL",
+          "PostgreSQL",
+          "MongoDB",
+          "CSV",
+          "XML",
+          "JSON"
+        ]
       },
       {
         "label": "Pour charger dans le nouvel outil",
-        "items": ["API REST", "Imports natifs", "Connecteurs éditeur", "EDI"]
+        "items": [
+          "API REST",
+          "Imports natifs",
+          "Connecteurs éditeur",
+          "EDI"
+        ]
       }
     ],
     "note": "L'éditeur de votre nouvel outil propose souvent une reprise standard. Quand elle suffit, je vous le dis. Mon travail commence là où elle s'arrête : les champs personnalisés, l'historique complet, et tout ce qui n'entre pas dans son modèle d'import."
@@ -144,6 +163,10 @@
       {
         "q": "Combien de temps dure une migration ?",
         "a": "De quelques jours pour une reprise simple à plusieurs semaines quand les modèles de données diffèrent beaucoup ou que l'historique est volumineux. Ce qui allonge le délai, ce n'est presque jamais le transfert lui-même : ce sont les décisions à prendre sur les cas particuliers."
+      },
+      {
+        "q": "Que peut-on récupérer d'un ancien logiciel ?",
+        "a": "En général, tout ce que le logiciel sait exporter : clients, fournisseurs, articles, devis, factures, historique. Le reste dépend de l'accès à sa base de données. C'est pour cela que je commence par un inventaire : vous savez ce qui sera repris, ce qui sera archivé et ce qui ne vaut pas la peine de l'être."
       },
       {
         "q": "Peut-on continuer à travailler pendant la migration ?",
