@@ -93,6 +93,7 @@ exclude:
   # Sources : seules les versions .min sont servies (scripts/build-assets.mjs)
   - assets/css/main.css
   - assets/js/main.js
+  - assets/js/demo.js
 
 # Defaults
 defaults:

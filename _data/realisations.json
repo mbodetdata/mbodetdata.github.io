@@ -18,6 +18,47 @@
   ],
   "projects": [
     {
+      "id": "regie-de-l-eau-bordeaux",
+      "title": "Régie de l'eau de Bordeaux • Demandes de travaux",
+      "client": "Régie de l'eau de Bordeaux",
+      "sector": "Service de l'eau",
+      "category": "Automatisation",
+      "tags": [
+        "Power Apps",
+        "Power Automate",
+        "SharePoint"
+      ],
+      "featured": false,
+      "image": null,
+      "image_alt": "Parcours d'une demande de travaux à la Régie de l'eau de Bordeaux, avant et après l'application",
+      "results": [
+        {
+          "value": "Une seule saisie",
+          "label": "sur le terrain, photos comprises"
+        },
+        {
+          "value": "Un clic",
+          "label": "pour envoyer les demandes d'AET et d'AC"
+        },
+        {
+          "value": "Autonomie",
+          "label": "l'équipe fait évoluer l'outil sans moi"
+        }
+      ],
+      "quote": null,
+      "quote_author": null,
+      "tools": [
+        "Power Apps",
+        "Power Automate",
+        "SharePoint",
+        "Power BI"
+      ],
+      "location": null,
+      "challenge": "Une feuille papier part du chantier, puis elle est recopiée au bureau dans plusieurs outils et suivie par email.",
+      "solution": "Une application mobile, utilisable sur le chantier comme au bureau, intégrée à Microsoft 365. Les informations et les photos sont rangées dans SharePoint, accessibles aux personnes qui en ont le droit.",
+      "en_cours": true
+    },
+    {
       "id": "fonroche-formation-power-bi",
       "title": "Fonroche Lighting • Formation Power BI",
       "client": "Fonroche Lighting",
@@ -56,45 +97,6 @@
       "featured": true,
       "image": null,
       "image_alt": "Formation Power BI de 21 heures pour l'équipe Fonroche Lighting"
-    },
-    {
-      "id": "regie-de-l-eau-demandes-travaux",
-      "title": "Régie de l'eau • Demandes de travaux",
-      "client": "Régie de l'eau",
-      "sector": "Service de l'eau",
-      "category": "Automatisation",
-      "tags": [
-        "Power Apps",
-        "Power Automate",
-        "Power BI"
-      ],
-      "featured": false,
-      "image": null,
-      "image_alt": "Application de suivi des demandes de travaux pour la Régie de l'eau",
-      "results": [
-        {
-          "value": "Une application",
-          "label": "pour traiter les demandes de travaux"
-        },
-        {
-          "value": "Moins d'administratif",
-          "label": "les étapes répétitives sont automatisées"
-        },
-        {
-          "value": "Une vue d'ensemble",
-          "label": "sur l'activité, dans Power BI"
-        }
-      ],
-      "quote": null,
-      "quote_author": null,
-      "tools": [
-        "Power Apps",
-        "Power Automate",
-        "Power BI"
-      ],
-      "location": null,
-      "challenge": "Des demandes à traiter avant des travaux, et une gestion administrative qui prend du temps à l'équipe.",
-      "solution": "Une application pour traiter les demandes, des étapes qui s'enchaînent seules et un tableau de bord pour suivre l'ensemble. Le tout avec les outils Microsoft."
     },
     {
       "id": "uba-data-automation",

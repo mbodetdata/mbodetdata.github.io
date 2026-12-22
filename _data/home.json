@@ -22,6 +22,13 @@
     "subtitle": "Quatre entreprises que j'accompagne ou que j'ai accompagnées.",
     "items": [
       {
+        "client": "Régie de l'eau de Bordeaux",
+        "tag": "En cours",
+        "before": "Une feuille papier sur le chantier, recopiée au bureau dans plusieurs outils.",
+        "after": "Une seule saisie, sur smartphone. Les demandes partent en un clic.",
+        "link_url": "/portfolio/regie-de-l-eau-bordeaux.html"
+      },
+      {
         "client": "Declic Serrurerie",
         "before": "Une heure par jour à recopier les interventions dans la facturation.",
         "after": "Les brouillons de facture sont prêts. Il reste quinze minutes de vérification.",
@@ -32,12 +39,6 @@
         "before": "Cinq magasins, cinq fichiers de caisse à regrouper pour la comptabilité.",
         "after": "Chaque jour, un seul fichier prêt pour la comptabilité arrive par email.",
         "link_url": "/portfolio/velos-du-bassin-consolidation-caisses.html"
-      },
-      {
-        "client": "UBA",
-        "before": "Des chiffres financiers dispersés entre plusieurs outils et fichiers.",
-        "after": "Ils sont réunis au même endroit, sans double saisie, avec une vue claire de la trésorerie.",
-        "link_url": "/portfolio/uba-data-automation.html"
       },
       {
         "client": "Fonroche Lighting",
@@ -95,9 +96,9 @@
         "url": "/blog/automatisation-pme-bon-moment/"
       },
       {
-        "question": "Un modèle de tableau de bord à télécharger ?",
-        "answer": "Trois fichiers Excel gratuits : finance, RH, chantier.",
-        "url": "/modeles-excel/"
+        "question": "À quoi ressemble un bon tableau de bord ?",
+        "answer": "Un exemple à essayer, sans rien installer.",
+        "url": "/exemple-tableau-de-bord/"
       }
     ]
   },
@@ -139,18 +140,20 @@
     "title": "Mon entreprise, sur un seul écran",
     "text": "Factures, heures, affaires et banque : quatre outils différents, réunis chaque matin sans que je recopie rien. Et le lundi à 7 h, l'essentiel m'attend par email.",
     "link_url": "/portfolio/pilotage-bm-data.html",
-    "link_label": "Voir comment ça marche",
+    "link_label": "Voir comment ça marche chez moi",
     "image": "/assets/img/pilotage/tableau-de-bord-synthese.webp",
     "image_small": "/assets/img/pilotage/tableau-de-bord-synthese-800.webp",
     "alt": "Tableau de bord de BM Data : solde, trésorerie prévue sur 12 mois et état des projets. Chiffres fictifs.",
-    "note": "Chiffres fictifs."
+    "note": "Chiffres fictifs.",
+    "try_url": "/exemple-tableau-de-bord/",
+    "try_label": "Essayer un exemple"
   },
   "refs": {
     "title": "Ils m'ont fait confiance",
     "items": [
       {
-        "name": "Régie de l'eau",
-        "url": "/portfolio/regie-de-l-eau-demandes-travaux.html"
+        "name": "Régie de l'eau de Bordeaux",
+        "url": "/portfolio/regie-de-l-eau-bordeaux.html"
       },
       {
         "name": "Fonroche Lighting",

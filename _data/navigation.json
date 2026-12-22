@@ -23,7 +23,7 @@
       "children": [
         { "label": "24 exemples à automatiser", "desc": "Trouvez la phrase qui vous ressemble",     "url": "/exemples-automatisation/" },
         { "label": "Articles et guides",   "desc": "Des réponses simples, classées par sujet",       "url": "/blog/" },
-        { "label": "Modèles Excel gratuits", "desc": "Finance, RH, suivi de chantier",              "url": "/modeles-excel/" },
+        { "label": "Essayer un tableau de bord", "desc": "Un exemple à manipuler, sans rien installer", "url": "/exemple-tableau-de-bord/" },
         { "label": "Questions fréquentes", "desc": "Prix, délais, déroulement, sécurité",            "url": "/faq/" }
       ]
     },
@@ -46,7 +46,7 @@
     { "label": "Blog",                       "url": "/blog/" },
     { "label": "Témoignages",               "url": "/temoignages/" },
     { "label": "Exemples d'automatisation",  "url": "/exemples-automatisation/" },
-    { "label": "Modèles Excel gratuits",     "url": "/modeles-excel/" },
+    { "label": "Essayer un tableau de bord", "url": "/exemple-tableau-de-bord/" },
     { "label": "FAQ",                        "url": "/faq/" },
     { "label": "Diagnostic gratuit",           "url": "/score-maturite-data/" },
     { "label": "Contact",                    "url": "/contact/" },

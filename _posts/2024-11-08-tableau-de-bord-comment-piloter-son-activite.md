@@ -152,7 +152,7 @@ Si vous partez de zéro, voici une base qui convient à la majorité des PME :
 
 Cinq chiffres, mis à jour automatiquement, consultés chaque lundi matin. Vous ajouterez le reste quand ces cinq-là seront devenus un réflexe.
 
-Pour démarrer tout de suite, téléchargez le [modèle Excel de tableau de bord financier](/modeles-excel/#finance), gratuit et sans email à donner. Et si vous êtes responsable financier, la page [direction financière](/direction-financiere/) donne huit indicateurs et leur calcul.
+Pour voir ces indicateurs en action, [essayez un tableau de bord d'exemple](/exemple-tableau-de-bord/) : vous filtrez, il vous dit ce qui mérite une décision. Et si vous êtes responsable financier, la page [direction financière](/direction-financiere/) donne huit indicateurs et leur calcul.
 
 ## À quoi ça ressemble, un lundi matin
 

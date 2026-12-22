@@ -62,10 +62,10 @@ seo_title: "Automatisation et tableaux de bord pour PME à Agen | BM Data"
       <h2 id="concrete-title">{{ h.concrete.title }}</h2>
       <p>{{ h.concrete.subtitle }}</p>
     </div>
-    <div class="grid grid-duo">
+    <div class="grid grid-duo swipe">
       {% for item in h.concrete.items %}
       <div class="ba-card fade-up">
-        <p class="ba-card__client">{{ item.client }}</p>
+        <p class="ba-card__client">{{ item.client }}{% if item.tag %} <span class="ba-card__tag">{{ item.tag }}</span>{% endif %}</p>
         <p class="ba-card__before"><span class="ba-card__label">Avant</span>{{ item.before }}</p>
         <p class="ba-card__after"><span class="ba-card__label">Après</span>{{ item.after }}</p>
         <a class="ba-card__link" href="{{ item.link_url | relative_url }}">Voir le projet<span class="sr-only"> {{ item.client }}</span>&nbsp;→</a>
@@ -84,7 +84,10 @@ seo_title: "Automatisation et tableaux de bord pour PME à Agen | BM Data"
         <span class="section-eyebrow">{{ h.own.eyebrow }}</span>
         <h2 id="own-title">{{ h.own.title }}</h2>
         <p>{{ h.own.text }}</p>
-        <a href="{{ h.own.link_url | relative_url }}" class="btn btn-outline home-own__btn">{{ h.own.link_label }}</a>
+        <div class="home-own__cta">
+          <a href="{{ h.own.try_url | relative_url }}" class="btn btn-primary" data-track="essai-tableau">{{ h.own.try_label }}</a>
+          <a href="{{ h.own.link_url | relative_url }}" class="btn btn-outline home-own__btn">{{ h.own.link_label }}</a>
+        </div>
       </div>
       <figure>
         <img src="{{ h.own.image_small | relative_url }}" srcset="{{ h.own.image_small | relative_url }} 800w, {{ h.own.image | relative_url }} 1600w" sizes="(max-width: 1024px) 92vw, 640px" alt="{{ h.own.alt }}" width="1600" height="900" loading="lazy" decoding="async">
@@ -162,7 +165,7 @@ seo_title: "Automatisation et tableaux de bord pour PME à Agen | BM Data"
       <h2 id="guides-title">{{ h.guides.title }}</h2>
       <p>{{ h.guides.subtitle }}</p>
     </div>
-    <ul class="guide-list">
+    <ul class="guide-list swipe">
       {% for item in h.guides.items %}
       <li><a class="guide-link" href="{{ item.url | relative_url }}">
         <span class="guide-link__q">{{ item.question }}</span>

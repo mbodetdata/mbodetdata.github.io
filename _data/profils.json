@@ -86,16 +86,6 @@
         "Le chiffre d'affaires à partir duquel vous gagnez de l'argent"
       ]
     ],
-    "model": {
-      "title": "Modèle Excel gratuit : tableau de bord financier",
-      "text": "Vous saisissez vos chiffres du mois, le tableau calcule la marge, la trésorerie, le délai de paiement clients et l'écart au budget. Sans macro, sans email à donner. Les chiffres présents dans le fichier sont fictifs.",
-      "file": "/assets/modeles/modele-tableau-de-bord-financier-pme.xlsx",
-      "image": "/assets/img/modeles/tableau-de-bord-financier-pme.webp",
-      "alt": "Aperçu du modèle Excel : huit indicateurs financiers avec objectif et état, puis deux graphiques sur le chiffre d'affaires et la trésorerie. Chiffres fictifs.",
-      "track": "modele-finance",
-      "w": 1200,
-      "h": 797
-    },
     "cases_title": "Des cas proches du vôtre",
     "cases_text": "Comptabilité, caisse, facturation, suivi financier : quatre clients de BM Data.",
     "cases": [
@@ -132,7 +122,12 @@
     ],
     "band_title": "Quel fichier refaites-vous chaque mois ?",
     "band_text": "Décrivez-le en deux lignes. Je vous dis s'il peut se remplir tout seul.",
-    "band_label": "Parler de mon reporting"
+    "band_label": "Parler de mon reporting",
+    "demo": {
+      "tab": "finance",
+      "title": "Essayez un tableau de bord financier",
+      "text": "Cliquez sur un mois ou changez d'agence. La phrase en vert vous dit ce qui mérite une décision."
+    }
   },
   "drh": {
     "label": "Ressources humaines",
@@ -216,16 +211,6 @@
         "Combien de temps à l'avance anticiper"
       ]
     ],
-    "model": {
-      "title": "Modèle Excel gratuit : tableau de bord RH",
-      "text": "Effectif, rotation, absentéisme, heures supplémentaires et masse salariale, calculés à partir de quelques totaux par mois. Aucun nom de salarié à saisir. Sans macro, sans email à donner. Les chiffres présents dans le fichier sont fictifs.",
-      "file": "/assets/modeles/modele-tableau-de-bord-rh-pme.xlsx",
-      "image": "/assets/img/modeles/tableau-de-bord-rh-pme.webp",
-      "alt": "Aperçu du modèle Excel : huit indicateurs RH avec objectif et état, puis deux graphiques sur les entrées, les sorties et les absences. Chiffres fictifs.",
-      "track": "modele-rh",
-      "w": 1200,
-      "h": 759
-    },
     "cases_title": "Le même mécanisme, déjà en place ailleurs",
     "cases_text": "Ces projets ne viennent pas d'un service RH. Le travail est pourtant le même : réunir plusieurs sources, supprimer la recopie, signaler les écarts.",
     "cases": [
@@ -258,7 +243,12 @@
     ],
     "band_title": "Quelle information recopiez-vous chaque mois ?",
     "band_text": "Dites-moi d'où elle part et où elle arrive. Je vous dis si on peut supprimer l'étape.",
-    "band_label": "Parler de mes données RH"
+    "band_label": "Parler de mes données RH",
+    "demo": {
+      "tab": "rh",
+      "title": "Essayez un tableau de bord RH",
+      "text": "Commencez par choisir l'agence Sud : la moyenne cachait un problème."
+    }
   },
   "eti": {
     "label": "ETI et grandes structures",
@@ -280,9 +270,9 @@
         "link": "Relier les logiciels"
       },
       {
-        "before": "Une demande interne passe par quatre personnes et dix emails.",
-        "after": "Une application la reçoit, prévient la bonne personne et garde la trace de chaque étape.",
-        "url": "/portfolio/regie-de-l-eau-demandes-travaux.html",
+        "before": "Une feuille papier part du terrain, puis quelqu'un la recopie dans trois outils.",
+        "after": "La saisie se fait sur le smartphone, photos comprises. Le bureau reçoit tout, déjà rangé.",
+        "url": "/portfolio/regie-de-l-eau-bordeaux.html",
         "link": "Voir le cas de la Régie de l'eau"
       },
       {
@@ -352,7 +342,7 @@
     "cases_title": "Des projets dans de grandes structures",
     "cases_text": "Les projets marqués « Avant BM Data » ont été réalisés en tant que salarié.",
     "cases": [
-      "regie-de-l-eau-demandes-travaux",
+      "regie-de-l-eau-bordeaux",
       "edi-wms-izypro",
       "edi-wms-reflex",
       "eiffage-migration-medicale"

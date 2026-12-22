@@ -1,0 +1,56 @@
+{
+  "subtitle": "Cliquez sur un mois, changez d'agence. Tout se met à jour, et une phrase vous dit ce qui mérite une décision. Rien à installer.",
+  "note": "Exemple fait pour le site, avec une entreprise et des chiffres fictifs. Pour mes clients, je construis ces tableaux dans Power BI, sur leurs propres données.",
+  "views": [
+    {
+      "title": "Direction",
+      "text": "Vais-je manquer d'argent, et quand ? Les ventes, la marge, la banque et les factures en retard.",
+      "url": "/direction-financiere/",
+      "link": "Les huit chiffres d'un DAF"
+    },
+    {
+      "title": "Équipe",
+      "text": "Mon équipe est-elle trop courte ? L'effectif, les absences et les heures supplémentaires.",
+      "url": "/ressources-humaines/",
+      "link": "Les chiffres utiles en RH"
+    },
+    {
+      "title": "Chantiers",
+      "text": "Lequel est en train de me coûter de l'argent ? La marge prévue face à la marge estimée.",
+      "url": "/blog/tableau-de-bord-et-pilotage-temps-reel/",
+      "link": "Suivre son activité en direct"
+    }
+  ],
+  "how": [
+    {
+      "title": "Je lis vos logiciels",
+      "text": "Facturation, comptabilité, planning, fichiers Excel : vous continuez à travailler comme avant."
+    },
+    {
+      "title": "Je pose une seule règle",
+      "text": "Une marge se calcule d'une seule façon. Tout le monde lit donc le même chiffre."
+    },
+    {
+      "title": "Vous ouvrez, c'est à jour",
+      "text": "Sur ordinateur ou téléphone. Chacun ne voit que ce qui le concerne."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Est-ce un vrai tableau Power BI ?",
+      "a": "Non. C'est une version légère, écrite pour s'ouvrir tout de suite dans votre navigateur. Le principe est le même que dans Power BI : on clique, et toute la page se filtre."
+    },
+    {
+      "q": "Peut-on faire la même chose dans Excel ?",
+      "a": "En partie. Excel suffit pour une personne et une seule source. Power BI devient utile quand les chiffres viennent de plusieurs logiciels ou que plusieurs personnes les consultent. Le comparatif <a href=\"/blog/excel-vs-power-bi-lequel-choisir/\">Excel ou Power BI</a> vous aide à choisir."
+    },
+    {
+      "q": "Quels chiffres mettre dans son tableau de bord ?",
+      "a": "Ceux qui déclenchent une décision. Cinq suffisent pour commencer. Le guide <a href=\"/blog/tableau-de-bord-comment-piloter-son-activite/\">quels indicateurs suivre</a> vous aide à les choisir."
+    },
+    {
+      "q": "Faut-il des données parfaites pour démarrer ?",
+      "a": "Non. On commence avec ce que vous avez, et le tableau montre vite ce qui manque ou se contredit. Voyez <a href=\"/tableaux-de-bord/\">comment je construis un tableau de bord</a>."
+    }
+  ]
+}

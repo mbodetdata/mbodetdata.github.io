@@ -19,7 +19,7 @@ Par métier :
 - [Ressources humaines, DRH](https://bmdata.fr/ressources-humaines/) : absentéisme, turnover, masse salariale, préparation de la paie
 - [ETI et grandes structures](https://bmdata.fr/eti/) : ERP, CRM, demandes internes, flux Talend et Talaxie, privé comme public
 - [24 exemples de tâches à automatiser](https://bmdata.fr/exemples-automatisation/) : factures, Excel, clients, équipe, stocks, direction
-- [Modèles Excel gratuits](https://bmdata.fr/modeles-excel/) : tableau de bord financier, tableau de bord RH, suivi de la marge par chantier
+- [Tableau de bord à essayer](https://bmdata.fr/exemple-tableau-de-bord/) : exemple interactif avec chiffres fictifs, trois vues (direction, équipe, chantiers)
 
 Par logiciel :
 
@@ -34,7 +34,7 @@ Outils utilisés : Talend, Talaxie, n8n, Power Automate, Power BI, Power Apps, A
 - [Declic Serrurerie](https://bmdata.fr/portfolio/declic-serrurerie-cadulis-pennylane.html) : Cadulis relié à Pennylane. Une heure de recopie par jour ramenée à 15 minutes de contrôle
 - [Les Vélos du Bassin](https://bmdata.fr/portfolio/velos-du-bassin-consolidation-caisses.html) : les caisses de 5 magasins réunies chaque jour dans un fichier prêt pour Sage
 - [Active Square](https://bmdata.fr/portfolio/active-square-resamania-zoho-crm.html) : deux Résamania reliés à un seul Zoho CRM
-- [Régie de l'eau](https://bmdata.fr/portfolio/regie-de-l-eau-demandes-travaux.html) : demandes de travaux traitées avec Power Apps, Power Automate et Power BI
+- [Régie de l'eau de Bordeaux](https://bmdata.fr/portfolio/regie-de-l-eau-bordeaux.html) : de la feuille papier au smartphone, avec Power Apps, Power Automate et SharePoint (projet en cours)
 - [UBA](https://bmdata.fr/portfolio/uba-data-automation.html) : suivi financier réuni et automatisé, avec Power BI. Client accompagné depuis 2022
 - [BM Data](https://bmdata.fr/portfolio/pilotage-bm-data.html) : le tableau de bord de Martial Bodet pour sa propre entreprise, mis à jour chaque matin
 - [Fonroche Lighting](https://bmdata.fr/portfolio/fonroche-formation-power-bi.html) : formation Power BI de 21 heures en 6 demi-journées

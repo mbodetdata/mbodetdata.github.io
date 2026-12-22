@@ -1,38 +1,40 @@
 [
   {
-    "id": "regie-de-l-eau-demandes-travaux",
-    "link": "/portfolio/regie-de-l-eau-demandes-travaux.html",
-    "title": "Régie de l'eau • Demandes de travaux",
-    "client": "Régie de l'eau",
+    "id": "regie-de-l-eau-bordeaux",
+    "link": "/portfolio/regie-de-l-eau-bordeaux.html",
+    "title": "Régie de l'eau de Bordeaux • Demandes de travaux",
+    "client": "Régie de l'eau de Bordeaux",
     "sector": "Service de l'eau",
     "category": "Automatisation",
     "tags": [
       "Power Apps",
       "Power Automate",
-      "Power BI"
+      "SharePoint"
     ],
     "featured": false,
     "image": null,
-    "image_alt": "Application de suivi des demandes de travaux pour la Régie de l'eau",
-    "challenge": "Avant des travaux, il y a des demandes à recevoir, à traiter et à suivre. Ce travail administratif prend du temps à l'équipe, et chaque dossier doit rester facile à retrouver.",
-    "solution": "Une application pour traiter les demandes, des étapes qui s'enchaînent seules et un tableau de bord pour suivre l'ensemble. Le tout avec les outils Microsoft.",
+    "image_alt": "Parcours d'une demande de travaux à la Régie de l'eau de Bordeaux, avant et après l'application",
+    "challenge": "Les surveillants de chantier remplissent une feuille de travaux en papier. Les ordonnanceurs la recopient dans plusieurs outils, planifient, puis écrivent aux pôles territoriaux et aux mairies pour obtenir deux documents : l'autorisation d'exécution des travaux (AET) et l'arrêté de circulation (AC). Chaque demande se suit ensuite par email.",
+    "solution": "Une application mobile, utilisable sur le chantier comme au bureau, intégrée à Microsoft 365. Les informations et les photos sont rangées dans SharePoint, accessibles aux personnes qui en ont le droit.",
     "steps": [
-      "Power Apps : un écran simple pour traiter les demandes liées aux travaux",
-      "Power Automate : les étapes répétitives entre deux personnes se font seules",
-      "Power BI : une vue d'ensemble pour suivre l'activité"
+      "Le surveillant remplit la demande sur son smartphone et photographie les éléments du chantier",
+      "L'ordonnancement reçoit le dossier complet, sans rien recopier",
+      "Il génère la demande d'AET et la demande d'AC, puis les envoie aux bons interlocuteurs en un clic",
+      "Chacun voit où en est chaque demande, sans fouiller ses emails",
+      "Les réglages se changent sans développeur : l'équipe pourra faire évoluer l'outil seule"
     ],
     "results": [
       {
-        "value": "Une application",
-        "label": "pour traiter les demandes de travaux"
+        "value": "Une seule saisie",
+        "label": "sur le terrain, photos comprises"
       },
       {
-        "value": "Moins d'administratif",
-        "label": "les étapes répétitives sont automatisées"
+        "value": "Un clic",
+        "label": "pour envoyer les demandes d'AET et d'AC"
       },
       {
-        "value": "Une vue d'ensemble",
-        "label": "sur l'activité, dans Power BI"
+        "value": "Autonomie",
+        "label": "l'équipe fait évoluer l'outil sans moi"
       }
     ],
     "quote": null,
@@ -40,13 +42,14 @@
     "tools": [
       "Power Apps",
       "Power Automate",
+      "SharePoint",
       "Power BI"
     ],
-    "plain": "La Régie de l'eau traite des demandes avant des travaux. J'allège cette gestion administrative avec une petite application, des étapes automatiques et un tableau de bord. La mission est en cours.",
+    "plain": "Sur un chantier, tout part d'une feuille papier. Elle est recopiée au bureau dans plusieurs outils, puis suivie par email. Je construis l'application qui remplace ce circuit : le terrain saisit une seule fois, sur smartphone, et le bureau fait le reste en un clic.",
     "takeaways": [
-      "Une demande qui passe par plusieurs personnes mérite un écran commun, pas une chaîne d'emails.",
-      "Si vous avez déjà Microsoft 365, regardez d'abord ce qu'il permet avant d'acheter un logiciel.",
-      "Commencez par un seul type de demande. Les autres suivront le même modèle."
+      "Cherchez l'endroit où l'information est écrite pour la première fois. C'est là qu'il faut la saisir, une bonne fois.",
+      "Vous avez déjà Microsoft 365 ? Vous avez peut-être déjà l'essentiel pour créer ce type d'application.",
+      "Exigez un outil que votre équipe peut modifier. Demandez-le dès le premier échange."
     ],
     "related": [
       {
@@ -70,7 +73,53 @@
         "label": "Fonroche Lighting • Formation Power BI"
       }
     ],
-    "service": "application"
+    "service": "application",
+    "en_cours": true,
+    "tech": [
+      "L'application est faite avec Power Apps, et les envois avec Power Automate. Les données et les photos sont dans SharePoint, avec les droits d'accès de Microsoft 365. Les données restent dans l'environnement Microsoft de la Régie. L'ensemble est regroupé dans une seule solution Microsoft, ce qui permet de le transférer, de le sauvegarder et de le modifier d'un bloc.",
+      "Ce qui change d'un cas à l'autre est prévu comme un réglage, pas figé dans l'application. C'est voulu : la mission a une fin, l'outil doit continuer à vivre après elle."
+    ],
+    "flow": {
+      "title": "Le trajet d'une demande",
+      "before_title": "Aujourd'hui",
+      "after_title": "Avec l'application",
+      "before": [
+        {
+          "who": "Surveillant de chantier",
+          "what": "Remplit une feuille papier"
+        },
+        {
+          "who": "Ordonnanceur",
+          "what": "La recopie dans plusieurs outils et planifie"
+        },
+        {
+          "who": "Ordonnanceur",
+          "what": "Écrit aux pôles territoriaux et aux mairies"
+        },
+        {
+          "who": "Ordonnanceur",
+          "what": "Suit chaque réponse dans ses emails"
+        }
+      ],
+      "after": [
+        {
+          "who": "Surveillant de chantier",
+          "what": "Saisit sur son smartphone et prend ses photos"
+        },
+        {
+          "who": "Application",
+          "what": "Transmet tout au bureau, déjà rangé"
+        },
+        {
+          "who": "Ordonnanceur",
+          "what": "Envoie les demandes d'AET et d'AC en un clic"
+        },
+        {
+          "who": "Toute l'équipe",
+          "what": "Voit l'état de chaque demande"
+        }
+      ]
+    }
   },
   {
     "id": "pilotage-bm-data",
@@ -151,8 +200,8 @@
         "label": "Tableaux de bord de pilotage : la prestation"
       },
       {
-        "url": "/modeles-excel/#finance",
-        "label": "Le modèle Excel gratuit pour commencer"
+        "url": "/exemple-tableau-de-bord/",
+        "label": "Essayer un tableau de bord d'exemple"
       },
       {
         "url": "/exemples-automatisation/",

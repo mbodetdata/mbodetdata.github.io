@@ -34,7 +34,7 @@
   <div class="rc-head">
     <div class="rc-head__meta">
       <span class="rc-cat">{{ p.category }}</span>
-      {% if p.anterieur %}<span class="rc-prior" title="Projet réalisé en tant que salarié, avant la création de BM Data">Avant BM Data</span>{% endif %}
+      {% if p.en_cours %}<span class="rc-prior">En cours</span>{% endif %}{% if p.anterieur %}<span class="rc-prior" title="Projet réalisé en tant que salarié, avant la création de BM Data">Avant BM Data</span>{% endif %}
       {% if p.perso %}<span class="rc-prior">Mon propre outil</span>{% endif %}
       {% if p.featured %}
       <span class="rc-star">

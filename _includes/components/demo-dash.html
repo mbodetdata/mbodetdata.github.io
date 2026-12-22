@@ -1,0 +1,31 @@
+{% comment %}
+  Tableau de bord à essayer. Usage : {% include components/demo-dash.html tab="finance" %}
+  tab : finance, rh ou chantier. Comportement et chiffres fictifs : assets/js/demo.js
+{% endcomment %}
+<div class="dash" data-dash data-tab="{{ include.tab | default: 'finance' }}">
+  <div class="dash__bar">
+    <p class="dash__name">Votre entreprise</p>
+    <span class="dash__tag">Chiffres fictifs</span>
+  </div>
+  <div class="dash__tabs" role="tablist" aria-label="Choisir une vue">
+    <button type="button" role="tab" id="dash-t-finance" aria-controls="dash-panel" data-dash-tab="finance">Direction</button>
+    <button type="button" role="tab" id="dash-t-rh" aria-controls="dash-panel" data-dash-tab="rh">Équipe</button>
+    <button type="button" role="tab" id="dash-t-chantier" aria-controls="dash-panel" data-dash-tab="chantier">Chantiers</button>
+  </div>
+  <div class="dash__body" id="dash-panel" role="tabpanel" aria-labelledby="dash-t-{{ include.tab | default: 'finance' }}">
+    <div class="dash__filters">
+      <fieldset data-dash-when><legend>Période</legend>
+        <button type="button" data-period="all">Année</button><button type="button" data-period="0" aria-label="1er trimestre">T1</button><button type="button" data-period="1" aria-label="2e trimestre">T2</button><button type="button" data-period="2" aria-label="3e trimestre">T3</button><button type="button" data-period="3" aria-label="4e trimestre">T4</button>
+      </fieldset>
+      <fieldset><legend>Agence</legend>
+        <button type="button" data-site="all">Toutes</button><button type="button" data-site="nord">Nord</button><button type="button" data-site="sud">Sud</button>
+      </fieldset>
+    </div>
+    <div class="dash__kpis" data-dash-kpis></div>
+    <div class="dash__say" data-dash-say aria-live="polite"></div>
+    <div class="dash__charts" data-dash-charts></div>
+    <details class="dash__table"><summary>Voir les chiffres en tableau</summary><div data-dash-table></div></details>
+  </div>
+  <noscript><img src="{{ '/assets/img/pilotage/tableau-de-bord-synthese.webp' | relative_url }}" alt="Exemple de tableau de bord avec des chiffres fictifs" width="1600" height="900"></noscript>
+</div>
+<script src="{{ '/assets/js/demo.min.js' | relative_url }}?v={{ site.data.assets.demo }}" defer></script>

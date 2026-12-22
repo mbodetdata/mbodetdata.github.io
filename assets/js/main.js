@@ -868,6 +868,7 @@
   document.addEventListener('bmdata:quiz-done', function () { gcTrack('diagnostic-termine'); });
   document.addEventListener('bmdata:quiz-sent', function () { gcTrack('diagnostic-submit'); });
   document.addEventListener('bmdata:test-done', function () { gcTrack('test-rapide'); });
+  document.addEventListener('bmdata:demo-used', function () { gcTrack('essai-tableau-utilise'); });
   document.addEventListener('bmdata:calc-used', function () { gcTrack('calculateur'); });
 
   /* ── Scroll depth ── */

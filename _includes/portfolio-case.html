@@ -59,7 +59,7 @@
       </span>
       <span class="pc-badge pc-badge--category">{{ p.category }}</span>
       {% if p.anterieur %}<span class="pc-badge pc-badge--prior">Expérience antérieure</span>{% endif %}
-      {% if p.perso %}<span class="pc-badge pc-badge--prior">Mon propre outil</span>{% endif %}
+      {% if p.perso %}<span class="pc-badge pc-badge--prior">Mon propre outil</span>{% endif %}{% if p.en_cours %}<span class="pc-badge pc-badge--prior">Projet en cours</span>{% endif %}
       {% if p.featured %}
       <span class="pc-badge pc-badge--featured">
         <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
@@ -116,6 +116,22 @@
         </div>
         {% endif %}
 
+        {% if p.flow %}
+        <section class="pc-flow" aria-labelledby="flow-title">
+          <h2 id="flow-title" class="pc-flow__title">{{ p.flow.title }}</h2>
+          <div class="pc-flow__cols">
+            <div class="pc-flow__col">
+              <h3>{{ p.flow.before_title }}</h3>
+              <ol>{% for s in p.flow.before %}<li><span>{{ s.who }}</span>{{ s.what }}</li>{% endfor %}</ol>
+            </div>
+            <div class="pc-flow__col pc-flow__col--after">
+              <h3>{{ p.flow.after_title }}</h3>
+              <ol>{% for s in p.flow.after %}<li><span>{{ s.who }}</span>{{ s.what }}</li>{% endfor %}</ol>
+            </div>
+          </div>
+        </section>
+        {% endif %}
+
         <!-- ① Contexte & défi -->
         <article class="pc-block pc-block--challenge">
           <header class="pc-block__header">
@@ -147,7 +163,7 @@
             </div>
             <div>
               <p class="pc-block__eyebrow">02 · Approche</p>
-              <h2 class="pc-block__title">La solution mise en place</h2>
+              <h2 class="pc-block__title">{% if p.en_cours %}La solution en construction{% else %}La solution mise en place{% endif %}</h2>
             </div>
           </header>
           <div class="pc-block__body">
@@ -177,7 +193,7 @@
             </div>
             <div>
               <p class="pc-block__eyebrow">03 · Résultats</p>
-              <h2 class="pc-block__title">Ce que ça a apporté</h2>
+              <h2 class="pc-block__title">{% if p.en_cours %}Ce que le projet vise{% else %}Ce que ça a apporté{% endif %}</h2>
             </div>
           </header>
           <div class="pc-block__body">

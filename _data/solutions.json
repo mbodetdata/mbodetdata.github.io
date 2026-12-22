@@ -245,11 +245,11 @@
       ]
     ],
     "case": {
-      "client": "Régie de l'eau",
-      "before": "Des demandes à traiter avant des travaux, et une gestion administrative qui prend du temps.",
-      "after": "Une application pour les traiter, des étapes automatiques et une vue d'ensemble.",
-      "text": "Power Apps, Power Automate et Power BI : trois outils Microsoft qui se complètent. La mission est en cours.",
-      "url": "/portfolio/regie-de-l-eau-demandes-travaux.html"
+      "client": "Régie de l'eau de Bordeaux",
+      "before": "Une feuille papier remplie sur le chantier, recopiée au bureau dans plusieurs outils, puis suivie par email.",
+      "after": "Une seule saisie, sur smartphone, photos comprises. Les demandes partent en un clic.",
+      "text": "Projet en cours, avec Power Apps et Power Automate. L'équipe pourra faire évoluer l'outil sans moi.",
+      "url": "/portfolio/regie-de-l-eau-bordeaux.html"
     },
     "ways_title": "Trois façons de faire",
     "ways_text": "Le choix dépend de ce que vous avez déjà.",

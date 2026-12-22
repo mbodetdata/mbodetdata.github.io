@@ -110,9 +110,11 @@
       "icon": "formation",
       "items": [
         {
-          "want": "Les heures sont notées sur papier, puis ressaisies.",
-          "do": "Chacun les saisit sur son téléphone. Elles arrivent classées par chantier ou par client.",
-          "url": "/application-metier/"
+          "want": "Les feuilles de chantier sont recopiées au bureau.",
+          "do": "Elles se remplissent sur le téléphone, photos comprises. Le bureau reçoit tout, déjà rangé.",
+          "done": "Régie de l'eau de Bordeaux",
+          "done_url": "/portfolio/regie-de-l-eau-bordeaux.html",
+          "en_cours": true
         },
         {
           "want": "La paie demande une journée de préparation.",
@@ -127,8 +129,7 @@
         {
           "want": "Les demandes arrivent par email, et on perd le fil.",
           "do": "Un seul écran les reçoit. Chaque demande a un état et un responsable.",
-          "done": "Régie de l'eau",
-          "done_url": "/portfolio/regie-de-l-eau-demandes-travaux.html"
+          "url": "/application-metier/"
         }
       ]
     },

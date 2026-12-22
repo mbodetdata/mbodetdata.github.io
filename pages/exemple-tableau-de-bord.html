@@ -1,0 +1,93 @@
+---
+layout: page
+title: "Exemple de tableau de bord à essayer en ligne"
+description: "Finance, équipe, chantiers : manipulez un exemple de tableau de bord d'entreprise, sans rien installer. Il vous dit quoi regarder et quoi décider."
+permalink: /exemple-tableau-de-bord/
+body_class: "page-profil page-demo"
+---
+
+{% assign d = site.data.demo %}
+
+<section class="page-hero page-hero--demo" aria-labelledby="demo-title">
+  <canvas class="hero-particles" aria-hidden="true"></canvas>
+  <div class="container">
+    <div class="page-hero__content">
+      <div class="page-hero__left">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <a href="{{ '/' | relative_url }}">Accueil</a>
+          <span class="breadcrumb-sep">›</span>
+          <a href="{{ '/tableaux-de-bord/' | relative_url }}">Tableaux de bord</a>
+          <span class="breadcrumb-sep">›</span>
+          <span>Exemple</span>
+        </nav>
+        <h1 id="demo-title" class="svc-hero__title">Essayez un tableau de bord <span class="svc-hero__accent">comme si c'était le vôtre</span></h1>
+      </div>
+      <div class="page-hero__right">
+        <p class="svc-hero__sub">{{ d.subtitle }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--demo" aria-label="Tableau de bord d'exemple">
+  <div class="container">
+    <span id="finance"></span><span id="rh"></span><span id="chantier"></span>
+    {% include components/demo-dash.html tab="finance" %}
+    <p class="dash-note">{{ d.note }}</p>
+  </div>
+</section>
+
+<section class="section section--light" aria-labelledby="demo-views">
+  <div class="container">
+    <div class="section-header">
+      <h2 id="demo-views">Trois vues, trois questions</h2>
+    </div>
+    <div class="demo-views">
+      {% for v in d.views %}
+      <article class="ba-card fade-up">
+        <h3 class="ba-card__client">{{ v.title }}</h3>
+        <p>{{ v.text }}</p>
+        <a class="ba-card__link" href="{{ v.url | relative_url }}">{{ v.link }}&nbsp;→</a>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section svc-process-section" aria-labelledby="demo-how">
+  <div class="container">
+    <div class="section-header">
+      <h2 id="demo-how">Et le vôtre, comment se remplit-il ?</h2>
+      <p>Tout seul, chaque matin.</p>
+    </div>
+    <div class="svc-process svc-process--3">
+      {% for w in d.how %}
+      <div class="svc-process__step fade-up delay-{{ forloop.index }}">
+        <div class="svc-process__num" aria-hidden="true">{{ forloop.index }}</div>
+        <h3 class="svc-process__title">{{ w.title }}</h3>
+        <p class="svc-process__desc">{{ w.text }}</p>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="home-more"><a href="{{ '/portfolio/pilotage-bm-data.html' | relative_url }}" class="btn btn-outline">Voir celui que j'utilise chaque lundi</a></p>
+  </div>
+</section>
+
+<section class="section lp-faq-section" aria-labelledby="demo-faq">
+  <div class="container">
+    <div class="lp-faq">
+      <h2 id="demo-faq">Vos questions</h2>
+      <div class="lp-faq__list">
+        {% for item in d.faq %}
+        <details class="lp-faq__item"><summary>{{ item.q }}</summary><div class="lp-faq__answer">{{ item.a }}</div></details>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {% include components/contact-band.html title="Quel chiffre aimeriez-vous voir en premier ?" text="Dites-moi où il se trouve aujourd'hui. Je vous dis comment l'afficher tout seul." url="/contact/?service=reporting" label="Parler de mes chiffres" %}
+  </div>
+</section>

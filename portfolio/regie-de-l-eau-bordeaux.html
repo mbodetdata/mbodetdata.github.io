@@ -1,0 +1,22 @@
+---
+layout: default
+title: "Régie de l'eau de Bordeaux • Demandes de travaux"
+seo_title: "Application Power Apps sur chantier : Régie de l'eau"
+description: "De la feuille papier au smartphone : une application Power Apps pour les demandes de travaux de la Régie de l'eau de Bordeaux, intégrée à Microsoft 365."
+keywords_groups:
+  - competences
+  - outils
+  - secteurs
+breadcrumbs:
+  - name: Accueil
+    url: /
+  - name: Réalisations
+    url: /realisations/
+  - name: "Régie de l'eau de Bordeaux • Demandes de travaux"
+    url: /portfolio/regie-de-l-eau-bordeaux.html
+permalink: /portfolio/regie-de-l-eau-bordeaux.html
+project_link: "/portfolio/regie-de-l-eau-bordeaux.html"
+sector: "Service de l'eau"
+---
+{% assign project = site.data.projets | where: "link", page.project_link | first %}
+{% include portfolio-case.html project=project sector=page.sector %}

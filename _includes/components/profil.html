@@ -24,7 +24,7 @@
         <div class="lp-hero__cta">
           <a href="{{ d.contact | relative_url }}" class="btn btn-gold btn-lg" data-track="cta-contact">Réserver un échange gratuit</a>
         </div>
-        {% if d.model %}<p class="pro-hero__model">Ou servez-vous tout de suite : <a href="#modele">modèle Excel gratuit</a></p>{% endif %}
+        {% if d.demo %}<p class="pro-hero__model">Envie de voir ? <a href="#exemple">Essayez un exemple</a></p>{% endif %}
       </div>
     </div>
   </div>
@@ -64,18 +64,14 @@
   </div>
 </section>
 
-{% if d.model %}
-<section class="section" id="modele" aria-labelledby="pro-modele">
+{% if d.demo %}
+<section class="section" id="exemple" aria-labelledby="pro-demo">
   <div class="container">
-    <div class="pro-model">
-      <div>
-        <h2 id="pro-modele">{{ d.model.title }}</h2>
-        <p>{{ d.model.text }}</p>
-        <a class="btn btn-gold btn-lg" href="{{ d.model.file | relative_url }}" download data-track="{{ d.model.track }}">Télécharger le modèle Excel</a>
-        <p class="pro-model__after">Vous préférez qu'il se remplisse tout seul depuis vos logiciels ? <a href="{{ d.contact | relative_url }}">Parlons-en</a>.</p>
-      </div>
-      <img src="{{ d.model.image | relative_url }}" alt="{{ d.model.alt }}" width="{{ d.model.w }}" height="{{ d.model.h }}" loading="lazy" decoding="async">
+    <div class="section-header">
+      <h2 id="pro-demo">{{ d.demo.title }}</h2>
+      <p>{{ d.demo.text }}</p>
     </div>
+    {% include components/demo-dash.html tab=d.demo.tab %}
   </div>
 </section>
 {% endif %}

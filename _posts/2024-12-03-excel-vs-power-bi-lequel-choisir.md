@@ -60,7 +60,7 @@ Excel est excellent quand :
 
 Et surtout : un Excel peut très bien être **alimenté automatiquement**. Chez [Les Vélos du Bassin](/portfolio/velos-du-bassin-consolidation-caisses.html), les ventes des 5 magasins sont consolidées chaque jour par un traitement automatique, qui produit un classeur de suivi par magasin. Pas de Power BI, pas de licence en plus : le problème n'était pas l'outil d'affichage, c'était la récupération des chiffres.
 
-Si Excel vous suffit pour l'instant, partez d'un [modèle de tableau de bord Excel gratuit](/modeles-excel/) plutôt que d'une feuille vide.
+Pour sentir la différence, [manipulez un tableau de bord d'exemple](/exemple-tableau-de-bord/) : un clic sur un mois filtre toute la page.
 
 ## Les 6 signes qu'Excel ne suffit plus
 
