@@ -1,0 +1,370 @@
+{
+  "daf": {
+    "label": "Direction financière",
+    "url": "/direction-financiere/",
+    "contact": "/contact/?service=reporting",
+    "icon": "dashboard",
+    "home_situation": "Je suis DAF ou responsable financier",
+    "home_answer": "Reporting, trésorerie, consolidation Excel",
+    "eyebrow": "DAF, contrôle de gestion, comptabilité",
+    "title_lead": "Votre tableau de bord financier prêt",
+    "title_accent": "sans le refaire à la main chaque mois",
+    "subtitle": "Exports de la comptabilité, fichiers Excel à regrouper, chiffres à vérifier avant chaque réunion. J'automatise cette préparation pour que votre temps serve à analyser, pas à copier.",
+    "situations_title": "Ce que vous vivez, ce que je mets en place",
+    "situations": [
+      {
+        "before": "Je regroupe plusieurs fichiers Excel à chaque clôture.",
+        "after": "Les fichiers se regroupent tout seuls, avec un contrôle des totaux.",
+        "url": "/automatisation-donnees/",
+        "link": "Automatiser le regroupement"
+      },
+      {
+        "before": "La gestion commerciale et la comptabilité ne donnent pas le même chiffre.",
+        "after": "Une seule règle de calcul, écrite noir sur blanc, et un seul chiffre pour tout le monde.",
+        "url": "/tableaux-de-bord/",
+        "link": "Voir les tableaux de bord"
+      },
+      {
+        "before": "Les factures sont ressaisies d'un logiciel à l'autre.",
+        "after": "Les brouillons de facture arrivent déjà remplis. Il reste à contrôler.",
+        "url": "/interconnexion-logiciels/",
+        "link": "Relier les logiciels"
+      },
+      {
+        "before": "La trésorerie est connue avec plusieurs jours de retard.",
+        "after": "Encaissements, décaissements et retards de paiement sur un seul écran, à jour.",
+        "url": "/tableaux-de-bord/",
+        "link": "Suivre la trésorerie"
+      }
+    ],
+    "kpi_title": "Quels indicateurs suivre quand on est DAF de PME ?",
+    "kpi_text": "Huit indicateurs suffisent pour commencer. Mieux vaut huit chiffres justes chaque mois que trente chiffres discutés.",
+    "kpi_head": [
+      "Indicateur",
+      "Comment le calculer",
+      "Ce qu'il vous dit"
+    ],
+    "kpis": [
+      [
+        "Chiffre d'affaires facturé",
+        "Factures hors taxes, moins les avoirs",
+        "L'activité réelle, à comparer au budget"
+      ],
+      [
+        "Taux de marge brute",
+        "(Chiffre d'affaires − achats consommés) ÷ chiffre d'affaires",
+        "Si vos prix couvrent encore vos coûts"
+      ],
+      [
+        "Excédent brut d'exploitation",
+        "Chiffre d'affaires − achats − charges externes − impôts et taxes − salaires et charges (version simplifiée)",
+        "Ce que l'activité dégage avant emprunts et amortissements"
+      ],
+      [
+        "Trésorerie disponible",
+        "Soldes des comptes bancaires, moins les découverts utilisés",
+        "Combien de temps vous pouvez tenir"
+      ],
+      [
+        "Trésorerie prévue à 3 mois",
+        "Trésorerie + encaissements attendus − décaissements prévus",
+        "Le mois où ça risque de coincer"
+      ],
+      [
+        "Besoin en fonds de roulement",
+        "Stocks + créances clients − dettes fournisseurs (version simplifiée)",
+        "L'argent bloqué dans le cycle d'activité"
+      ],
+      [
+        "Délai de paiement clients",
+        "Créances clients TTC ÷ chiffre d'affaires TTC de la période × nombre de jours",
+        "Si vos clients paient plus tard qu'avant"
+      ],
+      [
+        "Seuil de rentabilité",
+        "Charges fixes ÷ taux de marge sur coûts variables",
+        "Le chiffre d'affaires à partir duquel vous gagnez de l'argent"
+      ]
+    ],
+    "model": {
+      "title": "Modèle Excel gratuit : tableau de bord financier",
+      "text": "Vous saisissez vos chiffres du mois, le tableau calcule la marge, la trésorerie, le délai de paiement clients et l'écart au budget. Sans macro, sans email à donner. Les chiffres présents dans le fichier sont fictifs.",
+      "file": "/assets/modeles/modele-tableau-de-bord-financier-pme.xlsx",
+      "image": "/assets/img/modeles/tableau-de-bord-financier-pme.webp",
+      "alt": "Aperçu du modèle Excel : huit indicateurs financiers avec objectif et état, puis deux graphiques sur le chiffre d'affaires et la trésorerie. Chiffres fictifs.",
+      "track": "modele-finance",
+      "w": 1200,
+      "h": 797
+    },
+    "cases_title": "Des cas proches du vôtre",
+    "cases_text": "Comptabilité, caisse, facturation, suivi financier : quatre clients de BM Data.",
+    "cases": [
+      "uba-data-automation",
+      "velos-du-bassin-consolidation-caisses",
+      "declic-serrurerie-cadulis-pennylane",
+      "fonroche-formation-power-bi"
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les KPI financiers indispensables pour un DAF de PME ?",
+        "a": "Pour commencer : le chiffre d'affaires facturé, le taux de marge brute, l'excédent brut d'exploitation, la trésorerie disponible, la trésorerie prévue à trois mois, le besoin en fonds de roulement et le délai de paiement des clients. Ajoutez l'écart au budget si vous en avez un. Le <a href=\"#indicateurs\">tableau plus haut</a> donne le calcul de chacun."
+      },
+      {
+        "q": "Comment regrouper plusieurs fichiers Excel en un seul, chaque mois ?",
+        "a": "Si les fichiers ont tous les mêmes colonnes, Excel sait déjà le faire avec Power Query : menu Données, Obtenir des données, À partir d'un fichier, À partir d'un dossier. Le mois suivant, il suffit d'actualiser. Quand les colonnes changent ou que les fichiers arrivent par email, une automatisation prend le relais. Le détail est dans le guide <a href=\"/blog/automatiser-ses-reportings-guide-pratique/\">automatiser ses reportings</a>."
+      },
+      {
+        "q": "Peut-on relier Sage, Cegid, EBP ou Pennylane à Power BI ?",
+        "a": "Souvent oui, mais le chemin dépend du logiciel, de sa version et de votre contrat. Certains donnent un accès direct aux données, d'autres seulement des exports. Je le vérifie avant tout devis. J'ai déjà travaillé avec <a href=\"/portfolio/declic-serrurerie-cadulis-pennylane.html\">Pennylane</a> et préparé des fichiers d'intégration pour <a href=\"/portfolio/velos-du-bassin-consolidation-caisses.html\">Sage</a>."
+      },
+      {
+        "q": "Comment connecter la comptabilité et la gestion commerciale pour avoir un reporting fiable ?",
+        "a": "En trois temps. On se met d'accord sur les définitions : date de facture ou date de commande, avec ou sans avoirs. On choisit un repère commun aux deux logiciels, par exemple le numéro de facture ou le code client. Puis on compare les totaux à chaque mise à jour, pour voir un écart le jour même et non à la clôture."
+      },
+      {
+        "q": "Faut-il abandonner Excel ?",
+        "a": "Non. Excel reste très bien pour analyser et simuler. Le problème vient de la recopie, pas d'Excel. Le comparatif <a href=\"/blog/excel-vs-power-bi-lequel-choisir/\">Excel ou Power BI</a> aide à savoir quand passer le cap."
+      }
+    ],
+    "band_title": "Quel fichier refaites-vous chaque mois ?",
+    "band_text": "Décrivez-le en deux lignes. Je vous dis s'il peut se remplir tout seul.",
+    "band_label": "Parler de mon reporting"
+  },
+  "drh": {
+    "label": "Ressources humaines",
+    "url": "/ressources-humaines/",
+    "contact": "/contact/?service=reporting",
+    "icon": "formation",
+    "home_situation": "Je suis DRH ou responsable RH",
+    "home_answer": "Absences, effectifs, préparation de la paie",
+    "eyebrow": "DRH, responsables RH, paie",
+    "title_lead": "Votre tableau de bord RH à jour",
+    "title_accent": "sans recopier les absences et les heures",
+    "subtitle": "Un fichier pour les absences, un autre pour les heures, un export de paie, et tout à recroiser à la main. Je relie ces sources pour que votre tableau de bord RH se remplisse tout seul.",
+    "situations_title": "Ce que vous vivez, ce que je mets en place",
+    "situations": [
+      {
+        "before": "Je ressaisis les heures et les absences pour la paie.",
+        "after": "Un fichier prêt à importer est préparé pour la paie. Vous le contrôlez avant envoi.",
+        "url": "/automatisation-donnees/",
+        "link": "Automatiser la préparation"
+      },
+      {
+        "before": "La compta, la paie et les RH n'ont pas le même effectif.",
+        "after": "Une règle commune pour compter, et un rapprochement qui signale les écarts.",
+        "url": "/interconnexion-logiciels/",
+        "link": "Relier les logiciels"
+      },
+      {
+        "before": "On me demande l'absentéisme et je mets une journée à le calculer.",
+        "after": "Absences, rotation et masse salariale sur un seul écran, à jour.",
+        "url": "/tableaux-de-bord/",
+        "link": "Voir les tableaux de bord"
+      },
+      {
+        "before": "Nous changeons de logiciel RH et j'ai peur pour l'historique.",
+        "after": "Les données sont transférées, puis comparées à l'ancien logiciel.",
+        "url": "/migration-donnees/",
+        "link": "Changer de logiciel"
+      }
+    ],
+    "kpi_title": "Quels indicateurs RH suivre, et comment les calculer ?",
+    "kpi_text": "Sept indicateurs utiles dans une PME. L'important est de garder la même règle de calcul toute l'année.",
+    "kpi_head": [
+      "Indicateur",
+      "Comment le calculer",
+      "Ce qu'il vous dit"
+    ],
+    "kpis": [
+      [
+        "Effectif en équivalent temps plein",
+        "Somme des temps de travail, un temps plein comptant pour 1",
+        "Votre capacité réelle, au-delà du nombre de personnes"
+      ],
+      [
+        "Taux de rotation (turnover)",
+        "((Entrées + sorties) ÷ 2) ÷ effectif au début de la période",
+        "Si vous gardez vos équipes"
+      ],
+      [
+        "Taux d'absentéisme",
+        "Jours d'absence ÷ jours de travail prévus",
+        "Si un service est sous tension"
+      ],
+      [
+        "Masse salariale chargée",
+        "Salaires bruts + cotisations patronales",
+        "Ce que coûtent vraiment vos équipes"
+      ],
+      [
+        "Masse salariale sur chiffre d'affaires",
+        "Masse salariale chargée ÷ chiffre d'affaires",
+        "Si les recrutements suivent l'activité"
+      ],
+      [
+        "Part des heures supplémentaires",
+        "Heures supplémentaires ÷ heures travaillées",
+        "Si une équipe est trop courte"
+      ],
+      [
+        "Délai de recrutement",
+        "Nombre de jours entre l'ouverture du poste et l'arrivée",
+        "Combien de temps à l'avance anticiper"
+      ]
+    ],
+    "model": {
+      "title": "Modèle Excel gratuit : tableau de bord RH",
+      "text": "Effectif, rotation, absentéisme, heures supplémentaires et masse salariale, calculés à partir de quelques totaux par mois. Aucun nom de salarié à saisir. Sans macro, sans email à donner. Les chiffres présents dans le fichier sont fictifs.",
+      "file": "/assets/modeles/modele-tableau-de-bord-rh-pme.xlsx",
+      "image": "/assets/img/modeles/tableau-de-bord-rh-pme.webp",
+      "alt": "Aperçu du modèle Excel : huit indicateurs RH avec objectif et état, puis deux graphiques sur les entrées, les sorties et les absences. Chiffres fictifs.",
+      "track": "modele-rh",
+      "w": 1200,
+      "h": 759
+    },
+    "cases_title": "Le même mécanisme, déjà en place ailleurs",
+    "cases_text": "Ces projets ne viennent pas d'un service RH. Le travail est pourtant le même : réunir plusieurs sources, supprimer la recopie, signaler les écarts.",
+    "cases": [
+      "declic-serrurerie-cadulis-pennylane",
+      "velos-du-bassin-consolidation-caisses",
+      "active-square-resamania-zoho-crm",
+      "uba-data-automation"
+    ],
+    "faq": [
+      {
+        "q": "Quels indicateurs RH suivre en priorité dans une PME ?",
+        "a": "Commencez par quatre : l'effectif en équivalent temps plein, le taux d'absentéisme, le taux de rotation et la masse salariale rapportée au chiffre d'affaires. Le <a href=\"#indicateurs\">tableau plus haut</a> donne le calcul de chacun."
+      },
+      {
+        "q": "Comment calculer le taux d'absentéisme ?",
+        "a": "Divisez le nombre de jours d'absence par le nombre de jours de travail prévus sur la même période, puis multipliez par 100. Exemple : 36 jours d'absence sur 968 jours prévus donnent 3,7 %. Décidez avant ce que vous comptez comme absence, et ne changez plus la règle en cours d'année."
+      },
+      {
+        "q": "Nos outils de compta, de paie et de RH ne sont pas cohérents entre eux : que faire ?",
+        "a": "D'abord comprendre l'écart : souvent, chacun compte à une date différente ou n'inclut pas les mêmes contrats. On fixe ensuite une règle commune et un identifiant unique par salarié. Enfin, un rapprochement automatique compare les outils et signale les différences. C'est exactement le sujet de <a href=\"/interconnexion-logiciels/\">l'interconnexion de logiciels</a>."
+      },
+      {
+        "q": "Peut-on préparer automatiquement les variables de paie ?",
+        "a": "Oui, dans la plupart des cas. Les heures, absences et primes sont reprises depuis vos outils et mises au format attendu par le logiciel de paie. La personne qui fait la paie garde la main : elle vérifie avant d'importer."
+      },
+      {
+        "q": "Ces données sont sensibles : comment sont-elles protégées ?",
+        "a": "On ne reprend que ce qui est nécessaire. Un tableau de bord RH fonctionne avec des totaux, sans nom ni salaire individuel. Les accès sont réglés par personne. Le guide <a href=\"/blog/rgpd-donnees-clients-guide-pme/\">RGPD pour les PME</a> rappelle les réflexes de base."
+      }
+    ],
+    "band_title": "Quelle information recopiez-vous chaque mois ?",
+    "band_text": "Dites-moi d'où elle part et où elle arrive. Je vous dis si on peut supprimer l'étape.",
+    "band_label": "Parler de mes données RH"
+  },
+  "eti": {
+    "label": "ETI, industrie et logistique",
+    "url": "/eti-industrie/",
+    "contact": "/contact/?service=interconnexion",
+    "icon": "interconnexion",
+    "home_situation": "Je travaille dans une ETI ou un service informatique",
+    "home_answer": "ERP, CRM, MES, WMS, EDI, Talend",
+    "eyebrow": "ETI, DSI, industrie, logistique",
+    "title_lead": "ERP, CRM, MES et WMS",
+    "title_accent": "qui échangent enfin leurs données",
+    "subtitle": "Votre logiciel de production ne parle pas à l'ERP, le commercial ressaisit les commandes, et les flux existants tombent sans prévenir. J'interviens en renfort de votre équipe, sur un périmètre clair.",
+    "situations_title": "Ce que vous vivez, ce que je mets en place",
+    "situations": [
+      {
+        "before": "Notre outil métier ne parle pas à l'ERP.",
+        "after": "Une passerelle par API, fichier ou base de données, selon ce que vos logiciels permettent.",
+        "url": "/interconnexion-logiciels/",
+        "link": "Relier les logiciels"
+      },
+      {
+        "before": "Un flux est tombé, et c'est un client qui nous l'a signalé.",
+        "after": "Chaque échange est surveillé, et une alerte part à la première anomalie.",
+        "url": "/portfolio/edi-wms-izypro.html",
+        "link": "Voir un cas en entrepôt"
+      },
+      {
+        "before": "Nos flux tournent encore sous Talend Open Studio.",
+        "after": "Un état des lieux, puis une migration par étapes vers Talaxie, sans tout réécrire.",
+        "url": "/blog/migration-talend-vers-talaxie/",
+        "link": "Lire la méthode en 8 étapes"
+      },
+      {
+        "before": "Nous changeons d'ERP et l'historique doit suivre.",
+        "after": "Reprise préparée, testée sur une copie, puis contrôlée avant la bascule.",
+        "url": "/migration-donnees/",
+        "link": "Reprendre les données"
+      }
+    ],
+    "kpi_title": "Quels logiciels relier, et pour quoi faire ?",
+    "kpi_text": "Six liaisons utiles, et ce qu'elles suppriment au quotidien.",
+    "kpi_head": [
+      "Liaison",
+      "Ce qui circule",
+      "Ce que ça supprime"
+    ],
+    "kpis": [
+      [
+        "ERP et CRM",
+        "Clients, devis, commandes, encours",
+        "La commande ressaisie par le commercial"
+      ],
+      [
+        "ERP et MES (production)",
+        "Ordres de fabrication, quantités, temps, rebuts",
+        "Les feuilles d'atelier recopiées le soir"
+      ],
+      [
+        "WMS ou TMS et clients (EDI)",
+        "Commandes, avis d'expédition, preuves de livraison",
+        "Les fichiers envoyés par email et les litiges"
+      ],
+      [
+        "Boutique en ligne et ERP",
+        "Produits, stocks, commandes, clients",
+        "Les ventes sur un stock qui n'existe plus"
+      ],
+      [
+        "Paie, RH et comptabilité",
+        "Heures, absences, écritures de paie",
+        "Trois effectifs différents selon le service"
+      ],
+      [
+        "Tous vos logiciels et Power BI",
+        "Les données utiles, regroupées au même endroit",
+        "Le rapport refait à la main chaque mois"
+      ]
+    ],
+    "cases_title": "Des projets d'échange de données",
+    "cases_text": "Transport, entrepôt, édition, groupe automobile. Les projets marqués « Avant BM Data » ont été réalisés en tant que salarié.",
+    "cases": [
+      "edi-wms-izypro",
+      "edi-tms-oneworld",
+      "media-participations-migration",
+      "sofipel-interconnexion-keplervo"
+    ],
+    "faq": [
+      {
+        "q": "Comment connecter un logiciel de gestion à notre MES ?",
+        "a": "On commence par lister ce qui doit circuler, dans quel sens et à quelle fréquence : ordres de fabrication vers l'atelier, quantités et temps vers la gestion. Ensuite, on regarde ce que chaque logiciel accepte : API, base de données ou fichier. Un premier flux est mis en service seul, vérifié, puis on ajoute les autres."
+      },
+      {
+        "q": "Notre outil ne parle pas à l'ERP et tout est saisi deux fois : que faire ?",
+        "a": "Presque tous les logiciels ont au moins une porte de sortie : une API, un export programmé ou un accès à leur base. À partir de là, l'information peut être reprise, mise au bon format et déposée dans l'ERP. Le guide <a href=\"/blog/connecter-ses-logiciels-entre-eux/\">connecter ses logiciels entre eux</a> compare les solutions."
+      },
+      {
+        "q": "Travaillez-vous avec notre DSI ou notre intégrateur ?",
+        "a": "Oui. Les accès, la sécurité et les règles de l'ERP restent chez eux. J'interviens sur les échanges de données, avec une documentation que votre équipe peut reprendre."
+      },
+      {
+        "q": "Que faire de nos flux Talend Open Studio ?",
+        "a": "Talend Open Studio n'est plus maintenu depuis janvier 2024. Les flux continuent de tourner, mais sans correctif. Talaxie en est la suite libre et reprend la plupart des projets existants. Voyez <a href=\"/blog/migration-talend-vers-talaxie/\">la migration en 8 étapes</a> et <a href=\"/portfolio/migration-talend-oss-talaxie.html\">une étude de cas</a>."
+      },
+      {
+        "q": "Êtes-vous assez grand pour un projet d'ETI ?",
+        "a": "Je travaille seul : pour déployer un ERP complet, il vous faut un intégrateur. Pour relier deux systèmes, reprendre des flux ou fiabiliser un reporting, vous avez un seul interlocuteur, qui fait le travail et qui répond."
+      }
+    ],
+    "band_title": "Quels sont vos deux logiciels à relier en premier ?",
+    "band_text": "Donnez-moi leurs noms. Je regarde comment ils peuvent échanger avant de vous répondre.",
+    "band_label": "Parler de mes logiciels"
+  }
+}

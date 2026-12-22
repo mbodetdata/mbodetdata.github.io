@@ -12,6 +12,13 @@ Martial Bodet a un master en bio-informatique et plus de cinq ans d'expérience 
 - [Tableaux de bord de pilotage](https://bmdata.fr/tableaux-de-bord/) : Power BI, Looker Studio ou Metabase, mis à jour automatiquement
 - [Formation Power BI et Talend / Talaxie](https://bmdata.fr/formation/) : en entreprise, sur ses propres données. Déclaration d'activité enregistrée sous le numéro 75470205147 auprès du préfet de région Nouvelle-Aquitaine. Cet enregistrement ne vaut pas agrément de l'État. Pas de prise en charge OPCO ou CPF à ce jour.
 
+Par métier :
+
+- [Direction financière, DAF](https://bmdata.fr/direction-financiere/) : reporting, trésorerie, consolidation Excel, les indicateurs du DAF et leur calcul
+- [Ressources humaines, DRH](https://bmdata.fr/ressources-humaines/) : absentéisme, turnover, masse salariale, préparation de la paie
+- [ETI, industrie et logistique](https://bmdata.fr/eti-industrie/) : ERP, CRM, MES, WMS, EDI, flux Talend et Talaxie
+- [Modèles Excel gratuits](https://bmdata.fr/modeles-excel/) : tableau de bord financier, tableau de bord RH, suivi de la marge par chantier
+
 Outils utilisés : n8n, Power Automate, Talend, Talaxie, Power BI, Looker Studio, Metabase, API, Python, SQL.
 
 ## Exemples clients

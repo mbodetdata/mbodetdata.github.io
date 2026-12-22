@@ -558,6 +558,23 @@
     }
     {% endif %}
 
+    {% if page.profil %}{% assign pf = site.data.profils[page.profil] %},
+    {
+      "@type": "Service",
+      "@id": "{{ page.url | absolute_url }}#service",
+      "name": {{ page.title | jsonify }},
+      "serviceType": "Automatisation, intégration de données et tableaux de bord",
+      "description": {{ page.description | jsonify }},
+      "url": "{{ page.url | absolute_url }}",
+      "provider": { "@id": "{{ site.url }}/#business" },
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "Nouvelle-Aquitaine" },
+        { "@type": "Country", "name": "France" }
+      ],
+      "audience": { "@type": "BusinessAudience", "name": {{ pf.eyebrow | jsonify }} }
+    }
+    {% endif %}
+
     {% if page.url contains '/realisations' %},
     {
       "@type": "ItemList",

@@ -1,0 +1,16 @@
+{% comment %} Choix par métier (accueil, services). Textes : _data/profils.json {% endcomment %}
+<ul class="orient orient--trio">
+  {% for x in site.data.profils %}
+  {% assign p = x[1] %}
+  <li>
+    <a class="orient__link" href="{{ p.url | relative_url }}" data-track="metier-{{ x[0] }}">
+      <span class="orient__icon" aria-hidden="true">{% include icons/service-icon.html id=p.icon %}</span>
+      <span class="orient__text">
+        <span class="orient__situation">{{ p.home_situation }}</span>
+        <span class="orient__answer">{{ p.home_answer }}</span>
+      </span>
+      <svg class="orient__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+  </li>
+  {% endfor %}
+</ul>

@@ -169,7 +169,7 @@
       },
       {
         "q": "Peut-on suivre sa marge en temps réel ?",
-        "a": "Oui, à condition que les coûts soient enregistrés quelque part au fil de l'eau : achats, heures passées, frais. Le chiffre d'affaires se suit facilement au jour le jour. Pour la marge, on commence par vérifier d'où viennent les coûts. Une mise à jour chaque matin suffit souvent pour réagir à temps."
+        "a": "Oui, à condition que les coûts soient enregistrés quelque part au fil de l'eau : achats, heures passées, frais. Le chiffre d'affaires se suit facilement au jour le jour. Pour la marge, on commence par vérifier d'où viennent les coûts. Une mise à jour chaque matin suffit souvent pour réagir à temps. Pour essayer, voici un <a href=\"/modeles-excel/#chantier\">modèle Excel gratuit de suivi de la marge par chantier</a>."
       },
       {
         "q": "Vous êtes intégrateur ou revendeur Power BI ?",

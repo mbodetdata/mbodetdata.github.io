@@ -162,7 +162,7 @@
       },
       {
         "q": "Pouvez-vous connecter un ERP ou un logiciel de production (MES) ?",
-        "a": "Oui, si le logiciel permet de lire ou d'écrire ses données : par une API, un accès à sa base ou de simples fichiers déposés à heure fixe. C'est la première chose que je vérifie, avec vous et l'éditeur. S'il n'y a aucune porte d'entrée, je vous le dis avant tout devis."
+        "a": "Oui, si le logiciel permet de lire ou d'écrire ses données : par une API, un accès à sa base ou de simples fichiers déposés à heure fixe. C'est la première chose que je vérifie, avec vous et l'éditeur. S'il n'y a aucune porte d'entrée, je vous le dis avant tout devis. Le détail des liaisons possibles est sur la page <a href=\"/eti-industrie/\">ETI, industrie et logistique</a>."
       },
       {
         "q": "Peut-on réunir tous nos outils sur une seule plateforme ?",

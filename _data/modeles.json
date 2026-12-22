@@ -1,0 +1,66 @@
+{
+  "title": "Trois modèles Excel gratuits pour piloter votre entreprise",
+  "items": [
+    {
+      "id": "finance",
+      "ref": "daf",
+      "title": "Tableau de bord financier",
+      "for": "Dirigeants, DAF, assistants de gestion",
+      "text": "Chiffre d'affaires, écart au budget, marge brute, trésorerie, besoin en fonds de roulement et délai de paiement clients, mois par mois.",
+      "file": "/assets/modeles/modele-tableau-de-bord-financier-pme.xlsx",
+      "image": "/assets/img/modeles/tableau-de-bord-financier-pme.webp",
+      "alt": "Aperçu du modèle Excel : huit indicateurs financiers avec objectif et état, puis deux graphiques sur le chiffre d'affaires et la trésorerie. Chiffres fictifs.",
+      "w": 1200,
+      "h": 797,
+      "track": "modele-finance",
+      "more_url": "/direction-financiere/",
+      "more": "Les indicateurs du DAF, avec leur calcul"
+    },
+    {
+      "id": "rh",
+      "title": "Tableau de bord RH",
+      "for": "DRH, responsables RH, dirigeants",
+      "text": "Effectif, rotation, absentéisme, heures supplémentaires et masse salariale, à partir de totaux. Aucun nom de salarié à saisir.",
+      "file": "/assets/modeles/modele-tableau-de-bord-rh-pme.xlsx",
+      "image": "/assets/img/modeles/tableau-de-bord-rh-pme.webp",
+      "alt": "Aperçu du modèle Excel : huit indicateurs RH avec objectif et état, puis deux graphiques sur les entrées, les sorties et les absences. Chiffres fictifs.",
+      "w": 1200,
+      "h": 759,
+      "track": "modele-rh",
+      "more_url": "/ressources-humaines/",
+      "more": "Les indicateurs RH, avec leur calcul"
+    },
+    {
+      "id": "chantier",
+      "title": "Suivi de la marge par chantier",
+      "for": "Artisans, bâtiment, entreprises qui travaillent au projet",
+      "text": "Heures passées, achats et avancement par chantier. Le modèle estime la marge finale et signale les chantiers qui dérapent avant la fin.",
+      "file": "/assets/modeles/modele-suivi-marge-chantier.xlsx",
+      "image": "/assets/img/modeles/suivi-marge-chantier.webp",
+      "alt": "Aperçu du modèle Excel : six chantiers avec devis, heures, achats et avancement, puis la marge prévue, la marge estimée et un état. Chiffres fictifs.",
+      "w": 1200,
+      "h": 375,
+      "track": "modele-chantier",
+      "more_url": "/blog/tableau-de-bord-et-pilotage-temps-reel/",
+      "more": "Suivre son activité en temps réel"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Ces modèles sont-ils vraiment gratuits ?",
+      "a": "Oui. Vous les téléchargez sans donner votre email, vous les modifiez et vous les gardez. Ils ne contiennent ni macro ni mot de passe."
+    },
+    {
+      "q": "Fonctionnent-ils avec Google Sheets ou LibreOffice ?",
+      "a": "Ils sont faits et vérifiés dans Excel. Les formules sont courantes et devraient passer ailleurs, mais la mise en forme et les graphiques peuvent changer."
+    },
+    {
+      "q": "Comment suivre les coûts et la marge par chantier sans multiplier les tableurs ?",
+      "a": "Gardez un seul fichier, avec une ligne par chantier, et mettez à jour trois chiffres par semaine : les heures passées, les achats réels et l'avancement. La marge estimée se calcule toute seule. Quand les heures et les achats existent déjà dans d'autres logiciels, on peut les reprendre automatiquement."
+    },
+    {
+      "q": "Quand un modèle Excel ne suffit-il plus ?",
+      "a": "Quand le remplir prend plus de temps que le lire, quand plusieurs personnes le modifient en même temps, ou quand les chiffres existent déjà ailleurs et sont recopiés. C'est le moment d'automatiser. Le comparatif <a href=\"/blog/excel-vs-power-bi-lequel-choisir/\">Excel ou Power BI</a> détaille les signes."
+    }
+  ]
+}

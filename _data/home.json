@@ -1,6 +1,6 @@
 {
   "hero": {
-    "eyebrow": "Pour les TPE et PME, à Agen et partout en France",
+    "eyebrow": "Pour les TPE, PME et ETI, à Agen et partout en France",
     "subtitle": "Vos logiciels ne se parlent pas, vous recopiez, vous courez après vos chiffres ? Je mets en place ce qu'il faut pour que tout ça se fasse tout seul.",
     "slogan": [
       "La bonne donnée,",
@@ -95,9 +95,9 @@
         "url": "/blog/automatisation-pme-bon-moment/"
       },
       {
-        "question": "Par où commencer avec mes données ?",
-        "answer": "Quatre chantiers couvrent presque tout.",
-        "url": "/blog/pourquoi-vos-donnees-sont-votre-meilleur-atout/"
+        "question": "Un modèle de tableau de bord à télécharger ?",
+        "answer": "Trois fichiers Excel gratuits : finance, RH, chantier.",
+        "url": "/modeles-excel/"
       }
     ]
   },

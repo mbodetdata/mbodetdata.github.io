@@ -66,7 +66,7 @@ Avant d'automatiser quoi que ce soit, il faut que les données source soient fia
 **Durée estimée : 1 à 2 jours de travail**
 
 ### Niveau 2 : Utiliser les tableaux croisés dynamiques et Power Query dans Excel
-Excel a des fonctionnalités d'automatisation très puissantes que la plupart des utilisateurs n'exploitent pas. Power Query permet notamment de connecter automatiquement vos fichiers source et de transformer les données sans copier-coller. Vous déposez le nouveau fichier du mois dans un dossier, vous cliquez sur "Actualiser" : le rapport est à jour.
+Excel a des fonctionnalités d'automatisation très puissantes que la plupart des utilisateurs n'exploitent pas. Power Query permet notamment de connecter automatiquement vos fichiers source et de transformer les données sans copier-coller. Vous déposez le nouveau fichier du mois dans un dossier, vous cliquez sur "Actualiser" : le rapport est à jour. Pas encore de fichier de départ ? Voici [trois modèles Excel gratuits](/modeles-excel/) : finance, RH et chantiers.
 
 **Durée estimée : quelques heures à quelques jours selon la complexité**
 **Gain : -50 % à -80 % du temps de préparation**

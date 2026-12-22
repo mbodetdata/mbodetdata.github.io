@@ -94,7 +94,7 @@ Posez ces trois questions, dans l'ordre :
 
 1. **L'éditeur propose-t-il déjà une connexion ?** Demandez aux deux éditeurs, pas seulement à celui de l'ERP. La réponse n'est pas toujours la même.
 2. **L'outil accepte-t-il qu'un autre logiciel vienne lire ses informations ?** C'est ce que l'éditeur appelle une API. Si oui, on peut construire un lien.
-3. **Sait-il au moins produire un fichier ?** Un export programmé chaque nuit, puis chargé dans l'ERP, règle beaucoup de situations.
+3. **Sait-il au moins produire un fichier ?** Un export programmé chaque nuit, puis chargé dans l'ERP, règle beaucoup de situations. Pour les liaisons entre [ERP, CRM, MES et WMS](/eti-industrie/), une page dédiée liste ce qui circule.
 
 Si vous supprimez déjà [la double saisie sur une seule information](/blog/ressaisies-tpe-pme-cout-cache/), vous aurez fait le plus utile.
 

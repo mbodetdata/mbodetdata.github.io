@@ -73,7 +73,7 @@ L'expression peut faire peur, on imagine des salles de contrôle, des dizaines d
 Piloter en temps réel, pour un dirigeant, ça ressemble à ceci :
 
 - Vous ouvrez votre tableau de bord le matin, sur votre ordinateur ou votre téléphone et vous voyez le CA de la veille, les commandes en cours, les relances à faire.
-- Quand un indicateur passe sous un seuil que vous avez fixé (marge trop basse sur un chantier, stock critique sur une référence), vous recevez une alerte.
+- Quand un indicateur passe sous un seuil que vous avez fixé (marge trop basse sur un chantier, stock critique sur une référence), vous recevez une alerte. Pour commencer sans logiciel, ce [modèle Excel de suivi de la marge par chantier](/modeles-excel/#chantier) signale déjà les chantiers qui dérapent.
 - Avant une réunion de direction, vous avez une vue consolidée en 30 secondes, pas une heure de préparation.
 
 Rien de spectaculaire. Mais un gain de clarté quotidien qui change profondément la façon dont on prend des décisions.

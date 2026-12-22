@@ -10323,6 +10323,28 @@ details.lp-faq__item { padding: 0; }
 .blog-more a:focus-visible { outline: 2px solid var(--color-blue-dark); outline-offset: 2px; }
 .nobr { white-space: nowrap; }
 
+/* Pages par métier et modèles Excel */
+.orient--trio { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); max-width: none; }
+.nav-sub__group { margin-top: 6px; padding: 10px 14px 4px; border-top: 1px solid rgba(15,23,42,.08); font-size: .75rem; font-weight: 700; color: var(--color-gray-600); }
+.pro-hero__model { margin: var(--space-5) 0 0; font-size: var(--text-base); }
+.page-hero .pro-hero__model a, .page-hero .pro-anchors a { font-weight: 600; color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.pro-anchors { list-style: none; margin: var(--space-6) 0 0; padding: 0; }
+.pro-anchors a { display: inline-block; padding-block: .45rem; }
+#indicateurs, #modele, .page-profil .section[id] { scroll-margin-top: var(--header-height); }
+.pro-table { width: 100%; max-width: 1020px; margin-inline: auto; border-collapse: collapse; background: #fff; border: var(--border-card); border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-card); }
+.pro-table th, .pro-table td { padding: var(--space-4) var(--space-5); text-align: left; vertical-align: top; line-height: 1.55; border-bottom: 1px solid var(--color-gray-200); }
+.pro-table tr:last-child > * { border-bottom: 0; }
+.pro-table thead th { font-size: var(--text-sm); color: var(--color-gray-600); background: var(--color-gray-50); }
+.pro-table tbody th { width: 27%; font-weight: 700; color: var(--color-navy); }
+.pro-table td { color: var(--color-gray-600); }
+.pro-model { display: grid; grid-template-columns: 1fr 1.25fr; gap: var(--space-12); align-items: center; }
+.pro-model h2 { margin: 0 0 var(--space-4); font-size: var(--text-3xl); line-height: 1.2; }
+.pro-model p { margin: 0 0 var(--space-6); line-height: 1.7; color: var(--color-gray-600); }
+.pro-model .pro-model__for { margin-bottom: var(--space-2); font-size: var(--text-sm); font-weight: 600; color: var(--color-blue-dark); }
+.pro-model .pro-model__after { margin: var(--space-5) 0 0; font-size: var(--text-sm); }
+.pro-model__after a { font-weight: 600; color: var(--color-blue-dark); text-decoration: underline; text-underline-offset: 3px; }
+.pro-model img { width: 100%; height: auto; border: var(--border-card); border-radius: var(--radius-xl); box-shadow: var(--shadow-card); }
+
 /* Menu à droite, aligné sur le contenu */
 @media (min-width: 1101px) {
   .site-nav { flex: 0 1 auto; margin-left: auto; }
@@ -10385,6 +10407,15 @@ details.lp-faq__item { padding: 0; }
   .blog-theme + .blog-theme { margin-top: var(--space-10); }
   .blog-theme__text { margin-bottom: var(--space-4); }
   .blog-more { grid-template-columns: 1fr; }
+  .pro-model { grid-template-columns: 1fr; gap: var(--space-6); }
+  .pro-model h2 { font-size: var(--text-2xl); }
+  .pro-table, .pro-table tbody, .pro-table tr, .pro-table th, .pro-table td { display: block; width: auto; }
+  .pro-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .pro-table tr { padding: var(--space-4) var(--space-5); border-bottom: 1px solid var(--color-gray-200); }
+  .pro-table tr:last-child { border-bottom: 0; }
+  .pro-table tbody th, .pro-table td { width: auto; padding: 0; border: 0; }
+  .pro-table td { margin-top: .3rem; font-size: var(--text-sm); }
+  .pro-table td::before { content: attr(data-label) " : "; font-weight: 600; color: var(--color-gray-800); }
   .blog-more__title { margin-top: var(--space-6); }
 
   /* Services : le problème, un cas réel, ce que vous gagnez */

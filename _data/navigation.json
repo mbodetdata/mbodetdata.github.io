@@ -7,6 +7,9 @@
         { "label": "Migration de données",               "desc": "Changer de logiciel sans perdre votre historique",  "url": "/migration-donnees/" },
         { "label": "Tableaux de bord de pilotage",       "desc": "Vos chiffres clés, à jour automatiquement",         "url": "/tableaux-de-bord/" },
         { "label": "Formation Power BI et Talend",       "desc": "Sur vos propres données, en entreprise",            "url": "/formation/" },
+        { "group": "Selon votre métier",                 "label": "Direction financière",      "url": "/direction-financiere/" },
+        { "label": "Ressources humaines",                "url": "/ressources-humaines/" },
+        { "label": "ETI, industrie et logistique",       "url": "/eti-industrie/" },
         { "label": "Voir tous les services",             "url": "/services/", "all": true }
       ]
     },
@@ -15,6 +18,7 @@
     { "label": "Conseils",      "url": "/blog/",        "active_path": "/blog/",        "icon": "edit",
       "children": [
         { "label": "Articles et guides",   "desc": "Des réponses simples, classées par sujet",       "url": "/blog/" },
+        { "label": "Modèles Excel gratuits", "desc": "Finance, RH, suivi de chantier",              "url": "/modeles-excel/" },
         { "label": "Questions fréquentes", "desc": "Prix, délais, déroulement, sécurité",            "url": "/faq/" }
       ]
     },
@@ -35,6 +39,7 @@
   "footer_col2": [
     { "label": "Blog",                       "url": "/blog/" },
     { "label": "Témoignages",               "url": "/temoignages/" },
+    { "label": "Modèles Excel gratuits",     "url": "/modeles-excel/" },
     { "label": "FAQ",                        "url": "/faq/" },
     { "label": "Diagnostic gratuit",           "url": "/score-maturite-data/" },
     { "label": "Contact",                    "url": "/contact/" },

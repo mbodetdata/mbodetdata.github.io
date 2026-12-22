@@ -1,0 +1,128 @@
+{% comment %}
+  Page par métier. Usage : {% include components/profil.html id="daf" %}
+  Textes : _data/profils.json
+{% endcomment %}
+{% assign d = site.data.profils[include.id] %}
+
+<section class="page-hero" aria-labelledby="pro-title">
+  <canvas class="hero-particles" aria-hidden="true"></canvas>
+  <div class="container">
+    <div class="page-hero__content">
+      <div class="page-hero__left">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <a href="{{ '/' | relative_url }}">Accueil</a>
+          <span class="breadcrumb-sep">›</span>
+          <a href="{{ '/services/' | relative_url }}">Services</a>
+          <span class="breadcrumb-sep">›</span>
+          <span>{{ d.label }}</span>
+        </nav>
+        <span class="section-eyebrow">{{ d.eyebrow }}</span>
+        <h1 id="pro-title" class="svc-hero__title">{{ d.title_lead }} <span class="svc-hero__accent">{{ d.title_accent }}</span></h1>
+      </div>
+      <div class="page-hero__right">
+        <p class="svc-hero__sub">{{ d.subtitle }}</p>
+        <div class="lp-hero__cta">
+          <a href="{{ d.contact | relative_url }}" class="btn btn-gold btn-lg" data-track="cta-contact">Réserver un échange gratuit</a>
+        </div>
+        {% if d.model %}<p class="pro-hero__model">Ou servez-vous tout de suite : <a href="#modele">modèle Excel gratuit</a></p>{% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="pro-situations">
+  <div class="container">
+    <div class="section-header">
+      <h2 id="pro-situations">{{ d.situations_title }}</h2>
+    </div>
+    <div class="grid grid-duo">
+      {% for s in d.situations %}
+      <article class="ba-card fade-up">
+        <p class="ba-card__before"><span class="ba-card__label">Aujourd'hui</span>{{ s.before }}</p>
+        <p class="ba-card__after"><span class="ba-card__label">Demain</span>{{ s.after }}</p>
+        <a class="ba-card__link" href="{{ s.url | relative_url }}">{{ s.link }}&nbsp;→</a>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--light" id="indicateurs" aria-labelledby="pro-kpi">
+  <div class="container">
+    <div class="section-header">
+      <h2 id="pro-kpi">{{ d.kpi_title }}</h2>
+      <p>{{ d.kpi_text }}</p>
+    </div>
+    <table class="pro-table">
+      <thead><tr>{% for h in d.kpi_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for k in d.kpis %}
+        <tr><th scope="row">{{ k[0] }}</th><td data-label="{{ d.kpi_head[1] }}">{{ k[1] }}</td><td data-label="{{ d.kpi_head[2] }}">{{ k[2] }}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+{% if d.model %}
+<section class="section" id="modele" aria-labelledby="pro-modele">
+  <div class="container">
+    <div class="pro-model">
+      <div>
+        <h2 id="pro-modele">{{ d.model.title }}</h2>
+        <p>{{ d.model.text }}</p>
+        <a class="btn btn-gold btn-lg" href="{{ d.model.file | relative_url }}" download data-track="{{ d.model.track }}">Télécharger le modèle Excel</a>
+        <p class="pro-model__after">Vous préférez qu'il se remplisse tout seul depuis vos logiciels ? <a href="{{ d.contact | relative_url }}">Parlons-en</a>.</p>
+      </div>
+      <img src="{{ d.model.image | relative_url }}" alt="{{ d.model.alt }}" width="{{ d.model.w }}" height="{{ d.model.h }}" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="section lp-cases-section" aria-labelledby="pro-cases">
+  <div class="container">
+    <div class="section-header">
+      <h2 id="pro-cases">{{ d.cases_title }}</h2>
+      <p>{{ d.cases_text }}</p>
+    </div>
+    <div class="lp-cases">
+      {% for id in d.cases %}
+        {% assign p = site.data.projets | where: "id", id | first %}
+        {% if p %}
+        <article class="lp-case fade-up">
+          <div class="lp-case__head">
+            <span class="lp-case__cat">{{ p.category }}</span>
+            {% if p.sector %}<span class="lp-case__sector">{{ p.sector }}</span>{% endif %}
+            {% if p.anterieur %}<span class="lp-case__sector" title="Projet réalisé en tant que salarié, avant la création de BM Data">Avant BM Data</span>{% endif %}
+          </div>
+          <h3 class="lp-case__title"><a href="{{ p.link | relative_url }}">{{ p.title }}</a></h3>
+          <p class="lp-case__desc">{{ p.solution }}</p>
+        </article>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section lp-faq-section" aria-labelledby="pro-faq">
+  <div class="container">
+    <div class="lp-faq">
+      <h2 id="pro-faq">Vos questions</h2>
+      <div class="lp-faq__list">
+        {% for item in d.faq %}
+        <details class="lp-faq__item">
+          <summary>{{ item.q }}</summary>
+          <div class="lp-faq__answer">{{ item.a }}</div>
+        </details>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {% include components/contact-band.html title=d.band_title text=d.band_text url=d.contact label=d.band_label %}
+  </div>
+</section>

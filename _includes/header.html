@@ -47,6 +47,7 @@
         <div class="nav-sub" id="nav-sub-{{ forloop.index }}">
           <ul class="nav-sub__list">
             {% for c in item.children %}
+            {% if c.group %}<li class="nav-sub__group">{{ c.group }}</li>{% endif %}
             <li>
               <a href="{{ c.url | relative_url }}" class="nav-sub__link{% if c.all %} nav-sub__link--all{% endif %}{% if page.url == c.url and c.all != true %} active{% endif %}"{% if page.url == c.url and c.all != true %} aria-current="page"{% endif %}>
                 <span class="nav-sub__label">{{ c.label }}{% if c.all %} →{% endif %}</span>
