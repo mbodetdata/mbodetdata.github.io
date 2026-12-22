@@ -10,26 +10,21 @@ seo_title: "Automatisation et tableaux de bord pour PME à Agen | BM Data"
 {% assign h = site.data.home %}
 {% assign g = site.data.global %}
 
-<!-- ═══════════════════════════════════ HERO ═══════════════════════════════════ -->
-<section class="hero" aria-label="Introduction BM Data">
+<!-- ═══════════════════════════════════ HERO + AIGUILLAGE ═══════════════════════════════════ -->
+<section class="hero hero--orient" aria-label="Introduction BM Data">
   <canvas class="hero-particles" aria-hidden="true"></canvas>
   <div class="hero-grid" aria-hidden="true"></div>
   <div class="container">
     <div class="hero-content">
 
-      <!-- Colonne gauche : titre + actions -->
       <div class="hero-left">
         <div class="hero-eyebrow">{{ h.hero.eyebrow }}</div>
-        <h1 class="hero-title">
-Moins de tâches manuelles,<br>plus <span class="accent">de temps pour votre activité</span></h1>
+        <h1 class="hero-title">Moins de tâches manuelles,<br>plus <span class="accent">de temps pour votre activité</span></h1>
+        <p class="hero-subtitle">{{ h.hero.subtitle }}</p>
         <div class="hero-actions">
           <a href="{{ h.hero.cta_primary.url | relative_url }}" class="btn btn-gold btn-lg" data-track="cta-contact">
             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
             {{ h.hero.cta_primary.label }}
-          </a>
-          <a href="{{ h.hero.cta_secondary.url | relative_url }}" class="btn btn-outline-white btn-lg" data-track="cta-services">
-            {{ h.hero.cta_secondary.label }}
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
           </a>
         </div>
         <div class="hero-trust" role="list">
@@ -39,87 +34,11 @@ Moins de tâches manuelles,<br>plus <span class="accent">de temps pour votre act
         </div>
       </div>
 
-      <!-- Colonne droite : description + slogan -->
-      <div class="hero-right">
-        <p class="hero-subtitle">{{ h.hero.subtitle }}</p>
-
-        <div class="hero-slogan" aria-label="Avec BM Data : {{ h.hero.slogan | join: ' ' }}">
-          <span class="hero-slogan__intro">Avec BM Data</span>
-          <div class="hero-slogan__lines">
-            {% for line in h.hero.slogan %}
-            <span class="hero-slogan__line">{{ line }}</span>
-            {% endfor %}
-          </div>
-        </div>
+      <div class="hero-orient">
+        <h2 class="hero-orient__title">{{ site.data.orientation.title }}</h2>
+        {% include components/orienter.html dark=true %}
       </div>
 
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════ STATS ═══════════════════════════════════ -->
-<div class="stats-band" aria-label="Chiffres clés BM Data">
-  <div class="container">
-    <div class="stats-grid">
-      {% for s in h.stats %}
-      <div class="stat-item">
-        <span class="stat-value">{{ s.value }}</span>
-        <span class="stat-label">{{ s.label }}</span>
-      </div>
-      {% endfor %}
-    </div>
-  </div>
-</div>
-
-<!-- ═══════════════════════════════════ PROBLÈMES ═══════════════════════════════════ -->
-<section class="section" aria-labelledby="problems-title">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-eyebrow">Vous reconnaissez-vous ?</span>
-      <h2 id="problems-title">{{ h.problems.title }}</h2>
-      <p>{{ h.problems.subtitle }}</p>
-    </div>
-    <div class="problems-grid">
-      {% for item in h.problems.items %}
-      <div class="problem-card fade-up">
-        <div class="problem-icon" aria-hidden="true">
-          {% case item.icon %}
-          {% when 'table' %}
-          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/></svg>
-          {% when 'clock' %}
-          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-          {% when 'question' %}
-          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-          {% when 'puzzle' %}
-          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
-          {% else %}
-          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/></svg>
-          {% endcase %}
-        </div>
-        <h3>{{ item.title }}</h3>
-        <p>{{ item.description }}</p>
-        {% if item.link_url %}<p><a href="{{ item.link_url | relative_url }}">{{ item.link_label }}&nbsp;→</a></p>{% endif %}
-      </div>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════ QUIZ TEASER ═══════════════════════════════════ -->
-<section class="section section--quiz-teaser" aria-label="Diagnostic gratuit">
-  <div class="container">
-    <div class="quiz-teaser-band">
-      <div class="quiz-teaser-left">
-        <span class="quiz-teaser-badge" aria-hidden="true">
-          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-          Diagnostic gratuit · 3 min
-        </span>
-        <p class="quiz-teaser-text">Vous vous reconnaissez ? <strong>Repérez en 15 questions simples ce qui vous fait perdre du temps</strong>, et par quoi commencer. Le résultat s'affiche tout de suite, sans donner votre email.</p>
-      </div>
-      <a href="{{ '/score-maturite-data/' | relative_url }}" class="quiz-teaser-cta">
-        Faire le diagnostic gratuit
-        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
-      </a>
     </div>
   </div>
 </section>
@@ -135,143 +54,63 @@ Moins de tâches manuelles,<br>plus <span class="accent">de temps pour votre act
     <div class="grid grid-duo">
       {% for item in h.concrete.items %}
       <div class="ba-card fade-up">
+        <p class="ba-card__client">{{ item.client }}</p>
         <p class="ba-card__before"><span class="ba-card__label">Avant</span>{{ item.before }}</p>
         <p class="ba-card__after"><span class="ba-card__label">Après</span>{{ item.after }}</p>
-        <a class="ba-card__link" href="{{ item.link_url | relative_url }}">{{ item.link_label }}&nbsp;→</a>
+        <a class="ba-card__link" href="{{ item.link_url | relative_url }}">Voir le projet<span class="sr-only"> {{ item.client }}</span>&nbsp;→</a>
       </div>
       {% endfor %}
     </div>
-    <p class="ba-note">{{ h.concrete.note }}</p>
-    <div class="ba-cta">
-      <p class="ba-cta__title">{{ h.concrete.cta_title }}</p>
-      <a href="{{ h.concrete.cta_url | relative_url }}" class="btn btn-gold btn-lg" data-track="cta-contact">{{ h.concrete.cta_label }}</a>
+    <p class="home-more"><a href="{{ h.concrete.link_url | relative_url }}" class="btn btn-outline">{{ h.concrete.link_label }}</a></p>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════ COMMENT ÇA SE PASSE ═══════════════════════════════════ -->
+<section class="section svc-process-section" aria-labelledby="steps-title">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Déroulé</span>
+      <h2 id="steps-title">{{ h.steps.title }}</h2>
+      <p>{{ h.steps.subtitle }}</p>
+    </div>
+    <div class="svc-process svc-process--3">
+      {% for step in h.steps.items %}
+      <div class="svc-process__step fade-up delay-{{ forloop.index }}">
+        <div class="svc-process__num" aria-hidden="true">{{ forloop.index }}</div>
+        <h3 class="svc-process__title">{{ step.title }}</h3>
+        <p class="svc-process__desc">{{ step.text }}</p>
+      </div>
+      {% endfor %}
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════ SERVICES ═══════════════════════════════════ -->
-<section class="section section--light" aria-labelledby="services-intro-title">
+<!-- ═══════════════════════════════════ QUI VOUS RÉPOND + AVIS ═══════════════════════════════════ -->
+<section class="section section--cream" aria-labelledby="about-home-title">
   <div class="container">
-    <div class="section-header">
-      <span class="section-eyebrow">Services</span>
-      <h2 id="services-intro-title">{{ h.services_intro.title }}</h2>
-      <p>{{ h.services_intro.subtitle }}</p>
-    </div>
-    <div class="grid grid-duo">
-      {% for s in h.services_featured %}
-      <div class="service-card fade-up">
-        <div class="service-icon" aria-hidden="true">
-          {% include icons/service-icon.html id=s.icon %}
-        </div>
-        <h3>{{ s.title }}</h3>
-        <p>{{ s.description }}</p>
-        <div style="margin-top:auto;padding-top:1.25rem;">
-          <a href="{{ s.url | relative_url }}" class="btn btn-outline btn-sm">
-            En savoir plus<span class="sr-only"> : {{ s.title }}</span>
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
-        </div>
-      </div>
-      {% endfor %}
-    </div>
-    <div style="text-align:center;margin-top:3rem;">
-      <a href="{{ h.services_intro.link_url | relative_url }}" class="btn btn-primary">
-        {{ h.services_intro.link_label }}
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-      </a>
-      <p class="home-services__alt">
-        {{ h.services_intro.alt_note }}
-        <a href="{{ h.services_intro.alt_url | relative_url }}">
-          {{ h.services_intro.alt_label }}
-          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-      </p>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════ POURQUOI BM DATA ═══════════════════════════════════ -->
-<section class="section" aria-labelledby="why-title">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-eyebrow">Différences</span>
-      <h2 id="why-title">{{ h.why.title }}</h2>
-      <p>{{ h.why.subtitle }}</p>
-    </div>
-    <div class="grid grid-duo">
-      {% for item in h.why.items %}
-      <div class="card fade-up">
-        <div class="card-body">
-          <div class="card-icon" aria-hidden="true">
-            {% case item.icon %}
-            {% when 'local' %}
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            {% when 'language' %}
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-            {% when 'target' %}
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
-            {% when 'scale' %}
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="12" y1="3" x2="12" y2="21"/><path d="M3 12l9-9 9 9M3 12h18"/></svg>
-            {% else %}
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/></svg>
-            {% endcase %}
+    {% assign t = site.data.temoignages.testimonials | where: "featured", true | first %}
+    <div class="home-about">
+      <div class="home-about__me">
+        <div class="home-about__head">
+          <img src="{{ '/assets/img/Photo_profil-960.webp' | relative_url }}" srcset="{{ '/assets/img/Photo_profil-192.webp' | relative_url }} 192w, {{ '/assets/img/Photo_profil-960.webp' | relative_url }} 960w" sizes="120px" alt="Martial Bodet, fondateur de BM Data" width="120" height="120" loading="lazy" decoding="async">
+          <div>
+            <span class="section-eyebrow">{{ h.about.eyebrow }}</span>
+            <h2 id="about-home-title">{{ h.about.title }}</h2>
           </div>
-          <h3>{{ item.title }}</h3>
-          <p>{{ item.description }}</p>
         </div>
+        {% for p in h.about.text %}<p>{{ p }}</p>{% endfor %}
+        <ul class="home-about__facts">
+          {% for f in h.about.facts %}<li>{{ f }}</li>{% endfor %}
+        </ul>
+        <p class="home-about__slogan">{{ h.hero.slogan | join: " " }}</p>
+        <a class="ba-card__link" href="{{ h.about.link_url | relative_url }}">{{ h.about.link_label }}&nbsp;→</a>
       </div>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════ RÉALISATIONS ═══════════════════════════════════ -->
-<section class="section section--light" aria-labelledby="realisations-home-title">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-eyebrow">Réalisations</span>
-      <h2 id="realisations-home-title">{{ h.realisations_intro.title }}</h2>
-      <p>{{ h.realisations_intro.subtitle }}</p>
-    </div>
-    <div class="grid grid-auto">
-      {% assign projects = site.data.realisations.projects | where: "featured", true %}
-      {% for project in projects limit:3 %}
-        {% include components/realisation-card.html project=project %}
-      {% endfor %}
-    </div>
-    <div style="text-align:center;margin-top:3rem;">
-      <a href="{{ h.realisations_intro.link_url | relative_url }}" class="btn btn-primary">
-        {{ h.realisations_intro.link_label }}
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════ TÉMOIGNAGE FEATURED ═══════════════════════════════════ -->
-<section class="section section--cream" aria-labelledby="testimonial-home-title">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-eyebrow">Témoignages</span>
-      <h2 id="testimonial-home-title">Ce qu'on dit de mon travail</h2>
-    </div>
-
-    {% assign featured_testimonials = site.data.temoignages.testimonials | where: "featured", true %}
-    <div class="testimonial-grid">
-      {% for t in featured_testimonials limit:3 %}
-        {% include components/testimonial-card.html testimonial=t %}
-      {% endfor %}
+      {% include components/testimonial-card.html testimonial=t %}
     </div>
 
     {% include components/google-reviews.html %}
 
-    <div class="testimonial-foot">
-      {% if site.data.temoignages.note %}
-      <p class="testimonial-note">{{ site.data.temoignages.note }}</p>
-      {% endif %}
-      <a href="{{ h.testimonial_featured.link_url | relative_url }}" class="btn btn-outline">
-        {{ h.testimonial_featured.link_label }}
-      </a>
-    </div>
+    <p class="home-more"><a href="{{ h.testimonial_featured.link_url | relative_url }}" class="btn btn-outline">{{ h.testimonial_featured.link_label }}</a></p>
   </div>
 </section>
 
@@ -298,7 +137,7 @@ Moins de tâches manuelles,<br>plus <span class="accent">de temps pour votre act
 <section class="section">
   <div class="container">
     <div class="cta-banner">
-      <h2>{{ h.cta_section.title }}</h2>
+      <h2>{{ h.cta_section.title | replace: "qu'est-ce", "<span class='nobr'>qu'est-ce</span>" }}</h2>
       <p>{{ h.cta_section.subtitle }}</p>
       <div class="cta-actions">
         <a href="{{ h.cta_section.cta_primary.url | relative_url }}" class="btn btn-gold btn-lg" data-track="cta-contact">

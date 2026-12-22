@@ -127,36 +127,6 @@ la forme pointée serait interprétée comme une soustraction par Liquid.{% endc
 
 
 <!-- ══════════════════════════════════════════════
-     OUTILS
-     ══════════════════════════════════════════════ -->
-<section class="section lp-tools-section" aria-labelledby="auto-tools">
-  <div class="container">
-    <div class="lp-tools fade-up">
-      <div class="lp-tools__intro">
-        <span class="section-eyebrow">{{ d.tools.eyebrow }}</span>
-        <h2 id="auto-tools">{{ d.tools.title }}</h2>
-        <p>{{ d.tools.text }}</p>
-        <p class="lp-tools__note">{{ d.tools.note }}</p>
-      </div>
-
-      <div class="lp-tools__groups">
-        {% for g in d.tools.groups %}
-        <div class="lp-tools__group">
-          <p class="lp-tools__label">{{ g.label }}</p>
-          <ul class="lp-tools__list">
-            {% for t in g.items %}
-            <li>{{ t }}</li>
-            {% endfor %}
-          </ul>
-        </div>
-        {% endfor %}
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<!-- ══════════════════════════════════════════════
      CAS CONCRETS
      ══════════════════════════════════════════════ -->
 <section class="section lp-cases-section" aria-labelledby="auto-cases">
@@ -220,20 +190,50 @@ la forme pointée serait interprétée comme une soustraction par Liquid.{% endc
 
 
 <!-- ══════════════════════════════════════════════
+     OUTILS
+     ══════════════════════════════════════════════ -->
+<section class="section lp-tools-section" aria-labelledby="auto-tools">
+  <div class="container">
+    <div class="lp-tools fade-up">
+      <div class="lp-tools__intro">
+        <span class="section-eyebrow">{{ d.tools.eyebrow }}</span>
+        <h2 id="auto-tools">{{ d.tools.title }}</h2>
+        <p>{{ d.tools.text }}</p>
+        <p class="lp-tools__note">{{ d.tools.note }}</p>
+      </div>
+
+      <div class="lp-tools__groups">
+        {% for g in d.tools.groups %}
+        <div class="lp-tools__group">
+          <p class="lp-tools__label">{{ g.label }}</p>
+          <ul class="lp-tools__list">
+            {% for t in g.items %}
+            <li>{{ t }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════
      FAQ
      ══════════════════════════════════════════════ -->
 <section class="section lp-faq-section" aria-labelledby="auto-faq">
   <div class="container">
     <div class="lp-faq">
       <h2 id="auto-faq">{{ d.faq.title }}</h2>
-      <dl class="lp-faq__list">
+      <div class="lp-faq__list">
         {% for item in d.faq.items %}
-        <div class="lp-faq__item">
-          <dt>{{ item.q }}</dt>
-          <dd>{{ item.a }}</dd>
-        </div>
+        <details class="lp-faq__item">
+          <summary>{{ item.q }}</summary>
+          <div class="lp-faq__answer">{{ item.a }}</div>
+        </details>
         {% endfor %}
-      </dl>
+      </div>
       <p class="lp-faq__more">
         Le traitement doit faire circuler l'information entre deux logiciels ?
         C'est l'objet de <a href="{{ '/interconnexion-logiciels/' | relative_url }}">l'interconnexion de logiciels</a>.
@@ -258,3 +258,19 @@ la forme pointée serait interprétée comme une soustraction par Liquid.{% endc
     </div>
   </div>
 </section>
+
+
+<!-- ══════════════════════════════════════════════
+     AIGUILLAGE — les autres besoins
+     ══════════════════════════════════════════════ -->
+<section class="section section--light" aria-labelledby="autres-besoins">
+  <div class="container">
+    <div class="section-header">
+      <h2 id="autres-besoins">{{ site.data.orientation.elsewhere_title }}</h2>
+      <p>{{ site.data.orientation.elsewhere_text }}</p>
+    </div>
+    {% include components/orienter.html skip="automatisations" %}
+  </div>
+</section>
+
+

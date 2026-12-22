@@ -1,0 +1,31 @@
+{% comment %}
+  Aiguillage : le visiteur choisit la phrase qui lui ressemble, chaque phrase mène à UNE page.
+  Textes dans _data/orientation.json.
+  Usage : {% include components/orienter.html dark=true %}            (héros de l'accueil)
+          {% include components/orienter.html skip="migration" %}      (bas d'une prestation : les autres choix)
+{% endcomment %}
+{% assign o = site.data.orientation %}
+<ul class="orient{% if include.dark %} orient--dark{% endif %}">
+  {% for item in o.items %}{% unless item.id == include.skip %}
+  <li>
+    <a class="orient__link" href="{{ item.url | relative_url }}" data-track="orientation-{{ item.id }}">
+      <span class="orient__icon" aria-hidden="true">{% include icons/service-icon.html id=item.icon %}</span>
+      <span class="orient__text">
+        <span class="orient__situation">{{ item.situation }}</span>
+        <span class="orient__answer">{{ item.answer }}</span>
+      </span>
+      <svg class="orient__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+  </li>
+  {% endunless %}{% endfor %}
+  <li>
+    <a class="orient__link orient__link--unsure" href="{{ o.unsure.url | relative_url }}" data-track="orientation-diagnostic">
+      <span class="orient__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-2.9 2.6-2.9 4"/><path d="M12 17.5h.01"/></svg></span>
+      <span class="orient__text">
+        <span class="orient__situation">{{ o.unsure.situation }}</span>
+        <span class="orient__answer">{{ o.unsure.answer }}</span>
+      </span>
+      <svg class="orient__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+  </li>
+</ul>

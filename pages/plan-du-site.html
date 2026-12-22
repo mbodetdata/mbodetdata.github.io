@@ -40,7 +40,7 @@ body_class: "page-sitemap"
       <div class="sm-block">
         <h2 class="sm-title">Services</h2>
         <ul class="sm-list">
-          {% for item in nav.main %}{% if item.children %}
+          {% for item in nav.main %}{% if item.url == '/services/' %}
             {% for c in item.children %}
             <li><a href="{{ c.url | relative_url }}">{{ c.label }}</a>{% if c.desc %}<span class="sm-desc">{{ c.desc }}</span>{% endif %}</li>
             {% endfor %}
@@ -52,7 +52,7 @@ body_class: "page-sitemap"
       <div class="sm-block">
         <h2 class="sm-title">Pages</h2>
         {% assign seen = "|" %}
-        {% for item in nav.main %}{% for c in item.children %}{% assign seen = seen | append: c.url | append: "|" %}{% endfor %}{% endfor %}
+        {% for item in nav.main %}{% if item.url != '/services/' %}{% continue %}{% endif %}{% for c in item.children %}{% assign seen = seen | append: c.url | append: "|" %}{% endfor %}{% endfor %}
         <ul class="sm-list">
           {% assign all_links = nav.main | concat: nav.footer_col1 | concat: nav.footer_col2 | concat: nav.footer_col3 %}
           {% for item in all_links %}

@@ -1,8 +1,7 @@
 {
   "hero": {
-    "eyebrow": "Automatisation · Changement d’outil · Tableaux de bord",
-    "title": "Gagnez du temps et voyez plus clair dans votre activité",
-    "subtitle": "BM Data aide les TPE et PME à automatiser les tâches répétitives, simplifier les changements d’outils et mettre en place des tableaux de bord clairs pour mieux suivre leur activité.",
+    "eyebrow": "Pour les TPE et PME, à Agen et partout en France",
+    "subtitle": "Vos logiciels ne se parlent pas, vous recopiez, vous courez après vos chiffres ? Je mets en place ce qu'il faut pour que tout ça se fasse tout seul.",
     "slogan": [
       "La bonne donnée,",
       "Au bon endroit,",
@@ -12,181 +11,50 @@
       "label": "Réserver un échange gratuit",
       "url": "/contact/"
     },
-    "cta_secondary": {
-      "label": "Découvrir les services",
-      "url": "/services/"
-    },
     "trust_indicators": [
       "Réponse sous 24 h",
       "Premier échange offert",
       "Sans jargon technique"
     ]
   },
-  "stats": [
-    {
-      "value": "5+",
-      "label": "Années d'expérience",
-      "icon": "calendar"
-    },
-    {
-      "value": "15+",
-      "label": "Projets réalisés",
-      "icon": "chart"
-    },
-    {
-      "value": "France",
-      "label": "Interventions à distance",
-      "icon": "star"
-    },
-    {
-      "value": "24 h",
-      "label": "Délai de réponse",
-      "icon": "clock"
-    }
-  ],
-  "problems": {
-    "title": "Ces situations vous parlent ?",
-    "subtitle": "Beaucoup de TPE/PME perdent du temps à cause d'outils mal connectés et de tâches encore trop manuelles.",
-    "items": [
-      {
-        "icon": "table",
-        "title": "Vos informations sont éparpillées",
-        "description": "Entre Excel, votre CRM, votre comptabilité ou vos fichiers internes, il devient difficile d'avoir une base claire et fiable.",
-        "link_label": "Connecter ses outils entre eux",
-        "link_url": "/blog/connecter-ses-logiciels-entre-eux/"
-      },
-      {
-        "icon": "clock",
-        "title": "Vous passez trop de temps sur des tâches répétitives",
-        "description": "Certaines opérations reviennent tous les jours, toutes les semaines ou tous les mois, et mobilisent du temps qui pourrait être consacré à votre activité.",
-        "link_label": "Supprimer la double saisie",
-        "link_url": "/blog/ressaisies-tpe-pme-cout-cache/"
-      },
-      {
-        "icon": "puzzle",
-        "title": "Vous voulez changer d'outil sans savoir par où commencer",
-        "description": "Vos clients, vos factures, des années d'historique : on repousse le changement de peur d'en perdre une partie.",
-        "link_label": "Changer de logiciel sans perdre ses données",
-        "link_url": "/blog/changer-logiciel-sans-perdre-donnees-pme/"
-      },
-      {
-        "icon": "question",
-        "title": "Vous manquez de visibilité pour décider",
-        "description": "Sans chiffres clairs et à jour, difficile de savoir ce qui marche, ce qui coince, et de décider en confiance.",
-        "link_label": "Piloter son entreprise en temps réel",
-        "link_url": "/blog/tableau-de-bord-et-pilotage-temps-reel/"
-      }
-    ]
-  },
   "concrete": {
     "title": "Concrètement, ça change quoi ?",
-    "subtitle": "Quatre exemples tirés de vrais projets.",
+    "subtitle": "Quatre entreprises que j'accompagne ou que j'ai accompagnées.",
     "items": [
       {
-        "before": "Cinq magasins, cinq fichiers de caisse à regrouper pour la comptabilité.",
-        "after": "Chaque jour, un seul fichier prêt pour la comptabilité arrive par email.",
-        "link_label": "Voir le projet Les Vélos du Bassin",
-        "link_url": "/portfolio/velos-du-bassin-consolidation-caisses.html"
-      },
-      {
+        "client": "Declic Serrurerie",
         "before": "Une heure par jour à recopier les interventions dans la facturation.",
         "after": "Les brouillons de facture sont prêts. Il reste quinze minutes de vérification.",
-        "link_label": "Voir la facturation automatisée",
         "link_url": "/portfolio/declic-serrurerie-cadulis-pennylane.html"
       },
       {
-        "before": "Deux heures chaque lundi à copier les ventes dans un fichier de suivi.",
-        "after": "Le récapitulatif arrive tout seul par email, le lundi à 8 h.",
-        "link_label": "Automatiser une tâche répétitive",
-        "link_url": "/automatisation-donnees/"
+        "client": "Les Vélos du Bassin",
+        "before": "Cinq magasins, cinq fichiers de caisse à regrouper pour la comptabilité.",
+        "after": "Chaque jour, un seul fichier prêt pour la comptabilité arrive par email.",
+        "link_url": "/portfolio/velos-du-bassin-consolidation-caisses.html"
       },
       {
-        "before": "Des cartes de visite qui s'empilent, à saisir une par une.",
-        "after": "Deux photos, et le contact est dans le logiciel de suivi client.",
-        "link_label": "Voir comment ça marche",
-        "link_url": "/blog/ocr-cartes-de-visite-n8n-zoho/"
+        "client": "UBA",
+        "before": "Des chiffres financiers dispersés entre plusieurs outils et fichiers.",
+        "after": "Ils sont réunis au même endroit, sans double saisie, avec une vue claire de la trésorerie.",
+        "link_url": "/portfolio/uba-data-automation.html"
+      },
+      {
+        "client": "Fonroche Lighting",
+        "before": "Des rapports construits par d'autres, sans savoir comment ils fonctionnaient.",
+        "after": "En six demi-journées de formation, l'équipe a appris à les corriger et à en créer.",
+        "link_url": "/portfolio/fonroche-formation-power-bi.html"
       }
     ],
-    "note": "Derrière, il y a des outils comme n8n, Power Automate ou Talend, et de l'intelligence artificielle quand elle est vraiment utile. Vous n'avez pas à vous en occuper.",
-    "cta_title": "Et chez vous, qu'est-ce qui prend du temps ?",
-    "cta_label": "En parler 30 minutes, c'est gratuit",
-    "cta_url": "/contact/"
-  },
-  "services_intro": {
-    "title": "Comment BM Data peut vous aider",
-    "subtitle": "Quatre façons de vous rendre du temps, selon ce qui vous freine aujourd'hui.",
-    "link_label": "Découvrir les services",
-    "link_url": "/services/",
-    "alt_note": "Vous préférez que votre équipe apprenne à le faire elle-même ?",
-    "alt_label": "Découvrir la formation",
-    "alt_url": "/formation/"
-  },
-  "services_featured": [
-    {
-      "icon": "automatisation",
-      "title": "Automatiser les tâches répétitives",
-      "description": "Réduisez les copier-coller, les mises à jour manuelles et les risques d’erreur grâce à des automatisations simples et adaptées à votre fonctionnement.",
-      "url": "/automatisation-donnees/"
-    },
-    {
-      "icon": "interconnexion",
-      "title": "Connecter vos logiciels entre eux",
-      "description": "Un devis dans un outil, une facture dans un autre : je fais communiquer vos logiciels pour que chaque information ne soit saisie qu’une seule fois.",
-      "url": "/interconnexion-logiciels/"
-    },
-    {
-      "icon": "migration",
-      "title": "Changer de logiciel sans perdre vos données",
-      "description": "Clients, factures, historique : tout est repris proprement dans le nouvel outil. C’est ce qu’on appelle une migration de données.",
-      "url": "/migration-donnees/"
-    },
-    {
-      "icon": "dashboard",
-      "title": "Suivre vos chiffres sans effort",
-      "description": "Des tableaux de bord faciles à lire, à jour tout seuls, avec seulement les chiffres qui comptent pour votre activité.",
-      "url": "/tableaux-de-bord/"
-    }
-  ],
-  "why": {
-    "title": "Pourquoi choisir BM Data ?",
-    "subtitle": "Un accompagnement simple, concret et adapté aux réalités des TPE et PME.",
-    "items": [
-      {
-        "icon": "local",
-        "title": "Proche de votre réalité",
-        "description": "Basé à Agen, j’accompagne les entreprises du territoire avec une approche pratique, sur place ou à distance selon vos besoins."
-      },
-      {
-        "icon": "language",
-        "title": "Un discours clair et compréhensible",
-        "description": "Pas de jargon inutile : je vous explique les choses simplement pour que vous compreniez les enjeux, les solutions et les résultats."
-      },
-      {
-        "icon": "target",
-        "title": "Des solutions utiles au quotidien",
-        "description": "L’objectif n’est pas de faire compliqué, mais de vous faire gagner du temps et de vous donner des chiffres justes."
-      },
-      {
-        "icon": "scale",
-        "title": "Pensé pour les petites structures",
-        "description": "Mes accompagnements sont adaptés à la taille de votre entreprise, à votre budget et à vos priorités, sans usine à gaz ni solution surdimensionnée."
-      }
-    ]
-  },
-  "realisations_intro": {
-    "title": "Quelques projets récents",
-    "subtitle": "Des missions concrètes menées pour des TPE et PME : connexion d'outils, automatisation, pilotage et formation.",
     "link_label": "Voir toutes les réalisations",
     "link_url": "/realisations/"
   },
   "testimonial_featured": {
-    "quote": "Avant BM Data, je passais chaque lundi matin à préparer mon reporting à la main. Aujourd'hui c'est automatique, et j'ai enfin le temps de piloter vraiment mon activité.",
-    "author": "Directeur commercial, PME industrielle, Agen",
     "link_label": "Lire tous les témoignages",
     "link_url": "/temoignages/"
   },
   "cta_section": {
-    "title": "Moins de ressaisies, des chiffres fiables, une meilleure visibilité sur votre activité.",
+    "title": "Et chez vous, qu'est-ce qui prend du temps ?",
     "subtitle": "Un premier échange de 30 minutes pour faire le point sur votre situation. Gratuit, sans engagement, sans jargon.",
     "cta_primary": {
       "label": "Réserver un échange gratuit",
@@ -199,7 +67,7 @@
   },
   "guides": {
     "title": "Vous préférez d'abord comprendre ?",
-    "subtitle": "Les questions que se posent les dirigeants, avec des réponses simples et des chiffres.",
+    "subtitle": "Six questions que se posent les dirigeants, avec des réponses simples.",
     "items": [
       {
         "question": "Combien me coûtent les tâches répétitives ?",
@@ -232,5 +100,38 @@
         "url": "/blog/pourquoi-vos-donnees-sont-votre-meilleur-atout/"
       }
     ]
+  },
+  "steps": {
+    "title": "Comment ça se passe",
+    "subtitle": "Trois étapes. Rien ne démarre sans votre accord.",
+    "items": [
+      {
+        "title": "On en parle 30 minutes",
+        "text": "Vous me décrivez ce qui vous prend du temps. C'est gratuit, et sans engagement."
+      },
+      {
+        "title": "Vous recevez une proposition",
+        "text": "Ce que je vais faire, les étapes et le prix, annoncés avant de commencer."
+      },
+      {
+        "title": "Je m'en occupe, puis je vous montre",
+        "text": "Je mets en place, je teste, et je vous explique simplement comment vous en servir."
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "Qui vous répond",
+    "title": "Vous parlez directement à celui qui fait le travail",
+    "text": [
+      "Je m'appelle Martial Bodet. Depuis Agen, j'aide les TPE et PME à se débarrasser des tâches faites à la main, sur place ou à distance.",
+      "Je vous explique les choses sans jargon. Et si vous pouvez vous débrouiller seul, je vous le dis."
+    ],
+    "facts": [
+      "Plus de 5 ans d'expérience",
+      "Plus de 15 projets réalisés",
+      "Réponse sous 24 h"
+    ],
+    "link_label": "En savoir plus sur moi",
+    "link_url": "/a-propos/"
   }
 }

@@ -1,6 +1,5 @@
 {
   "main": [
-    { "label": "Accueil",       "url": "/",             "active_path": "/",             "icon": "home" },
     { "label": "Services",      "url": "/services/",    "active_path": "/services/",    "icon": "layers",
       "children": [
         { "label": "Automatiser les tâches répétitives", "desc": "Exports, consolidations, envois qui tournent seuls", "url": "/automatisation-donnees/" },
@@ -13,8 +12,12 @@
     },
     { "label": "Réalisations",  "url": "/realisations/","active_path": "/realisations/","icon": "grid" },
     { "label": "À propos",      "url": "/a-propos/",    "active_path": "/a-propos/",    "icon": "user" },
-    { "label": "Blog",          "url": "/blog/",        "active_path": "/blog/",        "icon": "edit" },
-    { "label": "FAQ",           "url": "/faq/",         "active_path": "/faq/",         "icon": "help" },
+    { "label": "Conseils",      "url": "/blog/",        "active_path": "/blog/",        "icon": "edit",
+      "children": [
+        { "label": "Articles et guides",   "desc": "Des réponses simples, classées par sujet",       "url": "/blog/" },
+        { "label": "Questions fréquentes", "desc": "Prix, délais, déroulement, sécurité",            "url": "/faq/" }
+      ]
+    },
     { "label": "Diagnostic gratuit", "url": "/score-maturite-data/", "active_path": "/score-maturite-data/", "icon": "activity", "pill": true },
     { "label": "Contact",       "url": "/contact/",     "active_path": "/contact/",     "icon": "mail", "highlight": true }
   ],

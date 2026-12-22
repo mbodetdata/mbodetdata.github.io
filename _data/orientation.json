@@ -1,0 +1,40 @@
+{
+  "title": "Qu'est-ce qui vous freine aujourd'hui ?",
+  "items": [
+    {
+      "id": "interconnexion",
+      "icon": "interconnexion",
+      "situation": "Je recopie les mêmes informations d'un logiciel à l'autre",
+      "answer": "Je relie vos logiciels entre eux",
+      "url": "/interconnexion-logiciels/"
+    },
+    {
+      "id": "automatisations",
+      "icon": "automatisation",
+      "situation": "Je refais les mêmes manipulations chaque semaine",
+      "answer": "J'automatise vos tâches répétitives",
+      "url": "/automatisation-donnees/"
+    },
+    {
+      "id": "reporting",
+      "icon": "dashboard",
+      "situation": "Je n'ai jamais les bons chiffres sous les yeux",
+      "answer": "Je crée votre tableau de bord",
+      "url": "/tableaux-de-bord/"
+    },
+    {
+      "id": "migration",
+      "icon": "migration",
+      "situation": "Je veux changer de logiciel sans rien perdre",
+      "answer": "Je transfère vos données",
+      "url": "/migration-donnees/"
+    }
+  ],
+  "unsure": {
+    "situation": "Je ne sais pas par où commencer",
+    "answer": "Faites le diagnostic gratuit : 3 minutes, sans email",
+    "url": "/score-maturite-data/"
+  },
+  "elsewhere_title": "Ce n'est pas tout à fait votre problème ?",
+  "elsewhere_text": "Choisissez la phrase qui vous ressemble le plus."
+}

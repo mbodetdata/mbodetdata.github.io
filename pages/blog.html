@@ -8,14 +8,8 @@ body_class: "page-blog"
 ---
 
 {% assign g = site.data.global %}
-{% assign all_cats = site.posts | map: "category_label" | compact | uniq | sort_natural %}
-{% assign articles_total = site.posts.size %}
-{% assign cats_total = all_cats | size %}
-{% assign read_minutes = 0 %}
-{% for p in site.posts %}{% capture one_time %}{% include reading-time.html content=p.content %}{% endcapture %}{% assign one_time = one_time | strip | plus: 0 %}{% assign read_minutes = read_minutes | plus: one_time %}{% endfor %}
-{% assign read_hours = read_minutes | divided_by: 60.0 | round %}
 
-<!-- HERO + STATS (layout 2 colonnes) -->
+<!-- HERO + CHOIX DU SUJET -->
 <section class="page-hero blog-hero-split" aria-labelledby="blog-title">
   <canvas class="hero-particles" aria-hidden="true"></canvas>
   <div class="container blog-hero-split__container">
@@ -32,55 +26,23 @@ body_class: "page-blog"
       <p>Des articles clairs et pratiques pour comprendre comment vos données peuvent améliorer vos décisions, sans jargon technique.</p>
     </div>
 
-    <!-- Colonne droite : stats -->
-    <div class="blog-hero-split__panel" aria-label="Statistiques du blog">
-      <div class="blog-stats__inner">
-
-        <div class="blog-stats__grid">
-
-          <div class="blog-stat" data-count="{{ articles_total }}">
-            <div class="blog-stat__glow blog-stat__glow--blue"></div>
-            <div class="blog-stat__icon-wrap">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5.586a1 1 0 0 1 .707.293l5.414 5.414A1 1 0 0 1 19 9.414V19a2 2 0 0 1-2 2z"/></svg>
-            </div>
-            <div class="blog-stat__num"><span class="blog-stat__count">{{ articles_total }}</span></div>
-            <div class="blog-stat__label">Articles publiés</div>
-            <div class="blog-stat__bar"></div>
-          </div>
-
-          <div class="blog-stat" data-count="{{ cats_total }}">
-            <div class="blog-stat__glow blog-stat__glow--gold"></div>
-            <div class="blog-stat__icon-wrap">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 0 1 0 2.828l-7 7a2 2 0 0 1-2.828 0l-7-7A2 2 0 0 1 3 12V7a4 4 0 0 1 4-4z"/></svg>
-            </div>
-            <div class="blog-stat__num"><span class="blog-stat__count">{{ cats_total }}</span></div>
-            <div class="blog-stat__label">Thématiques couvertes</div>
-            <div class="blog-stat__bar"></div>
-          </div>
-
-          <div class="blog-stat" data-count="{{ read_hours }}" data-suffix=" h">
-            <div class="blog-stat__glow blog-stat__glow--teal"></div>
-            <div class="blog-stat__icon-wrap">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg>
-            </div>
-            <div class="blog-stat__num"><span class="blog-stat__count">{{ read_hours }}</span><span class="blog-stat__unit"> h</span></div>
-            <div class="blog-stat__label">De lecture au total</div>
-            <div class="blog-stat__bar"></div>
-          </div>
-
-        </div><!-- /.blog-stats__grid -->
-
-        {% if all_cats.size > 0 %}
-        <div class="blog-stats__cats" aria-label="Catégories">
-          <span class="blog-stats__cats-label">Catégories :</span>
-          {% for cat in all_cats %}
-            <span class="blog-stats__cat-badge">{{ cat }}</span>
-          {% endfor %}
-        </div>
-        {% endif %}
-
-      </div><!-- /.blog-stats__inner -->
-    </div><!-- /.blog-hero-split__panel -->
+    <!-- Colonne droite : choisir un sujet -->
+    <nav class="blog-hero-split__panel hero-orient" aria-label="Choisir un sujet">
+      <ul class="orient orient--dark">
+        {% for th in site.data.blog.themes %}
+        <li>
+          <a class="orient__link" href="#{{ th.id }}">
+            <span class="orient__icon" aria-hidden="true">{% include icons/service-icon.html id=th.icon %}</span>
+            <span class="orient__text">
+              <span class="orient__situation">{{ th.label }}</span>
+              <span class="orient__answer">{{ th.text }}</span>
+            </span>
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+      <p class="blog-tech-link">Vous êtes développeur ? <a href="#expertise-technique">Articles Talend et Talaxie</a></p>
+    </nav>
 
   </div><!-- /.blog-hero-split__container -->
 </section>
@@ -89,58 +51,44 @@ body_class: "page-blog"
 {% assign pme_posts = site.posts | where_exp: "p", "p.parent_category != 'talend-talaxie'" %}
 {% assign expert_posts = site.posts | where_exp: "p", "p.parent_category == 'talend-talaxie'" %}
 
-<!-- ── SECTION 1 : Conseils pour dirigeants ── -->
+{% assign listed = "" %}
+{% for th in site.data.blog.themes %}{% for slug in th.posts %}{% assign listed = listed | append: "|" | append: slug | append: "|" %}{% endfor %}{% endfor %}
+
 <section class="section">
   <div class="container">
-    {% if pme_posts.size > 0 %}
 
-    <div class="section-header" style="margin-bottom:2.5rem;">
-      <h2 style="font-size:var(--text-2xl);">Conseils pratiques pour dirigeants</h2>
-      <p style="color:var(--color-gray-500);max-width:560px;margin:0 auto;">Des articles clairs pour comprendre comment mieux exploiter vos données au quotidien, sans jargon.</p>
-    </div>
-
-    <!-- Article à la une -->
-    {% assign featured = pme_posts.first %}
-    <div class="blog-featured fade-up">
-      <div class="blog-featured__media">
-        {% if featured.image %}
-        {% assign featured_alt = featured.image_alt | default: featured.title %}
-        {% include components/cover-img.html src=featured.image alt=featured_alt sizes="(max-width: 900px) 92vw, 600px" loading="eager" %}
-        {% endif %}
-      </div>
-      <div class="blog-featured__body">
-        <div class="blog-featured__meta">
-          {% assign featured_cat = featured.category_label | default: featured.category %}
-          {% if featured_cat %}<span class="badge badge-blue">{{ featured_cat }}</span>{% endif %}
-          <span class="blog-featured__flag">À la une</span>
-        </div>
-        <h2 class="blog-featured__title">
-          <a href="{{ featured.url | relative_url }}">{{ featured.title }}</a>
-        </h2>
-        <p class="blog-featured__text">{{ featured.excerpt | strip_html | strip | truncatewords: 34, '…' }}</p>
-        <div class="blog-featured__foot">
-          <time datetime="{{ featured.date | date_to_xmlschema }}">
-            {{ featured.date | date: "%d/%m/%Y" }}
-          </time>
-          <a href="{{ featured.url | relative_url }}" class="btn btn-primary btn-sm">Lire l'article</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Grille articles PME -->
-    <div class="grid grid-auto">
-      {% for post in pme_posts offset:1 %}
-        {% include components/post-card.html post=post %}
-      {% endfor %}
-    </div>
-
-    {% else %}
-    <div style="text-align:center;padding:4rem 0;">
-      <h2>Les premiers articles arrivent bientôt</h2>
-      <p style="max-width:480px;margin:1rem auto 2rem;">Revenez prochainement pour découvrir nos conseils pratiques sur la data pour TPE/PME.</p>
-      <a href="{{ '/contact/' | relative_url }}" class="btn btn-primary">Contacter BM Data</a>
+    {% comment %} Un article pas encore rangé dans _data/blog.json s'affiche en tête {% endcomment %}
+    {% capture nouveaux %}{% for post in pme_posts %}{% assign key = "|" | append: post.slug | append: "|" %}{% unless listed contains key %}{% include components/post-card.html post=post %}{% endunless %}{% endfor %}{% endcapture %}
+    {% assign nouveaux = nouveaux | strip %}
+    {% if nouveaux != "" %}
+    <div class="blog-theme">
+      <h2 class="blog-theme__title">Nouveaux articles</h2>
+      <div class="grid grid-auto">{{ nouveaux }}</div>
     </div>
     {% endif %}
+
+    {% for th in site.data.blog.themes %}
+    <div class="blog-theme" id="{{ th.id }}">
+      <h2 class="blog-theme__title">{{ th.label }}</h2>
+      <p class="blog-theme__text">{{ th.text }}</p>
+      <div class="grid grid-auto">
+        {% for slug in th.posts limit: 3 %}
+          {% assign post = pme_posts | where: "slug", slug | first %}
+          {% if post %}{% include components/post-card.html post=post %}{% endif %}
+        {% endfor %}
+      </div>
+      {% if th.posts.size > 3 %}
+      <h3 class="blog-more__title">Aussi sur ce sujet</h3>
+      <ul class="blog-more">
+        {% for slug in th.posts offset: 3 %}
+          {% assign post = pme_posts | where: "slug", slug | first %}
+          {% if post %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% endif %}
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+    {% endfor %}
+
   </div>
 </section>
 
@@ -155,10 +103,16 @@ body_class: "page-blog"
     </div>
 
     <div class="grid grid-auto">
-      {% for post in expert_posts %}
+      {% for post in expert_posts limit: 3 %}
         {% include components/post-card.html post=post %}
       {% endfor %}
     </div>
+    <h3 class="blog-more__title">Tous les autres articles techniques</h3>
+    <ul class="blog-more">
+      {% for post in expert_posts offset: 3 %}
+      <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+      {% endfor %}
+    </ul>
   </div>
 </section>
 {% endif %}

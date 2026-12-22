@@ -104,7 +104,7 @@
 
   /* ─── Menu déroulant « Services » ───
      Le chevron ouvre/ferme le sous-menu (clic, clavier, tactile). Sur desktop,
-     le survol et :focus-within l'ouvrent aussi en CSS ; ici on gère l'état
+     le survol l'ouvre aussi en CSS ; ici on gère l'état
      explicite (.open + aria-expanded), le clic extérieur et Échap. */
   (function () {
     var dropdowns = Array.from(document.querySelectorAll('.nav-dropdown'));
@@ -131,6 +131,10 @@
       // Desktop : un sous-menu ouvert au clic se referme quand la souris s'en va
       dd.addEventListener('mouseleave', function () {
         if (window.innerWidth > 1100) setOpen(dd, false);
+      });
+      // Clavier : il se referme quand on en sort avec Tab
+      dd.addEventListener('focusout', function (e) {
+        if (window.innerWidth > 1100 && e.relatedTarget && !dd.contains(e.relatedTarget)) setOpen(dd, false);
       });
     });
 

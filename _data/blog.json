@@ -1,0 +1,32 @@
+{
+  "themes": [
+    {
+      "id": "gagner-du-temps",
+      "label": "Ne plus recopier, gagner du temps",
+      "text": "Double saisie, tâches répétitives, logiciels qui ne se parlent pas.",
+      "icon": "automatisation",
+      "posts": ["ressaisies-tpe-pme-cout-cache", "connecter-ses-logiciels-entre-eux", "heures-perdues-taches-repetitives", "automatisation-pme-bon-moment", "automatiser-ses-reportings-guide-pratique", "facturation-electronique-2026-pme-integration-logiciels", "ocr-cartes-de-visite-n8n-zoho"]
+    },
+    {
+      "id": "suivre-ses-chiffres",
+      "label": "Suivre ses chiffres",
+      "text": "Quels indicateurs, avec quel outil, et à quelle fréquence.",
+      "icon": "dashboard",
+      "posts": ["tableau-de-bord-comment-piloter-son-activite", "excel-vs-power-bi-lequel-choisir", "tableau-de-bord-et-pilotage-temps-reel", "vos-rapports-bi-ne-doivent-pas-etre-une-photo-du-passe"]
+    },
+    {
+      "id": "changer-de-logiciel",
+      "label": "Changer de logiciel, protéger ses données",
+      "text": "Partir sur de bonnes bases sans perdre son historique.",
+      "icon": "migration",
+      "posts": ["changer-logiciel-sans-perdre-donnees-pme", "pourquoi-vos-donnees-sont-votre-meilleur-atout", "rgpd-donnees-clients-guide-pme"]
+    },
+    {
+      "id": "comprendre",
+      "label": "Comprendre l'IA et le vocabulaire",
+      "text": "Ce que ces mots veulent dire, et ce qu'ils changent pour vous.",
+      "icon": "formation",
+      "posts": ["utiliser-l-ia-au-quotidien", "ia-la-cerise-sur-le-gateau", "les-termes-data", "architecture-data-PME"]
+    }
+  ]
+}
