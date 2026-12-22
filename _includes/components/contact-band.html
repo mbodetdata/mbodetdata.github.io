@@ -1,0 +1,15 @@
+{% comment %}
+  Bandeau « Martial vous répond » : un visage, une question, un bouton, le téléphone.
+  Usage : {% include components/contact-band.html title="…" text="…" url="/contact/?service=migration" %}
+{% endcomment %}
+<div class="contact-band">
+  <img class="contact-band__photo" src="{{ '/assets/img/Photo_profil-192.webp' | relative_url }}" alt="Martial Bodet" width="72" height="72" loading="lazy" decoding="async">
+  <div class="contact-band__text">
+    <p class="contact-band__title">{{ include.title }}</p>
+    <p class="contact-band__sub">{{ include.text }}</p>
+  </div>
+  <div class="contact-band__action">
+    <a href="{{ include.url | relative_url }}" class="btn btn-gold" data-track="cta-contact">{{ include.label | default: "Parler de mon cas" }}</a>
+    <a href="tel:{{ site.data.global.contact.phone_link }}" class="contact-band__tel" data-track="click-phone">ou {{ site.data.global.contact.phone_display }}</a>
+  </div>
+</div>

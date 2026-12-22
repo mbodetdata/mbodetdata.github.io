@@ -12,6 +12,10 @@ image: "/assets/img/blog/28-tableau-de-bord-pme-simuler-avant-decider/logo_1024.
 active: true
 parent_category: data
 category_label: Reporting
+cta_title: "Quelle décision aimeriez-vous pouvoir tester ?"
+cta_sub: "Une remise, un prix, un produit à arrêter : dites-moi laquelle. Je vous dis si votre tableau de bord peut y répondre."
+cta_label: "Parler de mon tableau de bord"
+cta_url: "/contact/?service=reporting"
 ---
 
 "Les tableaux de bord, c'est bien joli, mais c'est figé."

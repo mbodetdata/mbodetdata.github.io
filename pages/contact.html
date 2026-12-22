@@ -151,7 +151,13 @@ body_class: "page-contact"
       </div>
 
       <aside class="booking-card fade-up" aria-labelledby="booking-title">
-        <h2 class="booking-card__title" id="booking-title">Ou réservez un créneau</h2>
+        <div class="booking-card__head">
+          <img src="{{ '/assets/img/Photo_profil-192.webp' | relative_url }}" alt="" width="64" height="64" loading="lazy" decoding="async">
+          <div>
+            <h2 class="booking-card__title" id="booking-title">Ou réservez un créneau</h2>
+            <p class="booking-card__who">avec Martial, directement</p>
+          </div>
+        </div>
         <p>Un échange de 30 minutes, en visio ou par téléphone. Vous me montrez ce qui vous prend du temps, je vous dis si ça peut s'automatiser.</p>
         <button class="btn-book open-booking" type="button" data-track="click-calendly">
           <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">

@@ -19,6 +19,7 @@ image_alt: "Guide RGPD pour les PME - protection des données clients"
 ---
 
 *Article mis à jour le 1er octobre 2026 : fichier clients et durées de conservation, sanctions de la CNIL envers les petites entreprises, FAQ.*
+{: .post-maj}
 
 Le RGPD, Règlement Général sur la Protection des Données, est entré en vigueur en 2018. Depuis, beaucoup de dirigeants de PME l'associent à une montagne administrative, à des amendes gigantesques, et à des contraintes impossibles à respecter.
 

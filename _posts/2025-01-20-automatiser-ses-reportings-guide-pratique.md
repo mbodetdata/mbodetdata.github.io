@@ -16,9 +16,18 @@ last_modified_at: 2026-10-01
 category: "Automatisation"
 read_time: "10 min"
 image_alt: "Automatisation des reportings dans une PME"
+answer_q: "Comment automatiser un rapport Excel ?"
+answer: "Commencez par le rapport qui vous prend le plus de temps, et rangez d'abord ses données : une ligne par information, des colonnes qui ne changent pas. Ensuite, Excel sait déjà récupérer et nettoyer vos fichiers tout seul, avec un outil intégré appelé Power Query. Si le rapport doit partir par email à heure fixe, on ajoute une automatisation."
+answer_url: "/automatisation-donnees/"
+answer_label: "Voir ce qui peut s'automatiser"
+cta_title: "Quel rapport vous prend le plus de temps ?"
+cta_sub: "Montrez-moi celui que vous préparez à la main. Je vous dis comment le recevoir tout prêt."
+cta_label: "Parler de mon rapport"
+cta_url: "/contact/?service=automatisations"
 ---
 
 *Article mis à jour le 1er octobre 2026 : calcul du temps perdu, exemples réels, outils d'automatisation actuels et FAQ.*
+{: .post-maj}
 
 Chaque lundi matin, des milliers de responsables dans des PME françaises font la même chose : ils ouvrent plusieurs fichiers Excel, copient des chiffres d'un tableau à l'autre, relancent des formules qui n'ont pas marché, et passent 2 à 4 heures à préparer un reporting qui aurait pu se faire automatiquement.
 

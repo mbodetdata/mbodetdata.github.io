@@ -33,7 +33,7 @@
     { "label": "Blog",                       "url": "/blog/" },
     { "label": "Témoignages",               "url": "/temoignages/" },
     { "label": "FAQ",                        "url": "/faq/" },
-    { "label": "Diagnostic data",           "url": "/score-maturite-data/" },
+    { "label": "Diagnostic gratuit",           "url": "/score-maturite-data/" },
     { "label": "Contact",                    "url": "/contact/" },
     { "label": "Plan du site",               "url": "/plan-du-site/" }
   ],

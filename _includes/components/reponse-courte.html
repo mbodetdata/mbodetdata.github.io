@@ -1,0 +1,24 @@
+{% comment %}
+  Réponse courte, en tête d'article : la question tapée par le lecteur, la réponse
+  en quelques lignes, puis un lien vers la prestation. Réglée dans le front matter :
+    answer_q      la question (obligatoire pour afficher le bloc)
+    answer        la réponse, 2 à 4 phrases, compréhensible seule
+    answer_steps  liste d'étapes courtes (facultatif)
+    answer_url    lien vers la suite (facultatif), avec answer_label
+{% endcomment %}
+{% if page.answer_q %}
+<section class="answer-box" aria-labelledby="answer-q">
+  <p class="answer-box__eyebrow">La réponse courte</p>
+  <h2 class="answer-box__q no-toc" id="answer-q">{{ page.answer_q }}</h2>
+  <p class="answer-box__text">{{ page.answer }}</p>
+  {% if page.answer_steps %}
+  <ol class="answer-box__steps">
+    {% for step in page.answer_steps %}<li>{{ step }}</li>
+    {% endfor %}
+  </ol>
+  {% endif %}
+  {% if page.answer_url %}
+  <a class="answer-box__link" href="{{ page.answer_url | relative_url }}" data-track="reponse-courte">{{ page.answer_label }}&nbsp;→</a>
+  {% endif %}
+</section>
+{% endif %}

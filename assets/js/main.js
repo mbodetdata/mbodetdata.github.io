@@ -1668,7 +1668,7 @@ if (document.getElementById('postArticle')) {
 
     if (content && tocList) {
       /* .post-h4 : h3 au rendu de h4 (hiérarchie Hn), exclus du sommaire comme les h4 */
-      var headings = content.querySelectorAll('h2, h3:not(.post-h4)');
+      var headings = content.querySelectorAll('h2:not(.no-toc), h3:not(.post-h4)');
 
       if (headings.length >= 2) {
         tocEl.classList.remove('post-toc--hidden');
@@ -1964,57 +1964,70 @@ if (document.getElementById('postArticle')) {
     'Simplicité & autonomie'
   ];
 
-  /* Scores en % (pondérés) — seuils des niveaux globaux */
+  /* Niveau global, selon le score en % */
   var LEVELS = [
     {
-      badge: 'En démarrage',
-      name: 'Vous avez un vrai potentiel à exploiter !',
+      badge: 'À organiser',
+      name: 'Vous avez beaucoup de temps à récupérer',
       color: '#f59e0b',
-      desc: 'Pas de panique, la plupart des entreprises partent de là ! Vous gérez encore beaucoup de choses à la main, et c\'est justement ça qui représente le plus grand gisement de temps à récupérer. Quelques ajustements simples peuvent déjà transformer votre quotidien.',
-      reco: [
-        'Commencer par regrouper vos infos au même endroit : même un tableur bien organisé change tout',
-        'Identifier les 2 ou 3 tâches qui vous prennent le plus de temps chaque semaine',
-        'Tester un premier tableau de bord simple : l\'essentiel, pas le parfait',
-        'Automatiser une seule chose : ça prend 1 h et ça fait gagner des heures chaque mois'
-      ]
+      desc: 'Beaucoup de choses se font encore à la main. C\'est fréquent, et c\'est aussi là que les premiers changements se voient le plus. Inutile de tout reprendre : commencez par les deux points ci-dessous.'
     },
     {
       badge: 'En progression',
-      name: 'Vous êtes sur la bonne voie !',
+      name: 'Vous êtes sur la bonne voie',
       color: '#3b82f6',
-      desc: 'Vous avez déjà mis en place de bonnes choses ! Certains outils fonctionnent bien, quelques process sont rodés. Il reste des zones où vous perdez encore du temps, et ce sont justement celles sur lesquelles on peut aller vite.',
-      reco: [
-        'Automatiser les 2 ou 3 tâches répétitives qui reviennent chaque semaine',
-        'Fiabiliser vos chiffres clés pour décider avec plus de confiance',
-        'Mettre en place un reporting simple et régulier, sans y passer des heures',
-        'Relier vos outils pour éviter les ressaisies : c\'est souvent plus simple qu\'on ne le croit'
-      ]
+      desc: 'Une partie de votre organisation tourne déjà bien. Il reste des endroits où vous perdez du temps, et ils sont maintenant identifiés. Voici les deux premiers à traiter.'
     },
     {
       badge: 'Bien organisé',
-      name: 'Votre organisation est déjà solide !',
+      name: 'Votre organisation est déjà solide',
       color: '#6677ff',
-      desc: 'Bravo, vous avez de vraiment bonnes pratiques en place ! Vos données sont globalement fiables, vos process sont structurés. Il reste quelques points à affiner pour gagner encore en sérénité et en efficacité.',
-      reco: [
-        'Éliminer les dernières tâches manuelles : vous y êtes presque',
-        'Mettre en place des alertes automatiques sur vos indicateurs clés',
-        'Connecter les quelques outils encore isolés pour tout centraliser',
-        'Explorer des analyses pour anticiper plutôt que subir'
-      ]
+      desc: 'Vos informations sont globalement fiables et bien rangées. Quelques points méritent encore d\'être allégés : les voici, par ordre de priorité.'
     },
     {
-      badge: 'Expert data',
-      name: 'Vous êtes un exemple à suivre !',
+      badge: 'Très bien organisé',
+      name: 'Vous êtes un exemple à suivre',
       color: '#2bd48f',
-      desc: 'Chapeau ! Votre organisation data est mature et performante. Vos outils communiquent, vos chiffres sont fiables, votre équipe est autonome. Vous avez toutes les cartes en main pour aller encore plus loin.',
-      reco: [
-        'Explorer les opportunités de l\'IA sur vos données existantes',
-        'Mettre en place des analyses prédictives pour anticiper votre activité',
-        'Partager vos bonnes pratiques en interne pour ancrer une vraie culture data',
-        'Définir une stratégie data ambitieuse avec un partenaire de confiance'
-      ]
+      desc: 'Vos outils se parlent, vos chiffres sont fiables et votre équipe est autonome. Vous n\'avez probablement pas besoin de moi pour l\'essentiel. Voici tout de même ce que vous pourriez encore simplifier.'
     }
   ];
+
+  /* Un conseil par thème, dans l'ordre de AXES_LABELS. Le résultat affiche ceux des
+     deux thèmes les plus faibles : « tip » se fait seul, le lien mène à la prestation. */
+  var ADVICE = [
+    {
+      tip: 'Notez pendant une semaine chaque information que vous tapez deux fois. Celle qui revient le plus souvent est la première à faire circuler toute seule.',
+      url: '/interconnexion-logiciels/', link: 'Comment supprimer une ressaisie', service: 'interconnexion'
+    },
+    {
+      tip: 'Prenez votre chiffre le plus important et écrivez en une phrase comment il se calcule, et d\'où il vient. Si deux personnes répondent différemment, commencez par là.',
+      url: '/tableaux-de-bord/', link: 'Comment obtenir des chiffres fiables', service: 'reporting'
+    },
+    {
+      tip: 'Chronométrez une seule fois votre suivi le plus long. Multipliez par le nombre de fois où il revient dans l\'année : vous saurez si le sujet mérite d\'être automatisé.',
+      url: '/automatisation-donnees/', link: 'Comment automatiser une tâche répétitive', service: 'automatisations'
+    },
+    {
+      tip: 'Choisissez cinq chiffres, pas plus : ceux qui vous font prendre une décision chaque semaine. Regroupez-les sur une seule page.',
+      url: '/tableaux-de-bord/', link: 'Comment suivre son activité sur un seul écran', service: 'reporting'
+    },
+    {
+      tip: 'Faites la liste de vos logiciels et demandez à chaque éditeur s\'il propose déjà une connexion avec les autres. Parfois, il suffit de l\'activer.',
+      url: '/interconnexion-logiciels/', link: 'Comment relier vos logiciels', service: 'interconnexion'
+    },
+    {
+      tip: 'Repérez la tâche que seule une personne sait faire, et écrivez-en les étapes. C\'est la meilleure protection en cas d\'absence.',
+      url: '/automatisation-donnees/', link: 'Comment ne plus dépendre d\'une seule personne', service: 'automatisations'
+    }
+  ];
+
+  /* Les deux thèmes les plus faibles, du plus urgent au moins urgent */
+  function priorities(axeScores) {
+    return axeScores.map(function (s, i) { return { i: i, s: s }; })
+      .sort(function (a, b) { return a.s - b.s || a.i - b.i; })
+      .slice(0, 2)
+      .map(function (p) { return { name: AXES_LABELS[p.i], score: p.s, advice: ADVICE[p.i] }; });
+  }
 
   /* Mêmes teintes, assombries : lisibles en petit texte sur fond clair */
   var TEXT_COLORS = { '#f59e0b': '#92400e', '#3b82f6': '#1d4ed8', '#6677ff': '#4338ca', '#2bd48f': '#0b6b52' };
@@ -2251,20 +2264,26 @@ if (document.getElementById('postArticle')) {
       }).join('');
     }
 
-    /* Recommandations */
+    /* Par où commencer : les deux thèmes les plus faibles */
+    var first  = priorities(axeScores);
     var recoEl = document.getElementById('qr-reco');
     if (recoEl) {
-      var checkSvg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="' + level.color + '" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
       recoEl.innerHTML =
         '<div class="qr-reco-inner">' +
-          '<h3 class="qr-reco-title">Vos recommandations prioritaires</h3>' +
-          '<ul class="qr-reco-list">' +
-            level.reco.map(function (r) {
-              return '<li class="qr-reco-item">' + checkSvg + '<span>' + r + '</span></li>';
+          '<h3 class="qr-reco-title">Par où commencer</h3>' +
+          '<ol class="qr-reco-list">' +
+            first.map(function (p, n) {
+              return '<li class="qr-reco-item"><span class="qr-reco-num" aria-hidden="true">' + (n + 1) + '</span>' +
+                '<div><strong>' + p.name + '</strong><p>' + p.advice.tip + '</p>' +
+                '<a href="' + p.advice.url + '" data-track="diagnostic-prestation">' + p.advice.link + '&nbsp;→</a></div></li>';
             }).join('') +
-          '</ul>' +
+          '</ol>' +
         '</div>';
     }
+
+    /* Le bouton de contact arrive sur le bon sujet */
+    var ctaLink = document.getElementById('qr-cta-link');
+    if (ctaLink && first.length) ctaLink.href = '/contact/?service=' + first[0].advice.service;
 
     showStep('results');
   }
@@ -2341,7 +2360,7 @@ if (document.getElementById('postArticle')) {
         axes: scores.axeScores.map(function (s, i) {
           return { name: AXES_LABELS[i], score: s, max: 100, level: getAxisLevel(s).label };
         }),
-        recommendations: level.reco,
+        recommendations: priorities(scores.axeScores).map(function (p) { return p.name + ' : ' + p.advice.tip; }),
         submitted_at: new Date().toISOString(),
         source:       window.location.href,
         antispam:     antispamSignals()
@@ -2352,7 +2371,7 @@ if (document.getElementById('postArticle')) {
         submitBtn.textContent = sendLabel;
         if (failed) {
           errorEl.innerHTML = 'L\'envoi a échoué. Merci de réessayer dans un instant, ou de ' +
-            '<a href="mailto:contact@bmdata.fr?subject=' + encodeURIComponent('Mon diagnostic data : ' + scores.total + ' %') + '">m\'écrire directement par email</a>.';
+            '<a href="mailto:contact@bmdata.fr?subject=' + encodeURIComponent('Mon diagnostic : ' + scores.total + ' %') + '">m\'écrire directement par email</a>.';
           errorEl.style.display = 'block';
           errorEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
           return;
@@ -2368,8 +2387,14 @@ if (document.getElementById('postArticle')) {
           headers: { 'Content-Type': 'application/json' },
           body:    JSON.stringify(payload)
         }).then(function (res) {
-          if (res.ok) document.dispatchEvent(new CustomEvent('bmdata:quiz-sent'));
-          finish(!res.ok);
+          /* n8n peut répondre 200 avec ok:false quand rien n'a pu être enregistré */
+          return res.text().then(function (txt) {
+            var body = null;
+            try { body = JSON.parse(txt); } catch (e) { /* réponse vide ou texte simple */ }
+            var sent = res.ok && !(body && body.ok === false);
+            if (sent) document.dispatchEvent(new CustomEvent('bmdata:quiz-sent'));
+            finish(!sent);
+          });
         }).catch(function (err) {
           console.warn('Quiz webhook error:', err);
           finish(true);

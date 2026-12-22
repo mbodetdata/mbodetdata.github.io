@@ -16,9 +16,18 @@ last_modified_at: 2026-10-01
 category: "Tableaux de bord"
 read_time: "10 min"
 image_alt: "Tableau de bord de pilotage d'activité sur écran"
+answer_q: "Quels indicateurs suivre dans une PME ?"
+answer: "Cinq suffisent pour commencer : le chiffre d'affaires comparé à l'objectif, la marge, la trésorerie, ce que vos clients vous doivent, et un indicateur propre à votre métier. Partez des décisions que vous prenez chaque semaine, puis gardez seulement les chiffres qui les éclairent."
+answer_url: "/tableaux-de-bord/"
+answer_label: "Voir comment je construis un tableau de bord"
+cta_title: "Quels chiffres vous aideraient à décider ?"
+cta_sub: "Dites-moi ce que vous suivez aujourd'hui, et où sont vos informations. On choisit ensemble les cinq qui comptent."
+cta_label: "Parler de mes indicateurs"
+cta_url: "/contact/?service=reporting"
 ---
 
 *Article mis à jour le 1er octobre 2026 : liste des indicateurs clés par domaine, formules de calcul et indicateurs par type d'activité.*
+{: .post-maj}
 
 Imaginez que vous conduisez une voiture... avec le pare-brise recouvert. Vous avancez en regardant par le rétroviseur, c'est-à-dire en vous basant uniquement sur ce qui s'est passé avant. C'est exactement ce que font la plupart des dirigeants de PME qui gèrent leur activité sans tableau de bord.
 

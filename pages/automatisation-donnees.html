@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Automatiser les tâches répétitives en TPE et PME"
-description: "Vous refaites les mêmes manipulations chaque semaine : exports, consolidations, mises en forme, envois. J'automatise ces traitements pour qu'ils tournent seuls, à l'heure, sans erreur de recopie. Devis sous 24 h."
+description: "Exports, copier-coller, rapports, relances : je fais tourner vos tâches répétitives toutes seules, à l'heure et sans erreur. TPE et PME, devis sous 24 h."
 permalink: /automatisation-donnees/
 body_class: "page-automatisation"
 ---
@@ -83,6 +83,10 @@ la forme pointée serait interprétée comme une soustraction par Liquid.{% endc
         <p>{{ item.text }}</p>
       </div>
       {% endfor %}
+    </div>
+
+    <div class="fade-up">
+      {% include components/contact-band.html title="Vous vous reconnaissez ?" text="Décrivez-moi la tâche en deux phrases. Je vous dis si elle peut se faire toute seule." url="/contact/?service=automatisations" label="Parler de ma tâche" %}
     </div>
   </div>
 </section>

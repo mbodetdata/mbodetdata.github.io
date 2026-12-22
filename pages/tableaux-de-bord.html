@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Tableaux de bord de pilotage pour TPE et PME"
-description: "Vos chiffres sont éparpillés entre Excel, votre logiciel de gestion et votre comptabilité ? Je construis des tableaux de bord clairs, mis à jour tout seuls, sur les indicateurs qui comptent vraiment pour votre activité. Devis sous 24 h."
+title: "Tableaux de bord pour dirigeants de TPE et PME"
+description: "Vos chiffres sont dispersés entre Excel, la gestion et la compta ? Je les réunis dans un tableau de bord qui se met à jour tout seul. Devis sous 24 h."
 permalink: /tableaux-de-bord/
 body_class: "page-tableaux-de-bord"
 ---
@@ -83,6 +83,10 @@ la forme pointée serait interprétée comme une soustraction par Liquid.{% endc
         <p>{{ item.text }}</p>
       </div>
       {% endfor %}
+    </div>
+
+    <div class="fade-up">
+      {% include components/contact-band.html title="Vous vous reconnaissez ?" text="Dites-moi quels chiffres vous attendez trop longtemps. Je vous dis comment les avoir chaque matin." url="/contact/?service=reporting" label="Parler de mes chiffres" %}
     </div>
   </div>
 </section>

@@ -13,9 +13,18 @@ active: true
 parent_category: data
 category_label: Automatisation
 last_modified_at: 2026-10-01
+answer_q: "Que doit faire une PME pour la facturation électronique ?"
+answer: "Deux choses. Depuis le 1er septembre 2026, pouvoir recevoir des factures électroniques, par une plateforme agréée. Au 1er septembre 2027, envoyer les vôtres de la même façon. D'ici là, vérifiez que vos logiciels contiennent les informations demandées, comme le SIREN de vos clients."
+answer_url: "/interconnexion-logiciels/"
+answer_label: "Relier vos logiciels avant l'échéance"
+cta_title: "Vos logiciels sont-ils prêts pour septembre 2027 ?"
+cta_sub: "Dites-moi avec quels outils vous facturez. Je vous dis ce qu'il manque pour que vos factures partent sans ressaisie."
+cta_label: "Faire le point"
+cta_url: "/contact/?service=interconnexion"
 ---
 
 *Article mis à jour le 1er octobre 2026, un mois après l'entrée en vigueur de l'obligation de réception.*
+{: .post-maj}
 
 **Le 1er septembre 2026, c'est passé.** Depuis cette date, toutes les entreprises françaises, quelle que soit leur taille, doivent être capables de recevoir des factures électroniques. TPE, PME, artisans, indépendants : tout le monde est concerné.
 
@@ -31,7 +40,7 @@ Voici le calendrier officiel, tel que publié par le ministère de l'Économie [
 - Toutes les entreprises doivent pouvoir **recevoir** des factures électroniques, via une plateforme agréée
 - Les grandes entreprises et les ETI doivent également **émettre** leurs factures en électronique et transmettre leurs données (e-reporting)
 
-**1er septembre 2027 (dans 11 mois) :**
+**1er septembre 2027 :**
 - Les PME et micro-entreprises doivent **émettre** leurs factures électroniques à destination de leurs clients professionnels
 - Elles doivent aussi transmettre leurs données de transaction et de paiement (e-reporting), y compris pour leurs ventes aux particuliers
 
@@ -135,7 +144,7 @@ Certaines situations se gèrent seul avec l'aide de son expert-comptable. D'autr
 ## À retenir
 
 - **Depuis le 1er septembre 2026, tout le monde doit pouvoir recevoir** des factures électroniques via une plateforme agréée. Si ce n'est pas fait, c'est la priorité.
-- **Le 1er septembre 2027, les PME devront émettre** leurs factures en électronique et transmettre leurs données. C'est dans 11 mois, et c'est la marche la plus haute.
+- **Le 1er septembre 2027, les PME devront émettre** leurs factures en électronique et transmettre leurs données. C'est la marche la plus haute.
 - **Émettre demande des données propres** : SIREN des clients, adresse de livraison, nature de l'opération. Si elles n'existent pas dans vos outils, vos factures seront rejetées.
 - **Ce n'est pas juste un problème comptable** : c'est l'obligation de faire circuler vos données sans rupture entre vos outils et une plateforme externe.
 - **Anticiper coûte bien moins cher que gérer en urgence** : les PME qui s'y mettent cet hiver auront le temps de tester. Celles qui attendront l'été 2027 trouveront des prestataires débordés.

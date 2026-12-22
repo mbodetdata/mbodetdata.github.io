@@ -12,6 +12,14 @@ image: "/assets/img/blog/23-changer-logiciel-sans-perdre-donnees-pme/logo_1024.w
 active: true
 parent_category: data
 category_label: Migration de données
+answer_q: "Peut-on changer de logiciel sans perdre ses données ?"
+answer: "Oui, si la reprise est préparée. On fait la liste de ce qu'il faut garder, on nettoie, on teste le transfert, puis on bascule quand tout est vérifié. Les problèmes viennent surtout de la préparation, rarement de la technique."
+answer_url: "/migration-donnees/"
+answer_label: "Voir comment je reprends vos données"
+cta_title: "Vous changez de logiciel ?"
+cta_sub: "Dites-moi d'où vous partez et vers quel outil. Je vous dis ce qui peut être repris, et ce qu'il faut préparer."
+cta_label: "Parler de mon changement d'outil"
+cta_url: "/contact/?service=migration"
 ---
 
 C'est une situation fréquente dans les PME : vous avez trouvé un meilleur logiciel pour votre comptabilité, votre CRM ou votre ERP. Vous êtes prêt à franchir le pas.

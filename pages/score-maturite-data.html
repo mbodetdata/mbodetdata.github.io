@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "Diagnostic data gratuit pour PME"
-seo_title: "Diagnostic data PME gratuit : score en 3 minutes"
-description: "15 questions simples pour savoir où vous en êtes sur la gestion de vos données. Résultat en 3 minutes, conseils concrets inclus. Gratuit et sans jargon."
+title: "Diagnostic gratuit : où perdez-vous du temps ?"
+seo_title: "Diagnostic gratuit PME : où perdez-vous du temps ?"
+description: "15 questions simples pour repérer où votre entreprise perd du temps avec ses fichiers et ses logiciels. Résultat et conseils en 3 minutes, gratuitement."
 permalink: /score-maturite-data/
 body_class: "page-quiz"
 ---
@@ -39,11 +39,11 @@ window.QUIZ_DATA = { axes: [
         <nav class="breadcrumb" aria-label="Fil d'Ariane">
           <a href="{{ '/' | relative_url }}">Accueil</a>
           <span class="breadcrumb-sep">›</span>
-          <span>Diagnostic data</span>
+          <span>Diagnostic gratuit</span>
         </nav>
         <h1 id="quiz-h1" class="ch-title">
           Combien de temps perdez-vous<br>
-          <span class="grad">à gérer vos données&nbsp;?</span>
+          <span class="grad">dans vos fichiers&nbsp;?</span>
         </h1>
       </div>
       <div class="page-hero__right">
@@ -60,7 +60,7 @@ window.QUIZ_DATA = { axes: [
 </section>
 
 <!-- ═══════════════════════ QUIZ SECTION ═══════════════════════ -->
-<section class="quiz-section" id="quiz-section" aria-label="Formulaire de diagnostic data">
+<section class="quiz-section" id="quiz-section" aria-label="Formulaire de diagnostic">
   <div class="container">
     <div class="quiz-wrapper">
 
@@ -90,7 +90,7 @@ window.QUIZ_DATA = { axes: [
               {% when 5 %}<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
               {% when 6 %}<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
             {% endcase %}
-            Axe {{ step_num }} · {{ axe.label }}
+            Thème {{ step_num }} · {{ axe.label }}
           </div>
           <h2 class="quiz-step__title" id="step{{ step_num }}-title">{{ axe.step_title }}</h2>
         </div>
@@ -200,9 +200,9 @@ window.QUIZ_DATA = { axes: [
 
           <!-- CTA -->
           <div class="qr-cta">
-            <p class="qr-cta-text">Curieux de savoir concrètement ce que vous pourriez gagner&nbsp;? On en parle 30 minutes, sans engagement.</p>
+            <p class="qr-cta-text">Envie d'un avis sur votre situation&nbsp;? On en parle 30 minutes, gratuitement. Si vous pouvez vous débrouiller seul, je vous le dis.</p>
             <div class="qr-cta-btns">
-              <a href="{{ '/contact/' | relative_url }}" class="btn-cta-dark">
+              <a href="{{ '/contact/' | relative_url }}" class="btn-cta-dark" id="qr-cta-link" data-track="cta-contact">
                 <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
                 Réserver un échange gratuit
               </a>
@@ -224,7 +224,7 @@ window.QUIZ_DATA = { axes: [
 <section class="section frm-intro-section" aria-labelledby="diag-about">
   <div class="container">
     <div class="frm-intro">
-      <h2 id="diag-about">Un diagnostic data, c'est quoi&nbsp;?</h2>
+      <h2 id="diag-about">Ce diagnostic, c'est quoi&nbsp;?</h2>
       <p class="frm-intro__lead">C'est un état des lieux rapide de la façon dont votre entreprise gère ses informations : où elles sont saisies, comment elles circulent entre vos outils, combien de temps elles vous coûtent, et à quel point vous pouvez vous fier à vos chiffres.</p>
       <p>Pas besoin d'être technique pour y répondre : les questions portent sur votre quotidien, pas sur vos logiciels. Le diagnostic couvre six thèmes&nbsp;:</p>
       <ul>

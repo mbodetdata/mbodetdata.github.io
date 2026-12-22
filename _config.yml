@@ -88,7 +88,8 @@ exclude:
   - scripts
   - maillage-audit.md
   - maillage-changements.md
-  - AUDIT-UX.md
+  - AUDIT*.md
+  - BACKLOG.md
   # Sources : seules les versions .min sont servies (scripts/build-assets.mjs)
   - assets/css/main.css
   - assets/js/main.js

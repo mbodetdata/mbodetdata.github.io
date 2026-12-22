@@ -12,6 +12,14 @@ image: "/assets/img/blog/24-automatisation-pme-bon-moment/logo_1024.webp"
 active: true
 parent_category: data
 category_label: Automatisation
+answer_q: "Quand faut-il automatiser une tâche ?"
+answer: "Quand elle est claire, répétitive, qu'elle n'a pas changé depuis au moins deux mois et que les informations de départ sont fiables. Si chacun la fait à sa façon, mettez-vous d'accord d'abord : automatiser un désordre le rend seulement plus rapide."
+answer_url: "/automatisation-donnees/"
+answer_label: "Voir comment se passe une automatisation"
+cta_title: "Votre tâche est-elle prête à être automatisée ?"
+cta_sub: "Décrivez-la-moi en deux phrases. Si c'est trop tôt, je vous le dis aussi."
+cta_label: "Avoir un avis"
+cta_url: "/contact/?service=automatisations"
 ---
 
 Un dirigeant de PME m'a contacté. Il avait entendu parler d'automatisation, pensé "c'est pour moi", et lancé seul un petit projet. Résultat : six mois plus tard, le système ne tenait pas, les données étaient mélangées, il avait perdu du temps qu'il n'avait pas, et il s'était découragé. "Je pensais que c'était simple", m'a-t-il dit. Le problème n'était pas l'outil. C'était qu'il avait voulu automatiser un processus flou, sans vraiment comprendre ce qu'il faisait entrer dedans et sans avoir nettoyé les données en amont.

@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Connecter vos logiciels entre eux, TPE et PME"
-description: "Vos outils ne communiquent pas et vous ressaisissez les mêmes informations ? J'interconnecte vos logiciels métier, CRM, ERP et facturation : Talend, n8n, Power Automate, API ou webhook, selon votre existant. Devis gratuit sous 24 h."
+title: "Relier vos logiciels entre eux, sans en changer"
+description: "Vos logiciels ne se parlent pas et vous recopiez tout deux fois ? Je relie devis, facturation, CRM et ERP, sans changer vos outils. Devis gratuit sous 24 h."
 permalink: /interconnexion-logiciels/
 body_class: "page-interconnexion"
 ---
@@ -81,6 +81,10 @@ body_class: "page-interconnexion"
         <p>{{ item.text }}</p>
       </div>
       {% endfor %}
+    </div>
+
+    <div class="fade-up">
+      {% include components/contact-band.html title="Vous vous reconnaissez ?" text="Donnez-moi le nom de vos logiciels et ce que vous recopiez. Je vous dis si on peut les relier." url="/contact/?service=interconnexion" label="Parler de mes logiciels" %}
     </div>
   </div>
 </section>

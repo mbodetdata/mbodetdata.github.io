@@ -12,6 +12,10 @@ image: "/assets/img/blog/29-ocr-cartes-de-visite-n8n-zoho/logo_1024.webp"
 active: true
 parent_category: data
 category_label: Automatisation
+cta_title: "Une saisie que vous aimeriez ne plus faire ?"
+cta_sub: "Cartes de visite, bons de commande, factures reçues : dites-moi ce que vous retapez. Je vous dis si ça peut se faire tout seul."
+cta_label: "Décrire ma saisie"
+cta_url: "/contact/?service=automatisations"
 ---
 
 Après quelques événements de networking, j'avais une pile de cartes de visite sur le coin du bureau. Et la promesse, renouvelée chaque vendredi, de tout saisir dans mon CRM le week-end venu.

@@ -12,6 +12,14 @@ image: "/assets/img/blog/25-heures-perdues-taches-repetitives-pme/logo_1024.webp
 active: true
 parent_category: data
 category_label: Automatisation
+answer_q: "Combien coûtent les tâches répétitives dans une PME ?"
+answer: "Comptez les heures passées sur l'année, puis multipliez par le coût horaire de la personne. Une heure par jour, sur 240 jours de travail, représente 240 heures par an, soit entre 6 000 et 12 000 € selon le poste. Ce coût n'apparaît sur aucune facture, et c'est pour cela qu'on le laisse filer."
+answer_url: "/automatisation-donnees/"
+answer_label: "Voir ce qui peut s'automatiser"
+cta_title: "Quelle tâche vous fait perdre le plus de temps ?"
+cta_sub: "Décrivez-la-moi en deux phrases. Je vous dis si elle peut se faire toute seule, et si ça vaut le coup."
+cta_label: "Décrire ma tâche"
+cta_url: "/contact/?service=automatisations"
 ---
 
 Commençons par un cas réel.

@@ -19,6 +19,7 @@ image_alt: "Un dirigeant de PME devant un tableau de bord de données"
 ---
 
 *Article mis à jour le 1er octobre 2026 : les 4 chantiers par lesquels commencer, avec des exemples réels, et une FAQ.*
+{: .post-maj}
 
 Vous pensez que les données, c'est pour les grandes entreprises ? Que vous n'avez pas les ressources d'un Amazon ou d'un Google pour en tirer parti ? C'est une idée reçue qui coûte cher à beaucoup de dirigeants de TPE et PME.
 

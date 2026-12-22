@@ -253,7 +253,8 @@ const tick = () => new Promise(r => setTimeout(r, 30));
     }
     check('7. resultat affiche apres la derniere question', resultats.classList.contains('active') && fini === 1);
     check('7. aucun envoi avant d avoir demande l email', calls.length === 0);
-    check('7. conseils affiches', d.querySelectorAll('.qr-reco-item').length === 4);
+    check('7. deux priorites, chacune avec un lien', d.querySelectorAll('.qr-reco-item').length === 2 && d.querySelectorAll('.qr-reco-item a[href^="/"]').length === 2);
+    check('7. bouton contact pre-rempli avec le bon sujet', /\/contact\/\?service=[a-z]+$/.test(d.getElementById('qr-cta-link').href), d.getElementById('qr-cta-link').href);
     check('7. six themes notes', d.querySelectorAll('.qr-axe-item').length === 6);
 
     const f = d.getElementById('quiz-form');
@@ -273,8 +274,12 @@ const tick = () => new Promise(r => setTimeout(r, 30));
     await tick();
     check('7. echec annonce, formulaire toujours la', /mailto:/.test(d.getElementById('quiz-error').innerHTML) && f.style.display !== 'none' && !envoye);
     submit(w, f);
-    calls[1].resolve({ ok: true, status: 200 });
-    await tick();
+    calls[1].resolve({ ok: true, status: 200, text: async () => '{"ok":false}' });
+    await tick(); await tick();
+    check('7. refus de n8n (ok:false) annonce comme un echec', /mailto:/.test(d.getElementById('quiz-error').innerHTML) && f.style.display !== 'none' && !envoye);
+    submit(w, f);
+    calls[2].resolve({ ok: true, status: 200, text: async () => '{"message":"Workflow was started"}' });
+    await tick(); await tick();
     check('7. confirmation affichee apres reprise', !d.getElementById('quiz-sent').hidden && f.style.display === 'none' && envoye === 1);
     d.getElementById('btn-restart').click();
     check('7. recommencer remet tout a zero', d.querySelector('[data-step="1"]').classList.contains('active') && d.getElementById('quiz-sent').hidden && f.style.display === '');

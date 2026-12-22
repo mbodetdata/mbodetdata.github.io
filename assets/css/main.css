@@ -2107,7 +2107,7 @@ p { line-height: 1.75; color: var(--color-gray-600); }
 }
 
 /* Drop cap */
-.post-content > p:first-of-type::first-letter {
+.post-content > p:first-of-type:not(.post-maj)::first-letter {
   font-family: var(--font-serif); font-size: 3.4em; font-weight: 700;
   float: left; line-height: .85; margin-right: .08em; margin-top: .05em;
   background: linear-gradient(135deg, var(--color-blue), var(--color-gold));
@@ -10124,3 +10124,58 @@ p.svc-card__tools { display: block; margin: 0; font-size: var(--text-sm); line-h
 @media (max-width: 480px) {
   .lp-hero__cta .btn, .ba-cta .btn { width: 100%; justify-content: center; }
 }
+
+/* ── Réponse courte, en tête d'article ── */
+.answer-box {
+  position: relative; margin: 0 0 var(--space-10); padding: var(--space-8);
+  background: #fff; border: var(--border-card); border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card); overflow: hidden;
+}
+.answer-box::before { content: ""; position: absolute; inset: 0 0 auto; height: 4px; background: var(--gradient-brand-h); }
+.answer-box .answer-box__eyebrow { margin: 0 0 var(--space-2); font-size: var(--text-sm); font-weight: 700; color: var(--color-green-dark); }
+.answer-box .answer-box__q { margin: 0 0 var(--space-4); padding: 0; border: 0; font-size: var(--text-2xl); line-height: 1.25; color: var(--color-navy); }
+.answer-box .answer-box__q::before, .answer-box .answer-box__q::after { content: none; }
+.answer-box .answer-box__text { margin: 0; line-height: 1.7; }
+.answer-box .answer-box__steps { margin: var(--space-4) 0 0; padding-left: 1.4rem; }
+.answer-box .answer-box__steps li { margin: 0 0 .4rem; line-height: 1.55; }
+.answer-box .answer-box__link {
+  display: inline-block; margin-top: var(--space-4); padding-block: .4rem;
+  font-weight: 700; color: var(--color-blue-dark); text-decoration: underline; text-underline-offset: 3px;
+}
+
+/* ── Bandeau « Martial vous répond » ── */
+.contact-band {
+  display: flex; align-items: center; gap: var(--space-6);
+  max-width: 960px; margin: var(--space-10) auto 0; padding: var(--space-6) var(--space-8);
+  background: #fff; border: var(--border-card); border-radius: var(--radius-xl); box-shadow: var(--shadow-card);
+}
+.contact-band__photo { flex: none; width: 72px; height: 72px; border-radius: 50%; object-fit: cover; }
+.contact-band__text { flex: 1; min-width: 0; }
+.contact-band__title { margin: 0 0 .2rem; font-size: var(--text-lg); font-weight: 700; color: var(--color-navy); }
+.contact-band__sub { margin: 0; line-height: 1.55; color: var(--color-gray-600); }
+.contact-band__action { flex: none; display: flex; flex-direction: column; align-items: center; gap: .35rem; }
+.contact-band__tel { padding-block: .25rem; font-size: var(--text-sm); font-weight: 600; color: var(--color-blue-dark); }
+.booking-card__head { display: flex; align-items: center; gap: var(--space-4); margin-bottom: var(--space-4); }
+.booking-card__head img { flex: none; width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
+.booking-card__head .booking-card__title, .booking-card__head .booking-card__who { margin: 0; }
+@media (max-width: 768px) {
+  .answer-box { padding: var(--space-6); }
+  .answer-box .answer-box__q { font-size: var(--text-xl); }
+  .contact-band { flex-wrap: wrap; gap: var(--space-4); padding: var(--space-6); }
+  .contact-band__photo { width: 56px; height: 56px; }
+  .contact-band__action { width: 100%; }
+  .contact-band__action .btn { width: 100%; justify-content: center; }
+  .contact-band__tel { min-height: 44px; display: flex; align-items: center; }
+}
+
+/* ── Diagnostic : par où commencer ── */
+.qr-reco-num {
+  flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%;
+  background: var(--color-navy); color: #fff; font-size: var(--text-sm); font-weight: 700;
+}
+.qr-reco-item strong { color: var(--color-navy); }
+.qr-reco-item p { margin: .25rem 0 .35rem; }
+.qr-reco-list { gap: 1.4rem; }
+.qr-reco-item { font-size: 1rem; }
+.qr-reco-title { font-size: var(--text-lg); color: var(--color-navy); }
+.qr-reco-item a { display: inline-block; padding-block: .3rem; font-weight: 600; color: var(--color-blue-dark); text-decoration: underline; text-underline-offset: 3px; }

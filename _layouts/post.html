@@ -139,6 +139,8 @@ layout: default
           <summary>Sommaire de l'article</summary>
         </details>
 
+        {% include components/reponse-courte.html %}
+
         {{ content }}
 
         <!-- CTA de fin d'article : Talend pour la catégorie talend-talaxie, Diagnostic sinon -->
@@ -146,7 +148,7 @@ layout: default
         {% if page.parent_category == "talend-talaxie" %}
         {% include components/cta-talend.html title=page.cta_title sub=page.cta_sub label=page.cta_label %}
         {% else %}
-        {% include components/cta-diagnostic.html title=page.cta_title sub=page.cta_sub label=page.cta_label %}
+        {% include components/cta-diagnostic.html title=page.cta_title sub=page.cta_sub label=page.cta_label url=page.cta_url %}
         {% endif %}
         {% endunless %}
 
