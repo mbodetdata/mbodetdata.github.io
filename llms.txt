@@ -1,8 +1,8 @@
 # BM Data
 
-> BM Data est l'entreprise de Martial Bodet, consultant data indépendant basé à Agen (Lot-et-Garonne, France). Il aide les TPE et les PME à supprimer la double saisie, à relier leurs logiciels, à changer d'outil sans perdre leurs données et à suivre leurs chiffres sur un tableau de bord. Il intervient à Agen, en Nouvelle-Aquitaine et à distance partout en France. Le premier échange de 30 minutes est gratuit.
+> BM Data est l'entreprise de Martial Bodet, consultant data indépendant basé à Agen (Lot-et-Garonne, France). Il aide les TPE, les PME et les ETI, privées ou publiques, à supprimer la double saisie, à relier leurs logiciels, à changer d'outil sans perdre leurs données et à suivre leurs chiffres sur un tableau de bord. Il intervient à Agen, en Nouvelle-Aquitaine et à distance partout en France. Le premier échange de 30 minutes est gratuit.
 
-Martial Bodet a un master en bio-informatique et plus de cinq ans d'expérience en intégration de données. Une partie des projets présentés a été réalisée en tant que salarié, avant la création de BM Data en 2025 : ces projets portent la mention « Avant BM Data ».
+Martial Bodet a un master en bio-informatique et plus de cinq ans d'expérience en intégration de données. Une partie des projets présentés a été réalisée en tant que salarié, avant la création de BM Data en 2025 (dont Samsung, Lustucru, Eiffage et Media Participations) : ces projets portent la mention « Avant BM Data ».
 
 ## Prestations
 
@@ -17,13 +17,14 @@ Par métier :
 
 - [Direction financière, DAF](https://bmdata.fr/direction-financiere/) : reporting, trésorerie, consolidation Excel, les indicateurs du DAF et leur calcul
 - [Ressources humaines, DRH](https://bmdata.fr/ressources-humaines/) : absentéisme, turnover, masse salariale, préparation de la paie
-- [ETI, industrie et logistique](https://bmdata.fr/eti-industrie/) : ERP, CRM, MES, WMS, EDI, flux Talend et Talaxie
+- [ETI et grandes structures](https://bmdata.fr/eti/) : ERP, CRM, demandes internes, flux Talend et Talaxie, privé comme public
 - [24 exemples de tâches à automatiser](https://bmdata.fr/exemples-automatisation/) : factures, Excel, clients, équipe, stocks, direction
 - [Modèles Excel gratuits](https://bmdata.fr/modeles-excel/) : tableau de bord financier, tableau de bord RH, suivi de la marge par chantier
 
 Par logiciel :
 
 - [Connecter Pennylane](https://bmdata.fr/connecter-pennylane/) : connecteur, API ou partage de données, avec un cas réel
+- [Talend et Talaxie](https://bmdata.fr/talend-talaxie/) : reprise de flux existants, surveillance, migration de Talend Open Studio vers Talaxie
 - [Connecter Sage](https://bmdata.fr/connecter-sage/) : import d'écritures par fichier, lecture pour Excel et Power BI, avec un cas réel
 
 Outils utilisés : Talend, Talaxie, n8n, Power Automate, Power BI, Power Apps, API, Python, bases SQL et NoSQL, SFTP et FTPS, serveurs VPS.
@@ -33,6 +34,7 @@ Outils utilisés : Talend, Talaxie, n8n, Power Automate, Power BI, Power Apps, A
 - [Declic Serrurerie](https://bmdata.fr/portfolio/declic-serrurerie-cadulis-pennylane.html) : Cadulis relié à Pennylane. Une heure de recopie par jour ramenée à 15 minutes de contrôle
 - [Les Vélos du Bassin](https://bmdata.fr/portfolio/velos-du-bassin-consolidation-caisses.html) : les caisses de 5 magasins réunies chaque jour dans un fichier prêt pour Sage
 - [Active Square](https://bmdata.fr/portfolio/active-square-resamania-zoho-crm.html) : deux Résamania reliés à un seul Zoho CRM
+- [Régie de l'eau](https://bmdata.fr/portfolio/regie-de-l-eau-demandes-travaux.html) : demandes de travaux traitées avec Power Apps, Power Automate et Power BI
 - [UBA](https://bmdata.fr/portfolio/uba-data-automation.html) : suivi financier réuni et automatisé, avec Power BI. Client accompagné depuis 2022
 - [BM Data](https://bmdata.fr/portfolio/pilotage-bm-data.html) : le tableau de bord de Martial Bodet pour sa propre entreprise, mis à jour chaque matin
 - [Fonroche Lighting](https://bmdata.fr/portfolio/fonroche-formation-power-bi.html) : formation Power BI de 21 heures en 6 demi-journées

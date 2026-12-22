@@ -5,7 +5,7 @@
   },
   "hero": {
     "eyebrow": "À propos",
-    "title": "Martial Bodet : j'aide les TPE et PME à mieux exploiter leurs données",
+    "title": "Martial Bodet : j'aide TPE, PME et ETI à mieux exploiter leurs données",
     "subtitle": "Pas de jargon, pas d'usine à gaz. Des solutions concrètes pour gagner du temps et avoir enfin des chiffres justes.",
     "image": "/assets/img/Photo_profil-960.webp",
     "image_alt": "Martial Bodet, consultant data BM Data à Agen"
@@ -78,7 +78,7 @@
       },
       {
         "name": "Stocker et faire tourner",
-        "text": "Pour que tout reste en place, sauvegardé, sur un serveur à votre nom.",
+        "text": "Pour que tout reste en place, sauvegardé, sur votre serveur ou sur un serveur loué à votre nom.",
         "items": [
           "Bases SQL et NoSQL",
           "SFTP, FTPS, FTP",
@@ -119,7 +119,7 @@
   },
   "local": {
     "title": "Basé à Agen, disponible localement et à distance",
-    "text": "BM Data accompagne les TPE et PME depuis Agen, principalement en Lot-et-Garonne, dans le Gers, les Landes et plus largement en Nouvelle-Aquitaine. Les missions peuvent se faire sur place ou à distance, partout en France, selon vos besoins.",
+    "text": "BM Data accompagne TPE, PME et ETI depuis Agen, principalement en Lot-et-Garonne, dans le Gers, les Landes et plus largement en Nouvelle-Aquitaine. Les missions peuvent se faire sur place ou à distance, partout en France, selon vos besoins.",
     "zones": [
       "Agen et son agglomération",
       "Villeneuve-sur-Lot",

@@ -10532,3 +10532,17 @@ details.lp-faq__item { padding: 0; }
 @media (min-width: 769px) {
   .skills-bento { grid-template-columns: 1fr 1fr; }
 }
+
+/* ─── Références, sous la bannière d'accueil ─── */
+.home-refs { padding: var(--space-10) 0; background: #fff; border-bottom: 1px solid rgba(15,23,42,.06); text-align: center; }
+.home-refs__title { margin: 0 0 var(--space-4); font-size: var(--text-sm); font-weight: 600; letter-spacing: 0; color: var(--color-gray-600); }
+.home-refs__list { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2) var(--space-10); margin: 0; padding: 0; }
+.home-refs__list a { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--text-lg); font-weight: 700; color: var(--color-navy); text-decoration: none; }
+.home-refs__list a:hover { color: var(--color-blue-dark); text-decoration: underline; text-underline-offset: 4px; }
+.home-refs__prior { margin: var(--space-4) auto 0; font-size: var(--text-sm); line-height: 1.9; color: var(--color-gray-600); }
+.home-refs__prior a { font-weight: 600; color: var(--color-gray-700, #374151); text-decoration: underline; text-decoration-color: rgba(99,102,241,.4); text-underline-offset: 3px; }
+@media (max-width: 768px) {
+  .home-refs { padding: var(--space-8) 0; }
+  .home-refs__list { gap: 0 var(--space-6); }
+  .home-refs__list a { font-size: var(--text-base); }
+}

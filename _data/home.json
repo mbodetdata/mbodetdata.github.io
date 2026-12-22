@@ -123,7 +123,7 @@
     "eyebrow": "Qui vous répond",
     "title": "Vous parlez directement à celui qui fait le travail",
     "text": [
-      "Je m'appelle Martial Bodet. Depuis Agen, j'aide les TPE et PME à se débarrasser des tâches faites à la main, sur place ou à distance.",
+      "Je m'appelle Martial Bodet. Depuis Agen, j'aide TPE, PME et ETI à se débarrasser des tâches faites à la main, sur place ou à distance.",
       "Je vous explique les choses sans jargon. Et si vous pouvez vous débrouiller seul, je vous le dis."
     ],
     "facts": [
@@ -144,5 +144,53 @@
     "image_small": "/assets/img/pilotage/tableau-de-bord-synthese-800.webp",
     "alt": "Tableau de bord de BM Data : solde, trésorerie prévue sur 12 mois et état des projets. Chiffres fictifs.",
     "note": "Chiffres fictifs."
+  },
+  "refs": {
+    "title": "Ils m'ont fait confiance",
+    "items": [
+      {
+        "name": "Régie de l'eau",
+        "url": "/portfolio/regie-de-l-eau-demandes-travaux.html"
+      },
+      {
+        "name": "Fonroche Lighting",
+        "url": "/portfolio/fonroche-formation-power-bi.html"
+      },
+      {
+        "name": "UBA",
+        "url": "/portfolio/uba-data-automation.html"
+      },
+      {
+        "name": "Active Square",
+        "url": "/portfolio/active-square-resamania-zoho-crm.html"
+      },
+      {
+        "name": "Declic Serrurerie",
+        "url": "/portfolio/declic-serrurerie-cadulis-pennylane.html"
+      },
+      {
+        "name": "Les Vélos du Bassin",
+        "url": "/portfolio/velos-du-bassin-consolidation-caisses.html"
+      }
+    ],
+    "prior_label": "Avant BM Data, en tant que salarié, j'ai travaillé pour",
+    "prior": [
+      {
+        "name": "Samsung",
+        "url": "/portfolio/edi-wms-izypro.html"
+      },
+      {
+        "name": "Lustucru",
+        "url": "/portfolio/edi-wms-reflex.html"
+      },
+      {
+        "name": "Eiffage",
+        "url": "/portfolio/eiffage-migration-medicale.html"
+      },
+      {
+        "name": "Media Participations",
+        "url": "/portfolio/media-participations-migration.html"
+      }
+    ]
   }
 }

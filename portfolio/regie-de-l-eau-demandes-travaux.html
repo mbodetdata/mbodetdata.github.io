@@ -1,0 +1,22 @@
+---
+layout: default
+title: "Régie de l'eau • Demandes de travaux"
+seo_title: "Power Apps pour les demandes de travaux : Régie de l'eau"
+description: "Une application Power Apps, des étapes automatiques et un tableau de bord pour alléger la gestion des demandes de travaux. Le cas de la Régie de l'eau."
+keywords_groups:
+  - competences
+  - outils
+  - secteurs
+breadcrumbs:
+  - name: Accueil
+    url: /
+  - name: Réalisations
+    url: /realisations/
+  - name: "Régie de l'eau • Demandes de travaux"
+    url: /portfolio/regie-de-l-eau-demandes-travaux.html
+permalink: /portfolio/regie-de-l-eau-demandes-travaux.html
+project_link: "/portfolio/regie-de-l-eau-demandes-travaux.html"
+sector: "Service de l'eau"
+---
+{% assign project = site.data.projets | where: "link", page.project_link | first %}
+{% include portfolio-case.html project=project sector=page.sector %}

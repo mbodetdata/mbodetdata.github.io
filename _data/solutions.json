@@ -245,11 +245,11 @@
       ]
     ],
     "case": {
-      "client": "Chez moi, pour BM Data",
-      "before": "Des réglages à corriger régulièrement : jours travaillés, charges, TVA sur un achat.",
-      "after": "De petits formulaires s'ouvrent depuis mon tableau de bord. Une correction prend quelques secondes.",
-      "text": "Je les utilise pour piloter ma propre activité. Pas d'écran inutile : un formulaire par besoin.",
-      "url": "/portfolio/pilotage-bm-data.html"
+      "client": "Régie de l'eau",
+      "before": "Des demandes à traiter avant des travaux, et une gestion administrative qui prend du temps.",
+      "after": "Une application pour les traiter, des étapes automatiques et une vue d'ensemble.",
+      "text": "Power Apps, Power Automate et Power BI : trois outils Microsoft qui se complètent. La mission est en cours.",
+      "url": "/portfolio/regie-de-l-eau-demandes-travaux.html"
     },
     "ways_title": "Trois façons de faire",
     "ways_text": "Le choix dépend de ce que vous avez déjà.",
@@ -288,10 +288,115 @@
       {
         "q": "Peut-on relier l'application à nos autres logiciels ?",
         "a": "Oui. La saisie peut alimenter votre facturation, votre planning ou un tableau de bord. Voyez <a href=\"/interconnexion-logiciels/\">comment je relie des logiciels</a>."
+      },
+      {
+        "q": "L'utilisez-vous vous-même ?",
+        "a": "Oui, à petite échelle. De petits formulaires, ouverts depuis <a href=\"/portfolio/pilotage-bm-data.html\">mon propre tableau de bord</a>, me servent à corriger mes jours travaillés ou une charge."
       }
     ],
     "band_title": "Quel fichier vous fait perdre patience ?",
     "band_text": "Décrivez-moi qui le remplit et à quoi il sert. Je vous dis si une application en vaut la peine.",
     "band_label": "Parler de mon fichier"
+  },
+  "talend": {
+    "label": "Talend et Talaxie",
+    "contact": "/contact/?service=talend",
+    "eyebrow": "Talend Open Studio, Talaxie",
+    "title_lead": "Vos flux Talend",
+    "title_accent": "repris, surveillés et migrés vers Talaxie",
+    "subtitle": "La personne qui les a créés est partie, un traitement tombe la nuit, ou la fin de Talend Open Studio vous inquiète. Je reprends l'existant sans tout réécrire.",
+    "short_q": "Faut-il quitter Talend Open Studio ?",
+    "short_a": "Pas dans l'urgence, mais il faut le prévoir. Depuis janvier 2024, la version gratuite n'évolue plus : vos flux tournent encore, sans correctif. Talaxie, sa suite libre, reprend la plupart des projets existants. On commence par un inventaire, puis on migre par étapes.",
+    "situations_title": "Votre situation",
+    "situations": [
+      {
+        "before": "Plus personne ne sait ce que font nos flux Talend.",
+        "after": "Un inventaire clair : ce qui tourne, à quoi ça sert, et ce qui peut s'arrêter."
+      },
+      {
+        "before": "Un traitement tombe, et on le découvre trop tard.",
+        "after": "Une alerte part dès l'échec, avec la cause."
+      },
+      {
+        "before": "Nous sommes toujours sous Talend Open Studio.",
+        "after": "Un passage à Talaxie par étapes, testé avant chaque bascule."
+      },
+      {
+        "before": "Il nous faut un nouvel échange avec l'ERP ou l'entrepôt.",
+        "after": "Un flux de plus, construit comme les autres et documenté."
+      }
+    ],
+    "table_title": "Rester, migrer ou changer d'outil ?",
+    "table_head": [
+      "Le choix",
+      "Il convient si",
+      "Il ne convient pas si"
+    ],
+    "table": [
+      [
+        "Garder Talend Open Studio",
+        "Quelques flux stables, sur un réseau protégé",
+        "Les flux sont vitaux ou exposés vers l'extérieur"
+      ],
+      [
+        "Passer à Talaxie",
+        "Vous voulez garder vos flux, sans licence à payer",
+        "Vous avez besoin d'un support d'éditeur sous contrat"
+      ],
+      [
+        "Changer d'outil (n8n, Power Automate)",
+        "Peu de flux, simples, à reprendre par des non-techniciens",
+        "De gros volumes ou des règles de calcul nombreuses"
+      ]
+    ],
+    "case": {
+      "client": "Samsung, avant BM Data",
+      "before": "SAP et le logiciel d'entrepôt IzyPro devaient échanger sans ressaisie.",
+      "after": "Talend fait le pont entre les deux, sous surveillance continue.",
+      "text": "Mission réalisée en tant que salarié chez ACSEP, comme celle pour Lustucru entre Reflex et IzyPro.",
+      "url": "/portfolio/edi-wms-izypro.html"
+    },
+    "ways_title": "Comment je procède",
+    "ways_text": "Chaque étape peut s'arrêter là. Vous décidez de la suite.",
+    "ways": [
+      {
+        "title": "L'état des lieux",
+        "text": "La liste de vos flux, leur rôle, leurs points fragiles et ce que je conseille pour chacun."
+      },
+      {
+        "title": "La reprise",
+        "text": "Je corrige ce qui casse, j'ajoute les alertes et je documente pour votre équipe."
+      },
+      {
+        "title": "La migration",
+        "text": "Vers Talaxie, flux par flux, testée sur une copie. L'ancien reste prêt jusqu'à la validation."
+      }
+    ],
+    "source": "Pour aller plus loin : <a href=\"/blog/migration-talend-vers-talaxie/\">la migration vers Talaxie en 8 étapes</a>, <a href=\"/portfolio/migration-talend-oss-talaxie.html\">une étude de cas</a> et <a href=\"/formation/\">la formation Talend</a>. BM Data est indépendant de Qlik, l'éditeur de Talend, et du projet Talaxie.",
+    "faq": [
+      {
+        "q": "Nos flux vont-ils s'arrêter ?",
+        "a": "Non. Un flux Talend Open Studio déjà en place continue de tourner. Le risque vient avec le temps : un logiciel relié qui change, une version de Java dépassée, une faille non corrigée."
+      },
+      {
+        "q": "Faut-il tout réécrire pour passer à Talaxie ?",
+        "a": "Rarement. Talaxie convertit le projet à l'ouverture. Les flux qui utilisent des composants ajoutés à la main demandent plus de travail : c'est ce que l'inventaire repère."
+      },
+      {
+        "q": "Pouvez-vous intervenir sur nos serveurs ?",
+        "a": "Oui, c'est le plus simple si vous en avez. Sinon, les traitements peuvent tourner sur un serveur loué à votre nom."
+      },
+      {
+        "q": "Pouvez-vous former notre équipe ?",
+        "a": "Oui, sur vos propres flux. L'objectif est qu'elle puisse relancer, corriger et faire évoluer sans moi. Voyez <a href=\"/formation/\">la formation Talend</a>."
+      },
+      {
+        "q": "Peut-on relier SAP, un ERP ou un logiciel d'entrepôt ?",
+        "a": "Oui, par base de données, API ou fichier. Le <a href=\"/portfolio/edi-wms-izypro.html\">cas Samsung</a> et le <a href=\"/portfolio/edi-wms-reflex.html\">cas Lustucru</a> en sont deux exemples."
+      }
+    ],
+    "band_title": "Combien de flux avez-vous, et lequel vous inquiète ?",
+    "band_text": "Même une réponse approximative suffit. Je vous dis par où commencer.",
+    "band_label": "Parler de mes flux Talend"
   }
 }

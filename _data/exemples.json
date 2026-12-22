@@ -125,9 +125,10 @@
           "url": "/automatisation-donnees/"
         },
         {
-          "want": "Une demande de congé fait trois allers-retours par email.",
-          "do": "Un formulaire, une validation en un clic, et le planning se met à jour.",
-          "url": "/application-metier/"
+          "want": "Les demandes arrivent par email, et on perd le fil.",
+          "do": "Un seul écran les reçoit. Chaque demande a un état et un responsable.",
+          "done": "Régie de l'eau",
+          "done_url": "/portfolio/regie-de-l-eau-demandes-travaux.html"
         }
       ]
     },
@@ -157,8 +158,8 @@
         {
           "want": "Un échange de données tombe, et personne ne le voit.",
           "do": "Une alerte part tout de suite, en disant ce qui a échoué.",
-          "url": "/eti-industrie/",
-          "done": "un entrepôt",
+          "url": "/eti/",
+          "done": "Samsung",
           "done_url": "/portfolio/edi-wms-izypro.html",
           "before": true
         }

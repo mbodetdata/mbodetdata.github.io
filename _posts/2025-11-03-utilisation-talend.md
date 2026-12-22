@@ -132,4 +132,4 @@ C’est la mécanique à l’œuvre dans l’étude de cas, antérieure à BM Da
 ---
 
 > Vous souhaitez identifier ce qui peut être automatisé dans votre entreprise ?  
-> [Prenez rendez-vous](/contact/?service=automatisations) : 30 minutes, gratuites, pour repérer par où commencer.
+> [Voyez comment je reprends des flux Talend](/talend-talaxie/), ou [prenez rendez-vous](/contact/?service=talend) : 30 minutes, gratuites, pour repérer par où commencer.

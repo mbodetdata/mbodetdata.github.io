@@ -217,7 +217,7 @@
         {
           "id": "q22b",
           "question": "Où tournent les automatisations, et qui y a accès ?",
-          "answer": "Sur un serveur loué à votre nom, sur le vôtre, ou dans votre espace Microsoft. Pour mes clients, je travaille souvent avec des serveurs Infomaniak, un hébergeur suisse. Vous restez propriétaire des accès, et je vous en laisse la liste. Si nous arrêtons de travailler ensemble, tout reste chez vous."
+          "answer": "Chez vous d'abord, si vous avez déjà un serveur ou un espace Microsoft. Sinon, je loue un serveur à votre nom : souvent chez Infomaniak, un hébergeur suisse, ou chez un autre, français, européen ou ailleurs, selon vos règles. Vous restez propriétaire des accès, et je vous en laisse la liste. Si nous arrêtons de travailler ensemble, tout reste chez vous."
         },
         {
           "id": "q23",

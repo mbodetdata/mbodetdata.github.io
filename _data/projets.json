@@ -1,5 +1,78 @@
 [
   {
+    "id": "regie-de-l-eau-demandes-travaux",
+    "link": "/portfolio/regie-de-l-eau-demandes-travaux.html",
+    "title": "Régie de l'eau • Demandes de travaux",
+    "client": "Régie de l'eau",
+    "sector": "Service de l'eau",
+    "category": "Automatisation",
+    "tags": [
+      "Power Apps",
+      "Power Automate",
+      "Power BI"
+    ],
+    "featured": false,
+    "image": null,
+    "image_alt": "Application de suivi des demandes de travaux pour la Régie de l'eau",
+    "challenge": "Avant des travaux, il y a des demandes à recevoir, à traiter et à suivre. Ce travail administratif prend du temps à l'équipe, et chaque dossier doit rester facile à retrouver.",
+    "solution": "Une application pour traiter les demandes, des étapes qui s'enchaînent seules et un tableau de bord pour suivre l'ensemble. Le tout avec les outils Microsoft.",
+    "steps": [
+      "Power Apps : un écran simple pour traiter les demandes liées aux travaux",
+      "Power Automate : les étapes répétitives entre deux personnes se font seules",
+      "Power BI : une vue d'ensemble pour suivre l'activité"
+    ],
+    "results": [
+      {
+        "value": "Une application",
+        "label": "pour traiter les demandes de travaux"
+      },
+      {
+        "value": "Moins d'administratif",
+        "label": "les étapes répétitives sont automatisées"
+      },
+      {
+        "value": "Une vue d'ensemble",
+        "label": "sur l'activité, dans Power BI"
+      }
+    ],
+    "quote": null,
+    "quote_author": null,
+    "tools": [
+      "Power Apps",
+      "Power Automate",
+      "Power BI"
+    ],
+    "plain": "La Régie de l'eau traite des demandes avant des travaux. J'allège cette gestion administrative avec une petite application, des étapes automatiques et un tableau de bord. La mission est en cours.",
+    "takeaways": [
+      "Une demande qui passe par plusieurs personnes mérite un écran commun, pas une chaîne d'emails.",
+      "Si vous avez déjà Microsoft 365, regardez d'abord ce qu'il permet avant d'acheter un logiciel.",
+      "Commencez par un seul type de demande. Les autres suivront le même modèle."
+    ],
+    "related": [
+      {
+        "url": "/application-metier/",
+        "label": "Remplacer un Excel partagé par une application"
+      },
+      {
+        "url": "/eti/",
+        "label": "ETI et grandes structures : comment j'interviens"
+      },
+      {
+        "url": "/automatisation-donnees/",
+        "label": "Automatisation de traitements : la prestation"
+      },
+      {
+        "url": "/exemples-automatisation/",
+        "label": "24 exemples de tâches à automatiser"
+      },
+      {
+        "url": "/portfolio/fonroche-formation-power-bi.html",
+        "label": "Fonroche Lighting • Formation Power BI"
+      }
+    ],
+    "service": "application"
+  },
+  {
     "id": "pilotage-bm-data",
     "perso": true,
     "title": "BM Data • Mon propre tableau de bord",
@@ -363,6 +436,10 @@
     ],
     "related": [
       {
+        "url": "/talend-talaxie/",
+        "label": "Reprendre et faire évoluer vos flux Talend"
+      },
+      {
         "url": "/interconnexion-logiciels/",
         "label": "Interconnexion de logiciels : la prestation"
       },
@@ -372,7 +449,7 @@
       },
       {
         "url": "/portfolio/edi-wms-izypro.html",
-        "label": "Entrepôt • WMS IzyPro, des échanges surveillés en continu"
+        "label": "Samsung • SAP relié au logiciel d'entrepôt IzyPro"
       },
       {
         "url": "/portfolio/declic-serrurerie-cadulis-pennylane.html",
@@ -391,29 +468,29 @@
     "id": "edi-wms-izypro",
     "anterieur": true,
     "link": "/portfolio/edi-wms-izypro.html",
-    "title": "Entrepôt • WMS IzyPro, des échanges surveillés en continu",
-    "client": "Client supply chain",
-    "sector": "Supply chain multi-clients",
+    "title": "Samsung • SAP relié au logiciel d'entrepôt IzyPro",
+    "client": "Samsung",
+    "sector": "Électronique et logistique",
     "category": "EDI",
     "tags": [
-      "EDI",
-      "WMS IzyPro",
-      "Supervision"
+      "Talend",
+      "SAP",
+      "WMS IzyPro"
     ],
     "featured": false,
     "image": null,
-    "image_alt": "Supervision de flux EDI pour WMS IzyPro",
-    "challenge": "Dans un contexte multi-clients, les flux devaient être standardisés et surveillés en continu pour éviter les ruptures d'exploitation.",
-    "solution": "Déploiement de flux EDI standardisés avec supervision continue et alertes automatiques pour sécuriser un environnement WMS IzyPro multi-clients.",
+    "image_alt": "Pont Talend entre SAP et le logiciel d'entrepôt IzyPro pour Samsung",
+    "challenge": "SAP gère l'entreprise, IzyPro gère l'entrepôt. Les deux devaient échanger leurs informations sans ressaisie, avec des échanges surveillés en continu.",
+    "solution": "Talend fait le pont entre SAP et IzyPro : les échanges suivent un même modèle, sont surveillés en continu et déclenchent une alerte en cas d'anomalie.",
     "steps": [
-      "Standardisation des formats EDI pour l'ensemble des clients du périmètre",
+      "Un même modèle pour tous les échanges",
       "Déploiement de la supervision continue sur les flux WMS IzyPro",
       "Mise en place des alertes automatiques pour la détection des anomalies"
     ],
     "results": [
       {
-        "value": "Flux standardisés",
-        "label": "un même cadre EDI entre les systèmes"
+        "value": "SAP + IzyPro",
+        "label": "reliés par Talend"
       },
       {
         "value": "Suivi en continu",
@@ -427,11 +504,15 @@
     "quote": null,
     "quote_author": null,
     "tools": [
-      "EDI",
-      "WMS IzyPro",
-      "Supervision continue"
+      "Talend",
+      "SAP",
+      "WMS IzyPro"
     ],
     "related": [
+      {
+        "url": "/talend-talaxie/",
+        "label": "Reprendre et faire évoluer vos flux Talend"
+      },
       {
         "url": "/automatisation-donnees/",
         "label": "Automatisation de traitements : la prestation"
@@ -450,10 +531,10 @@
       },
       {
         "url": "/portfolio/edi-wms-reflex.html",
-        "label": "Entrepôt • WMS Reflex, des échanges plus stables"
+        "label": "Lustucru • Reflex et IzyPro reliés"
       }
     ],
-    "plain": "Un WMS est le logiciel qui gère un entrepôt : entrées, stock, préparations, expéditions. Ici, il recevait les informations de plusieurs clients. Les échanges ont été ramenés à un même modèle et sont surveillés en continu, avec une alerte dès qu'un envoi pose problème.",
+    "plain": "SAP est le logiciel qui gère l'entreprise. IzyPro est celui qui gère l'entrepôt : entrées, stock, préparations, expéditions. J'ai travaillé sur le pont qui les relie, avec un modèle d'échange unique et une alerte dès qu'un envoi pose problème. Mission réalisée chez ACSEP.",
     "takeaways": [
       "Une automatisation sans surveillance finit par s'arrêter sans que personne le voie. L'alerte fait partie du travail.",
       "Un seul modèle d'échange pour tous les clients simplifie chaque nouvelle arrivée.",
@@ -465,20 +546,20 @@
     "id": "edi-wms-reflex",
     "anterieur": true,
     "link": "/portfolio/edi-wms-reflex.html",
-    "title": "Entrepôt • WMS Reflex, des échanges plus stables",
-    "client": "Client logistique",
-    "sector": "Logistique & WMS",
+    "title": "Lustucru • Reflex et IzyPro reliés",
+    "client": "Lustucru",
+    "sector": "Agroalimentaire et logistique",
     "category": "EDI",
     "tags": [
-      "EDI",
+      "Talend",
       "WMS Reflex",
-      "Optimisation"
+      "WMS IzyPro"
     ],
     "featured": false,
     "image": null,
-    "image_alt": "Maintenance et optimisation de flux WMS Reflex",
-    "challenge": "Les flux WMS devaient être maintenus et optimisés pour réduire les incidents et préserver la continuité des opérations logistiques.",
-    "solution": "Maintenance EDI et optimisation des flux WMS Reflex pour réduire les incidents et améliorer la continuité des opérations.",
+    "image_alt": "Pont Talend entre les logiciels d'entrepôt Reflex et IzyPro pour Lustucru",
+    "challenge": "Deux logiciels d'entrepôt, Reflex et IzyPro, devaient échanger leurs informations. Il fallait réduire les incidents et préserver la continuité de l'activité.",
+    "solution": "Talend fait le pont entre Reflex et IzyPro. Les échanges ont été repris, optimisés et suivis dans la durée.",
     "steps": [
       "Audit des flux WMS Reflex existants et identification des points de fragilité",
       "Optimisation et maintenance des traitements EDI liés au WMS",
@@ -486,8 +567,8 @@
     ],
     "results": [
       {
-        "value": "Flux WMS optimisés",
-        "label": "et plus stables"
+        "value": "Reflex + IzyPro",
+        "label": "reliés par Talend"
       },
       {
         "value": "Moins d'incidents",
@@ -501,10 +582,15 @@
     "quote": null,
     "quote_author": null,
     "tools": [
-      "EDI",
-      "WMS Reflex"
+      "Talend",
+      "WMS Reflex",
+      "WMS IzyPro"
     ],
     "related": [
+      {
+        "url": "/talend-talaxie/",
+        "label": "Reprendre et faire évoluer vos flux Talend"
+      },
       {
         "url": "/interconnexion-logiciels/",
         "label": "Interconnexion de logiciels : la prestation"
@@ -515,14 +601,14 @@
       },
       {
         "url": "/portfolio/edi-wms-izypro.html",
-        "label": "Entrepôt • WMS IzyPro, des échanges surveillés en continu"
+        "label": "Samsung • SAP relié au logiciel d'entrepôt IzyPro"
       },
       {
         "url": "/portfolio/edi-tms-oneworld.html",
         "label": "Transport • TMS OneWorld relié aux logiciels des clients"
       }
     ],
-    "plain": "Le logiciel de l'entrepôt échangeait déjà des informations avec d'autres systèmes, mais des incidents perturbaient l'activité. Le travail a consisté à repérer les points fragiles, à les corriger et à suivre la stabilité dans la durée.",
+    "plain": "Reflex et IzyPro sont deux logiciels d'entrepôt. J'ai travaillé sur le pont qui les relie : repérer les points fragiles, les corriger et suivre la stabilité dans la durée. Mission réalisée chez ACSEP.",
     "takeaways": [
       "Tout refaire est rarement nécessaire : on commence par corriger ce qui casse le plus souvent.",
       "Notez chaque incident et sa cause. C'est ce qui montre où agir en premier.",
@@ -865,6 +951,10 @@
       "Talaxie"
     ],
     "related": [
+      {
+        "url": "/talend-talaxie/",
+        "label": "Reprendre et faire évoluer vos flux Talend"
+      },
       {
         "url": "/migration-donnees/",
         "label": "Migration de données : la prestation"

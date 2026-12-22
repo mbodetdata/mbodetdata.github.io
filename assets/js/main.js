@@ -554,6 +554,7 @@
       'application': 'Remplacer un fichier Excel par une application',
       'pennylane': 'Connecter Pennylane',
       'sage': 'Connecter Sage',
+      'talend': 'Talend / Talaxie',
       'audit': 'Audit gratuit',
       'autre': 'Autre'
     };

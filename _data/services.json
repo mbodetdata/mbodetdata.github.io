@@ -6,10 +6,10 @@
   "hero": {
     "eyebrow": "Services",
     "title": "Des solutions simples pour automatiser, connecter, migrer et mieux suivre vos chiffres",
-    "subtitle": "BM Data aide les TPE et PME à réduire les tâches manuelles, faciliter les changements d’outils et suivre leurs chiffres dans des tableaux de bord clairs, sans jargon technique."
+    "subtitle": "BM Data aide TPE, PME et ETI à réduire les tâches manuelles, faciliter les changements d’outils et suivre leurs chiffres dans des tableaux de bord clairs, sans jargon technique."
   },
   "intro": {
-    "title": "Des services pensés pour les TPE et PME",
+    "title": "Des services pensés pour TPE, PME et ETI",
     "text": "Chaque entreprise a ses habitudes, ses outils et ses contraintes. Mon rôle est de proposer des solutions concrètes, adaptées à votre fonctionnement, pour vous faire gagner du temps et simplifier votre quotidien.",
     "needs_title": "Certains besoins reviennent si souvent qu'ils ont leur propre page",
     "needs": [
@@ -173,15 +173,16 @@
       "tools": [
         "Power Apps",
         "Power Automate",
-        "n8n",
-        "SQL"
+        "Power BI",
+        "n8n"
       ],
       "target": "Équipes qui se partagent un fichier Excel ou travaillent encore sur papier",
       "cta": {
         "label": "Parler de mon projet",
         "url": "/contact/?service=application"
       },
-      "detail_url": "/application-metier/"
+      "detail_url": "/application-metier/",
+      "example": null
     }
   ],
   "formation_teaser": {

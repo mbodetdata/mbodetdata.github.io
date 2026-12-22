@@ -261,16 +261,16 @@
     "band_label": "Parler de mes données RH"
   },
   "eti": {
-    "label": "ETI, industrie et logistique",
-    "url": "/eti-industrie/",
+    "label": "ETI et grandes structures",
+    "url": "/eti/",
     "contact": "/contact/?service=interconnexion",
     "icon": "interconnexion",
-    "home_situation": "Je travaille dans une ETI, une régie ou un service informatique",
-    "home_answer": "ERP, CRM, MES, WMS, EDI, Talend",
-    "eyebrow": "ETI, régies, industrie, logistique",
-    "title_lead": "ERP, CRM, MES et WMS",
-    "title_accent": "qui échangent enfin leurs données",
-    "subtitle": "Votre logiciel de production ne parle pas à l'ERP, le commercial ressaisit les commandes, et les flux existants tombent sans prévenir. J'interviens en renfort de votre équipe, sur un périmètre clair.",
+    "home_situation": "Je travaille dans une ETI ou une grande structure",
+    "home_answer": "ERP, CRM, Talend, Power Apps, Power BI",
+    "eyebrow": "ETI et grandes structures, privé comme public",
+    "title_lead": "Vos logiciels et vos services",
+    "title_accent": "qui travaillent enfin ensemble",
+    "subtitle": "L'ERP ne parle pas aux outils métiers, les demandes internes circulent par email, et les échanges existants tombent sans prévenir. J'interviens en renfort de votre équipe, sur un périmètre clair.",
     "situations_title": "Ce que vous vivez, ce que je mets en place",
     "situations": [
       {
@@ -280,22 +280,34 @@
         "link": "Relier les logiciels"
       },
       {
+        "before": "Une demande interne passe par quatre personnes et dix emails.",
+        "after": "Une application la reçoit, prévient la bonne personne et garde la trace de chaque étape.",
+        "url": "/portfolio/regie-de-l-eau-demandes-travaux.html",
+        "link": "Voir le cas de la Régie de l'eau"
+      },
+      {
         "before": "Un flux est tombé, et c'est un client qui nous l'a signalé.",
         "after": "Chaque échange est surveillé, et une alerte part à la première anomalie.",
         "url": "/portfolio/edi-wms-izypro.html",
-        "link": "Voir un cas en entrepôt"
+        "link": "Voir le cas Samsung"
       },
       {
         "before": "Nos flux tournent encore sous Talend Open Studio.",
         "after": "Un état des lieux, puis une migration par étapes vers Talaxie, sans tout réécrire.",
-        "url": "/blog/migration-talend-vers-talaxie/",
-        "link": "Lire la méthode en 8 étapes"
+        "url": "/talend-talaxie/",
+        "link": "Reprendre vos flux Talend"
       },
       {
         "before": "Nous changeons d'ERP et l'historique doit suivre.",
         "after": "Reprise préparée, testée sur une copie, puis contrôlée avant la bascule.",
         "url": "/migration-donnees/",
         "link": "Reprendre les données"
+      },
+      {
+        "before": "Chaque service arrive en réunion avec son propre chiffre.",
+        "after": "Une règle de calcul écrite une fois, et un tableau de bord commun à tous.",
+        "url": "/tableaux-de-bord/",
+        "link": "Partager les mêmes chiffres"
       }
     ],
     "kpi_title": "Quels logiciels relier, et pour quoi faire ?",
@@ -337,13 +349,13 @@
         "Le rapport refait à la main chaque mois"
       ]
     ],
-    "cases_title": "Des projets d'échange de données",
-    "cases_text": "Transport, entrepôt, édition, groupe automobile. Les projets marqués « Avant BM Data » ont été réalisés en tant que salarié.",
+    "cases_title": "Des projets dans de grandes structures",
+    "cases_text": "Les projets marqués « Avant BM Data » ont été réalisés en tant que salarié.",
     "cases": [
+      "regie-de-l-eau-demandes-travaux",
       "edi-wms-izypro",
-      "edi-tms-oneworld",
-      "media-participations-migration",
-      "sofipel-interconnexion-keplervo"
+      "edi-wms-reflex",
+      "eiffage-migration-medicale"
     ],
     "faq": [
       {
@@ -368,11 +380,11 @@
       },
       {
         "q": "Où sont hébergés les traitements et les données ?",
-        "a": "Là où votre DSI le décide : sur vos serveurs, dans votre cloud, ou sur un serveur dédié loué à votre nom. J'installe, je configure et je documente. Les échanges de fichiers passent par des accès sécurisés (SFTP ou FTPS), avec un compte par usage."
+        "a": "Là où votre DSI le décide : sur vos serveurs en priorité, ou dans votre cloud. Si vous n'avez pas de serveur, j'en loue un à votre nom chez l'hébergeur qui respecte vos règles, français, européen ou autre. J'installe, je configure et je documente. Les échanges de fichiers passent par des accès sécurisés (SFTP ou FTPS)."
       },
       {
-        "q": "Intervenez-vous pour une régie ou un service public ?",
-        "a": "Oui, sur un besoin délimité : relier deux applications, fiabiliser un reporting, préparer des indicateurs à transmettre, reprendre des données. Vous recevez une proposition écrite avec le périmètre, les étapes et le prix, à joindre à votre consultation."
+        "q": "Dans quels secteurs intervenez-vous ?",
+        "a": "Tous. C'est la taille de la structure qui change ma façon de travailler, pas son activité : plusieurs services, une DSI, des règles d'accès. J'ai travaillé pour l'eau, l'industrie, la logistique, la construction et l'édition. Privé, public ou semi-public, vous recevez une proposition écrite avec le périmètre, les étapes et le prix."
       }
     ],
     "band_title": "Quels sont vos deux logiciels à relier en premier ?",

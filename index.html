@@ -43,6 +43,17 @@ seo_title: "Automatisation et tableaux de bord pour PME à Agen | BM Data"
   </div>
 </section>
 
+<!-- ═══════════════════════════════════ RÉFÉRENCES ═══════════════════════════════════ -->
+<section class="home-refs" aria-labelledby="refs-title">
+  <div class="container">
+    <h2 id="refs-title" class="home-refs__title">{{ h.refs.title }}</h2>
+    <ul class="home-refs__list">
+      {% for r in h.refs.items %}<li><a href="{{ r.url | relative_url }}">{{ r.name }}</a></li>{% endfor %}
+    </ul>
+    <p class="home-refs__prior">{{ h.refs.prior_label }} {% for r in h.refs.prior %}<a href="{{ r.url | relative_url }}">{{ r.name }}</a>{% if forloop.last %}.{% elsif forloop.rindex == 2 %} et {% else %}, {% endif %}{% endfor %}</p>
+  </div>
+</section>
+
 <!-- ═══════════════════════════════════ AVANT / APRÈS ═══════════════════════════════════ -->
 <section class="section" aria-labelledby="concrete-title">
   <div class="container">
