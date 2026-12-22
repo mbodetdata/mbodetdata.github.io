@@ -10,6 +10,7 @@ Martial Bodet a un master en bio-informatique et plus de cinq ans d'expérience 
 - [Connecter ses logiciels entre eux](https://bmdata.fr/interconnexion-logiciels/) : CRM, ERP, facturation, comptabilité, réservation, sans changer d'outil
 - [Changer de logiciel sans perdre ses données](https://bmdata.fr/migration-donnees/) : inventaire, reprise, contrôles, bascule
 - [Tableaux de bord de pilotage](https://bmdata.fr/tableaux-de-bord/) : Power BI, Looker Studio ou Metabase, mis à jour automatiquement
+- [Remplacer un fichier Excel partagé par une petite application](https://bmdata.fr/application-metier/) : Power Apps ou formulaire connecté, sur ordinateur et téléphone
 - [Formation Power BI et Talend / Talaxie](https://bmdata.fr/formation/) : en entreprise, sur ses propres données. Déclaration d'activité enregistrée sous le numéro 75470205147 auprès du préfet de région Nouvelle-Aquitaine. Cet enregistrement ne vaut pas agrément de l'État. Pas de prise en charge OPCO ou CPF à ce jour.
 
 Par métier :
@@ -17,16 +18,23 @@ Par métier :
 - [Direction financière, DAF](https://bmdata.fr/direction-financiere/) : reporting, trésorerie, consolidation Excel, les indicateurs du DAF et leur calcul
 - [Ressources humaines, DRH](https://bmdata.fr/ressources-humaines/) : absentéisme, turnover, masse salariale, préparation de la paie
 - [ETI, industrie et logistique](https://bmdata.fr/eti-industrie/) : ERP, CRM, MES, WMS, EDI, flux Talend et Talaxie
+- [24 exemples de tâches à automatiser](https://bmdata.fr/exemples-automatisation/) : factures, Excel, clients, équipe, stocks, direction
 - [Modèles Excel gratuits](https://bmdata.fr/modeles-excel/) : tableau de bord financier, tableau de bord RH, suivi de la marge par chantier
 
-Outils utilisés : n8n, Power Automate, Talend, Talaxie, Power BI, Looker Studio, Metabase, API, Python, SQL.
+Par logiciel :
+
+- [Connecter Pennylane](https://bmdata.fr/connecter-pennylane/) : connecteur, API ou partage de données, avec un cas réel
+- [Connecter Sage](https://bmdata.fr/connecter-sage/) : import d'écritures par fichier, lecture pour Excel et Power BI, avec un cas réel
+
+Outils utilisés : Talend, Talaxie, n8n, Power Automate, Power BI, Power Apps, API, Python, bases SQL et NoSQL, SFTP et FTPS, serveurs VPS.
 
 ## Exemples clients
 
 - [Declic Serrurerie](https://bmdata.fr/portfolio/declic-serrurerie-cadulis-pennylane.html) : Cadulis relié à Pennylane. Une heure de recopie par jour ramenée à 15 minutes de contrôle
 - [Les Vélos du Bassin](https://bmdata.fr/portfolio/velos-du-bassin-consolidation-caisses.html) : les caisses de 5 magasins réunies chaque jour dans un fichier prêt pour Sage
 - [Active Square](https://bmdata.fr/portfolio/active-square-resamania-zoho-crm.html) : deux Résamania reliés à un seul Zoho CRM
-- [UBA](https://bmdata.fr/portfolio/uba-data-automation.html) : suivi financier réuni et automatisé, avec Power BI
+- [UBA](https://bmdata.fr/portfolio/uba-data-automation.html) : suivi financier réuni et automatisé, avec Power BI. Client accompagné depuis 2022
+- [BM Data](https://bmdata.fr/portfolio/pilotage-bm-data.html) : le tableau de bord de Martial Bodet pour sa propre entreprise, mis à jour chaque matin
 - [Fonroche Lighting](https://bmdata.fr/portfolio/fonroche-formation-power-bi.html) : formation Power BI de 21 heures en 6 demi-journées
 - [Toutes les réalisations](https://bmdata.fr/realisations/)
 

@@ -1,0 +1,125 @@
+{% comment %}
+  Page « un logiciel ou un besoin précis ». Usage : {% include components/solution.html id="pennylane" %}
+  Textes : _data/solutions.json
+{% endcomment %}
+{% assign d = site.data.solutions[include.id] %}
+
+<section class="page-hero" aria-labelledby="sol-title">
+  <canvas class="hero-particles" aria-hidden="true"></canvas>
+  <div class="container">
+    <div class="page-hero__content">
+      <div class="page-hero__left">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <a href="{{ '/' | relative_url }}">Accueil</a>
+          <span class="breadcrumb-sep">›</span>
+          <a href="{{ '/services/' | relative_url }}">Services</a>
+          <span class="breadcrumb-sep">›</span>
+          <span>{{ d.label }}</span>
+        </nav>
+        <span class="section-eyebrow">{{ d.eyebrow }}</span>
+        <h1 id="sol-title" class="svc-hero__title">{{ d.title_lead }} <span class="svc-hero__accent">{{ d.title_accent }}</span></h1>
+      </div>
+      <div class="page-hero__right">
+        <p class="svc-hero__sub">{{ d.subtitle }}</p>
+        <div class="lp-hero__cta">
+          <a href="{{ d.contact | relative_url }}" class="btn btn-gold btn-lg" data-track="cta-contact">Réserver un échange gratuit</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="sol-short">
+  <div class="container">
+    <div class="sol-lead">
+      <div class="answer-box">
+        <p class="answer-box__eyebrow">La réponse courte</p>
+        <h2 class="answer-box__q" id="sol-short">{{ d.short_q }}</h2>
+        <p class="answer-box__text">{{ d.short_a }}</p>
+      </div>
+      <article class="ba-card">
+        <p class="ba-card__client">Un cas réel : {{ d.case.client }}</p>
+        <p class="ba-card__before"><span class="ba-card__label">Avant</span>{{ d.case.before }}</p>
+        <p class="ba-card__after"><span class="ba-card__label">Après</span>{{ d.case.after }}</p>
+        <p class="sol-case__text">{{ d.case.text }}</p>
+        <a class="ba-card__link" href="{{ d.case.url | relative_url }}">Voir le projet<span class="sr-only"> {{ d.case.client }}</span>&nbsp;→</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+{% if d.situations %}
+<section class="section section--light" aria-labelledby="sol-situations">
+  <div class="container">
+    <div class="section-header">
+      <h2 id="sol-situations">{{ d.situations_title }}</h2>
+    </div>
+    <div class="grid grid-duo">
+      {% for s in d.situations %}
+      <article class="ba-card fade-up">
+        <p class="ba-card__before"><span class="ba-card__label">Aujourd'hui</span>{{ s.before }}</p>
+        <p class="ba-card__after"><span class="ba-card__label">Demain</span>{{ s.after }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="section{% unless d.situations %} section--light{% endunless %}" aria-labelledby="sol-table">
+  <div class="container">
+    <div class="section-header">
+      <h2 id="sol-table">{{ d.table_title }}</h2>
+    </div>
+    <table class="pro-table">
+      <thead><tr>{% for h in d.table_head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for k in d.table %}
+        <tr><th scope="row">{{ k[0] }}</th><td data-label="{{ d.table_head[1] }}">{{ k[1] }}</td><td data-label="{{ d.table_head[2] }}">{{ k[2] }}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section svc-process-section" aria-labelledby="sol-ways">
+  <div class="container">
+    <div class="section-header">
+      <h2 id="sol-ways">{{ d.ways_title }}</h2>
+      <p>{{ d.ways_text }}</p>
+    </div>
+    <div class="svc-process svc-process--3">
+      {% for w in d.ways %}
+      <div class="svc-process__step fade-up delay-{{ forloop.index }}">
+        <div class="svc-process__num" aria-hidden="true">{{ forloop.index }}</div>
+        <h3 class="svc-process__title">{{ w.title }}</h3>
+        <p class="svc-process__desc">{{ w.text }}</p>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="sol-source">{{ d.source }}</p>
+  </div>
+</section>
+
+<section class="section lp-faq-section" aria-labelledby="sol-faq">
+  <div class="container">
+    <div class="lp-faq">
+      <h2 id="sol-faq">Vos questions</h2>
+      <div class="lp-faq__list">
+        {% for item in d.faq %}
+        <details class="lp-faq__item">
+          <summary>{{ item.q }}</summary>
+          <div class="lp-faq__answer">{{ item.a }}</div>
+        </details>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {% include components/contact-band.html title=d.band_title text=d.band_text url=d.contact label=d.band_label %}
+    <p class="home-more"><a href="{{ '/exemples-automatisation/' | relative_url }}" class="btn btn-outline">Voir 24 exemples d'automatisation</a></p>
+  </div>
+</section>

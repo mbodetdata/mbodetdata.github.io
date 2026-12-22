@@ -1,0 +1,297 @@
+{
+  "pennylane": {
+    "label": "Connecter Pennylane",
+    "parent": "Services",
+    "contact": "/contact/?service=pennylane",
+    "eyebrow": "Pennylane et vos autres logiciels",
+    "title_lead": "Connecter Pennylane à vos logiciels,",
+    "title_accent": "et arrêter de tout ressaisir",
+    "subtitle": "Planning, fichier clients, caisse, boutique en ligne, Power BI : l'information passe toute seule. Vous gardez la main sur ce qui part en facture.",
+    "short_q": "Peut-on connecter Pennylane à un autre logiciel ?",
+    "short_a": "Oui, de trois façons. Par un connecteur déjà prêt, s'il existe dans votre logiciel. Par l'API, la porte d'entrée officielle de Pennylane, pour lire et écrire. Ou par le partage de données, en lecture seule, pour Power BI.",
+    "table_title": "Que peut-on relier à Pennylane ?",
+    "table_head": [
+      "Votre logiciel",
+      "Ce qui circule",
+      "Ce que vous ne faites plus"
+    ],
+    "table": [
+      [
+        "Planning et interventions",
+        "Client, prestation et quantités, vers un brouillon de facture",
+        "Recopier chaque intervention"
+      ],
+      [
+        "CRM (fichier clients)",
+        "Clients et devis acceptés",
+        "Créer deux fois la même fiche"
+      ],
+      [
+        "Caisse",
+        "Ventes du jour, TVA et moyens de paiement, en écritures",
+        "Ressaisir le ticket de fin de journée"
+      ],
+      [
+        "Boutique en ligne",
+        "Commandes et clients",
+        "Refaire les factures à la main"
+      ],
+      [
+        "Excel",
+        "Factures, règlements, balance",
+        "Exporter le même fichier chaque semaine"
+      ],
+      [
+        "Power BI",
+        "Vos données comptables, en lecture seule",
+        "Refaire le tableau de bord chaque mois"
+      ]
+    ],
+    "case": {
+      "client": "Declic Serrurerie",
+      "before": "Chaque intervention planifiée dans Cadulis était recopiée dans Pennylane. Une heure par jour.",
+      "after": "Les brouillons de facture se créent tout seuls. Il reste quinze minutes de contrôle.",
+      "text": "Aucun outil supplémentaire : le connecteur existait déjà dans Cadulis. Il fallait le régler, définir ce qui devient une ligne de facture, et s'arrêter au brouillon.",
+      "url": "/portfolio/declic-serrurerie-cadulis-pennylane.html"
+    },
+    "ways_title": "Trois façons de relier Pennylane",
+    "ways_text": "Je regarde toujours la première avant de proposer les suivantes.",
+    "ways": [
+      {
+        "title": "Un connecteur déjà prêt",
+        "text": "Votre logiciel en a peut-être un. C'est le plus rapide et le moins cher à entretenir. Il faut surtout bien le régler."
+      },
+      {
+        "title": "L'API de Pennylane",
+        "text": "Elle lit et elle écrit : factures, clients, devis, écritures. Il faut un abonnement Essentiel ou plus, et un accès administrateur pour créer la clé."
+      },
+      {
+        "title": "Le partage de données",
+        "text": "En lecture seule, avec quelques heures de décalage. C'est la voie prévue pour alimenter Power BI."
+      }
+    ],
+    "source": "Vérifié le 22 décembre 2026 dans la documentation de Pennylane : <a href=\"https://pennylane.readme.io/docs/should-i-use-data-sharing-or-the-api-1\" rel=\"noopener\" target=\"_blank\">API ou partage de données</a>, <a href=\"https://pennylane.readme.io/docs/generating-my-api-token\" rel=\"noopener\" target=\"_blank\">création d'une clé</a>. Les conditions peuvent changer. BM Data n'est pas partenaire de Pennylane.",
+    "faq": [
+      {
+        "q": "Comment connecter Pennylane à Power BI ?",
+        "a": "Avec le partage de données si votre abonnement le propose : Power BI s'y branche directement, en lecture seule. Sinon, on passe par l'API et une petite base intermédiaire. Dans les deux cas, on décide d'abord des <a href=\"/direction-financiere/#indicateurs\">indicateurs à suivre</a>, sinon on affiche des chiffres que personne ne regarde."
+      },
+      {
+        "q": "Peut-on connecter Pennylane à Excel ?",
+        "a": "Oui. Pour un besoin ponctuel, un export suffit. Si vous refaites le même export chaque semaine, on peut remplir le fichier automatiquement."
+      },
+      {
+        "q": "Les factures peuvent-elles partir toutes seules ?",
+        "a": "Techniquement, oui. Je le déconseille : le programme prépare le brouillon, vous validez. Une facture fausse coûte plus cher qu'un clic."
+      },
+      {
+        "q": "Faut-il prévenir mon expert-comptable ?",
+        "a": "Oui, avant de créer des écritures ou des comptes. Le choix des comptes et des journaux lui revient. Je prépare une page simple à lui faire valider."
+      },
+      {
+        "q": "Mon logiciel n'a pas de connecteur : c'est perdu ?",
+        "a": "Non. S'il sait exporter un fichier ou envoyer un message automatique, on peut souvent s'en servir pour créer les brouillons. Donnez-moi son nom, je vérifie avant de vous répondre."
+      },
+      {
+        "q": "Tout est-il possible avec l'API ?",
+        "a": "Non. Par exemple, Pennylane indique que la création de bons de livraison n'est pas prévue. Je vérifie votre cas dans la documentation avant de vous donner un prix."
+      }
+    ],
+    "band_title": "Quel logiciel voulez-vous relier à Pennylane ?",
+    "band_text": "Donnez-moi son nom et ce que vous recopiez. Je vous dis quelle voie est possible.",
+    "band_label": "Parler de mon Pennylane"
+  },
+  "sage": {
+    "label": "Connecter Sage",
+    "contact": "/contact/?service=sage",
+    "eyebrow": "Sage 100, Sage 50 et vos autres logiciels",
+    "title_lead": "Connecter Sage à vos logiciels,",
+    "title_accent": "à Excel ou à Power BI",
+    "subtitle": "Caisses, facturation métier, boutique en ligne : les écritures arrivent prêtes à importer. Et vos chiffres sortent de Sage sans export manuel.",
+    "short_q": "Peut-on connecter Sage à un autre logiciel ?",
+    "short_a": "Oui. Pour faire entrer des données, le plus simple est un fichier au format attendu par Sage, importé automatiquement. Pour les faire sortir vers Excel ou Power BI, on lit la base ou on programme un export. La bonne voie dépend de votre version de Sage.",
+    "table_title": "Que peut-on relier à Sage ?",
+    "table_head": [
+      "Votre outil",
+      "Ce qui circule",
+      "Ce que vous ne faites plus"
+    ],
+    "table": [
+      [
+        "Caisses des magasins",
+        "Ventes, TVA et règlements, en écritures à importer",
+        "Saisir le total de chaque caisse"
+      ],
+      [
+        "Logiciel métier ou facturation",
+        "Écritures de vente et comptes clients",
+        "Recopier les factures en comptabilité"
+      ],
+      [
+        "Boutique en ligne",
+        "Commandes, clients, stocks",
+        "Vérifier les commandes une par une"
+      ],
+      [
+        "Fichiers Excel",
+        "Écritures contrôlées et mises au bon format",
+        "Corriger les lignes refusées à l'import"
+      ],
+      [
+        "Power BI ou Excel",
+        "Balance, ventes, encours, trésorerie",
+        "Exporter et mettre en forme chaque mois"
+      ]
+    ],
+    "case": {
+      "client": "Les Vélos du Bassin",
+      "before": "Cinq magasins, cinq fichiers de caisse que la comptabilité ne pouvait pas intégrer tels quels.",
+      "after": "Chaque jour, un seul fichier prêt à importer dans Sage arrive par email, avec un classeur de suivi.",
+      "text": "Avant tout calcul, le programme vérifie que les cinq fichiers sont là. S'il en manque un, une alerte part : un total faux est plus dangereux qu'un total absent.",
+      "url": "/portfolio/velos-du-bassin-consolidation-caisses.html"
+    },
+    "ways_title": "Trois façons de relier Sage",
+    "ways_text": "Du plus simple au plus lourd. Beaucoup de besoins s'arrêtent à la première.",
+    "ways": [
+      {
+        "title": "Un fichier d'import",
+        "text": "Vos écritures arrivent dans un fichier texte ou CSV, au format réglé dans Sage. L'import peut être lancé par une tâche planifiée."
+      },
+      {
+        "title": "La lecture des données",
+        "text": "Pour Excel ou Power BI : un accès en lecture seule à la base, ou un export programmé. Rien n'est modifié dans Sage."
+      },
+      {
+        "title": "L'écriture directe",
+        "text": "Sage fournit une bibliothèque pour cela, les Objets Métiers. C'est le terrain de votre intégrateur Sage : je prépare les données et je travaille avec lui."
+      }
+    ],
+    "source": "Vérifié le 22 décembre 2026 dans la communauté Sage : <a href=\"https://communityhub.sage.com/fr/sage-100/f/discussion-generale/263261/automatisation-des-ecritures-comptables-via-excel\" rel=\"noopener\" target=\"_blank\">import des écritures par fichier</a>. Les possibilités changent selon la version. BM Data n'est ni revendeur ni partenaire de Sage.",
+    "faq": [
+      {
+        "q": "Peut-on importer un fichier Excel dans Sage 100 ?",
+        "a": "Pas tel quel, de préférence. Sage déconseille l'import direct d'un fichier Excel et recommande un fichier texte ou CSV, avec un format paramétrable. On peut automatiser cette conversion et contrôler les lignes avant l'import."
+      },
+      {
+        "q": "Comment connecter Sage 100 à Power BI ?",
+        "a": "En lisant la base de données avec un accès en lecture seule, ou en programmant un export. Le plus long n'est pas le branchement : c'est de traduire les tables de Sage en indicateurs que vous reconnaissez. Voyez <a href=\"/tableaux-de-bord/\">comment je construis un tableau de bord</a>."
+      },
+      {
+        "q": "Y a-t-il un risque pour ma comptabilité ?",
+        "a": "On commence par un dossier de test ou une copie. Les fichiers sont contrôlés avant l'import : équilibre, comptes connus, doublons. Et la validation reste chez votre comptable."
+      },
+      {
+        "q": "Faut-il passer par mon revendeur Sage ?",
+        "a": "Pour un import par fichier, souvent non. Pour écrire directement dans la base ou installer un module, oui. Dans ce cas, je lui prépare une demande précise, ce qui évite de payer des allers-retours."
+      },
+      {
+        "q": "Sage 50, Sage 100, Sage X3 : est-ce pareil ?",
+        "a": "Non. Les portes d'entrée ne sont pas les mêmes. Relevez le nom exact et la version dans le menu d'aide du logiciel et envoyez-les-moi : c'est la première chose que je vérifie."
+      }
+    ],
+    "band_title": "Que voulez-vous faire entrer ou sortir de Sage ?",
+    "band_text": "Donnez-moi votre version de Sage et un exemple de fichier, sans données sensibles. Je vous dis ce qui est possible.",
+    "band_label": "Parler de mon Sage"
+  },
+  "application": {
+    "label": "Application sur mesure",
+    "contact": "/contact/?service=application",
+    "eyebrow": "Quand Excel ne suffit plus",
+    "title_lead": "Remplacer un fichier Excel partagé",
+    "title_accent": "par une petite application",
+    "subtitle": "Un écran simple pour saisir, valider et retrouver l'information. Sur ordinateur ou sur téléphone, sans acheter un gros logiciel.",
+    "short_q": "Peut-on créer une application à partir d'un fichier Excel ?",
+    "short_a": "Oui. Avec Power Apps, l'outil de Microsoft, un tableau Excel peut servir de point de départ. On garde vos colonnes et vos habitudes. On ajoute ce qu'Excel ne sait pas faire : des champs contrôlés, un accès par personne et une vraie saisie sur téléphone.",
+    "situations_title": "Vous vous reconnaissez ?",
+    "situations": [
+      {
+        "before": "À plusieurs dans le même fichier, on écrase les lignes des autres.",
+        "after": "Chacun remplit sa fiche. Rien ne s'efface."
+      },
+      {
+        "before": "Les équipes notent sur papier, puis quelqu'un recopie le soir.",
+        "after": "La saisie se fait sur place, une seule fois, avec le téléphone."
+      },
+      {
+        "before": "Une demande se perd entre trois emails et une réponse orale.",
+        "after": "Un formulaire, un responsable prévenu, une réponse enregistrée."
+      },
+      {
+        "before": "Le fichier contient des dates impossibles et dix façons d'écrire un client.",
+        "after": "Des listes et des champs contrôlés. L'erreur est bloquée à la saisie."
+      }
+    ],
+    "table_title": "Excel, application ou logiciel du commerce ?",
+    "table_head": [
+      "La solution",
+      "Elle convient si",
+      "Elle ne convient pas si"
+    ],
+    "table": [
+      [
+        "Garder Excel",
+        "Une ou deux personnes, un calcul ou un suivi simple",
+        "Plusieurs personnes saisissent en même temps"
+      ],
+      [
+        "Une petite application",
+        "Une saisie précise, propre à votre façon de travailler",
+        "Un logiciel courant fait déjà la même chose"
+      ],
+      [
+        "Un logiciel du commerce",
+        "Un besoin répandu : facturation, paie, réservation",
+        "Vous n'utiliseriez qu'une petite partie des fonctions"
+      ]
+    ],
+    "case": {
+      "client": "Chez moi, pour BM Data",
+      "before": "Des réglages à corriger régulièrement : jours travaillés, charges, TVA sur un achat.",
+      "after": "De petits formulaires s'ouvrent depuis mon tableau de bord. Une correction prend quelques secondes.",
+      "text": "Je les utilise pour piloter ma propre activité. Pas d'écran inutile : un formulaire par besoin.",
+      "url": "/portfolio/pilotage-bm-data.html"
+    },
+    "ways_title": "Trois façons de faire",
+    "ways_text": "Le choix dépend de ce que vous avez déjà.",
+    "ways": [
+      {
+        "title": "Power Apps",
+        "text": "Le bon choix si vous travaillez avec Microsoft 365. L'application reste dans votre espace Microsoft, avec vos comptes."
+      },
+      {
+        "title": "Un formulaire connecté",
+        "text": "Pour une saisie courte : heures, demande, constat. La réponse part directement dans votre logiciel ou votre fichier."
+      },
+      {
+        "title": "Un réglage de votre logiciel",
+        "text": "Parfois, l'écran existe déjà dans un outil que vous payez. Je regarde ça en premier."
+      }
+    ],
+    "source": "Vérifié le 22 décembre 2026 dans la documentation de Microsoft : <a href=\"https://learn.microsoft.com/fr-fr/power-apps/maker/canvas-apps/get-started-create-from-data\" rel=\"noopener\" target=\"_blank\">créer une application depuis Excel</a>, <a href=\"https://learn.microsoft.com/fr-fr/power-platform/admin/pricing-billing-skus\" rel=\"noopener\" target=\"_blank\">licences Power Apps</a>.",
+    "faq": [
+      {
+        "q": "Faut-il payer une licence Power Apps ?",
+        "a": "Cela dépend. Certaines licences Microsoft 365 donnent des droits limités à Power Apps, pour des applications qui utilisent vos données Microsoft 365. Au-delà, il faut une licence en plus par utilisateur. Je vérifie votre abonnement avant de proposer quoi que ce soit."
+      },
+      {
+        "q": "À qui appartient l'application ?",
+        "a": "À vous. Elle est créée dans votre espace, avec vos comptes. Je vous laisse une documentation et je vous montre comment la modifier."
+      },
+      {
+        "q": "Que deviennent les données de mon fichier Excel ?",
+        "a": "Elles sont nettoyées puis reprises dans l'application. Vous pouvez toujours les ressortir vers Excel."
+      },
+      {
+        "q": "Est-ce que ça marche sur téléphone ?",
+        "a": "Oui, c'est même souvent la raison du projet. L'écran est pensé pour une saisie rapide, avec une photo si besoin."
+      },
+      {
+        "q": "Peut-on relier l'application à nos autres logiciels ?",
+        "a": "Oui. La saisie peut alimenter votre facturation, votre planning ou un tableau de bord. Voyez <a href=\"/interconnexion-logiciels/\">comment je relie des logiciels</a>."
+      }
+    ],
+    "band_title": "Quel fichier vous fait perdre patience ?",
+    "band_text": "Décrivez-moi qui le remplit et à quoi il sert. Je vous dis si une application en vaut la peine.",
+    "band_label": "Parler de mon fichier"
+  }
+}

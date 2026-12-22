@@ -48,7 +48,7 @@ L'erreur inverse est tout aussi fréquente : attendre d'avoir le temps, la bonn
 
 ### 1. La tâche est précise
 
-« Gérer les ventes », ce n'est pas une tâche. « Chaque lundi, récupérer les commandes de la semaine, les mettre en forme et les envoyer à la comptabilité », c'en est une. Si vous pouvez la raconter étape par étape, on peut l'automatiser.
+« Gérer les ventes », ce n'est pas une tâche. « Chaque lundi, récupérer les commandes de la semaine, les mettre en forme et les envoyer à la comptabilité », c'en est une. Si vous pouvez la raconter étape par étape, on peut l'automatiser. En panne d'idées ? Voici [24 exemples dits avec les mots du terrain](/exemples-automatisation/).
 
 ### 2. Elle est stable depuis au moins deux mois
 

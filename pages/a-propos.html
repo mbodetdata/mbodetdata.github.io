@@ -113,6 +113,7 @@ body_class: "page-about"
     <div class="section-header">
       <span class="section-eyebrow">Compétences</span>
       <h2 id="expertise-title">{{ d.expertise.title }}</h2>
+      <p>{{ d.expertise.intro }}</p>
     </div>
     <div class="skills-bento">
       {% for cat in d.expertise.categories %}
@@ -135,8 +136,9 @@ body_class: "page-about"
         <!-- En-tête : titre + compteur -->
         <div class="skill-card__head">
           <h3 class="skill-card__name">{{ cat.name }}</h3>
-          <span class="skill-card__count">{{ cat.items | size }} outil{% if cat.items.size > 1 %}s{% endif %}</span>
         </div>
+
+        {% if cat.text %}<p class="skill-card__text">{{ cat.text }}</p>{% endif %}
 
         <!-- Tags -->
         <div class="skill-tags">

@@ -133,5 +133,16 @@
     ],
     "link_label": "En savoir plus sur moi",
     "link_url": "/a-propos/"
+  },
+  "own": {
+    "eyebrow": "Je m'en sers moi-même",
+    "title": "Mon entreprise, sur un seul écran",
+    "text": "Factures, heures, affaires et banque : quatre outils différents, réunis chaque matin sans que je recopie rien. Et le lundi à 7 h, l'essentiel m'attend par email.",
+    "link_url": "/portfolio/pilotage-bm-data.html",
+    "link_label": "Voir comment ça marche",
+    "image": "/assets/img/pilotage/tableau-de-bord-synthese.webp",
+    "image_small": "/assets/img/pilotage/tableau-de-bord-synthese-800.webp",
+    "alt": "Tableau de bord de BM Data : solde, trésorerie prévue sur 12 mois et état des projets. Chiffres fictifs.",
+    "note": "Chiffres fictifs."
   }
 }

@@ -183,6 +183,10 @@
       {
         "q": "Sommes-nous dépendants de vous ensuite ?",
         "a": "L'objectif est l'inverse. Le traitement est documenté, les règles sont écrites, et je privilégie les mécanismes les plus simples possibles pour que quelqu'un d'autre puisse reprendre la main. Si votre équipe veut le maintenir elle-même, c'est l'objet d'une formation."
+      },
+      {
+        "q": "Avez-vous une liste d'exemples ?",
+        "a": "Oui : <a href=\"/exemples-automatisation/\">24 tâches à automatiser</a>, classées par sujet, avec un lien vers le projet réel quand je l'ai déjà fait."
       }
     ]
   },

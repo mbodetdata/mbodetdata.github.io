@@ -32,6 +32,11 @@
         "url": "/tableaux-de-bord/",
         "label": "Construire un tableau de bord de pilotage",
         "text": "Des chiffres éparpillés dans plusieurs fichiers, jamais à jour en même temps."
+      },
+      {
+        "url": "/application-metier/",
+        "label": "Excel ou application : que choisir ?",
+        "text": "Un fichier partagé où tout le monde écrase tout le monde."
       }
     ]
   },
@@ -53,9 +58,9 @@
       "tools": [
         "Talend",
         "Talaxie",
-        "Python",
         "n8n",
         "Power Automate",
+        "Python",
         "API"
       ],
       "target": "TPE et PME qui veulent gagner du temps sur leurs tâches répétitives",
@@ -150,12 +155,39 @@
         "url": "/contact/?service=reporting"
       },
       "detail_url": "/tableaux-de-bord/"
+    },
+    {
+      "id": "application",
+      "price_from": null,
+      "icon": "application",
+      "number": "05",
+      "title": "Remplacer un fichier Excel par une application",
+      "subtitle": "Une saisie simple, à plusieurs, sans rien écraser",
+      "description": "Le même fichier rempli par cinq personnes, des feuilles papier recopiées le soir, une demande perdue entre deux emails ? Je crée un écran simple, fait pour cette tâche et rien d'autre.",
+      "benefits": [
+        "Chacun remplit sa fiche, sans gêner les autres",
+        "Une saisie possible depuis le téléphone",
+        "Des champs contrôlés, donc moins d'erreurs",
+        "L'application vous appartient"
+      ],
+      "tools": [
+        "Power Apps",
+        "Power Automate",
+        "n8n",
+        "SQL"
+      ],
+      "target": "Équipes qui se partagent un fichier Excel ou travaillent encore sur papier",
+      "cta": {
+        "label": "Parler de mon projet",
+        "url": "/contact/?service=application"
+      },
+      "detail_url": "/application-metier/"
     }
   ],
   "formation_teaser": {
     "eyebrow": "Autre forme d'accompagnement",
     "title": "Ou apprendre à le faire vous-même",
-    "text": "Les quatre prestations ci-dessus, c'est « je le construis pour vous ». Il arrive qu'une équipe n'ait pas besoin de ça : elle a besoin de comprendre ses propres rapports et ses propres flux, pour les faire évoluer seule. Dans ce cas, je forme, en intra-entreprise et sur vos données.",
+    "text": "Les cinq prestations ci-dessus, c'est « je le construis pour vous ». Il arrive qu'une équipe n'ait pas besoin de ça : elle a besoin de comprendre ses propres rapports et ses propres flux, pour les faire évoluer seule. Dans ce cas, je forme, en intra-entreprise et sur vos données.",
     "items": [
       "Power BI : de la source de données au rapport publié et sécurisé",
       "Talend / Talaxie : construire des flux qu'on peut relancer sans crainte",

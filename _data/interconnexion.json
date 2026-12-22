@@ -179,6 +179,10 @@
       {
         "q": "Que se passe-t-il si le flux tombe en panne ?",
         "a": "Un flux correctement construit trace ce qu'il rejette et signale ce qu'il ne sait pas traiter. Vous êtes prévenu, avec la ligne concernée et la raison. C'est la différence entre un flux qui tient dans la durée et un script qui marchait le premier mois."
+      },
+      {
+        "q": "Pouvez-vous connecter Pennylane ou Sage ?",
+        "a": "Oui. Chacun a sa page, avec les solutions possibles, un cas réel et les limites : <a href=\"/connecter-pennylane/\">connecter Pennylane</a> et <a href=\"/connecter-sage/\">connecter Sage</a>."
       }
     ]
   },

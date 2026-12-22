@@ -1,0 +1,102 @@
+---
+layout: page
+title: "Que peut-on automatiser en entreprise ? 24 exemples"
+description: "Factures, Excel, clients, heures, stocks, trésorerie : 24 exemples de tâches à automatiser en PME, expliqués simplement, avec des projets réels."
+permalink: /exemples-automatisation/
+body_class: "page-profil"
+---
+
+{% assign d = site.data.exemples %}
+
+<section class="page-hero" aria-labelledby="ex-title">
+  <canvas class="hero-particles" aria-hidden="true"></canvas>
+  <div class="container">
+    <div class="page-hero__content">
+      <div class="page-hero__left">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <a href="{{ '/' | relative_url }}">Accueil</a>
+          <span class="breadcrumb-sep">›</span>
+          <span>Exemples d'automatisation</span>
+        </nav>
+        <span class="section-eyebrow">{{ d.hero.eyebrow }}</span>
+        <h1 id="ex-title" class="svc-hero__title">{{ d.hero.title_lead }} <span class="svc-hero__accent">{{ d.hero.title_accent }}</span></h1>
+      </div>
+      <div class="page-hero__right">
+        <p class="svc-hero__sub">{{ d.hero.subtitle }}</p>
+        <nav class="ex-nav" aria-label="Aller à un sujet">
+          {% for g in d.groups %}<a href="#{{ g.id }}">{{ g.title }}</a>{% endfor %}
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-label="Exemples classés par sujet">
+  <div class="container">
+    <p class="ex-note">{{ d.note }}</p>
+    {% for g in d.groups %}
+    <section class="ex-group" id="{{ g.id }}" aria-labelledby="{{ g.id }}-t">
+      <h2 class="ex-group__title" id="{{ g.id }}-t"><span class="orient__icon" aria-hidden="true">{% include icons/service-icon.html id=g.icon %}</span>{{ g.title }}</h2>
+      <ul class="ex-list">
+        {% for x in g.items %}
+        <li class="ex-item">
+          <h3 class="ex-item__want">«&nbsp;{{ x.want }}&nbsp;»</h3>
+          <p class="ex-item__do">{{ x.do }}</p>
+          <p class="ex-item__links">
+            {% if x.done %}<a class="ex-item__done" href="{{ x.done_url | relative_url }}"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Déjà fait{% if x.before %} (avant BM Data){% endif %}&nbsp;: {{ x.done }}</a>
+            {% else %}<a href="{{ x.url | relative_url }}">Comment je m'y prends<span class="sr-only">&nbsp;: {{ x.do }}</span>&nbsp;→</a>{% endif %}
+          </p>
+        </li>
+        {% endfor %}
+      </ul>
+      {% if forloop.index == 3 %}
+      <div class="ex-band">{% include components/contact-band.html title=d.band.title text=d.band.text url="/contact/?service=automatisations" label=d.band.label %}</div>
+      {% endif %}
+    </section>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section section--light svc-process-section" aria-labelledby="ex-signs">
+  <div class="container">
+    <div class="section-header">
+      <h2 id="ex-signs">{{ d.signs.title }}</h2>
+      <p>{{ d.signs.text }}</p>
+    </div>
+    <div class="svc-process svc-process--3">
+      {% for s in d.signs.items %}
+      <div class="svc-process__step">
+        <div class="svc-process__num" aria-hidden="true">{{ forloop.index }}</div>
+        <h3 class="svc-process__title">{{ s.title }}</h3>
+        <p class="svc-process__desc">{{ s.text }}</p>
+      </div>
+      {% endfor %}
+    </div>
+    <div class="ex-limits">
+      <h2>{{ d.limits.title }}</h2>
+      <ul>{% for l in d.limits.items %}<li>{{ l }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+
+<section class="section lp-faq-section" aria-labelledby="ex-faq">
+  <div class="container">
+    <div class="lp-faq">
+      <h2 id="ex-faq">Vos questions</h2>
+      <div class="lp-faq__list">
+        {% for item in d.faq %}
+        <details class="lp-faq__item">
+          <summary>{{ item.q }}</summary>
+          <div class="lp-faq__answer">{{ item.a }}</div>
+        </details>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {% include components/contact-band.html title="Votre phrase n'est pas dans la liste ?" text="Dites-la-moi avec vos mots. Je vous réponds si je sais faire, et comment." url="/contact/?service=automatisations" label="Écrire à Martial" %}
+  </div>
+</section>

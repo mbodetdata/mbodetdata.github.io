@@ -1,15 +1,18 @@
 {
   "main": [
-    { "label": "Services",      "url": "/services/",    "active_path": "/services/",    "icon": "layers",
+    { "label": "Services",      "url": "/services/",    "active_path": "/services/",    "icon": "layers", "wide": true,
       "children": [
         { "label": "Automatiser les tâches répétitives", "desc": "Exports, consolidations, envois qui tournent seuls", "url": "/automatisation-donnees/" },
         { "label": "Connecter vos logiciels",            "desc": "Fini la double saisie entre vos outils",            "url": "/interconnexion-logiciels/" },
         { "label": "Migration de données",               "desc": "Changer de logiciel sans perdre votre historique",  "url": "/migration-donnees/" },
         { "label": "Tableaux de bord de pilotage",       "desc": "Vos chiffres clés, à jour automatiquement",         "url": "/tableaux-de-bord/" },
+        { "label": "Remplacer un Excel partagé",        "desc": "Une petite application, sur ordinateur ou téléphone", "url": "/application-metier/" },
         { "label": "Formation Power BI et Talend",       "desc": "Sur vos propres données, en entreprise",            "url": "/formation/" },
-        { "group": "Selon votre métier",                 "label": "Direction financière",      "url": "/direction-financiere/" },
+        { "colonne": 2, "group": "Selon votre métier",                 "label": "Direction financière",      "url": "/direction-financiere/" },
         { "label": "Ressources humaines",                "url": "/ressources-humaines/" },
         { "label": "ETI, industrie et logistique",       "url": "/eti-industrie/" },
+        { "group": "Selon votre logiciel",               "label": "Connecter Pennylane",       "url": "/connecter-pennylane/" },
+        { "label": "Connecter Sage",                     "url": "/connecter-sage/" },
         { "label": "Voir tous les services",             "url": "/services/", "all": true }
       ]
     },
@@ -17,6 +20,7 @@
     { "label": "À propos",      "url": "/a-propos/",    "active_path": "/a-propos/",    "icon": "user" },
     { "label": "Conseils",      "url": "/blog/",        "active_path": "/blog/",        "icon": "edit",
       "children": [
+        { "label": "24 exemples à automatiser", "desc": "Trouvez la phrase qui vous ressemble",     "url": "/exemples-automatisation/" },
         { "label": "Articles et guides",   "desc": "Des réponses simples, classées par sujet",       "url": "/blog/" },
         { "label": "Modèles Excel gratuits", "desc": "Finance, RH, suivi de chantier",              "url": "/modeles-excel/" },
         { "label": "Questions fréquentes", "desc": "Prix, délais, déroulement, sécurité",            "url": "/faq/" }
@@ -32,6 +36,7 @@
     { "label": "Tableaux de bord de pilotage", "url": "/tableaux-de-bord/" },
     { "label": "Migration de données", "url": "/migration-donnees/" },
     { "label": "Automatiser les tâches répétitives", "url": "/automatisation-donnees/" },
+    { "label": "Remplacer un Excel partagé", "url": "/application-metier/" },
     { "label": "Formation Power BI et Talend", "url": "/formation/" },
     { "label": "Réalisations",  "url": "/realisations/" },
     { "label": "À propos",      "url": "/a-propos/" }
@@ -39,6 +44,7 @@
   "footer_col2": [
     { "label": "Blog",                       "url": "/blog/" },
     { "label": "Témoignages",               "url": "/temoignages/" },
+    { "label": "Exemples d'automatisation",  "url": "/exemples-automatisation/" },
     { "label": "Modèles Excel gratuits",     "url": "/modeles-excel/" },
     { "label": "FAQ",                        "url": "/faq/" },
     { "label": "Diagnostic gratuit",           "url": "/score-maturite-data/" },

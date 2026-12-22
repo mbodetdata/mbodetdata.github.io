@@ -49,7 +49,7 @@ body_class: "page-temoignages"
 <section class="stats-band" aria-label="Repères">
   <div class="container">
     <div class="stats-grid">
-      {% assign own_projects = site.data.realisations.projects | where_exp: "p", "p.anterieur != true" %}
+      {% assign own_projects = site.data.realisations.projects | where_exp: "p", "p.anterieur != true" | where_exp: "p", "p.perso != true" %}
       <div class="stat-item">
         <span class="stat-value">{{ own_projects | size }}</span>
         <span class="stat-label">Clients BM Data en référence</span>

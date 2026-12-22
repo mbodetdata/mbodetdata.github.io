@@ -73,8 +73,8 @@
       "solution": "Centralisation sur Azure, automatisations et tableau de bord Power BI pour fiabiliser le pilotage financier sans doubles saisies.",
       "results": [
         {
-          "value": "Données centralisées",
-          "label": "toutes au même endroit"
+          "value": "Depuis 2022",
+          "label": "client accompagné sans interruption"
         },
         {
           "value": "Sans doubles saisies",
@@ -215,6 +215,46 @@
       "image_alt": "Interconnexion Cadulis vers Pennylane déclenchée par webhook"
     },
     {
+      "id": "pilotage-bm-data",
+      "perso": true,
+      "title": "BM Data • Mon propre tableau de bord",
+      "client": "BM Data (mon entreprise)",
+      "sector": "Conseil",
+      "category": "Tableau de bord",
+      "tags": [
+        "n8n",
+        "Power BI",
+        "Trésorerie"
+      ],
+      "featured": false,
+      "image": null,
+      "image_alt": "Tableau de bord Power BI de BM Data, présenté avec des chiffres fictifs",
+      "challenge": "Factures, heures, affaires et banque dans quatre outils différents, et aucun pour dire si l'on peut être tranquille.",
+      "solution": "Chaque matin, les quatre sources sont lues automatiquement, réunies dans une base de données, puis affichées dans Power BI. Chaque lundi, l'essentiel arrive par email.",
+      "quote": null,
+      "quote_author": null,
+      "location": null,
+      "results": [
+        {
+          "value": "4 sources, 1 écran",
+          "label": "factures, heures, affaires et banque"
+        },
+        {
+          "value": "12 mois devant soi",
+          "label": "trésorerie prévue, recalculée chaque matin"
+        },
+        {
+          "value": "Lundi, 7 h",
+          "label": "le résumé arrive tout seul par email"
+        }
+      ],
+      "tools": [
+        "n8n",
+        "Power BI",
+        "Zoho"
+      ]
+    },
+    {
       "id": "sofipel-interconnexion-keplervo",
       "anterieur": true,
       "title": "SOFIPEL • Pilotage multi-garages",
@@ -310,8 +350,8 @@
       "solution": "Tableau de bord Power BI connecté à iTop pour piloter les SLA, suivre le backlog et prioriser plus vite.",
       "results": [
         {
-          "value": "SLA pilotés",
-          "label": "vision claire des engagements"
+          "value": "Délais sous contrôle",
+          "label": "chaque engagement suivi au même endroit"
         },
         {
           "value": "Backlog suivi",

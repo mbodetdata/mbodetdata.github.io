@@ -62,7 +62,7 @@ Beaucoup d’éditeurs ont déjà prévu le coup. Votre logiciel de facturation 
 
 Ça porte souvent un nom discret dans les menus : « intégrations », « connecteurs », « applications », « synchronisation ».
 
-C’est de loin la meilleure option quand elle existe : c’est prévu, c’est maintenu par l’éditeur, et c’est souvent inclus dans votre abonnement. Avant de payer qui que ce soit pour construire un pont, posez la question à vos éditeurs. Vous seriez surpris du nombre de fois où la réponse est « oui, c’est déjà là, il faut juste l’activer ».
+C’est de loin la meilleure option quand elle existe : c’est prévu, c’est maintenu par l’éditeur, et c’est souvent inclus dans votre abonnement. Avant de payer qui que ce soit pour construire un pont, posez la question à vos éditeurs. Deux exemples détaillés : [relier Pennylane](/connecter-pennylane/) et [relier Sage](/connecter-sage/). Vous seriez surpris du nombre de fois où la réponse est « oui, c’est déjà là, il faut juste l’activer ».
 
 Le piège : un connecteur natif fait ce qu’il fait, et rien d’autre. Si votre besoin sort du cadre prévu, vous serez vite bloqué.
 

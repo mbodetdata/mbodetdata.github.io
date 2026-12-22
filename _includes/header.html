@@ -45,8 +45,10 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
         </button>
         <div class="nav-sub" id="nav-sub-{{ forloop.index }}">
+          {% if item.wide %}<div class="nav-sub__wide">{% endif %}
           <ul class="nav-sub__list">
             {% for c in item.children %}
+            {% if c.colonne == 2 %}</ul><ul class="nav-sub__list">{% endif %}
             {% if c.group %}<li class="nav-sub__group">{{ c.group }}</li>{% endif %}
             <li>
               <a href="{{ c.url | relative_url }}" class="nav-sub__link{% if c.all %} nav-sub__link--all{% endif %}{% if page.url == c.url and c.all != true %} active{% endif %}"{% if page.url == c.url and c.all != true %} aria-current="page"{% endif %}>
@@ -56,6 +58,7 @@
             </li>
             {% endfor %}
           </ul>
+          {% if item.wide %}</div>{% endif %}
         </div>
       </div>
       {% endif %}

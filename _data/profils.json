@@ -124,6 +124,10 @@
       {
         "q": "Faut-il abandonner Excel ?",
         "a": "Non. Excel reste très bien pour analyser et simuler. Le problème vient de la recopie, pas d'Excel. Le comparatif <a href=\"/blog/excel-vs-power-bi-lequel-choisir/\">Excel ou Power BI</a> aide à savoir quand passer le cap."
+      },
+      {
+        "q": "Mes chiffres sont dans Sage ou Pennylane : peut-on les reprendre ?",
+        "a": "Oui, dans la plupart des cas, sans export manuel. Les solutions sont expliquées pour <a href=\"/connecter-sage/\">Sage</a> et pour <a href=\"/connecter-pennylane/\">Pennylane</a>."
       }
     ],
     "band_title": "Quel fichier refaites-vous chaque mois ?",
@@ -261,9 +265,9 @@
     "url": "/eti-industrie/",
     "contact": "/contact/?service=interconnexion",
     "icon": "interconnexion",
-    "home_situation": "Je travaille dans une ETI ou un service informatique",
+    "home_situation": "Je travaille dans une ETI, une régie ou un service informatique",
     "home_answer": "ERP, CRM, MES, WMS, EDI, Talend",
-    "eyebrow": "ETI, DSI, industrie, logistique",
+    "eyebrow": "ETI, régies, industrie, logistique",
     "title_lead": "ERP, CRM, MES et WMS",
     "title_accent": "qui échangent enfin leurs données",
     "subtitle": "Votre logiciel de production ne parle pas à l'ERP, le commercial ressaisit les commandes, et les flux existants tombent sans prévenir. J'interviens en renfort de votre équipe, sur un périmètre clair.",
@@ -361,6 +365,14 @@
       {
         "q": "Êtes-vous assez grand pour un projet d'ETI ?",
         "a": "Je travaille seul : pour déployer un ERP complet, il vous faut un intégrateur. Pour relier deux systèmes, reprendre des flux ou fiabiliser un reporting, vous avez un seul interlocuteur, qui fait le travail et qui répond."
+      },
+      {
+        "q": "Où sont hébergés les traitements et les données ?",
+        "a": "Là où votre DSI le décide : sur vos serveurs, dans votre cloud, ou sur un serveur dédié loué à votre nom. J'installe, je configure et je documente. Les échanges de fichiers passent par des accès sécurisés (SFTP ou FTPS), avec un compte par usage."
+      },
+      {
+        "q": "Intervenez-vous pour une régie ou un service public ?",
+        "a": "Oui, sur un besoin délimité : relier deux applications, fiabiliser un reporting, préparer des indicateurs à transmettre, reprendre des données. Vous recevez une proposition écrite avec le périmètre, les étapes et le prix, à joindre à votre consultation."
       }
     ],
     "band_title": "Quels sont vos deux logiciels à relier en premier ?",

@@ -1,0 +1,251 @@
+{
+  "hero": {
+    "eyebrow": "Exemples concrets",
+    "title_lead": "Que peut-on automatiser",
+    "title_accent": "dans une entreprise ?",
+    "subtitle": "Voici 24 demandes, dites avec les mots de ceux qui les vivent. Cherchez la phrase que vous pourriez prononcer."
+  },
+  "note": "Quand un exemple est marqué « Déjà fait », le lien mène au projet réel. Les autres sont des demandes que je sais traiter.",
+  "groups": [
+    {
+      "id": "factures",
+      "title": "Factures et paiements",
+      "icon": "interconnexion",
+      "items": [
+        {
+          "want": "Je recopie chaque intervention dans ma facturation.",
+          "do": "Le brouillon de facture se crée tout seul. Vous vérifiez, puis vous validez.",
+          "url": "/interconnexion-logiciels/",
+          "done": "Declic Serrurerie",
+          "done_url": "/portfolio/declic-serrurerie-cadulis-pennylane.html"
+        },
+        {
+          "want": "J'oublie de relancer les factures en retard.",
+          "do": "La liste des retards arrive le matin, avec un email de relance prêt à envoyer.",
+          "url": "/automatisation-donnees/"
+        },
+        {
+          "want": "Je pointe les virements reçus un par un.",
+          "do": "Chaque virement est rapproché de sa facture. Vous recevez la liste des factures payées.",
+          "url": "/automatisation-donnees/",
+          "done": "mon propre suivi",
+          "done_url": "/portfolio/pilotage-bm-data.html"
+        },
+        {
+          "want": "Chaque magasin m'envoie son fichier de caisse.",
+          "do": "Les caisses sont réunies chaque jour dans un fichier prêt pour la comptabilité.",
+          "url": "/automatisation-donnees/",
+          "done": "Les Vélos du Bassin",
+          "done_url": "/portfolio/velos-du-bassin-consolidation-caisses.html"
+        }
+      ]
+    },
+    {
+      "id": "excel",
+      "title": "Excel et rapports",
+      "icon": "automatisation",
+      "items": [
+        {
+          "want": "Je regroupe plusieurs fichiers Excel en un seul.",
+          "do": "Vous déposez les fichiers dans un dossier. Le regroupement et les contrôles se font seuls.",
+          "url": "/automatisation-donnees/"
+        },
+        {
+          "want": "Je refais le même rapport tous les lundis.",
+          "do": "Le rapport arrive par email le lundi matin, déjà rempli.",
+          "url": "/automatisation-donnees/",
+          "done": "mon propre suivi",
+          "done_url": "/portfolio/pilotage-bm-data.html"
+        },
+        {
+          "want": "Mon tableau de bord n'est jamais à jour.",
+          "do": "Il se remplit directement depuis vos logiciels, sans passer par vous.",
+          "url": "/tableaux-de-bord/",
+          "done": "UBA",
+          "done_url": "/portfolio/uba-data-automation.html"
+        },
+        {
+          "want": "À plusieurs dans le même Excel, on s'écrase nos lignes.",
+          "do": "Une petite application remplace le fichier : chacun remplit sa fiche, sur ordinateur ou téléphone.",
+          "url": "/application-metier/"
+        }
+      ]
+    },
+    {
+      "id": "clients",
+      "title": "Clients et ventes",
+      "icon": "strategie",
+      "items": [
+        {
+          "want": "Je saisis chaque nouveau client dans deux logiciels.",
+          "do": "Le client est créé une fois et apparaît partout, sans doublon.",
+          "url": "/interconnexion-logiciels/",
+          "done": "Active Square",
+          "done_url": "/portfolio/active-square-resamania-zoho-crm.html"
+        },
+        {
+          "want": "Les cartes de visite dorment dans un tiroir.",
+          "do": "Vous les prenez en photo, le contact se crée dans votre fichier clients.",
+          "url": "/automatisation-donnees/",
+          "done": "mon propre fichier clients",
+          "done_url": "/blog/ocr-cartes-de-visite-n8n-zoho/"
+        },
+        {
+          "want": "Un devis est signé, et je recrée le projet à la main.",
+          "do": "Le devis accepté ouvre le projet et met à jour l'affaire dans le suivi commercial.",
+          "url": "/interconnexion-logiciels/",
+          "done": "mon propre suivi",
+          "done_url": "/portfolio/pilotage-bm-data.html"
+        },
+        {
+          "want": "Je n'ai pas le temps de relancer mes devis.",
+          "do": "Une liste courte des devis sans réponse arrive chaque semaine, du plus gros au plus petit.",
+          "url": "/automatisation-donnees/"
+        }
+      ]
+    },
+    {
+      "id": "equipe",
+      "title": "Équipe et terrain",
+      "icon": "formation",
+      "items": [
+        {
+          "want": "Les heures sont notées sur papier, puis ressaisies.",
+          "do": "Chacun les saisit sur son téléphone. Elles arrivent classées par chantier ou par client.",
+          "url": "/application-metier/"
+        },
+        {
+          "want": "La paie demande une journée de préparation.",
+          "do": "Heures, absences et primes sont réunies et contrôlées avant l'envoi au cabinet ou au logiciel de paie.",
+          "url": "/ressources-humaines/"
+        },
+        {
+          "want": "Je recopie les bons de commande reçus en PDF.",
+          "do": "Les informations utiles sont lues dans le document et déposées dans votre logiciel. Un doute vous est signalé.",
+          "url": "/automatisation-donnees/"
+        },
+        {
+          "want": "Une demande de congé fait trois allers-retours par email.",
+          "do": "Un formulaire, une validation en un clic, et le planning se met à jour.",
+          "url": "/application-metier/"
+        }
+      ]
+    },
+    {
+      "id": "stocks",
+      "title": "Stocks, fournisseurs et logistique",
+      "icon": "migration",
+      "items": [
+        {
+          "want": "Le site vend des produits que je n'ai plus.",
+          "do": "Le stock du logiciel de gestion et celui de la boutique restent les mêmes.",
+          "url": "/interconnexion-logiciels/"
+        },
+        {
+          "want": "Mes fournisseurs m'envoient leurs tarifs par fichier.",
+          "do": "Les nouveaux prix sont lus, comparés aux anciens, et vous validez les changements.",
+          "url": "/automatisation-donnees/"
+        },
+        {
+          "want": "Nos clients passent leurs commandes par fichier.",
+          "do": "Chaque fichier est lu et intégré dans votre logiciel, quel que soit le format du client.",
+          "url": "/interconnexion-logiciels/",
+          "done": "un transporteur",
+          "done_url": "/portfolio/edi-tms-oneworld.html",
+          "before": true
+        },
+        {
+          "want": "Un échange de données tombe, et personne ne le voit.",
+          "do": "Une alerte part tout de suite, en disant ce qui a échoué.",
+          "url": "/eti-industrie/",
+          "done": "un entrepôt",
+          "done_url": "/portfolio/edi-wms-izypro.html",
+          "before": true
+        }
+      ]
+    },
+    {
+      "id": "direction",
+      "title": "Direction et décisions",
+      "icon": "dashboard",
+      "items": [
+        {
+          "want": "Je ne sais pas où j'en serai à la banque dans trois mois.",
+          "do": "Une prévision à 12 mois, recalculée chaque matin avec vos factures et vos charges.",
+          "url": "/tableaux-de-bord/",
+          "done": "mon propre suivi",
+          "done_url": "/portfolio/pilotage-bm-data.html"
+        },
+        {
+          "want": "Je découvre qu'un projet a dépassé une fois terminé.",
+          "do": "Heures vendues et heures passées se comparent en direct. Le dépassement se voit à temps.",
+          "url": "/tableaux-de-bord/",
+          "done": "mon propre suivi",
+          "done_url": "/portfolio/pilotage-bm-data.html"
+        },
+        {
+          "want": "Deux logiciels, deux chiffres d'affaires différents.",
+          "do": "Une seule règle de calcul, écrite, et un seul chiffre pour tout le monde.",
+          "url": "/direction-financiere/"
+        },
+        {
+          "want": "Nous changeons de logiciel, avec des années d'historique.",
+          "do": "Les données sont reprises, testées sur une copie, puis contrôlées avant le changement.",
+          "url": "/migration-donnees/",
+          "done": "une boutique en ligne",
+          "done_url": "/portfolio/frele-loup-migration-prestashop.html",
+          "before": true
+        }
+      ]
+    }
+  ],
+  "signs": {
+    "title": "Comment savoir si votre tâche peut s'automatiser ?",
+    "text": "Trois questions suffisent.",
+    "items": [
+      {
+        "title": "Elle revient souvent",
+        "text": "Chaque jour, chaque semaine ou chaque mois. Une tâche faite deux fois par an ne vaut pas toujours l'effort."
+      },
+      {
+        "title": "Elle suit toujours les mêmes règles",
+        "text": "Si vous pouvez l'expliquer à un remplaçant en dix minutes, on peut l'expliquer à un programme."
+      },
+      {
+        "title": "L'information existe déjà quelque part",
+        "text": "Dans un logiciel, un fichier, un email ou un formulaire. On ne la crée pas, on la fait circuler."
+      }
+    ]
+  },
+  "limits": {
+    "title": "Ce que je vous déconseille d'automatiser",
+    "items": [
+      "Une décision qui demande votre jugement : le programme prépare, vous tranchez.",
+      "Une tâche dont les règles changent à chaque fois : on met d'abord les règles au clair.",
+      "Une facture ou un paiement envoyé sans relecture : je m'arrête toujours au brouillon."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Par quoi commencer pour automatiser son entreprise ?",
+      "a": "Par la tâche qui revient le plus souvent et que tout le monde fait de la même façon. Une seule, sur un périmètre court. Vous voyez le résultat, puis vous décidez de la suite. Le <a href=\"/blog/heures-perdues-taches-repetitives/\">calculateur du temps perdu</a> aide à choisir laquelle."
+    },
+    {
+      "q": "Faut-il changer de logiciel ?",
+      "a": "Rarement. La plupart des logiciels savent exporter leurs données ou échanger avec d'autres. Je pars de ce que vous avez, et je vous le dis si l'un d'eux bloque vraiment."
+    },
+    {
+      "q": "Est-ce qu'il faut de l'intelligence artificielle ?",
+      "a": "Pas pour la plupart de ces exemples : des règles simples suffisent, et le résultat est toujours le même. L'IA devient utile pour lire un document ou classer un message. Elle demande alors un contrôle humain."
+    },
+    {
+      "q": "Et si mon besoin n'est pas dans la liste ?",
+      "a": "Décrivez-le en deux phrases. Si je sais le faire, je vous explique comment. Sinon, je vous le dis aussi."
+    }
+  ],
+  "band": {
+    "title": "Vous avez reconnu l'une de vos phrases ?",
+    "text": "Copiez-la dans votre message. Je vous réponds sous 24 h ouvrées, avec une première idée.",
+    "label": "Parler de mon cas"
+  }
+}

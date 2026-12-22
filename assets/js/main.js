@@ -551,6 +551,9 @@
       'formation': 'Formation',
       'interconnexion': 'Interconnexion de logiciels',
       'migration': 'Migration et intégration',
+      'application': 'Remplacer un fichier Excel par une application',
+      'pennylane': 'Connecter Pennylane',
+      'sage': 'Connecter Sage',
       'audit': 'Audit gratuit',
       'autre': 'Autre'
     };

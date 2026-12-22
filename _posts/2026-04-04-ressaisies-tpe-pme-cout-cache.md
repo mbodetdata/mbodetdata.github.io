@@ -54,7 +54,7 @@ Choisissez un seul endroit de référence. Par exemple : les clients dans le log
 
 C'est l'étape la plus oubliée, et la moins chère. Cherchez dans les réglages de vos logiciels un menu « intégrations », « connecteurs » ou « applications ». Ou posez la question à l'éditeur : « Peut-on envoyer nos clients vers tel logiciel ? »
 
-Parfois, il suffit de l'activer.
+Parfois, il suffit de l'activer. C'est ce qui s'est passé pour ce client qui recopiait ses interventions dans [Pennylane](/connecter-pennylane/).
 
 ### 4. Sinon, faites construire le lien
 

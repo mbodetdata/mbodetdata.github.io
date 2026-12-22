@@ -124,7 +124,7 @@
         {
           "id": "q9",
           "question": "Quels types de missions proposez-vous ?",
-          "answer": "J'interviens principalement sur l'automatisation de traitements, l'intégration de données, la préparation de données, la mise en qualité, la centralisation de plusieurs sources, et la création de tableaux de bord. Cela peut aller d'un besoin ponctuel à un accompagnement plus structuré."
+          "answer": "Cinq types de missions : automatiser une tâche répétitive, relier des logiciels, reprendre les données lors d'un changement d'outil, créer un tableau de bord, ou remplacer un fichier Excel partagé par une petite application. Je forme aussi les équipes à Power BI et Talend. Le plus simple est de parcourir <a href=\"/exemples-automatisation/\">24 exemples concrets</a>."
         },
         {
           "id": "q10",
@@ -155,7 +155,7 @@
         {
           "id": "q14",
           "question": "Avec quels outils travaillez-vous ?",
-          "answer": "J'interviens notamment avec <a href=\"/blog/utilisation-talend/\">Talend, Talaxie</a>, n8n, Node-RED, Timi, ClicData, Power BI, Metabase et Looker Studio. Le choix de l'outil dépend du contexte, de votre existant, de votre budget et du niveau de simplicité recherché."
+          "answer": "Pour faire circuler les données : <a href=\"/blog/utilisation-talend/\">Talend et Talaxie</a>, n8n et Power Automate. Pour les tableaux de bord : Power BI. Pour <a href=\"/application-metier/\">remplacer un fichier Excel partagé</a> : Power Apps. Je travaille aussi avec les bases de données et les échanges de fichiers sécurisés. Le choix dépend de ce que vous avez déjà, de votre budget et de la simplicité recherchée."
         },
         {
           "id": "q15",
@@ -213,6 +213,11 @@
           "id": "q22",
           "question": "Mes données seront-elles traitées de manière confidentielle ?",
           "answer": "Oui. La confidentialité fait partie du cadre de travail. Les modalités d'accès, d'échange et de traitement des données doivent être définies clairement dès le départ. Si besoin, un accord de confidentialité peut être prévu. Côté technique, cela passe aussi par des pratiques concrètes, comme <a href=\"/blog/chiffrer-des-mots-de-passe-AES/\">ne jamais laisser un mot de passe en clair dans un traitement</a>."
+        },
+        {
+          "id": "q22b",
+          "question": "Où tournent les automatisations, et qui y a accès ?",
+          "answer": "Sur un serveur loué à votre nom, sur le vôtre, ou dans votre espace Microsoft. Pour mes clients, je travaille souvent avec des serveurs Infomaniak, un hébergeur suisse. Vous restez propriétaire des accès, et je vous en laisse la liste. Si nous arrêtons de travailler ensemble, tout reste chez vous."
         },
         {
           "id": "q23",

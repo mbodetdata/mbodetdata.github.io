@@ -143,6 +143,7 @@
         "Data analytics",
         "Business Intelligence",
         "Power BI",
+        "Power Apps",
         "Google Looker Studio",
         "Metabase",
         "Talend ETL",
@@ -202,7 +203,7 @@
           "name": "Agen"
         },
         "description": "Spécialisé dans l'automatisation des flux de données, l'intégration ETL, la création de tableaux de bord et la valorisation des données pour les TPE et PME en France.",
-        "skills": "Talend, Talaxie, Power BI, Looker Studio, Metabase, SQL, Python, ETL, Data Integration, Business Intelligence, Power Automate, API REST, n8n"
+        "skills": "Talend, Talaxie, Power BI, Looker Studio, Metabase, SQL, Python, ETL, Data Integration, Business Intelligence, Power Automate, Power Apps, API REST, n8n"
       },
       "hasCredential": [
         {
@@ -224,8 +225,7 @@
         "Power BI",
         "Google Looker Studio",
         "Metabase",
-        "ClicData",
-        "TIMi",
+        "Power Apps",
         "n8n",
         "SQL",
         "Python",
@@ -414,7 +414,7 @@
       "@type": "ItemList",
       "@id": "{{ page.url | absolute_url }}#services-list",
       "name": "Services data pour TPE/PME, BM Data Agen",
-      "description": "Automatisation des tâches répétitives, interconnexion de logiciels, migration de données et reporting : les quatre services de BM Data pour les TPE et PME, complétés par une offre de formation Power BI et Talend.",
+      "description": "Automatisation des tâches répétitives, interconnexion de logiciels, migration de données, reporting et petites applications : les cinq services de BM Data pour les TPE et PME, complétés par une offre de formation Power BI et Talend.",
       "numberOfItems": {{ svc.services | size }},
       "itemListElement": [
         {% for service in svc.services %}
@@ -572,6 +572,20 @@
         { "@type": "Country", "name": "France" }
       ],
       "audience": { "@type": "BusinessAudience", "name": {{ pf.eyebrow | jsonify }} }
+    }
+    {% endif %}
+
+    {% if page.solution %}{% assign so = site.data.solutions[page.solution] %},
+    {
+      "@type": "Service",
+      "@id": "{{ page.url | absolute_url }}#service",
+      "name": {{ page.title | jsonify }},
+      "serviceType": {{ so.label | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "url": "{{ page.url | absolute_url }}",
+      "provider": { "@id": "{{ site.url }}/#business" },
+      "areaServed": { "@type": "Country", "name": "France" },
+      "audience": { "@type": "BusinessAudience", "name": "TPE, PME et ETI" }
     }
     {% endif %}
 

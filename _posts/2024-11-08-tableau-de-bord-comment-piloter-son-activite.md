@@ -65,7 +65,7 @@ Beaucoup de dirigeants m'arrivent avec "déjà des tableaux de bord". En y regar
 - Trop de chiffres, pas assez de conclusions
 - Des données auxquelles on ne fait pas vraiment confiance
 
-Un tableau de bord qui n'est pas utilisé quotidiennement est un tableau de bord qui ne fonctionne pas. **L'objectif n'est pas d'avoir un beau rapport, c'est de prendre de meilleures décisions plus vite.**
+Un tableau de bord qui n'est pas utilisé quotidiennement est un tableau de bord qui ne fonctionne pas. **L'objectif n'est pas d'avoir un beau rapport, c'est de prendre de meilleures décisions plus vite.** Pour voir à quoi cela ressemble en vrai, voici [le tableau de bord que j'utilise pour ma propre entreprise](/portfolio/pilotage-bm-data.html).
 
 ## Les 5 questions à se poser avant de choisir ses indicateurs
 

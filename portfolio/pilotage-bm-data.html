@@ -1,0 +1,22 @@
+---
+layout: default
+title: "BM Data • Mon propre tableau de bord"
+seo_title: "Un tableau de bord pour piloter seul son activité"
+description: "Factures, heures, affaires et banque réunies chaque matin sur un écran Power BI. Le cas de ma propre entreprise, expliqué simplement et avec des images."
+keywords_groups:
+  - competences
+  - outils
+  - secteurs
+breadcrumbs:
+  - name: Accueil
+    url: /
+  - name: Réalisations
+    url: /realisations/
+  - name: "BM Data • Mon propre tableau de bord"
+    url: /portfolio/pilotage-bm-data.html
+permalink: /portfolio/pilotage-bm-data.html
+project_link: "/portfolio/pilotage-bm-data.html"
+sector: "Conseil"
+---
+{% assign project = site.data.projets | where: "link", page.project_link | first %}
+{% include portfolio-case.html project=project sector=page.sector %}

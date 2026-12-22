@@ -124,10 +124,10 @@
     "title": "Des tableaux de bord utilisés tous les jours",
     "subtitle": "Du suivi d'activité en direct aux chiffres regroupés de cinq magasins.",
     "ids": [
-      "reporting-change-itop",
-      "dashboardtv-operations",
+      "pilotage-bm-data",
       "uba-data-automation",
-      "velos-du-bassin-consolidation-caisses"
+      "velos-du-bassin-consolidation-caisses",
+      "reporting-change-itop"
     ]
   },
   "process": {

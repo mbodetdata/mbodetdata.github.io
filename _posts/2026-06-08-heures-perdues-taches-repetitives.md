@@ -69,7 +69,7 @@ Dans le cas de ce client, la projection est simple :
 En valorisant ces heures au coût horaire chargé d'un collaborateur (25 à 50€/h en PME), on arrive à **6 000 à 12 000 euros par an**, pour une seule tâche, chez une seule personne. 
 Sans compter les erreurs de calcul possibles, les retards de versement, le temps passé à les corriger.
 
-Le calculateur en haut de page fait la même opération avec vos chiffres. Refaites-le pour chaque tâche qui revient souvent, puis additionnez : c'est le total qui surprend.
+Le calculateur en haut de page fait la même opération avec vos chiffres. Refaites-le pour chaque tâche qui revient souvent, puis additionnez : c'est le total qui surprend. Si vous cherchez par où commencer, parcourez [ces 24 exemples de tâches à automatiser](/exemples-automatisation/).
 
 Les données disponibles confirment ces ordres de grandeur. 
 Selon Sage, les PME françaises consacrent en moyenne **6 heures par semaine** à des tâches administratives sans valeur ajoutée [1]. 

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "À propos : Martial Bodet, consultant data pour TPE/PME | BM Data Agen",
-    "description": "Martial Bodet aide les TPE et PME à automatiser leurs tâches, fiabiliser leurs chiffres et mieux piloter leur activité. Basé à Agen, disponible partout en France."
+    "description": "Martial Bodet, consultant data à Agen : automatisation, connexion de logiciels, Power BI et applications pour TPE, PME et ETI, partout en France."
   },
   "hero": {
     "eyebrow": "À propos",
@@ -43,73 +43,105 @@
       }
     ]
   },
-"expertise": {
-  "title": "Domaines d'intervention",
-  "intro": "Je fais quatre choses : automatiser les tâches répétitives, connecter vos logiciels, reprendre vos données quand vous changez d'outil, et construire vos tableaux de bord. La liste ci-dessous détaille mes outils, mais l'essentiel reste le résultat, pas la technologie.",
-  "categories": [
-    {
-      "name": "Automatisation & intégration",
-      "items": ["Talend / Talaxie", "Python", "Power Automate", "n8n", "Apps Script", "VBA", "SQL", "API REST"]
+  "expertise": {
+    "title": "Avec quoi je travaille, et à quoi ça sert",
+    "intro": "Vous n'avez pas à connaître ces noms. Je choisis l'outil selon ce que vous avez déjà, et je vous explique pourquoi.",
+    "categories": [
+      {
+        "name": "Faire circuler l'information",
+        "text": "Pour que deux logiciels échangent, ou qu'une tâche se fasse seule à heure fixe.",
+        "items": [
+          "Talend / Talaxie",
+          "n8n",
+          "Power Automate",
+          "API",
+          "Python"
+        ]
+      },
+      {
+        "name": "Montrer les chiffres",
+        "text": "Pour lire votre activité sur un écran, sans refaire le rapport.",
+        "items": [
+          "Power BI",
+          "Excel",
+          "Looker Studio",
+          "Metabase"
+        ]
+      },
+      {
+        "name": "Saisir sans se marcher dessus",
+        "text": "Pour remplacer un fichier partagé ou une feuille papier.",
+        "items": [
+          "Power Apps",
+          "Formulaires connectés"
+        ]
+      },
+      {
+        "name": "Stocker et faire tourner",
+        "text": "Pour que tout reste en place, sauvegardé, sur un serveur à votre nom.",
+        "items": [
+          "Bases SQL et NoSQL",
+          "SFTP, FTPS, FTP",
+          "Serveurs VPS"
+        ]
+      }
+    ]
+  },
+  "parcours": {
+    "title": "Parcours",
+    "items": [
+      {
+        "year": "2025",
+        "title": "Création de BM Data",
+        "description": "Lancement de mon activité de conseil data indépendant à Agen, avec une volonté claire : rendre l’automatisation, la migration de données et le reporting accessibles aux TPE et PME, du Lot-et-Garonne et d'ailleurs. BM Data est née pour proposer un accompagnement concret, utile et adapté aux réalités des petites structures."
+      },
+      {
+        "year": "2023-2025",
+        "title": "Consultant data & automatisation",
+        "description": "Accompagnement de moyennes et grandes entreprises dans leurs projets data, avec un rôle à la fois technique et fonctionnel. Mise en place de solutions décisionnelles, structuration des flux de données, amélioration des reportings et formation des équipes pour faciliter la prise en main des outils."
+      },
+      {
+        "year": "2021-2023",
+        "title": "Intégration de données & reporting",
+        "description": "Participation à des projets d’intégration et de valorisation de la donnée dans des secteurs variés comme l’industrie, les services ou le commerce. Cette expérience m’a permis de développer une approche orientée terrain, centrée sur la fiabilité des données, la clarté des tableaux de bord et l’utilité des outils pour les utilisateurs au quotidien."
+      },
+      {
+        "year": "2020",
+        "title": "Formation développeur Java JEE / Angular",
+        "description": "Première base solide dans le développement d’applications et la logique informatique. Cette formation m’a apporté les fondamentaux techniques qui me servent encore aujourd’hui : comprendre le fonctionnement des outils, structurer des solutions robustes et concevoir des environnements fiables, pensés pour durer."
+      },
+      {
+        "year": "2019",
+        "title": "Master de bio-informatique",
+        "description": "Une étape clé dans mon parcours, qui m’a permis de renforcer ma maîtrise de l’analyse de données, du traitement de l’information et de la logique scientifique. Cette formation m’a appris à manipuler des volumes de données complexes, à structurer une démarche d’analyse rigoureuse et à transformer des données brutes en informations exploitables."
+      }
+    ]
+  },
+  "local": {
+    "title": "Basé à Agen, disponible localement et à distance",
+    "text": "BM Data accompagne les TPE et PME depuis Agen, principalement en Lot-et-Garonne, dans le Gers, les Landes et plus largement en Nouvelle-Aquitaine. Les missions peuvent se faire sur place ou à distance, partout en France, selon vos besoins.",
+    "zones": [
+      "Agen et son agglomération",
+      "Villeneuve-sur-Lot",
+      "Marmande",
+      "Nérac",
+      "Lot-et-Garonne (47)",
+      "Gers (32)",
+      "Landes (40)",
+      "Nouvelle-Aquitaine",
+      "France entière à distance"
+    ]
+  },
+  "cta": {
+    "title": "Parlons simplement de votre situation",
+    "subtitle": "30 minutes pour faire le point sur vos outils, vos tâches répétitives et vos reportings. Je vous dis clairement ce que je peux améliorer et comment. Gratuit, sans engagement.",
+    "primary": {
+      "label": "Réserver un échange gratuit",
+      "url": "/contact/"
     },
-    {
-      "name": "Reporting & tableaux de bord",
-      "items": ["Power BI", "Excel avancé", "Google Looker Studio", "Metabase"]
-    },
-    {
-      "name": "Outils en exploration",
-      "items": ["ClicData", "TIMi"]
+    "secondary": {
+      "label": "Voir les réalisations",
+      "url": "/realisations/"
     }
-  ]
-},
- "parcours": {
-  "title": "Parcours",
-  "items": [
-    {
-      "year": "2025",
-      "title": "Création de BM Data",
-      "description": "Lancement de mon activité de conseil data indépendant à Agen, avec une volonté claire : rendre l’automatisation, la migration de données et le reporting accessibles aux TPE et PME du Lot-et-Garonne. BM Data est née pour proposer un accompagnement concret, utile et adapté aux réalités des petites structures."
-    },
-    {
-      "year": "2023-2025",
-      "title": "Consultant data & automatisation",
-      "description": "Accompagnement de moyennes et grandes entreprises dans leurs projets data, avec un rôle à la fois technique et fonctionnel. Mise en place de solutions décisionnelles, structuration des flux de données, amélioration des reportings et formation des équipes pour faciliter la prise en main des outils."
-    },
-    {
-      "year": "2021-2023",
-      "title": "Intégration de données & reporting",
-      "description": "Participation à des projets d’intégration et de valorisation de la donnée dans des secteurs variés comme l’industrie, les services ou le commerce. Cette expérience m’a permis de développer une approche orientée terrain, centrée sur la fiabilité des données, la clarté des tableaux de bord et l’utilité des outils pour les utilisateurs au quotidien."
-    },
-        {
-      "year": "2020",
-      "title": "Formation développeur Java JEE / Angular",
-      "description": "Première base solide dans le développement d’applications et la logique informatique. Cette formation m’a apporté les fondamentaux techniques qui me servent encore aujourd’hui : comprendre le fonctionnement des outils, structurer des solutions robustes et concevoir des environnements fiables, pensés pour durer."
-    },
-    {
-      "year": "2019",
-      "title": "Master de bio-informatique",
-      "description": "Une étape clé dans mon parcours, qui m’a permis de renforcer ma maîtrise de l’analyse de données, du traitement de l’information et de la logique scientifique. Cette formation m’a appris à manipuler des volumes de données complexes, à structurer une démarche d’analyse rigoureuse et à transformer des données brutes en informations exploitables."
-    }
-  ]
-},
-"local": {
-  "title": "Basé à Agen, disponible localement et à distance",
-  "text": "BM Data accompagne les TPE et PME depuis Agen, principalement en Lot-et-Garonne, dans le Gers, les Landes et plus largement en Nouvelle-Aquitaine. Les missions peuvent se faire sur place ou à distance, partout en France, selon vos besoins.",
-  "zones": [
-    "Agen et son agglomération",
-    "Villeneuve-sur-Lot",
-    "Marmande",
-    "Nérac",
-    "Lot-et-Garonne (47)",
-    "Gers (32)",
-    "Landes (40)",
-    "Nouvelle-Aquitaine",
-    "France entière à distance"
-  ]
-},
-"cta": {
-  "title": "Parlons simplement de votre situation",
-  "subtitle": "30 minutes pour faire le point sur vos outils, vos tâches répétitives et vos reportings. Je vous dis clairement ce que je peux améliorer et comment. Gratuit, sans engagement.",
-  "primary": { "label": "Réserver un échange gratuit", "url": "/contact/" },
-  "secondary": { "label": "Voir les réalisations", "url": "/realisations/" }
-}
+  }
 }

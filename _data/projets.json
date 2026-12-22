@@ -1,5 +1,102 @@
 [
   {
+    "id": "pilotage-bm-data",
+    "perso": true,
+    "title": "BM Data • Mon propre tableau de bord",
+    "client": "BM Data (mon entreprise)",
+    "sector": "Conseil",
+    "category": "Tableau de bord",
+    "tags": [
+      "n8n",
+      "Power BI",
+      "Trésorerie"
+    ],
+    "featured": false,
+    "image": null,
+    "image_alt": "Tableau de bord Power BI de BM Data, présenté avec des chiffres fictifs",
+    "challenge": "Mes devis et mes factures sont dans un logiciel, mes heures dans un autre, mes affaires dans un troisième, et le reste à la banque. Aucun ne répondait à la seule question qui compte : est-ce que je peux être tranquille ?",
+    "solution": "Chaque matin, les quatre sources sont lues automatiquement, réunies dans une base de données, puis affichées dans Power BI. Chaque lundi, l'essentiel arrive par email.",
+    "quote": null,
+    "quote_author": null,
+    "link": "/portfolio/pilotage-bm-data.html",
+    "steps": [
+      "À 6 h 15, une automatisation lit les factures, les heures, les affaires en cours et le compte bancaire",
+      "Les données sont contrôlées et réunies au même endroit, avec une seule règle de calcul pour chaque chiffre",
+      "Quatre écrans : synthèse, trésorerie à 12 mois, projets, facturation et charges",
+      "Le lundi à 7 h, un email résume le solde, le point bas à venir, les projets qui dépassent et les retards de paiement",
+      "Si une lecture échoue, une alerte arrive avec la cause probable"
+    ],
+    "results": [
+      {
+        "value": "4 sources, 1 écran",
+        "label": "factures, heures, affaires et banque"
+      },
+      {
+        "value": "12 mois devant soi",
+        "label": "trésorerie prévue, recalculée chaque matin"
+      },
+      {
+        "value": "Lundi, 7 h",
+        "label": "le résumé arrive tout seul par email"
+      }
+    ],
+    "tech": [
+      "Les flux tournent sous n8n. Un flux principal appelle chaque matin quatre flux de lecture : Henrri (devis, factures, échéances, paiements), Zoho Projects (projets et heures), Zoho CRM (comptes et affaires) et la banque. Tout est écrit dans une base PostgreSQL hébergée chez Supabase, où des vues SQL portent les règles de calcul. Power BI lit des tables déjà préparées.",
+      "Les échanges sont surveillés : chaque lecture est inscrite dans un journal, et une alerte part en cas d'échec, au plus une toutes les six heures par flux. Les virements reçus sont rapprochés des factures non payées, puis signalés par email. Les réglages, jours travaillés, charges récurrentes, TVA, se corrigent par de petits formulaires ouverts depuis le rapport."
+    ],
+    "gallery": [
+      {
+        "src": "/assets/img/pilotage/tableau-de-bord-synthese.webp",
+        "small": "/assets/img/pilotage/tableau-de-bord-synthese-800.webp",
+        "alt": "Écran de synthèse : solde actuel, point bas à 12 mois, courbe de trésorerie avec seuil d'alerte et état de six projets. Chiffres fictifs.",
+        "caption": "La synthèse : où j'en suis, et ce qui demande mon attention."
+      },
+      {
+        "src": "/assets/img/pilotage/tableau-de-bord-tresorerie.webp",
+        "small": "/assets/img/pilotage/tableau-de-bord-tresorerie-800.webp",
+        "alt": "Écran de trésorerie : entrées et sorties prévues mois par mois, solde en fin de mois et détail par catégorie. Chiffres fictifs.",
+        "caption": "La trésorerie : les mois difficiles se voient à l'avance."
+      }
+    ],
+    "gallery_note": "Mon tableau de bord, reconstitué avec des chiffres et des clients fictifs. Touchez une image pour l'agrandir.",
+    "tools": [
+      "n8n",
+      "Power BI",
+      "PostgreSQL",
+      "Henrri",
+      "Zoho"
+    ],
+    "plain": "Je demande à mes clients de piloter avec des chiffres à jour. Voici comment je le fais pour ma propre entreprise : factures, heures, affaires et banque réunies sur un seul écran, sans rien recopier.",
+    "takeaways": [
+      "Commencez par la question, pas par les chiffres. La mienne : quel sera mon mois le plus difficile ?",
+      "Vos logiciels actuels suffisent souvent. Je n'en ai remplacé aucun.",
+      "Le résumé du lundi sert plus que le tableau de bord : il vient à vous, même quand vous n'y pensez pas."
+    ],
+    "related": [
+      {
+        "url": "/tableaux-de-bord/",
+        "label": "Tableaux de bord de pilotage : la prestation"
+      },
+      {
+        "url": "/modeles-excel/#finance",
+        "label": "Le modèle Excel gratuit pour commencer"
+      },
+      {
+        "url": "/exemples-automatisation/",
+        "label": "24 exemples de tâches à automatiser"
+      },
+      {
+        "url": "/blog/tableau-de-bord-comment-piloter-son-activite/",
+        "label": "Quels indicateurs suivre pour piloter une PME ?"
+      },
+      {
+        "url": "/portfolio/uba-data-automation.html",
+        "label": "UBA • Automatisation & pilotage financier"
+      }
+    ],
+    "service": "reporting"
+  },
+  {
     "id": "active-square-resamania-zoho-crm",
     "link": "/portfolio/active-square-resamania-zoho-crm.html",
     "title": "Active Square • Réservations et CRM synchronisés",
@@ -954,8 +1051,8 @@
     "featured": true,
     "image": null,
     "image_alt": "Centralisation Azure, Talend et Power BI pour UBA",
-    "challenge": "Le pilotage financier devait être fiabilisé à partir d'une centralisation des données et d'automatisations limitant les doubles saisies.",
-    "solution": "Centralisation sur Azure, automatisations Talend et tableau de bord Power BI pour fiabiliser le pilotage financier sans doubles saisies.",
+    "challenge": "Répartitions, suivi de caisse, versements bancaires : les chiffres étaient dispersés entre plusieurs systèmes et des fichiers Excel, avec des saisies en double. Difficile de savoir lequel croire.",
+    "solution": "Toutes les données sont réunies au même endroit, chargées automatiquement, puis présentées dans un tableau de bord Power BI. Je fais évoluer cette plateforme et je l'entretiens.",
     "steps": [
       "Centralisation des flux de données sur Azure et structuration de l'entrepôt",
       "Développement des automatisations Talend pour éliminer les doubles saisies",
@@ -963,12 +1060,12 @@
     ],
     "results": [
       {
-        "value": "Données sur Azure",
-        "label": "centralisées au même endroit"
+        "value": "Depuis 2022",
+        "label": "client accompagné sans interruption"
       },
       {
-        "value": "Sans doubles saisies",
-        "label": "processus plus fluides"
+        "value": "Sans double saisie",
+        "label": "les données se chargent automatiquement"
       },
       {
         "value": "Pilotage fiabilisé",

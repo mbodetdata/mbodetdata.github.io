@@ -142,6 +142,8 @@ J'ai vu des entreprises dépenser des milliers d'euros en Power BI alors qu'un E
 - Vous avez besoin de mises à jour automatiques
 - Vos volumes de données grandissent
 
+**Pensez à une petite application si :** plusieurs personnes saisissent dans le même fichier et s'effacent des lignes. Power BI montre des chiffres, il ne sert pas à les saisir. Voyez [comment remplacer un Excel partagé](/application-metier/).
+
 **Commencez par Looker Studio si :**
 - Vous utilisez beaucoup d'outils Google (Sheets, Analytics, Ads)
 - Vous avez un budget serré (l'outil est gratuit)

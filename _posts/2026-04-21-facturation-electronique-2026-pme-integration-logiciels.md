@@ -92,11 +92,11 @@ Lisez cette liste et posez-vous une question simple : ces informations existent-
 
 C'est exactement là que les premières semaines ont coincé chez les grandes entreprises : **factures rejetées pour données manquantes, erreurs d'adressage dans l'annuaire, inscriptions incomplètes** sur les plateformes [4]. Des entreprises qui avaient pourtant des équipes dédiées. Une PME qui s'y prend en juillet 2027 aura les mêmes problèmes, sans l'équipe.
 
-> **Vous voulez savoir où vous en êtes ?** [Faites le diagnostic gratuit en ligne](/score-maturite-data/){: .btn-inline} 5 minutes, sans engagement.
+> **Vous voulez savoir où vous en êtes ?** [Faites le diagnostic gratuit en ligne](/score-maturite-data/){: .btn-inline} 3 minutes, sans engagement.
 
 ## Pourquoi c'est plus qu'un problème de comptabilité
 
-Ici réside le malentendu le plus fréquent : "c'est la compta qui gère ça". Or, pour que vos factures sortent complètes et conformes, il faut que [vos outils se parlent](/blog/architecture-data-PME/).
+Ici réside le malentendu le plus fréquent : "c'est la compta qui gère ça". Or, pour que vos factures sortent complètes et conformes, il faut que [vos outils se parlent](/blog/architecture-data-PME/). Si vous facturez avec Pennylane, voici [comment le relier à vos autres logiciels](/connecter-pennylane/).
 
 Prenez une PME type dans l'Agenais : devis faits dans un logiciel, fiches clients dans un autre, factures éditées depuis la gestion commerciale, comptabilité chez l'expert-comptable. Le SIREN du client ? Il est peut-être dans le devis, peut-être pas. L'adresse de livraison ? Dans un mail. En septembre 2027, la plateforme agréée attendra tout ça au bon endroit, au bon format. Si l'information n'existe pas dans l'outil qui émet la facture, la facture est rejetée. Et c'est votre encaissement qui attend.
 
