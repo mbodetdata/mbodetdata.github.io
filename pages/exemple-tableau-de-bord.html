@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Exemple de tableau de bord à essayer en ligne"
-description: "Finance, équipe, chantiers : manipulez un exemple de tableau de bord d'entreprise, sans rien installer. Il vous dit quoi regarder et quoi décider."
+description: "Cliquez, filtrez, simulez : manipulez un exemple de tableau de bord d'entreprise, sans rien installer. Il vous dit quoi regarder et quoi décider."
 permalink: /exemple-tableau-de-bord/
 body_class: "page-profil page-demo"
 ---
@@ -31,27 +31,30 @@ body_class: "page-profil page-demo"
 
 <section class="section section--demo" aria-label="Tableau de bord d'exemple">
   <div class="container">
-    <span id="finance"></span><span id="rh"></span><span id="chantier"></span>
+    <span id="finance"></span><span id="rh"></span><span id="chantier"></span><span id="comprendre"></span><span id="prevoir"></span>
     {% include components/demo-dash.html tab="finance" %}
     <p class="dash-note">{{ d.note }}</p>
     {% include components/contact-band.html title=d.band.title text=d.band.text url="/contact/?service=reporting" label=d.band.label %}
   </div>
 </section>
 
-<section class="section section--light" aria-labelledby="demo-views">
+<section class="section section--light" aria-labelledby="demo-gestes">
   <div class="container">
     <div class="section-header">
-      <h2 id="demo-views">Trois vues, trois questions</h2>
+      <h2 id="demo-gestes">{{ d.gestes.title }}</h2>
+      <p>{{ d.gestes.text }}</p>
     </div>
-    <div class="demo-views">
-      {% for v in d.views %}
-      <article class="ba-card fade-up">
-        <h3 class="ba-card__client">{{ v.title }}</h3>
-        <p>{{ v.text }}</p>
-        <a class="ba-card__link" href="{{ v.url | relative_url }}">{{ v.link }}&nbsp;→</a>
+    <div class="gestes">
+      {% for x in d.gestes.items %}
+      <article class="geste fade-up">
+        <span class="geste__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{% case x.icon %}{% when "filtre" %}<path d="M4 4h16l-6.5 8v6l-3 2v-8z"/>{% when "cause" %}<circle cx="5" cy="12" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 12h3c3 0 3-7 7-7M10 12c3 0 3 7 7 7"/>{% when "simuler" %}<path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/>{% when "alerte" %}<path d="M12 3.5 2.5 20h19zM12 10v4M12 17h.01"/>{% when "acces" %}<circle cx="9" cy="8" r="4"/><path d="M2 21v-1a6 6 0 0 1 6-6h2M16 18.5a2 2 0 1 0 0-.1M18 18.5h4M21 18.5v2"/>{% else %}<path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0"/>{% endcase %}</svg></span>
+        <h3>{{ x.title }}</h3>
+        <p>{{ x.text }}</p>
+        {% if x.go %}<button type="button" class="ba-card__link" data-dash-go="{{ x.go }}" data-track="tableau-geste-{{ x.go }}">{{ x.label }}&nbsp;↑</button>{% else %}<a class="ba-card__link" href="{{ x.url | relative_url }}">{{ x.label }}&nbsp;→</a>{% endif %}
       </article>
       {% endfor %}
     </div>
+    <p class="gestes__more">{{ d.gestes.more }}</p>
   </div>
 </section>
 

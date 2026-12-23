@@ -1,30 +1,56 @@
 {% comment %}
   Tableau de bord à essayer. Usage : {% include components/demo-dash.html tab="finance" %}
-  tab : finance, rh ou chantier. Comportement et chiffres fictifs : assets/js/demo.js
+  tab : finance (synthèse), marge (comprendre), treso (prévoir), rh (équipe) ou chantier.
+  Comportement et chiffres fictifs : assets/js/demo.js. Style : assets/css/demo.css.
 {% endcomment %}
-<div class="dash" data-dash data-tab="{{ include.tab | default: 'finance' }}">
-  <div class="dash__bar">
-    <p class="dash__name">Votre entreprise</p>
-    <span class="dash__tag">Chiffres fictifs</span>
-  </div>
-  <div class="dash__tabs" role="tablist" aria-label="Choisir une vue">
-    <button type="button" role="tab" id="dash-t-finance" aria-controls="dash-panel" data-dash-tab="finance">Direction</button>
-    <button type="button" role="tab" id="dash-t-rh" aria-controls="dash-panel" data-dash-tab="rh">Équipe</button>
-    <button type="button" role="tab" id="dash-t-chantier" aria-controls="dash-panel" data-dash-tab="chantier">Chantiers</button>
-  </div>
-  <div class="dash__body" id="dash-panel" role="tabpanel" aria-labelledby="dash-t-{{ include.tab | default: 'finance' }}">
-    <div class="dash__filters">
-      <fieldset data-dash-when><legend>Période</legend>
-        <button type="button" data-period="all">Année</button><button type="button" data-period="0" aria-label="1er trimestre">T1</button><button type="button" data-period="1" aria-label="2e trimestre">T2</button><button type="button" data-period="2" aria-label="3e trimestre">T3</button><button type="button" data-period="3" aria-label="4e trimestre">T4</button>
-      </fieldset>
-      <fieldset><legend>Agence</legend>
-        <button type="button" data-site="all">Toutes</button><button type="button" data-site="nord">Nord</button><button type="button" data-site="sud">Sud</button>
-      </fieldset>
+{% assign dd_tab = include.tab | default: 'finance' %}
+<link rel="stylesheet" href="{{ '/assets/css/demo.min.css' | relative_url }}?v={{ site.data.assets.demo_css }}">
+<div class="dash" data-dash data-tab="{{ dd_tab }}" data-theme="light">
+  <div class="dash__top">
+    <p class="dash__name"><span aria-hidden="true">VE</span>Votre entreprise <small>Chiffres fictifs</small> <em class="dash__maj">Mis à jour ce matin, 7&nbsp;h</em></p>
+    <div class="dash__tools">
+      <label class="dash__role"><span>Vu par</span>
+        <select data-dash-role aria-label="Vu par"><option value="all">Le dirigeant</option><option value="nord">Le responsable Nord</option><option value="sud">Le responsable Sud</option></select>
+      </label>
+      <button type="button" data-dash-theme aria-pressed="false" aria-label="Affichage sombre" title="Affichage sombre"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      <button type="button" data-dash-full aria-pressed="false" aria-label="Plein écran" title="Plein écran"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/></svg></button>
     </div>
-    <div class="dash__kpis" data-dash-kpis></div>
-    <div class="dash__say" data-dash-say aria-live="polite"></div>
-    <div class="dash__charts" data-dash-charts></div>
-    <details class="dash__table"><summary>Voir les chiffres en tableau</summary><div data-dash-table></div></details>
+  </div>
+  <div class="dash__ask" role="group" aria-label="Poser une question au tableau">
+    <p>Posez une question</p>
+    <div>
+      <button type="button" data-question="marge" data-track="tableau-question-marge">Pourquoi ma marge ne monte pas&nbsp;?</button>
+      <button type="button" data-question="embauche" data-track="tableau-question-embauche">Puis-je embaucher&nbsp;?</button>
+      <button type="button" data-question="chantier" data-track="tableau-question-chantier">Quel chantier dérape&nbsp;?</button>
+      <button type="button" data-question="equipe" data-track="tableau-question-equipe">Mon équipe est-elle trop courte&nbsp;?</button>
+    </div>
+  </div>
+  <div class="dash__main">
+    <div class="dash__nav" role="tablist" aria-label="Choisir une page du tableau">
+      <button type="button" role="tab" id="dash-t-finance" aria-controls="dash-panel" data-dash-tab="finance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M8 17v-5M13 17V8M18 17v-7"/></svg>Synthèse</button>
+      <button type="button" role="tab" id="dash-t-marge" aria-controls="dash-panel" data-dash-tab="marge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 12h3c3 0 3-7 7-7M10 12c3 0 3 7 7 7"/></svg>Comprendre</button>
+      <button type="button" role="tab" id="dash-t-treso" aria-controls="dash-panel" data-dash-tab="treso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg>Prévoir</button>
+      <button type="button" role="tab" id="dash-t-rh" aria-controls="dash-panel" data-dash-tab="rh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg>Équipe</button>
+      <button type="button" role="tab" id="dash-t-chantier" aria-controls="dash-panel" data-dash-tab="chantier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M10 21v-6h4v6"/></svg>Chantiers</button>
+    </div>
+    <div class="dash__page" id="dash-panel" role="tabpanel" aria-labelledby="dash-t-{{ dd_tab }}">
+      <div class="dash__head">
+        <p class="dash__title" data-dash-title></p>
+        <p class="dash__sub" data-dash-sub></p>
+      </div>
+      <div class="dash__filters">
+        <fieldset data-dash-when><legend>Période</legend>
+          <button type="button" data-period="all">Année</button><button type="button" data-period="0" aria-label="T1, premier trimestre">T1</button><button type="button" data-period="1" aria-label="T2, deuxième trimestre">T2</button><button type="button" data-period="2" aria-label="T3, troisième trimestre">T3</button><button type="button" data-period="3" aria-label="T4, quatrième trimestre">T4</button>
+        </fieldset>
+        <fieldset><legend>Agence</legend>
+          <button type="button" data-site="all">Toutes</button><button type="button" data-site="nord">Nord</button><button type="button" data-site="sud">Sud</button>
+        </fieldset>
+        <div class="dash__chips" data-dash-chips></div>
+      </div>
+      <div class="dash__say" data-dash-say aria-live="polite"></div>
+      <div class="dash__view" data-dash-view></div>
+      <details class="dash__table"><summary>Voir les chiffres en tableau</summary><div data-dash-table tabindex="0" role="region" aria-label="Chiffres en tableau"></div></details>
+    </div>
   </div>
   <noscript><img src="{{ '/assets/img/pilotage/tableau-de-bord-synthese.webp' | relative_url }}" alt="Exemple de tableau de bord avec des chiffres fictifs" width="1600" height="900"></noscript>
 </div>

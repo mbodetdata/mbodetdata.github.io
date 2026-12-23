@@ -1,26 +1,55 @@
 {
-  "subtitle": "Cliquez sur un mois, changez d'agence. Tout se met à jour, et une phrase vous dit ce qui mérite une décision. Rien à installer.",
-  "note": "Exemple fait pour le site, avec une entreprise et des chiffres fictifs. Pour mes clients, je construis ces tableaux dans Power BI, sur leurs propres données.",
-  "views": [
-    {
-      "title": "Direction",
-      "text": "Vais-je manquer d'argent, et quand ? Les ventes, la marge, la banque et les factures en retard.",
-      "url": "/direction-financiere/",
-      "link": "Les huit chiffres d'un DAF"
-    },
-    {
-      "title": "Équipe",
-      "text": "Mon équipe est-elle trop courte ? L'effectif, les absences et les heures supplémentaires.",
-      "url": "/ressources-humaines/",
-      "link": "Les chiffres utiles en RH"
-    },
-    {
-      "title": "Chantiers",
-      "text": "Lequel est en train de me coûter de l'argent ? La marge prévue face à la marge estimée.",
-      "url": "/blog/tableau-de-bord-et-pilotage-temps-reel/",
-      "link": "Suivre son activité en direct"
-    }
-  ],
+  "subtitle": "Posez une question, cliquez sur la carte, bougez un curseur. Tout se recalcule, et une phrase vous dit ce qui mérite une décision. Rien à installer.",
+  "note": "Exemple fait pour le site, avec une entreprise et des chiffres fictifs. Pour mes clients, je construis ces tableaux dans Power BI, sur leurs propres données. Fond de carte : IGN.",
+  "gestes": {
+    "title": "Ce qu'un bon tableau change pour vous",
+    "text": "Six gestes simples. Les cinq premiers s'essaient dans l'exemple ci-dessus.",
+    "items": [
+      {
+        "icon": "filtre",
+        "title": "Un clic filtre toute la page",
+        "text": "Vous touchez un mois ou un département. Les ventes, la marge et les clients suivent.",
+        "go": "gironde",
+        "label": "Ne voir que la Gironde"
+      },
+      {
+        "icon": "cause",
+        "title": "Vous remontez à la cause",
+        "text": "Le total semble stable. Trois clics plus loin, vous savez où l'argent se perd.",
+        "go": "marge",
+        "label": "Trouver la cause"
+      },
+      {
+        "icon": "simuler",
+        "title": "Vous testez avant de décider",
+        "text": "Embaucher, acheter, augmenter ses prix : vous voyez l'effet en banque avant de signer.",
+        "go": "embauche",
+        "label": "Simuler une embauche"
+      },
+      {
+        "icon": "alerte",
+        "title": "Le problème saute aux yeux",
+        "text": "Un chantier s'écarte de la ligne pendant qu'il est encore temps d'agir.",
+        "go": "chantier",
+        "label": "Voir le chantier qui dérape"
+      },
+      {
+        "icon": "acces",
+        "title": "Chacun voit ce qui le concerne",
+        "text": "Le responsable du Sud ouvre le même tableau, et n'y trouve que son agence.",
+        "go": "sud",
+        "label": "Regarder à sa place"
+      },
+      {
+        "icon": "message",
+        "title": "Le tableau vous prévient",
+        "text": "Un chiffre passe sous votre seuil : vous recevez un message, même sans ouvrir le tableau.",
+        "url": "/blog/tableau-de-bord-et-pilotage-temps-reel/",
+        "label": "Suivre son activité en direct"
+      }
+    ],
+    "more": "À lire aussi : <a href=\"/direction-financiere/\">les huit chiffres d'un DAF</a> et <a href=\"/ressources-humaines/\">les chiffres utiles en RH</a>."
+  },
   "how": [
     {
       "title": "Je lis vos logiciels",
@@ -38,7 +67,7 @@
   "faq": [
     {
       "q": "Est-ce un vrai tableau Power BI ?",
-      "a": "Non. C'est une version légère, écrite pour s'ouvrir tout de suite dans votre navigateur. Le principe est le même que dans Power BI : on clique, et toute la page se filtre."
+      "a": "Non. C'est une version légère, écrite pour s'ouvrir tout de suite dans votre navigateur. Tout ce que vous y essayez existe dans Power BI : les filtres, la carte, la recherche de la cause, la simulation et l'accès par personne."
     },
     {
       "q": "Peut-on faire la même chose dans Excel ?",

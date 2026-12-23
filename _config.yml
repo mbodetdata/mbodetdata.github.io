@@ -94,6 +94,7 @@ exclude:
   - assets/css/main.css
   - assets/js/main.js
   - assets/js/demo.js
+  - assets/css/demo.css
 
 # Defaults
 defaults:

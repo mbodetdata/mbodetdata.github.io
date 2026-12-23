@@ -2,11 +2,12 @@
   Avis Google en direct, réglés dans _data/global.json (google_reviews).
   Le bloc reste masqué tant que les avis ne sont pas reçus (main.js, « Avis Google »).
   keep_link=true : affiche « Laisser un avis » même quand le bloc est masqué.
+  max=2 : nombre d'avis affichés (accueil). Sans max : tous.
   Mode d'emploi : scripts/avis-google-n8n.md
 {%- endcomment -%}
 {%- assign gr = site.data.global.google_reviews -%}
 {%- if gr.endpoint != "" and gr.endpoint -%}
-<div class="gr" data-google-reviews="{{ gr.endpoint }}" hidden>
+<div class="gr" data-google-reviews="{{ gr.endpoint }}"{% if include.max %} data-gr-max="{{ include.max }}"{% endif %} hidden>
   <div class="gr-head">
     <h2 class="gr-title">Avis Google</h2>
     <p class="gr-summary" data-gr-summary></p>

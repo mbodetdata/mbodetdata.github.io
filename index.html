@@ -117,10 +117,12 @@ seo_title: "Automatisation et tableaux de bord pour PME à Agen | BM Data"
         <p class="home-about__slogan">{{ h.hero.slogan | join: " " }}</p>
         <a class="ba-card__link" href="{{ h.about.link_url | relative_url }}">{{ h.about.link_label }}&nbsp;→</a>
       </div>
-      {% include components/testimonial-card.html testimonial=t extrait=t.home_excerpt %}
+      {% comment %} Les avis Google en direct. La carte écrite à la main ne reste que s'ils ne répondent pas. {% endcomment %}
+      <div class="home-about__proof" data-gr-proof>
+        {% include components/google-reviews.html max=2 %}
+        {% include components/testimonial-card.html testimonial=t extrait=t.home_excerpt %}
+      </div>
     </div>
-
-    {% include components/google-reviews.html %}
 
     <p class="home-more"><a href="{{ h.testimonial_featured.link_url | relative_url }}" class="btn btn-outline">{{ h.testimonial_featured.link_label }}</a></p>
   </div>

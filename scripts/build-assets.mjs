@@ -25,6 +25,7 @@ for (const [key, src, dest] of [
   ['css', 'assets/css/main.css', 'assets/css/main.min.css'],
   ['js', 'assets/js/main.js', 'assets/js/main.min.js'],
   ['demo', 'assets/js/demo.js', 'assets/js/demo.min.js'],
+  ['demo_css', 'assets/css/demo.css', 'assets/css/demo.min.css'],
 ]) {
   const res = buildSync({
     entryPoints: [join(root, src)],

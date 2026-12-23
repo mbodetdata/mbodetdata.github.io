@@ -2028,7 +2028,7 @@ window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault()
       sum.appendChild(el('span', 'gr-total', data.total + ' avis sur Google'));
     }
     var list = box.querySelector('[data-gr-list]');
-    reviews.forEach(function (r) {
+    reviews.slice(0, Number(box.dataset.grMax) || reviews.length).forEach(function (r) {
       var li = el('li', 'gr-card');
       var head = el('div', 'gr-card__head');
       if (safeUrl(r.photo)) {
@@ -2045,7 +2045,17 @@ window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault()
       head.appendChild(who);
       li.appendChild(head);
       if (r.rating) li.appendChild(stars(r.rating));
-      li.appendChild(el('p', 'gr-card__text', r.text));
+      var text = el('p', 'gr-card__text', r.text);
+      li.appendChild(text);
+      /* Sur l'accueil, un avis long s'ouvre d'un clic */
+      if (box.dataset.grMax && r.text.length > 230) {
+        text.classList.add('gr-card__text--court');
+        var more = el('button', 'gr-card__more', "Lire tout l'avis");
+        more.type = 'button';
+        more.setAttribute('aria-label', "Lire tout l'avis de " + r.author);
+        more.addEventListener('click', function () { text.classList.remove('gr-card__text--court'); more.remove(); });
+        li.appendChild(more);
+      }
       list.appendChild(li);
     });
     if (reviews.length === 1) box.classList.add('gr--single');
@@ -2055,7 +2065,10 @@ window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault()
     var live = reviews.map(function (r) { return plain(r.text); });
     document.querySelectorAll('[data-google-copy]').forEach(function (card) {
       var quote = card.querySelector('.testimonial-quote');
-      if (quote && live.indexOf(plain(quote.textContent)) !== -1) card.hidden = true;
+      if (!quote) return;
+      /* La citation peut être raccourcie : chaque morceau, entre les « […] », doit se trouver dans le même avis */
+      var parts = quote.textContent.split('[…]').map(plain).filter(Boolean);
+      if (card.closest('[data-gr-proof]') || live.some(function (t) { return parts.every(function (p) { return t.indexOf(p) !== -1; }); })) card.hidden = true;
     });
 
     var alone = document.querySelector('[data-gr-alone]');
