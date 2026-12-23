@@ -67,6 +67,7 @@
   "footer_legal": [
     { "label": "Mentions légales",             "url": "/mentions-legales/" },
     { "label": "Politique de confidentialité", "url": "/politique-de-confidentialite/" },
+    { "label": "Se désinscrire des emails",    "url": "/desabonnement/" },
     { "label": "Plan du site",                 "url": "/plan-du-site/" }
   ]
 }

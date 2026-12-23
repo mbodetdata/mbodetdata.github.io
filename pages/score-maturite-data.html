@@ -204,7 +204,12 @@ window.QUIZ_DATA = { axes: [
               </div>
               <label class="quiz-consent">
                 <input type="checkbox" id="quiz-consent" name="consent" required aria-required="true">
-                <span>J'accepte que BM Data utilise mes coordonnées pour m'envoyer mon résultat et me recontacter. <a href="{{ '/politique-de-confidentialite/' | relative_url }}" target="_blank">Politique de confidentialité</a>.</span>
+                <span>J'accepte que BM Data utilise mes coordonnées pour m'envoyer mon résultat et me recontacter à ce sujet. <a href="{{ '/politique-de-confidentialite/' | relative_url }}" target="_blank">Politique de confidentialité</a>.</span>
+              </label>
+              <!-- Accord séparé et facultatif : sans lui, la personne ne reçoit que son résultat. Le texte coché est enregistré avec la date (preuve de l'accord). -->
+              <label class="quiz-consent quiz-consent--plus">
+                <input type="checkbox" id="quiz-conseils" name="conseils">
+                <span><span id="quiz-conseils-texte">Je veux aussi recevoir des conseils de BM Data par email, de temps en temps, pour gagner du temps avec mes fichiers et mes logiciels.</span> <em>Facultatif, désinscription en un clic.</em></span>
               </label>
               <button type="submit" class="btn-quiz-submit" id="quiz-submit">Recevoir mon résultat</button>
             </form>

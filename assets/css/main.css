@@ -4630,6 +4630,9 @@ p { line-height: 1.75; color: var(--color-gray-600); }
   accent-color: var(--color-gold);
 }
 .quiz-consent a { color: var(--color-green-dark); text-decoration: underline; }
+.quiz-consent:has(+ .quiz-consent) { margin-bottom: .8rem; }
+.quiz-consent--plus { margin-top: 0; }
+.quiz-consent em { font-style: normal; color: var(--color-gray-600); font-weight: 600; }
 .btn-quiz-submit {
   display: inline-flex; align-items: center; gap: .5rem;
   background: var(--color-gold);
@@ -6365,3 +6368,12 @@ html:not(.js) button[data-dash-go] { display: none; }
     transition-delay: 0s !important;
   }
 }
+
+/* ═══ DÉSINSCRIPTION DES EMAILS (/desabonnement/) ═══ */
+.stop [hidden] { display: none; }
+.stop form, .stop__ok { max-width: 480px; margin-bottom: var(--space-8); }
+.stop__ok { padding: 1.2rem 1.4rem; border: 1px solid rgba(43,212,143,.45); border-radius: var(--radius-lg); background: rgba(43,212,143,.08); outline: none; }
+.stop .stop__ok p { margin-bottom: 0; color: var(--color-navy); }
+.stop .stop__ok p + p { margin-top: .5rem; }
+.stop .stop__plus { font-size: .9rem; }
+@media (max-width: 640px) { .stop .btn { width: 100%; justify-content: center; } }

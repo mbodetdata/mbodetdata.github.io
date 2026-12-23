@@ -1874,6 +1874,7 @@ window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault()
       var lastEl    = quizForm.querySelector('[name="lastname"]');
       var emailEl   = quizForm.querySelector('[name="email"]');
       var consentEl = quizForm.querySelector('[name="consent"]');
+      var conseilsEl = quizForm.querySelector('[name="conseils"]');
       var emailVal  = emailEl.value.trim();
 
       var problems = [
@@ -1920,6 +1921,9 @@ window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault()
           return { name: AXES_LABELS[i], score: s, max: 100, level: getAxisLevel(s).label };
         }),
         recommendations: priorities(scores.axeScores).map(function (p) { return p.name + ' : ' + p.advice.tip; }),
+        /* Accord facultatif pour les conseils par email, avec le texte exact qui a été coché */
+        conseils:       !!(conseilsEl && conseilsEl.checked),
+        conseils_texte: conseilsEl && conseilsEl.checked ? document.getElementById('quiz-conseils-texte').textContent.trim() : '',
         submitted_at: new Date().toISOString(),
         source:       window.location.href,
         antispam:     antispamSignals()

@@ -1,0 +1,112 @@
+---
+layout: page
+title: "Ne plus recevoir d'emails"
+description: "Arrêtez en un clic de recevoir les emails de BM Data."
+permalink: /desabonnement/
+robots: "noindex, nofollow"
+sitemap: false
+body_class: "page-legal page-stop"
+---
+{% comment %}
+  Désinscription des emails. Deux arrivées possibles :
+   - depuis un email : /desabonnement/?j=<jeton>, il ne reste qu'un bouton à cliquer ;
+   - depuis le pied de page : la personne tape son adresse.
+  Le clic est demandé exprès : certaines messageries ouvrent seules les liens reçus,
+  et désinscriraient les gens sans leur accord.
+  Flux n8n : « Site : désinscription des emails ».
+{% endcomment %}
+{% assign g = site.data.global %}
+
+<section class="page-hero" style="padding-bottom:3rem;" aria-labelledby="stop-title">
+  <div class="container">
+    <h1 id="stop-title" style="font-size:var(--text-3xl);">Ne plus recevoir d'emails</h1>
+    <p>Un clic suffit. Aucune raison à donner.</p>
+  </div>
+</section>
+
+<div class="legal-content stop">
+  <form id="stop-form" novalidate aria-label="Ne plus recevoir d'emails de BM Data">
+    <div class="pf-error" id="stop-error" role="alert"></div>
+    <p id="stop-lien" hidden>Vous venez d'un email de BM Data. Cliquez sur le bouton, et je ne vous en enverrai plus.</p>
+    <div class="pf-group" id="stop-champ">
+      <label class="pf-label" for="stop-email">Votre adresse email</label>
+      <input type="email" id="stop-email" name="email" class="pf-input" placeholder="jean@exemple.fr" autocomplete="email" required>
+    </div>
+    <!-- Piège à robots : un humain ne voit pas ce champ et ne le remplit jamais. -->
+    <div class="pf-hp" aria-hidden="true">
+      <label for="stop-website">Ne pas remplir ce champ</label>
+      <input type="text" id="stop-website" name="website" tabindex="-1" autocomplete="off">
+    </div>
+    <button type="submit" class="btn btn-gold btn-lg" id="stop-envoi">Ne plus recevoir d'emails</button>
+    <noscript><p>Sans JavaScript, écrivez simplement «&nbsp;stop&nbsp;» à <a href="mailto:{{ g.contact.email }}?subject=Stop">{{ g.contact.email }}</a>.</p></noscript>
+  </form>
+
+  <div class="stop__ok" id="stop-ok" role="status" tabindex="-1" hidden>
+    <p><strong>C'est fait.</strong> <span id="stop-ok-texte">Vous ne recevrez plus d'emails de BM Data.</span></p>
+    <p>Si vous m'écrivez ou si vous demandez un nouveau diagnostic, je vous répondrai, et rien de plus.</p>
+  </div>
+
+  <p class="stop__plus">Vous voulez aussi que j'efface vos données&nbsp;? Écrivez-moi à <a href="mailto:{{ g.contact.email }}?subject=Effacer%20mes%20donn%C3%A9es">{{ g.contact.email }}</a>. Le détail est dans la <a href="{{ '/politique-de-confidentialite/' | relative_url }}">politique de confidentialité</a>.</p>
+  <p class="stop__plus">Responsable&nbsp;: BM Data, Martial Bodet, Agen.</p>
+</div>
+
+<script>
+(function () {
+  var webhook = 'https://n8n.bmdata.fr/webhook/desinscription';
+  var form = document.getElementById('stop-form');
+  var champ = document.getElementById('stop-champ');
+  var email = document.getElementById('stop-email');
+  var lien = document.getElementById('stop-lien');
+  var bouton = document.getElementById('stop-envoi');
+  var erreur = document.getElementById('stop-error');
+  var jeton = new URLSearchParams(location.search).get('j') || '';
+  if (!/^[0-9a-f-]{36}$/i.test(jeton)) jeton = '';
+
+  function parLien(oui) { lien.hidden = !oui; champ.hidden = oui; }
+  function dire(html) { erreur.innerHTML = html; erreur.style.display = html ? 'block' : 'none'; }
+  if (jeton) parLien(true);
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    dire('');
+    var adresse = email.value.trim();
+    if (!jeton && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(adresse)) {
+      dire('Indiquez l\'adresse email qui reçoit mes messages.');
+      email.setAttribute('aria-invalid', 'true');
+      email.focus();
+      return;
+    }
+    email.removeAttribute('aria-invalid');
+    bouton.disabled = true;
+    bouton.textContent = 'Un instant…';
+    fetch(webhook, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ jeton: jeton, email: jeton ? '' : adresse, website: form.elements.website.value })
+    }).then(function (r) { return r.json(); }).then(function (r) {
+      bouton.disabled = false;
+      bouton.textContent = 'Ne plus recevoir d\'emails';
+      if (r && r.ok) {
+        if (!jeton) document.getElementById('stop-ok-texte').textContent = 'L\'adresse ' + adresse + ' ne recevra plus d\'emails de BM Data.';
+        form.hidden = true;
+        var ok = document.getElementById('stop-ok');
+        ok.hidden = false;
+        ok.focus();
+        return;
+      }
+      if (jeton && r && r.motif === 'inconnu') {
+        jeton = '';
+        parLien(false);
+        dire('Ce lien n\'est plus reconnu. Tapez votre adresse email, le résultat est le même.');
+        email.focus();
+        return;
+      }
+      throw new Error('refus');
+    }).catch(function () {
+      bouton.disabled = false;
+      bouton.textContent = 'Ne plus recevoir d\'emails';
+      dire('Le service ne répond pas. Écrivez simplement «&nbsp;stop&nbsp;» à <a href="mailto:{{ g.contact.email }}?subject=Stop">{{ g.contact.email }}</a>, je m\'en occupe.');
+    });
+  });
+})();
+</script>
