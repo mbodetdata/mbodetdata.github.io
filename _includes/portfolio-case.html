@@ -14,7 +14,7 @@
 <section class="pc-notfound">
   <div class="container">
     <p class="pc-notfound__msg">Projet introuvable.</p>
-    <a href="{{ '/realisations/' | relative_url }}" class="btn btn-primary">← Retour aux réalisations</a>
+    <a href="{{ '/realisations/' | relative_url }}" class="btn btn-outline">← Retour aux réalisations</a>
   </div>
 </section>
 
@@ -119,16 +119,7 @@
         {% if p.flow %}
         <section class="pc-flow" aria-labelledby="flow-title">
           <h2 id="flow-title" class="pc-flow__title">{{ p.flow.title }}</h2>
-          <div class="pc-flow__cols">
-            <div class="pc-flow__col">
-              <h3>{{ p.flow.before_title }}</h3>
-              <ol>{% for s in p.flow.before %}<li><span>{{ s.who }}</span>{{ s.what }}</li>{% endfor %}</ol>
-            </div>
-            <div class="pc-flow__col pc-flow__col--after">
-              <h3>{{ p.flow.after_title }}</h3>
-              <ol>{% for s in p.flow.after %}<li><span>{{ s.who }}</span>{{ s.what }}</li>{% endfor %}</ol>
-            </div>
-          </div>
+          {% include components/avant-apres.html flow=p.flow dark=true %}
         </section>
         {% endif %}
 
@@ -365,13 +356,12 @@
         <div class="pc-card pc-card--cta">
           <div class="pc-card__cta-glow" aria-hidden="true"></div>
           <p class="pc-card__cta-eyebrow">Besoin similaire ?</p>
-          <p class="pc-card__cta-text">Dites-moi en deux phrases ce que vous voudriez changer. Je vous réponds sous 24&nbsp;h ouvrées.</p>
-          <a href="{{ '/contact/' | relative_url }}{% if p.service %}?service={{ p.service }}{% endif %}" class="btn btn-primary btn-sm pc-card__cta-btn" data-track="cta-cas-client">
-            Réserver un échange gratuit
-            <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          <p class="pc-card__cta-text">30 minutes pour en parler, en visio ou par téléphone. Gratuit, sans engagement.</p>
+          <a href="{{ '/contact/' | relative_url }}{% if p.service %}?service={{ p.service }}{% endif %}#agenda" class="btn btn-gold btn-sm pc-card__cta-btn" data-track="cta-cas-client">
+            {% include icons/agenda.html %}{{ g.booking.label }}
           </a>
-          <a href="{{ '/contact/?audit=1' | relative_url }}" class="pc-card__audit-link">
-            Demander un audit gratuit
+          <a href="{{ '/contact/' | relative_url }}{% if p.service %}?service={{ p.service }}{% endif %}#formulaire" class="pc-card__audit-link" data-track="cta-contact">
+            Ou écrivez-moi
           </a>
         </div>
 
@@ -387,18 +377,5 @@
   </div><!-- /.container -->
 </div><!-- /.pc-layout -->
 
-
-<!-- ═══════════════════════════════════════════════════
-     CTA BANNIÈRE
-═══════════════════════════════════════════════════ -->
-{% assign rc = site.data.realisations.cta %}
-{% include components/cta-section.html
-  title=rc.title
-  subtitle=rc.subtitle
-  cta_primary_label=rc.primary.label
-  cta_primary_url=rc.primary.url
-  cta_secondary_label=rc.secondary.label
-  cta_secondary_url=rc.secondary.url
-%}
 
 {% endif %}

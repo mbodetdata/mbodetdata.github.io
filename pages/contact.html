@@ -9,46 +9,6 @@ body_class: "page-contact"
 {% assign d = site.data.contact %}
 {% assign g = site.data.global %}
 
-
-
-<!-- ═══════════════════════ BOOKING MODAL ═══════════════════════ -->
-<div class="bmodal-overlay" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bmodalTitle">
-  <div class="bmodal-backdrop" id="bmodalBackdrop"></div>
-  <div class="bmodal">
-    <div class="bmodal-header">
-      <div class="bmodal-title">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-          <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
-          <line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/>
-          <line x1="3" y1="10" x2="21" y2="10"/>
-        </svg>
-        <div>
-          <div class="bmodal-title-text" id="bmodalTitle">Réserver un créneau</div>
-          <div class="bmodal-title-sub">Agenda en ligne · 30 min · Gratuit &amp; sans engagement</div>
-        </div>
-      </div>
-      <button class="bmodal-close" id="bmodalClose" type="button" aria-label="Fermer">
-        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
-        </svg>
-      </button>
-    </div>
-    <div class="bmodal-body">
-      <div class="bmodal-loader" id="bmodalLoader">
-        <div class="loader-spin"></div>
-        <span class="loader-spin-label">Chargement de l'agenda…</span>
-      </div>
-      <iframe
-        id="bookingIframe"
-        src=""
-        data-src="https://outlook.office.com/book/meeting@bmdata.fr/?ismsaljsauthenabled"
-        scrolling="yes"
-        title="Réserver un créneau avec Martial Bodet"
-      ></iframe>
-    </div>
-  </div>
-</div>
-
 <!-- ═══════════════════════ HERO ═══════════════════════ -->
 <section class="contact-hero" aria-labelledby="contact-h1">
   <canvas class="hero-particles" aria-hidden="true"></canvas>
@@ -70,23 +30,6 @@ body_class: "page-contact"
       </div>
       <div class="page-hero__right">
         <p class="ch-subtitle">{{ d.hero.subtitle }}</p>
-        <div class="ch-ctas">
-          <a href="#contact-form-section" class="btn-cta-dark open-form" data-track="cta-contact">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-              <polyline points="22,6 12,13 2,6"/>
-            </svg>
-            Envoyer un message
-          </a>
-          <button class="btn-cta-outline open-booking" type="button" data-track="click-calendly">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
-              <line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/>
-              <line x1="3" y1="10" x2="21" y2="10"/>
-            </svg>
-            Réserver un créneau
-          </button>
-        </div>
       </div>
     </div>
   </div>
@@ -97,11 +40,11 @@ body_class: "page-contact"
   <div class="container">
 
     <!-- Formulaire et agenda, visibles ensemble -->
-    <div class="contact-duo">
-      <div class="action-card fade-up" id="formulaire">
+    <div class="contact-duo" id="contact-duo">
+      <div class="action-card" id="formulaire">
         <div class="action-card__body">
           <h2 class="action-card__title">Écrivez-moi</h2>
-          <p class="action-card__sub">Quatre champs, une réponse sous 24 h ouvrées.</p>
+          <p class="action-card__sub">Je vous réponds sous 24&nbsp;h ouvrées.</p>
         <div class="pf-error" id="pf-error" role="alert"></div>
         <div class="pf-success" id="pf-success" aria-live="polite">
           <div class="pf-success-icon" aria-hidden="true">
@@ -111,8 +54,21 @@ body_class: "page-contact"
           </div>
           <div class="pf-success__title">Message envoyé !</div>
           <p id="pf-success-text">{{ d.form.success_message }}</p>
+          <div class="pf-next">
+            <p class="pf-next__title">Vous voulez aller plus vite&nbsp;?</p>
+            <p>Choisissez dès maintenant votre créneau de 30 minutes.</p>
+            <a href="#agenda" class="btn btn-gold btn-lg">{% include icons/agenda.html %}Choisir un créneau</a>
+          </div>
         </div>
         <form id="contact-form" action="https://n8n.bmdata.fr/webhook/formulaire-contact" method="POST" novalidate aria-label="Formulaire de contact BM Data">
+          <!-- Phrases à cliquer : elles choisissent le sujet (champ caché) et la question posée sous le message -->
+          <div class="pf-group pf-topics" role="group" aria-labelledby="pf-topics-label">
+            <p class="pf-label" id="pf-topics-label">{{ d.topics.title }} <span class="pf-opt">facultatif</span></p>
+            <div class="pf-topics__list" id="pf-topics">
+              {% for t in d.topics.items %}<button type="button" class="pf-topic" data-service="{{ t.service }}" data-hint="{{ t.hint }}" aria-pressed="false">{{ t.label }}</button>
+              {% endfor %}
+            </div>
+          </div>
           <div class="pf-row">
             <div>
               <label class="pf-label" for="firstname">Prénom <span class="req" aria-label="obligatoire">*</span></label>
@@ -129,9 +85,10 @@ body_class: "page-contact"
           </div>
           <div class="pf-group">
             <label class="pf-label" for="message">Votre demande <span class="pf-opt">facultatif</span></label>
-            <textarea id="message" name="message" class="pf-textarea" placeholder="Qu'est-ce qui vous prend trop de temps aujourd'hui ? Laissez votre numéro si vous préférez être rappelé."></textarea>
+            <textarea id="message" name="message" class="pf-textarea" aria-describedby="message-hint" placeholder="{{ d.form.placeholder }}"></textarea>
+            <p class="pf-hint" id="message-hint" aria-live="polite">{{ d.topics.default_hint }}</p>
           </div>
-          <!-- Sujet : rempli par main.js quand le visiteur vient d'une page de prestation (?service=, ?audit=1) -->
+          <!-- Sujet : rempli par main.js, depuis la phrase cliquée ou la page d'où vient le visiteur (?service=, ?audit=1) -->
           <input type="hidden" id="service" name="service" value="">
           <!-- Piège à robots : un humain ne voit pas ce champ et ne le remplit jamais. -->
           <div class="pf-hp" aria-hidden="true">
@@ -150,33 +107,44 @@ body_class: "page-contact"
         </div>
       </div>
 
-      <aside class="booking-card fade-up" aria-labelledby="booking-title">
-        <div class="booking-card__head">
-          <img src="{{ '/assets/img/Photo_profil-192.webp' | relative_url }}" alt="" width="64" height="64" loading="lazy" decoding="async">
-          <div>
-            <h2 class="booking-card__title" id="booking-title">Ou réservez un créneau</h2>
-            <p class="booking-card__who">avec Martial, directement</p>
+      <div class="contact-side">
+        <!-- Sans JavaScript, le bouton ouvre l'agenda Microsoft dans un nouvel onglet -->
+        <aside class="booking-card" id="agenda" aria-labelledby="booking-title">
+          <div class="booking-card__head">
+            <img src="{{ '/assets/img/Photo_profil-192.webp' | relative_url }}" alt="" width="64" height="64" loading="lazy" decoding="async">
+            <div>
+              <h2 class="booking-card__title" id="booking-title">Ou réservez un créneau</h2>
+              <p class="booking-card__who">avec Martial, directement</p>
+            </div>
           </div>
-        </div>
-        <p>Un échange de 30 minutes, en visio ou par téléphone. Vous me montrez ce qui vous prend du temps, je vous dis si ça peut s'automatiser.</p>
-        <button class="btn-book open-booking" type="button" data-track="click-calendly">
-          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
-            <line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/>
-            <line x1="3" y1="10" x2="21" y2="10"/>
-          </svg>
-          Ouvrir l'agenda
-        </button>
-        <ul class="booking-card__list">
-          <li>Gratuit et sans engagement</li>
-          <li>Sans jargon</li>
-          <li>Si une fonction de votre logiciel suffit, je vous le dis</li>
-        </ul>
-      </aside>
+          <p>Un échange de 30 minutes, en visio ou par téléphone. Vous me montrez ce qui vous prend du temps, je vous dis si ça peut s'automatiser.</p>
+          <a class="btn btn-gold btn-lg" href="{{ g.booking.url }}" target="_blank" rel="noopener" data-agenda>
+            {% include icons/agenda.html %}
+            Ouvrir l'agenda
+          </a>
+          <ul class="booking-card__list">
+            <li>Gratuit et sans engagement</li>
+            <li>Sans jargon</li>
+            <li>Si une fonction de votre logiciel suffit, je vous le dis</li>
+          </ul>
+        </aside>
+
+        {% include components/avis-client.html id=2 %}
+      </div>
+    </div>
+
+    <!-- Ce qui se passe ensuite -->
+    <div class="contact-next" role="group" aria-labelledby="contact-next-title">
+      <h2 class="contact-next__title" id="contact-next-title">{{ d.next.title }}</h2>
+      <ol class="contact-next__list">
+        {% for st in d.next.steps %}
+        <li><span class="contact-next__num" aria-hidden="true">{{ forloop.index }}</span><div><h3>{{ st.title }}</h3><p>{{ st.text }}</p></div></li>
+        {% endfor %}
+      </ol>
     </div>
 
     <!-- Contact cards -->
-    <div class="cc-cards fade-up" aria-label="Informations de contact">
+    <div class="cc-cards">
 
       <a href="mailto:contact@bmdata.fr" class="cc-card cc-card--email" data-track="click-email">
         <div class="cc-card__glow" aria-hidden="true"></div>
@@ -189,7 +157,7 @@ body_class: "page-contact"
         <div class="cc-card__body">
           <span class="cc-card__label">Email</span>
           <span class="cc-card__value">contact@bmdata.fr</span>
-          <span class="cc-card__hint">Réponse sous 24 h</span>
+          <span class="cc-card__hint">Réponse sous 24&nbsp;h ouvrées</span>
         </div>
         <svg class="cc-card__arrow" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
       </a>
@@ -204,7 +172,7 @@ body_class: "page-contact"
         <div class="cc-card__body">
           <span class="cc-card__label">Téléphone</span>
           <span class="cc-card__value">{{ g.contact.phone_display }}</span>
-          <span class="cc-card__hint">Lun – Ven, 9h – 18h</span>
+          <span class="cc-card__hint">{{ g.booking.hours }}</span>
         </div>
         <svg class="cc-card__arrow" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
       </a>
@@ -229,6 +197,3 @@ body_class: "page-contact"
 
   </div>
 </section>
-
-
-

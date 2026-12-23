@@ -119,6 +119,11 @@
           "what": "Voit l'état de chaque demande"
         }
       ]
+    },
+    "preuve": {
+      "avant": "Une feuille papier, recopiée",
+      "apres": "1 seule saisie",
+      "texte": "Le chantier saisit sur smartphone, photos comprises. Le bureau envoie les demandes en un clic."
     }
   },
   {
@@ -216,7 +221,12 @@
         "label": "UBA • Automatisation & pilotage financier"
       }
     ],
-    "service": "reporting"
+    "service": "reporting",
+    "preuve": {
+      "avant": "4 logiciels à ouvrir",
+      "apres": "1 seul écran",
+      "texte": "Factures, heures, affaires et banque, réunies chaque matin. Le résumé arrive le lundi à 7 h."
+    }
   },
   {
     "id": "active-square-resamania-zoho-crm",
@@ -290,7 +300,27 @@
       "Pour éviter les doublons entre deux sites, il faut une information unique par client. Ici, l'adresse email, obligatoire à l'inscription.",
       "Une mise à jour par jour suffit souvent. Le temps réel ne se justifie que si quelqu'un attend l'information dans l'heure."
     ],
-    "service": "interconnexion"
+    "service": "interconnexion",
+    "flow": {
+      "title": "Le trajet d'un nouveau client",
+      "before_title": "Avant",
+      "after_title": "Maintenant",
+      "before": [
+        { "who": "Les deux sites", "what": "Inscrivent leurs clients, chacun dans son logiciel" },
+        { "who": "À la main", "what": "Chaque nouveau client est recopié d'un outil à l'autre" }
+      ],
+      "after": [
+        { "who": "Les deux sites", "what": "Gardent chacun leur logiciel de réservation" },
+        { "who": "Tout seul", "what": "Les inscriptions sont récupérées chaque jour", "auto": true },
+        { "who": "Tout seul", "what": "Les doublons sont écartés grâce à l'adresse email", "auto": true },
+        { "who": "L'équipe", "what": "Retrouve tous les clients dans un seul fichier" }
+      ]
+    },
+    "preuve": {
+      "avant": "2 sites, 2 logiciels",
+      "apres": "1 fichier clients",
+      "texte": "Un client inscrit sur l'un des deux sites arrive tout seul dans le fichier commun."
+    }
   },
   {
     "id": "dashboardtv-operations",
@@ -360,7 +390,11 @@
       "Le plus gros du travail se fait avant l'écran : réunir les sources et leur faire parler le même langage.",
       "Mieux vaut un écran qui montre ce qui coince qu'un écran qui montre tout."
     ],
-    "service": "reporting"
+    "service": "reporting",
+    "preuve": {
+      "apres": "En temps réel",
+      "texte": "Les blocages se voient au moment où ils arrivent, sans rassembler les chiffres à la main."
+    }
   },
   {
     "id": "declic-serrurerie-cadulis-pennylane",
@@ -437,7 +471,28 @@
       "Gardez la validation : l'automatisation prépare un brouillon, elle n'envoie jamais une facture à votre place.",
       "Une facture prête plus tôt, c'est un règlement qui arrive plus tôt."
     ],
-    "service": "interconnexion"
+    "service": "interconnexion",
+    "flow": {
+      "title": "Le trajet d'une facture",
+      "before_title": "Avant",
+      "after_title": "Maintenant",
+      "before": [
+        { "who": "Dans Cadulis", "what": "L'intervention est planifiée" },
+        { "who": "À la main", "what": "Elle est recopiée dans Pennylane, avec un risque d'erreur" },
+        { "who": "Chaque jour", "what": "Une heure y passe" }
+      ],
+      "after": [
+        { "who": "Dans Cadulis", "what": "L'intervention est planifiée" },
+        { "who": "Tout seul", "what": "Le brouillon de facture se crée dans Pennylane, déjà rempli", "auto": true },
+        { "who": "Le dirigeant", "what": "Vérifie, puis valide" },
+        { "who": "Chaque jour", "what": "Quinze minutes de contrôle" }
+      ]
+    },
+    "preuve": {
+      "avant": "1 h par jour",
+      "apres": "15 min",
+      "texte": "Les interventions arrivent toutes seules dans la facturation. Il reste à vérifier."
+    }
   },
   {
     "id": "edi-tms-oneworld",
@@ -511,7 +566,11 @@
       "Un échange se teste avec de vrais fichiers, y compris ceux qui contiennent des erreurs.",
       "Le même principe vaut pour une PME qui reçoit ses commandes par fichier ou par email."
     ],
-    "service": "interconnexion"
+    "service": "interconnexion",
+    "preuve": {
+      "apres": "Sans ressaisie",
+      "texte": "Les logiciels des clients envoient leurs informations directement au logiciel de transport."
+    }
   },
   {
     "id": "edi-wms-izypro",
@@ -589,7 +648,11 @@
       "Un seul modèle d'échange pour tous les clients simplifie chaque nouvelle arrivée.",
       "Une bonne alerte dit ce qui a échoué et quoi faire, pas seulement « erreur »."
     ],
-    "service": "interconnexion"
+    "service": "interconnexion",
+    "preuve": {
+      "apres": "2 logiciels reliés",
+      "texte": "La gestion et l'entrepôt échangent sans ressaisie, sous surveillance continue."
+    }
   },
   {
     "id": "edi-wms-reflex",
@@ -663,7 +726,11 @@
       "Notez chaque incident et sa cause. C'est ce qui montre où agir en premier.",
       "Une automatisation s'entretient, comme une machine."
     ],
-    "service": "interconnexion"
+    "service": "interconnexion",
+    "preuve": {
+      "apres": "2 logiciels reliés",
+      "texte": "Les deux logiciels d'entrepôt échangent leurs informations, avec moins d'incidents."
+    }
   },
   {
     "id": "eiffage-migration-medicale",
@@ -732,7 +799,11 @@
       "Une migration se termine par un contrôle : on compare ce qui est arrivé avec ce qui est parti.",
       "Les données de santé, bancaires ou RH imposent de décider tôt qui a le droit de voir quoi."
     ],
-    "service": "migration"
+    "service": "migration",
+    "preuve": {
+      "apres": "Des données protégées",
+      "texte": "Des données médicales sensibles changées de base, avec une meilleure protection."
+    }
   },
   {
     "id": "fonroche-formation-power-bi",
@@ -814,7 +885,12 @@
       "Des demi-journées espacées laissent le temps d'essayer entre deux séances.",
       "Avant les graphiques, on apprend à préparer les données et à poser les règles de calcul."
     ],
-    "service": "formation"
+    "service": "formation",
+    "preuve": {
+      "avant": "Des rapports faits par d'autres",
+      "apres": "Une équipe autonome",
+      "texte": "En six demi-journées de formation, elle a appris à les corriger et à en créer."
+    }
   },
   {
     "id": "frele-loup-migration-prestashop",
@@ -880,7 +956,11 @@
       "Faites un essai complet avant le vrai départ. C'est lui qui révèle les surprises.",
       "Pensez aux adresses de vos pages : sans redirection, vous perdez vos positions dans Google."
     ],
-    "service": "migration"
+    "service": "migration",
+    "preuve": {
+      "apres": "Rien de perdu",
+      "texte": "Produits, clients et commandes repris dans la nouvelle boutique en ligne."
+    }
   },
   {
     "id": "media-participations-migration",
@@ -954,7 +1034,11 @@
       "Contrôlez à chaque étape, pas seulement à la fin. Une erreur trouvée tôt coûte beaucoup moins cher.",
       "Décidez de ce que vous ne reprenez pas. Tout garder n'est pas toujours utile."
     ],
-    "service": "migration"
+    "service": "migration",
+    "preuve": {
+      "apres": "Un historique conservé",
+      "texte": "Une application remplacée sans perdre des années de données."
+    }
   },
   {
     "id": "migration-talend-oss-talaxie",
@@ -1027,7 +1111,11 @@
       "Faites tourner l'ancien et le nouveau côte à côte, puis comparez les résultats avant de couper.",
       "Une étude courte évite de découvrir les incompatibilités en pleine migration."
     ],
-    "service": "migration"
+    "service": "migration",
+    "preuve": {
+      "apres": "Un plan clair",
+      "texte": "Quoi migrer, dans quel ordre et avec quels risques, avant de toucher à quoi que ce soit."
+    }
   },
   {
     "id": "reporting-change-itop",
@@ -1100,7 +1188,11 @@
       "Branchez le tableau de bord sur l'outil déjà utilisé. L'équipe n'a rien de plus à remplir.",
       "Montrez les tendances, pas seulement le chiffre du jour : c'est ainsi qu'on voit venir la surcharge."
     ],
-    "service": "reporting"
+    "service": "reporting",
+    "preuve": {
+      "apres": "Des délais suivis",
+      "texte": "L'équipe voit les demandes en attente, et celles à traiter en premier."
+    }
   },
   {
     "id": "sofipel-interconnexion-keplervo",
@@ -1173,7 +1265,11 @@
       "Pour comparer plusieurs sites, tout le monde doit compter de la même façon. Cette règle se fixe avant le premier graphique.",
       "Une base commune vous rend moins dépendant d'un seul logiciel."
     ],
-    "service": "interconnexion"
+    "service": "interconnexion",
+    "preuve": {
+      "apres": "Une vue d'ensemble",
+      "texte": "Les garages du groupe se comparent au même endroit."
+    }
   },
   {
     "id": "uba-data-automation",
@@ -1250,7 +1346,27 @@
       "La trésorerie est souvent le premier indicateur à automatiser : c'est celui qu'on regarde le plus.",
       "Supprimer la double saisie fait gagner du temps, mais surtout de la confiance dans les chiffres."
     ],
-    "service": "reporting"
+    "service": "reporting",
+    "flow": {
+      "title": "Le trajet des chiffres financiers",
+      "before_title": "Avant",
+      "after_title": "Maintenant",
+      "before": [
+        { "who": "Plusieurs systèmes", "what": "Répartitions, caisse et versements, chacun de son côté" },
+        { "who": "À la main", "what": "Des saisies en double dans des fichiers Excel" },
+        { "who": "Au moment de décider", "what": "Difficile de savoir quel chiffre croire" }
+      ],
+      "after": [
+        { "who": "Tout seul", "what": "Les chiffres se chargent au même endroit", "auto": true },
+        { "who": "Tout seul", "what": "Le tableau de bord se met à jour", "auto": true },
+        { "who": "Au moment de décider", "what": "Une seule version des chiffres, sur un seul écran" }
+      ]
+    },
+    "preuve": {
+      "avant": "Des chiffres dispersés",
+      "apres": "1 tableau de bord",
+      "texte": "Les données se chargent toutes seules. Un client accompagné depuis 2022."
+    }
   },
   {
     "id": "velos-du-bassin-consolidation-caisses",
@@ -1328,6 +1444,27 @@
       "Vérifiez d'abord que tous les fichiers sont là : un total faux est plus dangereux qu'un total absent.",
       "Un classeur Excel qui arrive tout seul rend parfois plus service qu'un nouvel outil."
     ],
-    "service": "automatisations"
+    "service": "automatisations",
+    "flow": {
+      "title": "Le trajet des ventes de la journée",
+      "before_title": "Avant",
+      "after_title": "Maintenant",
+      "before": [
+        { "who": "Chaque magasin", "what": "Sort son propre fichier de caisse" },
+        { "who": "Comptabilité", "what": "Reçoit cinq fichiers, inutilisables tels quels" },
+        { "who": "Comptabilité", "what": "N'a plus de vue d'ensemble depuis des mois" }
+      ],
+      "after": [
+        { "who": "Tout seul", "what": "Les cinq fichiers sont récupérés chaque jour à 11 h", "auto": true },
+        { "who": "Tout seul", "what": "S'il en manque un, une alerte part", "auto": true },
+        { "who": "Tout seul", "what": "Les ventes des cinq magasins sont regroupées", "auto": true },
+        { "who": "Comptabilité", "what": "Reçoit par email un fichier prêt pour Sage et un suivi par magasin" }
+      ]
+    },
+    "preuve": {
+      "avant": "5 fichiers de caisse",
+      "apres": "1 seul fichier",
+      "texte": "Cinq magasins regroupés chaque jour, prêts pour la comptabilité."
+    }
   }
 ]

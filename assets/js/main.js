@@ -5,6 +5,22 @@
  * Léger, sans dépendance externe
  */
 
+/* ─── Typographie française : « ? », « : » et « » » ne passent jamais seuls à la ligne,
+   et un titre ne se coupe pas au milieu de « qu'est-ce » ou de « faut-il ».
+   À rappeler sur tout texte ajouté ensuite par le code ─── */
+function typographie(zone) {
+  'use strict';
+  var texts = document.createTreeWalker(zone, NodeFilter.SHOW_TEXT);
+  var node;
+  while ((node = texts.nextNode())) {
+    if (!/ [:;?!»]|« |-/.test(node.nodeValue)) continue;
+    if (node.parentElement.closest('pre, code, script, style, textarea, select')) continue;
+    node.nodeValue = node.nodeValue.replace(/ (?=[:;?!»])/g, '\u00a0').replace(/« /g, '«\u00a0');
+    if (node.parentElement.closest('h1, h2, h3, .contact-band__title')) node.nodeValue = node.nodeValue.replace(/-(?=(ce|ci|il|ils|elle|elles|on|vous|nous|je|moi|le|la|les|même|mêmes)\b)/g, '-\u2060');
+  }
+}
+typographie(document.body);
+
 (function () {
   'use strict';
 
@@ -180,8 +196,8 @@
         pill.style.transition = 'none';
         requestAnimationFrame(function () { pill.style.transition = ''; });
       }
-      pill.style.left   = (rect.left   - navRect.left) + 'px';
-      pill.style.top    = (rect.top    - navRect.top)  + 'px';
+      pill.style.left   = (rect.left   - navRect.left - nav.clientLeft) + 'px';
+      pill.style.top    = (rect.top    - navRect.top  - nav.clientTop)  + 'px';
       pill.style.width  = rect.width   + 'px';
       pill.style.height = rect.height  + 'px';
       pill.classList.add('visible');
@@ -230,6 +246,17 @@
         requestAnimationFrame(function () { movePill(pinnedEl, true); });
       }
     }, { passive: true });
+
+    /* Le menu change de taille en s'animant (défilement, polices) : la pastille
+       suit la taille réelle, au lieu de garder une mesure prise trop tôt. */
+    if (window.ResizeObserver) {
+      var suivi = new ResizeObserver(function () {
+        var target = currentHovered || pinnedEl;
+        if (target && pill.classList.contains('visible')) movePill(target, true);
+      });
+      suivi.observe(nav);
+      Array.from(nav.querySelectorAll('.nav-link, .nav-tel')).forEach(function (el) { suivi.observe(el); });
+    }
   }());
 
   /* ─── Nav cursor glow (desktop) ─── */
@@ -252,25 +279,6 @@
       glow.style.opacity = '0';
     });
   }());
-
-  /* ─── FAQ Accordion ─── */
-  document.querySelectorAll('.faq-question').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const item = btn.closest('.faq-item');
-      const isOpen = item.classList.contains('open');
-
-      // Fermer tous les autres
-      document.querySelectorAll('.faq-item.open').forEach(openItem => {
-        if (openItem !== item) {
-          openItem.classList.remove('open');
-          openItem.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
-        }
-      });
-
-      item.classList.toggle('open', !isOpen);
-      btn.setAttribute('aria-expanded', String(!isOpen));
-    });
-  });
 
   /* ─── Timeline Parcours — chemin SVG courbé + accordion ─── */
   (function () {
@@ -423,123 +431,34 @@
     window.addEventListener('resize', buildTimelinePath);
   }());
 
-  /* ─── FAQ filtres par catégorie ─── */
-  const faqFilters = document.querySelectorAll('.faq-filter');
-  if (faqFilters.length > 0) {
-    faqFilters.forEach(filter => {
-      filter.addEventListener('click', () => {
-        const cat = filter.dataset.category;
-        faqFilters.forEach(f => f.classList.remove('active'));
-        filter.classList.add('active');
-
-        document.querySelectorAll('.faq-section').forEach(section => {
-          if (cat === 'all' || section.dataset.category === cat) {
-            section.style.display = '';
-          } else {
-            section.style.display = 'none';
-          }
-        });
-      });
-    });
-  }
-
-  /* ─── Filtres Réalisations ─── */
-  const filterBtns = document.querySelectorAll('.rz-filter');
-  const projectCards = document.querySelectorAll('.realisation-card[data-category]');
-  if (filterBtns.length > 0) {
-    const countEl = document.getElementById('rzCount');
-    const emptyEl = document.getElementById('rzEmpty');
-
-    const applyFilter = (filter) => {
-      let shown = 0;
-      projectCards.forEach(card => {
-        const match = filter === 'tous' || card.dataset.category === filter;
-        card.classList.toggle('is-hidden', !match);
-        if (match) shown++;
-      });
-
-      if (countEl) {
-        countEl.textContent = shown;
-        const label = countEl.parentNode;
-        if (label) label.lastChild.textContent = shown > 1 ? ' projets' : ' projet';
-      }
-      if (emptyEl) emptyEl.hidden = shown > 0;
-    };
-
-    filterBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        filterBtns.forEach(b => {
-          const isActive = b === btn;
-          b.classList.toggle('is-active', isActive);
-          b.setAttribute('aria-pressed', isActive ? 'true' : 'false');
-        });
-        applyFilter(btn.dataset.filter);
-      });
-    });
-  }
-
   /* ─── Fade-in au scroll (fallback sans motion) ─── */
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
     document.querySelectorAll('.fade-up').forEach(el => el.classList.add('visible'));
   }
 
-  /* ─── Formulaire contact ─── */
-  /* La page contact possède son propre gestionnaire (envoi vers le webhook n8n).
-     Sans cette exclusion, les deux écouteurs se déclenchent et celui-ci masque
-     le formulaire avant même la réponse du webhook. */
-  const contactForm = document.querySelector('.page-contact') ? null : document.getElementById('contact-form');
-  if (contactForm) {
-    contactForm.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const btn = contactForm.querySelector('[type="submit"]');
-      const successMsg = document.getElementById('form-success');
-      const errorMsg   = document.getElementById('form-error');
-
-      btn.disabled = true;
-      btn.textContent = 'Envoi en cours…';
-
-      // Formspree ou Netlify Forms
-      const formData = new FormData(contactForm);
-      const action = contactForm.getAttribute('action') || '#';
-
-      try {
-        if (action === '#') {
-          // Demo : simuler succès
-          await new Promise(r => setTimeout(r, 800));
-          contactForm.style.display = 'none';
-          if (successMsg) successMsg.style.display = 'block';
-        } else {
-          const res = await fetch(action, {
-            method: 'POST',
-            body: formData,
-            headers: { 'Accept': 'application/json' }
-          });
-          if (res.ok) {
-            contactForm.style.display = 'none';
-            if (successMsg) successMsg.style.display = 'block';
-          } else {
-            throw new Error('Server error');
-          }
-        }
-      } catch {
-        btn.disabled = false;
-        btn.textContent = 'Envoyer ma demande';
-        if (errorMsg) errorMsg.style.display = 'block';
-      }
+  /* ─── Pied de page : colonnes repliées sur mobile ─── */
+  if (window.matchMedia('(max-width: 768px)').matches) {
+    document.querySelectorAll('.footer-col').forEach(col => {
+      const title = col.querySelector('.footer-col-title');
+      const list  = col.querySelector('ul');
+      const btn   = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'footer-col-btn';
+      btn.textContent = title.textContent;
+      btn.setAttribute('aria-expanded', 'false');
+      btn.setAttribute('aria-controls', list.id);
+      title.replaceChildren(btn);
+      list.hidden = true;
+      btn.addEventListener('click', () => {
+        list.hidden = !list.hidden;
+        btn.setAttribute('aria-expanded', String(!list.hidden));
+      });
     });
   }
 
-  /* ─── Lien téléphone : tracking optionnel ─── */
-  document.querySelectorAll('a[href^="tel:"]').forEach(link => {
-    link.addEventListener('click', () => {
-      if (typeof gtag !== 'undefined') {
-        gtag('event', 'click_phone', { event_category: 'cta' });
-      }
-    });
-  });
-
-  /* ─── Sujet de la demande, déduit du lien d'arrivée (?service=…, ?audit=1) ───
-     Le champ est caché : le visiteur n'a rien à choisir, le sujet arrive dans l'email. */
+  /* ─── Sujet de la demande ───
+     Déduit du lien d'arrivée (?service=…, ?audit=1), ou choisi d'un clic parmi les phrases
+     de la page Contact. Il arrive dans l'email. */
   const serviceField = document.getElementById('service');
   if (serviceField) {
     const params = new URLSearchParams(window.location.search);
@@ -562,38 +481,53 @@
     const aliases = { 'reporting': 'tableau-de-bord', 'automatisations': 'automatisation' };
     const asked = params.get('audit') === '1' ? 'audit' : (params.get('service') || '').toLowerCase();
     const key = aliases[asked] || asked;
-    if (Object.prototype.hasOwnProperty.call(subjects, key)) {
-      serviceField.value = key;
-      serviceField.dataset.label = subjects[key];
+    const known = Object.prototype.hasOwnProperty.call(subjects, key);
+
+    // Phrases à cliquer : elles choisissent le sujet et la question posée sous le message.
+    const topicList = document.getElementById('pf-topics');
+    const hint = document.getElementById('message-hint');
+    const defaultHint = hint ? hint.textContent : '';
+    const pick = (chosen) => {
+      serviceField.value = chosen;
+      serviceField.dataset.label = subjects[chosen] || '';
+      if (!topicList) return;
+      let question = '';
+      topicList.querySelectorAll('.pf-topic').forEach(btn => {
+        const on = !!chosen && btn.dataset.service === chosen;
+        btn.setAttribute('aria-pressed', String(on));
+        if (on) question = btn.dataset.hint || '';
+      });
+      if (hint) hint.textContent = question || defaultHint;
+    };
+    if (topicList) {
+      // Sujet absent de la liste (Pennylane, Sage, formation…) : le visiteur voit qu'il est déjà pris en compte.
+      if (known && !topicList.querySelector('[data-service="' + key + '"]')) {
+        const extra = document.createElement('button');
+        extra.type = 'button';
+        extra.className = 'pf-topic';
+        extra.dataset.service = key;
+        extra.textContent = subjects[key];
+        topicList.prepend(extra);
+      }
+      topicList.addEventListener('click', (e) => {
+        const btn = e.target.closest('.pf-topic');
+        if (btn) pick(btn.getAttribute('aria-pressed') === 'true' ? '' : btn.dataset.service);
+      });
     }
+    if (known) pick(key);
   }
 
-  /* ─── Révélation des sections au scroll ─── */
+  /* ─── Révélation des cartes au scroll ───
+     Les titres et les textes de section restent toujours lisibles : seules les cartes
+     s'animent, et elles commencent un peu avant d'entrer dans l'écran. */
   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
 
-    // Chaque enfant de .section-header apparaît en cascade : eyebrow → h2 → p
-    document.querySelectorAll('.section-header').forEach(header => {
-      Array.from(header.children).forEach((child, i) => {
-        child.classList.add('fade-up');
-        child.style.transitionDelay = (i * 0.14) + 's';
-      });
-    });
-
-    // Blocs entiers qui se révèlent
-    ['.cta-banner', '.featured-quote', '.process-steps', '.about-intro-layout', '.contact-layout']
-      .forEach(sel => {
-        document.querySelectorAll(sel).forEach(el => {
-          if (!el.classList.contains('fade-up')) el.classList.add('fade-up');
-        });
-      });
-
-    // Stat items en cascade (desktop + mobile)
+    // Repères chiffrés en cascade
     document.querySelectorAll('.stats-grid .stat-item').forEach((item, i) => {
       item.classList.add('fade-up');
-      item.style.transitionDelay = (i * 0.12) + 's';
+      item.style.transitionDelay = (i * 0.1) + 's';
     });
 
-    // Observer unique pour tous les éléments fade-up (nouveaux + existants)
     const revealObserver = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -601,20 +535,22 @@
           revealObserver.unobserve(entry.target);
         }
       });
-    }, { rootMargin: '0px 0px -72px 0px', threshold: 0.1 });
+    }, { rootMargin: '0px 0px 40px 0px' });
 
     document.querySelectorAll('.fade-up').forEach(el => revealObserver.observe(el));
   }
 
-  /* ─── Barre de progression au scroll ─── */
-  const progressBar = document.createElement('div');
-  progressBar.className = 'scroll-progress';
-  progressBar.setAttribute('aria-hidden', 'true');
-  document.body.prepend(progressBar);
-  window.addEventListener('scroll', () => {
-    const scrolled = window.scrollY / (document.documentElement.scrollHeight - window.innerHeight);
-    progressBar.style.width = (scrolled * 100) + '%';
-  }, { passive: true });
+  /* ─── Barre de progression au scroll (les articles ont la leur) ─── */
+  if (!document.getElementById('readingProgress')) {
+    const progressBar = document.createElement('div');
+    progressBar.className = 'scroll-progress';
+    progressBar.setAttribute('aria-hidden', 'true');
+    document.body.prepend(progressBar);
+    window.addEventListener('scroll', () => {
+      const scrolled = window.scrollY / (document.documentElement.scrollHeight - window.innerHeight);
+      progressBar.style.width = (scrolled * 100) + '%';
+    }, { passive: true });
+  }
 
   /* ─── Orbes animés dans le hero ─── */
   const hero = document.querySelector('.hero');
@@ -685,12 +621,6 @@
 
   /* ─── Animations en cascade pour les grilles ─── */
   if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    document.querySelectorAll('.problems-grid, .skills-grid').forEach(grid => {
-      grid.querySelectorAll('.fade-up').forEach((card, i) => {
-        card.style.transitionDelay = (i * 0.11) + 's';
-      });
-    });
-    /* Grilles génériques 3 colonnes */
     document.querySelectorAll('.grid-3, .grid-auto').forEach(grid => {
       grid.querySelectorAll('.fade-up').forEach((card, i) => {
         if (!card.style.transitionDelay) {
@@ -740,24 +670,6 @@
       });
     });
   }
-
-  /* ─── Effet tilt 3D sur les cards (desktop) ─── */
-  if (window.innerWidth > 1024 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    document.querySelectorAll('.service-card, .realisation-card, .testimonial-card').forEach(card => {
-      card.style.transformStyle = 'preserve-3d';
-      card.style.transition = 'transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease';
-      card.addEventListener('mousemove', (e) => {
-        const rect = card.getBoundingClientRect();
-        const x = (e.clientY - rect.top - rect.height / 2) / rect.height;
-        const y = (e.clientX - rect.left - rect.width / 2) / rect.width;
-        card.style.transform = `perspective(700px) rotateX(${-x * 5}deg) rotateY(${y * 5}deg) translateY(-4px)`;
-      });
-      card.addEventListener('mouseleave', () => {
-        card.style.transform = '';
-      });
-    });
-  }
-
 
   /* ─── Particules connectées globales ─── */
   const _bmdExcluded = ['page-404', 'page-blog', 'page-contact'];
@@ -865,6 +777,7 @@
 
   /* ── Formulaire : compté uniquement quand l'envoi est confirmé ── */
   document.addEventListener('bmdata:form-sent', function () { gcTrack('form-submit'); });
+  document.addEventListener('bmdata:booking-open', function () { gcTrack('click-calendly'); });
   document.addEventListener('bmdata:quiz-done', function () { gcTrack('diagnostic-termine'); });
   document.addEventListener('bmdata:quiz-sent', function () { gcTrack('diagnostic-submit'); });
   document.addEventListener('bmdata:test-done', function () { gcTrack('test-rapide'); });
@@ -912,186 +825,45 @@
 
 })();
 
-/* ═══ PAGE: faq.html ═══ */
-if (document.querySelector('.faq-hero')) {
-  (function () {
-    'use strict';
+/* ─── FAQ : chercher un ou plusieurs mots, sans tenir compte des accents, des majuscules
+   ni du pluriel. Les synonymes (« tarif » pour « prix ») sont dans la clé « mots » de faq.json ─── */
+(function () {
+  'use strict';
+  const field = document.getElementById('faq-search');
+  if (!field) return;
+  const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').toLowerCase().trim();
+  const items = [...document.querySelectorAll('.faq__body details')].map(el => ({ el, text: plain(el.textContent + ' ' + el.dataset.mots), open: el.open }));
+  const petits = /^(de|du|des|d|la|le|les|l|un|une|et|ou|a|au|aux|en|que|qui|quoi|est|ce|c|j|je|mon|ma|mes|vous|votre|vos|on|il|pour|sur|avec|ne|pas|y|se|s|ca|cela|si|n|etes|suis|avez|faut|peut)$/;
+  const groups = document.querySelectorAll('.faq__group');
+  const count = document.getElementById('faq-count');
+  const none  = document.getElementById('faq-none');
+  const nav   = document.querySelector('.faq__nav');
 
-    /* ── Utilitaires ── */
-    function escHtml(str) {
-      return str
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;');
-    }
-
-    function highlightInElement(el, term) {
-      if (!el || !term) return;
-      // Restaurer le texte brut d'abord
-      el.querySelectorAll('mark.faq-hl').forEach(m => m.replaceWith(document.createTextNode(m.textContent)));
-      el.normalize();
-      const text = el.textContent;
-      const idx  = text.toLowerCase().indexOf(term.toLowerCase());
-      if (idx === -1) return;
-      el.innerHTML =
-        escHtml(text.substring(0, idx)) +
-        '<mark class="faq-hl">' + escHtml(text.substring(idx, idx + term.length)) + '</mark>' +
-        escHtml(text.substring(idx + term.length));
-    }
-
-    function removeHighlights(root) {
-      root.querySelectorAll('mark.faq-hl').forEach(m => {
-        m.replaceWith(document.createTextNode(m.textContent));
-      });
-      root.normalize();
-    }
-
-    /* ── Accordion ── */
-    document.querySelectorAll('.faq-card__question').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var card   = btn.closest('.faq-card');
-        var isOpen = card.classList.contains('open');
-
-        // Fermer tous les autres
-        document.querySelectorAll('.faq-card.open').forEach(function (c) {
-          if (c !== card) {
-            c.classList.remove('open');
-            c.querySelector('.faq-card__question').setAttribute('aria-expanded', 'false');
-          }
-        });
-
-        card.classList.toggle('open', !isOpen);
-        btn.setAttribute('aria-expanded', String(!isOpen));
-      });
+  field.parentElement.hidden = false;
+  field.addEventListener('input', () => {
+    const typed = plain(field.value).split(/[^a-z0-9]+/).filter(Boolean);
+    const useful = typed.filter(w => !petits.test(w));
+    const words = (useful.length ? useful : typed).map(w => w.length > 4 ? w.replace(/[sx]$/, '') : w);
+    /* Mot court : seulement en début de mot, sinon « rh » se trouve partout */
+    const has = (i, w) => w.length > 3 ? i.text.includes(w) : new RegExp('(^|[^a-z0-9])' + w).test(i.text);
+    /* Tous les mots, sinon au moins un */
+    let found = items.filter(i => words.every(w => has(i, w)));
+    if (!found.length) found = items.filter(i => words.some(w => has(i, w)));
+    items.forEach(i => {
+      i.el.hidden = !found.includes(i);
+      /* Peu de résultats : la réponse s'affiche tout de suite */
+      i.el.open = words.length ? !i.el.hidden && found.length <= 2 : i.open;
     });
-
-    /* ── Filtres ── */
-    var filterBtns = document.querySelectorAll('.faq-filter-btn');
-
-    filterBtns.forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var cat = btn.dataset.category;
-
-        filterBtns.forEach(function (b) {
-          b.classList.remove('active');
-          b.setAttribute('aria-selected', 'false');
-        });
-        btn.classList.add('active');
-        btn.setAttribute('aria-selected', 'true');
-
-        document.querySelectorAll('.faq-category').forEach(function (section) {
-          var show = cat === 'all' || section.dataset.category === cat;
-          section.hidden = !show;
-        });
-
-        // Réinitialiser la recherche
-        var searchInput = document.getElementById('faq-search');
-        if (searchInput && searchInput.value) {
-          searchInput.value = '';
-          clearSearch();
-        }
-      });
-    });
-
-    /* ── Recherche live ── */
-    var searchInput = document.getElementById('faq-search');
-    var searchClear = document.getElementById('faq-search-clear');
-    var faqEmpty    = document.getElementById('faq-empty');
-    var faqReset    = document.getElementById('faq-reset');
-
-    function clearSearch() {
-      // Retirer les masques et highlights
-      document.querySelectorAll('.faq-card').forEach(function (card) {
-        card.removeAttribute('data-hidden');
-        removeHighlights(card);
-      });
-
-      // Restaurer la visibilité des catégories selon le filtre actif
-      var activeCat = (document.querySelector('.faq-filter-btn.active') || {}).dataset && document.querySelector('.faq-filter-btn.active').dataset.category;
-      document.querySelectorAll('.faq-category').forEach(function (cat) {
-        cat.hidden = activeCat !== 'all' && activeCat !== cat.dataset.category;
-      });
-
-      if (faqEmpty)    faqEmpty.hidden = true;
-      if (searchClear) searchClear.classList.remove('visible');
-    }
-
-    if (searchInput) {
-      searchInput.addEventListener('input', function () {
-        var raw  = searchInput.value;
-        var term = raw.trim().toLowerCase();
-
-        // Bouton effacer
-        if (searchClear) searchClear.classList.toggle('visible', raw.length > 0);
-
-        if (term.length === 0) {
-          clearSearch();
-          return;
-        }
-
-        // En recherche : activer filtre "Tout"
-        filterBtns.forEach(function (b) {
-          var isAll = b.dataset.category === 'all';
-          b.classList.toggle('active', isAll);
-          b.setAttribute('aria-selected', String(isAll));
-        });
-        document.querySelectorAll('.faq-category').forEach(function (c) { c.hidden = false; });
-
-        var visibleCount = 0;
-
-        document.querySelectorAll('.faq-card').forEach(function (card) {
-          // Retirer highlights précédents
-          removeHighlights(card);
-
-          var qEl = card.querySelector('.faq-card__text');
-          var aEl = card.querySelector('[itemprop="text"]');
-          var qTxt = (qEl && qEl.textContent.toLowerCase()) || '';
-          var aTxt = (aEl && aEl.textContent.toLowerCase()) || '';
-          var matches = qTxt.includes(term) || aTxt.includes(term);
-
-          if (matches) {
-            card.removeAttribute('data-hidden');
-            visibleCount++;
-            if (qEl && qTxt.includes(term)) highlightInElement(qEl, raw.trim());
-          } else {
-            card.setAttribute('data-hidden', 'true');
-          }
-        });
-
-        // Masquer les catégories vides
-        document.querySelectorAll('.faq-category').forEach(function (cat) {
-          var hasVisible = cat.querySelectorAll('.faq-card:not([data-hidden])').length > 0;
-          cat.hidden = !hasVisible;
-        });
-
-        if (faqEmpty) faqEmpty.hidden = visibleCount > 0;
-      });
-
-      if (searchClear) {
-        searchClear.addEventListener('click', function () {
-          searchInput.value = '';
-          clearSearch();
-          searchInput.focus();
-        });
-      }
-    }
-
-    if (faqReset) {
-      faqReset.addEventListener('click', function () {
-        if (searchInput) searchInput.value = '';
-        clearSearch();
-      });
-    }
-
-    /* ── Sticky shadow — supprimé (sidebar remplace la top bar) ── */
-
-    /* ── Stagger animation des cards ── */
-    document.querySelectorAll('.faq-card').forEach(function (card, i) {
-      card.style.animationDelay = (i * 0.045) + 's';
-    });
-
-  })();
-}
+    groups.forEach(g => { g.hidden = !g.querySelector('details:not([hidden])'); });
+    none.hidden = found.length > 0;
+    nav.classList.toggle('is-off', words.length > 0);
+    count.textContent = !words.length ? '' : found.length > 1 ? found.length + ' réponses' : found.length + ' réponse';
+  });
+  /* Entrée : aller aux résultats */
+  field.addEventListener('keydown', e => {
+    if (e.key === 'Enter') { e.preventDefault(); document.querySelector('.faq').scrollIntoView({ block: 'start' }); }
+  });
+})();
 
 /* ═══ Anti-spam des formulaires (contact et diagnostic) ═══
    Trois signaux sont calculés ici, mais c'est n8n qui juge :
@@ -1142,62 +914,60 @@ function bmdAntispam(zone, hpField) {
   };
 }
 
+/* ═══ AGENDA, ouvert depuis n'importe quelle page ═══
+   Tout lien qui finit par « #agenda » ouvre la fenêtre de components/booking-dialog.html
+   au lieu de changer de page. L'agenda Microsoft n'est chargé qu'à ce moment-là.
+   Sans JavaScript, ou sur un navigateur sans <dialog>, le lien mène à la page Contact. */
+(function () {
+  'use strict';
+
+  var dialog = document.getElementById('bk');
+  if (!dialog || typeof dialog.showModal !== 'function') return;
+
+  var frame = document.getElementById('bk-frame');
+  var wait  = document.getElementById('bk-wait');
+  var write = document.getElementById('bk-write');
+
+  function openAgenda(query) {
+    if (dialog.open) return;
+    if (!frame.getAttribute('src')) {
+      frame.addEventListener('load', function () { wait.hidden = true; }, { once: true });
+      frame.src = frame.dataset.src;
+    }
+    /* « Écrivez-moi » garde le sujet de la page d'où vient le visiteur */
+    write.search = query || '';
+    document.documentElement.classList.add('bk-open');
+    dialog.showModal();
+    document.dispatchEvent(new CustomEvent('bmdata:booking-open'));
+  }
+
+  dialog.addEventListener('close', function () { document.documentElement.classList.remove('bk-open'); });
+  document.getElementById('bk-close').addEventListener('click', function () { dialog.close(); });
+  write.addEventListener('click', function () { dialog.close(); });
+  /* Clic en dehors de la fenêtre */
+  dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
+
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a[href$="#agenda"], a[data-agenda]');
+    if (!link || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    openAgenda(link.hasAttribute('data-agenda') ? window.location.search : link.search);
+  });
+
+  /* Lien ouvert dans un nouvel onglet, ou partagé : la page s'ouvre sur l'agenda */
+  if (window.location.hash === '#agenda') {
+    window.addEventListener('load', function () { openAgenda(window.location.search); });
+  }
+})();
+
 /* ═══ PAGE: contact.html ═══ */
 if (document.querySelector('.page-contact')) {
   (function () {
     'use strict';
 
-    /* ── MODAL ── */
-    var overlay  = document.getElementById('bookingModal');
-    var backdrop = document.getElementById('bmodalBackdrop');
-    var closeBtn = document.getElementById('bmodalClose');
-    var iframe   = document.getElementById('bookingIframe');
-    var loader   = document.getElementById('bmodalLoader');
-    var loaded   = false;
-
-    var lastFocus = null;
-
-    function openModal() {
-      lastFocus = document.activeElement;
-      overlay.classList.add('open');
-      document.body.style.overflow = 'hidden';
-      if (!loaded) {
-        iframe.src = iframe.getAttribute('data-src');
-        iframe.addEventListener('load', function () { loader.style.display = 'none'; }, { once: true });
-        loaded = true;
-      }
-      closeBtn.focus();
-    }
-
-    function closeModal() {
-      overlay.classList.remove('open');
-      document.body.style.overflow = '';
-      if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
-      lastFocus = null;
-    }
-
-    /* Focus retenu dans la fenêtre : bouton Fermer et agenda (iframe) */
-    overlay.addEventListener('keydown', function (e) {
-      if (e.key !== 'Tab') return;
-      if (document.activeElement === closeBtn) { e.preventDefault(); iframe.focus(); }
-    });
-    document.addEventListener('focusin', function (e) {
-      if (overlay.classList.contains('open') && !overlay.contains(e.target)) closeBtn.focus();
-    });
-
-    document.querySelectorAll('.open-booking').forEach(function (btn) {
-      btn.addEventListener('click', openModal);
-    });
-    closeBtn.addEventListener('click', closeModal);
-    backdrop.addEventListener('click', closeModal);
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && overlay.classList.contains('open')) closeModal();
-    });
-
     /* « Envoyer un message » : descend au formulaire et place le curseur */
     function goToForm(withFocus) {
       var card = document.querySelector('.action-card');
-      card.classList.add('visible');
       card.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
       if (withFocus) document.getElementById('firstname').focus({ preventScroll: true });
     }
@@ -1208,7 +978,8 @@ if (document.querySelector('.page-contact')) {
 
     /* Arrivée depuis un lien qui vise le formulaire (?service=…, ?audit=1, #formulaire) */
     var query = new URLSearchParams(window.location.search);
-    if (query.get('service') || query.get('audit') === '1' || window.location.hash === '#formulaire') {
+    if (window.location.hash !== '#agenda' &&
+        (query.get('service') || query.get('audit') === '1' || window.location.hash === '#formulaire')) {
       window.addEventListener('load', function () { goToForm(false); });
     }
 
@@ -1286,12 +1057,9 @@ if (document.querySelector('.page-contact')) {
 
       form.style.display = 'none';
       successEl.style.display = 'block';
+      document.getElementById('contact-duo').classList.add('is-sent');
       successEl.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
       document.dispatchEvent(new CustomEvent('bmdata:form-sent'));
-
-      if (typeof gtag !== 'undefined') {
-        gtag('event', 'generate_lead', { event_category: 'contact', method: 'formulaire' });
-      }
     }
 
     function setSending(on) {
@@ -1413,6 +1181,7 @@ if (document.querySelector('.page-contact')) {
         sendPayload(payload, true);
         form.style.display = 'none';
         successEl.style.display = 'block';
+        document.getElementById('contact-duo').classList.add('is-sent');
         return;
       }
 
@@ -1439,55 +1208,6 @@ if (document.querySelector('.page-contact')) {
       sendPayload(payload, false);
     });
 
-  })();
-}
-
-/* ═══ PAGE: blog.html ═══ */
-if (document.querySelector('.blog-stat')) {
-  (function() {
-    /* ── Count-up utility ── */
-    function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
-
-    function animateCount(el, target, duration) {
-      var start = null;
-      function step(ts) {
-        if (!start) start = ts;
-        var progress = Math.min((ts - start) / duration, 1);
-        var value = Math.round(easeOutCubic(progress) * target);
-        el.textContent = value;
-        if (progress < 1) requestAnimationFrame(step);
-        else el.textContent = target;
-      }
-      requestAnimationFrame(step);
-    }
-
-    /* ── Trigger on viewport entry ── */
-    var stats = document.querySelectorAll('.blog-stat');
-    if (!stats.length) return;
-    if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      stats.forEach(function (card) { card.classList.add('is-visible'); });
-      return;
-    }
-
-    var observer = new IntersectionObserver(function(entries) {
-      entries.forEach(function(entry) {
-        if (!entry.isIntersecting) return;
-        var card = entry.target;
-        card.classList.add('is-visible');
-
-        var countEl = card.querySelector('.blog-stat__count');
-        if (countEl && !card.dataset.animated) {
-          card.dataset.animated = '1';
-          var target = parseInt(card.dataset.count, 10) || 0;
-          /* Slightly longer duration for larger numbers */
-          var dur = target > 50 ? 1800 : 1200;
-          animateCount(countEl, target, dur);
-        }
-        observer.unobserve(card);
-      });
-    }, { threshold: 0.25 });
-
-    stats.forEach(function(card) { observer.observe(card); });
   })();
 }
 
@@ -1656,277 +1376,111 @@ if (document.getElementById('postArticle')) {
   (function () {
     'use strict';
 
-    /* ─── 1. Reading progress bar ─── */
-    var bar  = document.getElementById('readingProgressBar');
-    var prog = document.getElementById('readingProgress');
-    var art  = document.getElementById('postArticle');
+    var content  = document.getElementById('postContent');
+    var tocList  = document.getElementById('postTocList');
+    var progress = document.getElementById('readingProgress');
+    var bar      = document.getElementById('readingProgressBar');
+    var toTop    = document.getElementById('backToTop');
+    var smooth   = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
 
-    if (bar && art) {
-      window.addEventListener('scroll', function () {
-        var rect  = art.getBoundingClientRect();
-        var total = art.offsetHeight - window.innerHeight;
-        var done  = Math.max(0, -rect.top);
-        var pct   = total > 0 ? Math.min(100, (done / total) * 100) : 0;
-        bar.style.width = pct + '%';
-        prog.setAttribute('aria-valuenow', Math.round(pct));
-      }, { passive: true });
-    }
+    /* ─── 1. Sommaire : les grands titres seulement ─── */
+    var titles = Array.from(content.querySelectorAll('h2:not(.no-toc)'));
+    var links  = [];
 
-    /* ─── 2. Table des matières ─── */
-    var content = document.getElementById('postContent');
-    var tocEl   = document.getElementById('postToc');
-    var tocList = document.getElementById('postTocList');
-
-    if (content && tocList) {
-      /* .post-h4 : h3 au rendu de h4 (hiérarchie Hn), exclus du sommaire comme les h4 */
-      var headings = content.querySelectorAll('h2:not(.no-toc), h3:not(.post-h4)');
-
-      if (headings.length >= 2) {
-        tocEl.classList.remove('post-toc--hidden');
-
-        headings.forEach(function (h, i) {
-          /* assign id if missing */
-          if (!h.id) {
-            h.id = 'heading-' + i + '-' + h.textContent
-              .toLowerCase()
-              .replace(/[^a-z0-9\u00C0-\u017E]+/gi, '-')
-              .replace(/^-|-$/g, '')
-              .substring(0, 50);
-          }
-
-          var li  = document.createElement('li');
-          var a   = document.createElement('a');
-          a.href  = '#' + h.id;
-          a.textContent = h.textContent;
-          a.className   = 'post-toc__link';
-          li.className  = 'post-toc__item' + (h.tagName === 'H3' ? ' post-toc__item--sub' : '');
-          li.appendChild(a);
-          tocList.appendChild(li);
-
-          /* smooth scroll */
-          a.addEventListener('click', function (e) {
-            e.preventDefault();
-            var box = a.closest('details');
-            if (box) box.open = false;
-            var top = h.getBoundingClientRect().top + window.scrollY - 88;
-            window.scrollTo({ top: top, behavior: 'smooth' });
-            history.replaceState(null, '', '#' + encodeURIComponent(h.id));
-          });
-        });
-
-        /* Même sommaire, repliable, en tête d'article sur mobile */
-        var tocMobile = document.getElementById('postTocMobile');
-        if (tocMobile) {
-          var copy = tocList.cloneNode(true);
-          copy.removeAttribute('id');
-          tocMobile.appendChild(copy);
-          tocMobile.hidden = false;
-          var source = tocList.querySelectorAll('a');
-          copy.querySelectorAll('a').forEach(function (link, i) {
-            link.addEventListener('click', function (e) {
-              e.preventDefault();
-              tocMobile.open = false;
-              source[i].click();
-            });
-          });
-        }
-
-        /* ── Active heading tracking via IntersectionObserver ── */
-        var links     = tocList.querySelectorAll('.post-toc__link');
-        var headingIds = Array.from(headings).map(function (h) { return h.id; });
-
-        var observer = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              var idx = headingIds.indexOf(entry.target.id);
-              links.forEach(function (l) { l.classList.remove('is-active'); });
-              if (idx > -1 && links[idx]) links[idx].classList.add('is-active');
-            }
-          });
-        }, { rootMargin: '-10% 0px -80% 0px', threshold: 0 });
-
-        headings.forEach(function (h) { observer.observe(h); });
-      }
-    }
-
-    /* ─── 3. Scroll-reveal ─── */
-    if ('IntersectionObserver' in window) {
-      var revealObserver = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            revealObserver.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.08 });
-
-      /* auto-reveal post content children */
-      if (content) {
-        var revealEls = content.querySelectorAll(
-          'h2, h3:not(.post-h4), .post-toc-label, p, ul, ol, blockquote, pre, img, table, .post-tags, .post-share-banner, .post-author-card'
-        );
-        revealEls.forEach(function (el) {
-          el.classList.add('reveal');
-          revealObserver.observe(el);
-        });
-      }
-
-      /* manual .reveal on other elements */
-      document.querySelectorAll('.reveal').forEach(function (el) {
-        if (!el.classList.contains('is-visible')) revealObserver.observe(el);
+    if (titles.length > 1) {
+      titles.forEach(function (title, i) {
+        if (!title.id) title.id = 'partie-' + (i + 1);
+        var item = document.createElement('li');
+        var link = document.createElement('a');
+        item.className = 'post-toc__item';
+        link.className = 'post-toc__link';
+        link.href = '#' + title.id;
+        link.textContent = title.textContent;
+        item.appendChild(link);
+        tocList.appendChild(item);
+        links.push(link);
       });
-    } else {
-      /* fallback: show everything */
-      document.querySelectorAll('.reveal').forEach(function (el) {
-        el.classList.add('is-visible');
-      });
-    }
+      document.getElementById('postToc').classList.remove('post-toc--hidden');
 
-    /* ─── 4. Copy link ─── */
-    function setupCopy(btn, label) {
-      if (!btn) return;
-      btn.addEventListener('click', function () {
-        var self = this;
-        navigator.clipboard.writeText(window.location.href).then(function () {
-          var svg = self.querySelector('svg') ? self.querySelector('svg').outerHTML : '';
-          self.innerHTML = svg + (label ? '<span>Copié !</span>' : 'Copié !');
-          self.classList.add('is-copied');
-          setTimeout(function () {
-            self.classList.remove('is-copied');
-            self.innerHTML = svg + (label ? '<span>' + label + '</span>' : label || 'Copier');
-          }, 2200);
+      /* Le même, repliable, en tête d'article sur tablette et téléphone */
+      var folded = document.getElementById('postTocMobile');
+      var copy   = tocList.cloneNode(true);
+      copy.removeAttribute('id');
+      folded.appendChild(copy);
+      folded.hidden = false;
+
+      [tocList, copy].forEach(function (list) {
+        list.addEventListener('click', function (e) {
+          var link = e.target.closest('a');
+          if (!link) return;
+          e.preventDefault();
+          folded.open = false;
+          var title = titles[Array.from(list.querySelectorAll('a')).indexOf(link)];
+          window.scrollTo({ top: title.getBoundingClientRect().top + window.scrollY - 88, behavior: smooth });
+          history.replaceState(null, '', '#' + encodeURIComponent(title.id));
         });
       });
     }
 
-    setupCopy(document.getElementById('copyLinkBtn'),  'Copier le lien');
-    setupCopy(document.getElementById('copyLinkBtn2'), 'Copier le lien');
+    /* ─── 2. Au défilement : progression, partie en cours, retour en haut ─── */
+    var current = -1;
+    var waiting = false;
 
-    /* ─── Native share ─── */
-    function setupNativeShare(btn) {
-      if (!btn) return;
-      if (navigator.share) {
-        btn.addEventListener('click', function () {
-          var meta = document.querySelector('meta[name="description"]');
-          navigator.share({
-            title: document.title,
-            text: meta ? meta.content : '',
-            url: window.location.href
-          }).catch(function () {});
-        });
-      } else {
-        /* Fallback : copie l'URL si Web Share API indisponible */
-        btn.addEventListener('click', function () {
-          var self = this;
-          navigator.clipboard.writeText(window.location.href).then(function () {
-            var orig = self.innerHTML;
-            self.innerHTML = orig.replace(/Partager/, 'Copié !');
-            setTimeout(function () { self.innerHTML = orig; }, 2200);
-          });
-        });
-      }
+    function update() {
+      waiting = false;
+      var total = content.offsetHeight - window.innerHeight;
+      var done  = Math.max(0, -content.getBoundingClientRect().top);
+      var pct   = total > 0 ? Math.min(100, (done / total) * 100) : 0;
+      bar.style.width = pct + '%';
+      progress.setAttribute('aria-valuenow', Math.round(pct));
+      toTop.classList.toggle('is-visible', window.scrollY > 600);
+
+      var now = -1;
+      titles.forEach(function (title, i) { if (title.getBoundingClientRect().top < 160) now = i; });
+      if (now === current || !links.length) return;
+      if (links[current]) links[current].classList.remove('is-active');
+      current = now;
+      if (!links[current]) return;
+      links[current].classList.add('is-active');
+      tocList.scrollTop = links[current].offsetTop - tocList.clientHeight / 2;
     }
+    window.addEventListener('scroll', function () {
+      if (waiting) return;
+      waiting = true;
+      requestAnimationFrame(update);
+    }, { passive: true });
+    update();
 
-    setupNativeShare(document.getElementById('nativeShareHero'));
-    setupNativeShare(document.getElementById('nativeShareSidebar'));
-    setupNativeShare(document.getElementById('nativeShareCta'));
+    toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: smooth }); });
 
-    /* ─── 5. Back to top ─── */
-    var btt = document.getElementById('backToTop');
-    if (btt) {
-      window.addEventListener('scroll', function () {
-        btt.classList.toggle('is-visible', window.scrollY > 600);
-      }, { passive: true });
-      btt.addEventListener('click', function () {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+    /* ─── 3. Partage : une seule ligne, en fin d'article ─── */
+    document.querySelector('[data-share="copy"]').addEventListener('click', function () {
+      var label = this.querySelector('span');
+      navigator.clipboard.writeText(window.location.href).then(function () {
+        label.textContent = 'Lien copié';
+        setTimeout(function () { label.textContent = 'Copier le lien'; }, 2200);
+      });
+    });
+
+    /* « Envoyer » n'apparaît que si l'appareil sait partager vers ses applications */
+    if (navigator.share) {
+      var send = document.querySelector('[data-share="native"]');
+      send.hidden = false;
+      send.addEventListener('click', function () {
+        navigator.share({ title: document.title, url: window.location.href }).catch(function () {});
       });
     }
-
   })();
-
-  /* ─── Hero tagline premium — home page ─── */
-  var sub = document.querySelector('.hero-subtitle');
-  if (sub) {
-    var phrase = 'Avec BM Data, la bonne donn\u00e9e, au bon endroit, au bon moment.';
-    var html = sub.innerHTML;
-    var idx = html.indexOf(phrase);
-    if (idx !== -1) {
-      sub.innerHTML =
-        html.slice(0, idx) +
-        '<span class="hero-tagline">' + phrase + '</span>' +
-        html.slice(idx + phrase.length);
-    }
-  }
 }
 
-/* ─── PWA : Service Worker + Install Prompt ─── */
-(function () {
-  'use strict';
-
-  /* Enregistrement du service worker */
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', function () {
-      navigator.serviceWorker.register('/sw.js').catch(function () {});
-    });
-  }
-
-  /* Prompt d'installation */
-  var deferredPrompt = null;
-  var banner = null;
-
-  function createBanner() {
-    /* Jamais par-dessus le formulaire de contact ou le diagnostic */
-    if (document.body.matches('.page-contact, .page-quiz')) return;
-    banner = document.createElement('div');
-    banner.id = 'pwa-install-banner';
-    banner.setAttribute('role', 'region');
-    banner.setAttribute('aria-label', 'Installer l\'application BM Data');
-    banner.innerHTML =
-      '<img src="/assets/img/logo_192.png" alt="" class="pwa-banner-icon">' +
-      '<button id="pwa-install-btn" class="pwa-install-btn">Installer&nbsp;l\'app</button>' +
-      '<button id="pwa-dismiss-btn" class="pwa-dismiss-btn" aria-label="Fermer">&#x2715;</button>';
-    document.body.appendChild(banner);
-
-    document.getElementById('pwa-install-btn').addEventListener('click', function () {
-      if (!deferredPrompt) return;
-      deferredPrompt.prompt();
-      deferredPrompt.userChoice.then(function () {
-        deferredPrompt = null;
-        hideBanner();
-      });
-    });
-
-    document.getElementById('pwa-dismiss-btn').addEventListener('click', function () {
-      hideBanner();
-      try { sessionStorage.setItem('pwa-dismissed', '1'); } catch (err) {}
-    });
-
-    requestAnimationFrame(function () {
-      requestAnimationFrame(function () {
-        banner.classList.add('pwa-banner-visible');
-      });
-    });
-  }
-
-  function hideBanner() {
-    if (!banner) return;
-    banner.classList.remove('pwa-banner-visible');
-    setTimeout(function () { if (banner) { banner.remove(); banner = null; } }, 400);
-  }
-
-  try { if (sessionStorage.getItem('pwa-dismissed')) return; } catch (err) {}
-
-  window.addEventListener('beforeinstallprompt', function (e) {
-    e.preventDefault();
-    deferredPrompt = e;
-    if (!banner) createBanner();
+/* ─── Service worker : le site reste lisible en cas de coupure de réseau ─── */
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js').catch(function () {});
   });
-
-  window.addEventListener('appinstalled', function () {
-    hideBanner();
-    deferredPrompt = null;
-  });
-})();
+}
+/* Pas de fenêtre « Installer l'application » : elle détournait du contact */
+window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); });
 
 /* ─── Articles : tableaux et blocs de code défilants, utilisables au clavier ─── */
 (function () {
@@ -2171,16 +1725,6 @@ if (document.getElementById('postArticle')) {
     if (msg) msg.remove();
   }
 
-  /* ── Bouton démarrer (hero) ── */
-  var startBtn = document.querySelector('.btn-quiz-start');
-  if (startBtn) {
-    startBtn.addEventListener('click', function (e) {
-      e.preventDefault();
-      var target = document.getElementById('quiz-section');
-      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
-  }
-
   /* ── Calcul des scores (pondérés, scores 0-100) ── */
   function calcScores() {
     var data = window.QUIZ_DATA;
@@ -2292,10 +1836,14 @@ if (document.getElementById('postArticle')) {
         '</div>';
     }
 
-    /* Le bouton de contact arrive sur le bon sujet */
-    var ctaLink = document.getElementById('qr-cta-link');
-    if (ctaLink && first.length) ctaLink.href = '/contact/?service=' + first[0].advice.service;
+    /* Les liens vers l'agenda portent le sujet du thème le plus faible */
+    if (first.length) {
+      document.querySelectorAll('[data-qr-book]').forEach(function (a) {
+        a.href = '/contact/?service=' + first[0].advice.service + '#agenda';
+      });
+    }
 
+    typographie(document.getElementById('step-results'));
     showStep('results');
   }
 
@@ -2587,7 +2135,9 @@ if (document.getElementById('postArticle')) {
       compute();
       if (!used) { used = true; document.dispatchEvent(new CustomEvent('bmdata:calc-used')); }
     });
-    part('link').addEventListener('click', function () { if (used) keep(last); });
+    /* Sans bouton (résultat du diagnostic), le calcul suit le bouton « Choisir un créneau » */
+    var link = part('link') || document.getElementById('qr-cta-link');
+    if (link) link.addEventListener('click', function () { if (used) keep(last); });
   });
 
   var message = document.getElementById('message');

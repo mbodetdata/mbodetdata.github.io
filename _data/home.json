@@ -9,98 +9,30 @@
     ],
     "cta_primary": {
       "label": "Réserver un échange gratuit",
-      "url": "/contact/"
+      "url": "/contact/#agenda"
     },
     "trust_indicators": [
-      "Réponse sous 24 h",
+      "Réponse sous 24 h ouvrées",
       "Premier échange offert",
       "Sans jargon technique"
     ]
   },
   "concrete": {
     "title": "Concrètement, ça change quoi ?",
-    "subtitle": "Quatre entreprises que j'accompagne ou que j'ai accompagnées.",
-    "items": [
-      {
-        "client": "Régie de l'eau de Bordeaux",
-        "tag": "En cours",
-        "before": "Une feuille papier sur le chantier, recopiée au bureau dans plusieurs outils.",
-        "after": "Une seule saisie, sur smartphone. Les demandes partent en un clic.",
-        "link_url": "/portfolio/regie-de-l-eau-bordeaux.html"
-      },
-      {
-        "client": "Declic Serrurerie",
-        "before": "Une heure par jour à recopier les interventions dans la facturation.",
-        "after": "Les brouillons de facture sont prêts. Il reste quinze minutes de vérification.",
-        "link_url": "/portfolio/declic-serrurerie-cadulis-pennylane.html"
-      },
-      {
-        "client": "Les Vélos du Bassin",
-        "before": "Cinq magasins, cinq fichiers de caisse à regrouper pour la comptabilité.",
-        "after": "Chaque jour, un seul fichier prêt pour la comptabilité arrive par email.",
-        "link_url": "/portfolio/velos-du-bassin-consolidation-caisses.html"
-      },
-      {
-        "client": "Fonroche Lighting",
-        "before": "Des rapports construits par d'autres, sans savoir comment ils fonctionnaient.",
-        "after": "En six demi-journées de formation, l'équipe a appris à les corriger et à en créer.",
-        "link_url": "/portfolio/fonroche-formation-power-bi.html"
-      }
+    "subtitle": "Trois clients, trois tâches qui prenaient trop de temps.",
+    "ids": [
+      "declic-serrurerie-cadulis-pennylane",
+      "velos-du-bassin-consolidation-caisses",
+      "regie-de-l-eau-bordeaux"
     ],
-    "link_label": "Voir toutes les réalisations",
-    "link_url": "/realisations/"
+    "link_label": "Voir tous mes projets",
+    "link_url": "/realisations/",
+    "more_label": "24 exemples de tâches à automatiser",
+    "more_url": "/exemples-automatisation/"
   },
   "testimonial_featured": {
     "link_label": "Lire tous les témoignages",
     "link_url": "/temoignages/"
-  },
-  "cta_section": {
-    "title": "Et chez vous, qu'est-ce qui prend du temps ?",
-    "subtitle": "Un premier échange de 30 minutes pour faire le point sur votre situation. Gratuit, sans engagement, sans jargon.",
-    "cta_primary": {
-      "label": "Réserver un échange gratuit",
-      "url": "/contact/"
-    },
-    "cta_secondary": {
-      "label": "Faire le diagnostic gratuit",
-      "url": "/score-maturite-data/"
-    }
-  },
-  "guides": {
-    "title": "Vous préférez d'abord comprendre ?",
-    "subtitle": "Six questions que se posent les dirigeants, avec des réponses simples.",
-    "items": [
-      {
-        "question": "Combien me coûtent les tâches répétitives ?",
-        "answer": "Un calculateur donne le résultat en une minute.",
-        "url": "/blog/heures-perdues-taches-repetitives/"
-      },
-      {
-        "question": "Quels indicateurs suivre pour piloter ma PME ?",
-        "answer": "Cinq suffisent. Lesquels, et comment les calculer.",
-        "url": "/blog/tableau-de-bord-comment-piloter-son-activite/"
-      },
-      {
-        "question": "Excel ou Power BI ?",
-        "answer": "Un test, et le vrai coût sur un an.",
-        "url": "/blog/excel-vs-power-bi-lequel-choisir/"
-      },
-      {
-        "question": "Comment automatiser un rapport Excel ?",
-        "answer": "Cinq niveaux, du plus simple au plus complet.",
-        "url": "/blog/automatiser-ses-reportings-guide-pratique/"
-      },
-      {
-        "question": "Est-ce le bon moment pour automatiser ?",
-        "answer": "Les cinq signes qu'une tâche est prête.",
-        "url": "/blog/automatisation-pme-bon-moment/"
-      },
-      {
-        "question": "À quoi ressemble un bon tableau de bord ?",
-        "answer": "Un exemple à essayer, sans rien installer.",
-        "url": "/exemple-tableau-de-bord/"
-      }
-    ]
   },
   "steps": {
     "title": "Comment ça se passe",
@@ -124,13 +56,13 @@
     "eyebrow": "Qui vous répond",
     "title": "Vous parlez directement à celui qui fait le travail",
     "text": [
-      "Je m'appelle Martial Bodet. Depuis Agen, j'aide TPE, PME et ETI à se débarrasser des tâches faites à la main, sur place ou à distance.",
+      "Je suis Martial Bodet, consultant data indépendant à Agen. J'aide les TPE, PME et ETI à se débarrasser des tâches faites à la main, sur place ou à distance.",
       "Je vous explique les choses sans jargon. Et si vous pouvez vous débrouiller seul, je vous le dis."
     ],
     "facts": [
       "Plus de 5 ans d'expérience",
       "Plus de 15 projets réalisés",
-      "Réponse sous 24 h"
+      "Réponse sous 24 h ouvrées"
     ],
     "link_label": "En savoir plus sur moi",
     "link_url": "/a-propos/"
@@ -195,5 +127,35 @@
         "url": "/portfolio/media-participations-migration.html"
       }
     ]
+  },
+  "paths": {
+    "title": "Vous préférez d'abord comprendre ?",
+    "subtitle": "Une page pour votre métier, ou une réponse à votre question.",
+    "jobs_title": "Votre métier",
+    "questions_title": "Votre question",
+    "questions": [
+      {
+        "question": "Combien me coûtent les tâches répétitives ?",
+        "answer": "Un calculateur donne le résultat en une minute.",
+        "url": "/blog/heures-perdues-taches-repetitives/"
+      },
+      {
+        "question": "Quels indicateurs suivre pour piloter ma PME ?",
+        "answer": "Cinq suffisent. Lesquels, et comment les calculer.",
+        "url": "/blog/tableau-de-bord-comment-piloter-son-activite/"
+      },
+      {
+        "question": "Excel ou Power BI ?",
+        "answer": "Un test, et le vrai coût sur un an.",
+        "url": "/blog/excel-vs-power-bi-lequel-choisir/"
+      },
+      {
+        "question": "Comment automatiser un rapport Excel ?",
+        "answer": "Cinq niveaux, du plus simple au plus complet.",
+        "url": "/blog/automatiser-ses-reportings-guide-pratique/"
+      }
+    ],
+    "more_label": "Tous les conseils",
+    "more_url": "/blog/"
   }
 }

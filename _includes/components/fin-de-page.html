@@ -1,0 +1,26 @@
+{% comment %}
+  Carte de contact en bas de page, à cheval sur le pied de page (voir _layouts/default.html).
+  Textes et pages concernées : _data/fin-de-page.json. La carte elle-même : carte-contact.html.
+  Les articles ont la même carte, placée juste après leur texte : voir post-contact.html.
+{% endcomment %}
+{% assign fp = site.data['fin-de-page'] %}
+{% assign fin_visible = true %}
+{% if page.collection == 'posts' or fp.masquer contains page.url %}{% assign fin_visible = false %}{% endif %}
+{% if fin_visible %}
+{% assign fin = fp.pages[page.url] %}
+{% assign fin_service = fin.service %}
+{% if page.project_link %}
+  {% assign fin = fp.cas %}
+  {% assign fin_project = site.data.projets | where: "link", page.project_link | first %}
+  {% assign fin_service = fin_project.service %}
+{% endif %}
+{% unless fin %}{% assign fin = fp.defaut %}{% endunless %}
+{% assign fin_title = fin.title | replace: " ?", "&nbsp;?" %}
+{% capture fin_url %}/contact/{% if fin_service %}?service={{ fin_service }}{% endif %}{% endcapture %}
+{% assign fin_seule = false %}{% if page.url == '/faq/' %}{% assign fin_seule = true %}{% endif %}
+<section class="fin" aria-labelledby="fin-title">
+  <div class="container">
+    {% include components/carte-contact.html title=fin_title text=fin.text url=fin_url seule=fin_seule %}
+  </div>
+</section>
+{% endif %}

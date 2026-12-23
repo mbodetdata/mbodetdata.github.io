@@ -1,64 +1,153 @@
 {
   "meta": {
     "title": "Interconnexion de logiciels pour TPE et PME",
-    "description": "Vos logiciels ne se parlent pas et vous retapez tout ? Je les relie entre eux, sans les remplacer : gestion, facturation, CRM, ERP. Devis gratuit sous 24 h."
+    "description": "Vos logiciels ne se parlent pas et vous retapez tout ? Je les relie entre eux, sans les remplacer : gestion, facturation, CRM, ERP. Premier échange gratuit."
   },
   "hero": {
-    "eyebrow": "Interconnexion de logiciels",
+    "eyebrow": "Interconnecter vos logiciels",
     "title_lead": "Connecter vos logiciels",
     "title_accent": "pour ne plus ressaisir deux fois la même information",
-    "subtitle": "Un devis dans un outil, une facture dans un autre, un fichier Excel pour recoller le tout : la même information circule à la main. Je fais communiquer vos outils entre eux, sans remplacer ce qui fonctionne déjà.",
+    "subtitle": "Un devis dans un outil, une facture dans un autre, un fichier Excel pour recoller le tout : la même information circule à la main. Je supprime la double saisie en faisant communiquer vos outils, sans remplacer ce qui fonctionne déjà.",
     "pills": [
       "Sans changer vos outils",
       "Sur votre existant",
       "Agen et partout en France",
-      "Devis sous 24 h"
+      "Réponse sous 24 h ouvrées"
     ]
-  },
-  "intro": {
-    "title": "Le problème n'est pas votre organisation, ce sont vos outils",
-    "text": "Dans la plupart des TPE et PME, chaque logiciel a été choisi pour une bonne raison, à un moment donné, pour résoudre un problème précis. Le souci n'est pas là. Le souci, c'est que personne ne les a jamais fait se parler : ce sont donc les personnes qui font le pont, à la main, tous les jours.",
-    "text2": "Une interconnexion, c'est simplement supprimer ce pont manuel. La donnée saisie une fois arrive toute seule là où elle doit aller."
   },
   "signs": {
     "title": "Vous êtes concerné si",
-    "subtitle": "Quelques situations qui reviennent presque à chaque fois.",
     "items": [
       {
         "icon": "database",
         "title": "Vous saisissez deux fois la même chose",
-        "text": "Un client créé dans le logiciel de gestion, puis recréé dans la facturation. Une commande notée dans un outil, recopiée dans un autre."
+        "text": "Un client créé dans le logiciel de gestion, puis recréé dans la facturation."
       },
       {
         "icon": "package",
         "title": "Excel sert de pont entre deux outils",
-        "text": "On exporte d'un côté, on retraite le fichier, on réimporte de l'autre. Chaque semaine, parfois chaque jour, toujours par la même personne."
+        "text": "On exporte, on retouche le fichier, on réimporte. Chaque semaine, parfois chaque jour."
       },
       {
         "icon": "clock",
         "title": "Les chiffres diffèrent selon l'outil consulté",
-        "text": "Le CRM dit une chose, la comptabilité une autre. Personne ne sait vraiment lequel a raison, alors on retourne compter à la main."
+        "text": "Le suivi commercial dit une chose, la comptabilité une autre. On finit par compter à la main."
       },
       {
         "icon": "users",
         "title": "Une absence bloque toute la chaîne",
-        "text": "Quand la personne qui fait la recopie est en congé, tout s'arrête. C'est le signe que le travail repose sur quelqu'un plutôt que sur un système."
+        "text": "Quand la personne qui recopie est en congé, tout s'arrête."
       },
       {
         "icon": "building",
         "title": "Votre logiciel ne se connecte à rien",
-        "text": "Aucun lien possible avec votre facturation ou votre suivi client, et l'éditeur n'a rien prévu. C'est fréquent, et ce n'est presque jamais bloquant."
+        "text": "L'éditeur n'a rien prévu. C'est fréquent, et ce n'est presque jamais bloquant."
       },
       {
         "icon": "map",
         "title": "Les erreurs se découvrent trop tard",
-        "text": "Une ligne mal recopiée, un montant décalé, un client en double : on s'en aperçoit à la clôture, quand c'est le plus coûteux à corriger."
+        "text": "Une ligne mal recopiée, un client en double : on s'en aperçoit à la clôture."
+      }
+    ]
+  },
+  "band": {
+    "title": "Vous vous reconnaissez ?",
+    "text": "Donnez-moi le nom de vos logiciels et ce que vous recopiez. Je vous dis si on peut les relier.",
+    "label": "Parler de mes logiciels"
+  },
+  "intro": {
+    "title": "Le problème n'est pas votre organisation, ce sont vos outils",
+    "text": "Personne ne les a jamais fait se parler. Alors vos équipes font le pont à la main, tous les jours. Une interconnexion supprime ce pont : l'information saisie une fois arrive toute seule là où elle doit aller.",
+    "guides": [
+      {
+        "url": "/blog/connecter-ses-logiciels-entre-eux/",
+        "label": "connecter ses logiciels sans tout changer"
+      },
+      {
+        "url": "/blog/ressaisies-tpe-pme-cout-cache/",
+        "label": "le coût caché des ressaisies"
+      }
+    ]
+  },
+  "flow": {
+    "before_title": "Aujourd'hui",
+    "after_title": "Avec vos logiciels reliés",
+    "before": [
+      {
+        "who": "Vous",
+        "what": "Créez le devis dans un logiciel"
+      },
+      {
+        "who": "Vous",
+        "what": "Le retapez dans la facturation"
+      },
+      {
+        "who": "Vous",
+        "what": "Recopiez le client dans un fichier Excel"
+      },
+      {
+        "who": "Vous",
+        "what": "Cherchez pourquoi les chiffres diffèrent"
+      }
+    ],
+    "after": [
+      {
+        "who": "Vous",
+        "what": "Créez le devis, une seule fois"
+      },
+      {
+        "who": "Tout seul",
+        "what": "Le brouillon de facture se remplit",
+        "auto": true
+      },
+      {
+        "who": "Tout seul",
+        "what": "La fiche client se met à jour",
+        "auto": true
+      },
+      {
+        "who": "Vous",
+        "what": "Vérifiez, puis validez"
+      }
+    ]
+  },
+  "cases": {
+    "title": "Elles ne recopient plus",
+    "subtitle": "Un artisan, un centre de sport, un grand groupe : le même problème, trois réponses.",
+    "ids": [
+      "declic-serrurerie-cadulis-pennylane",
+      "active-square-resamania-zoho-crm",
+      "edi-wms-izypro"
+    ]
+  },
+  "process": {
+    "title": "Comment ça se passe",
+    "subtitle": "Pas de projet de six mois pour connecter deux outils.",
+    "steps": [
+      {
+        "number": "1",
+        "title": "On regarde ce qui circule à la main",
+        "description": "Un échange de 30 minutes suffit souvent à identifier le trajet exact de l'information et l'endroit où elle est recopiée."
+      },
+      {
+        "number": "2",
+        "title": "Je vous dis si c'est faisable, et à quel prix",
+        "description": "Je vérifie ce que vos outils permettent réellement. Si l'interconnexion n'est pas la bonne réponse, je vous le dis avant de faire un devis."
+      },
+      {
+        "number": "3",
+        "title": "Je construis et je teste sur vos données",
+        "description": "La connexion est construite puis testée sur vos données réelles, y compris les cas tordus, jusqu'à ce que le résultat soit celui attendu."
+      },
+      {
+        "number": "4",
+        "title": "Ça tourne, et vous êtes prévenu si ça coince",
+        "description": "La connexion est en service, surveillée, et une alerte part si un jour l'information ne passe plus."
       }
     ]
   },
   "chain": {
     "title": "Ce que veut dire « interconnecter », concrètement",
-    "subtitle": "Quatre étapes, toujours les mêmes, quels que soient les outils en jeu.",
     "steps": [
       {
         "number": "1",
@@ -116,46 +205,16 @@
         ]
       }
     ],
-    "note": "Et si votre logiciel métier n'offre aucune de ces portes d'entrée, il en reste presque toujours une : un export, une base de données, ou un fichier déposé quelque part."
-  },
-  "cases": {
-    "title": "Des interconnexions sur des cas réels",
-    "subtitle": "Des entreprises très différentes, des solutions différentes. C'est le besoin qui décide, pas l'outil.",
-    "categories": [
-      "Connexion d'outils",
-      "Interconnexion",
-      "EDI"
-    ]
-  },
-  "process": {
-    "title": "Comment ça se passe",
-    "subtitle": "Pas de projet de six mois pour connecter deux outils.",
-    "steps": [
-      {
-        "number": "1",
-        "title": "On regarde ce qui circule à la main",
-        "description": "Un échange de 30 minutes suffit souvent à identifier le trajet exact de l'information et l'endroit où elle est recopiée."
-      },
-      {
-        "number": "2",
-        "title": "Je vous dis si c'est faisable, et à quel prix",
-        "description": "Je vérifie ce que vos outils permettent réellement. Si l'interconnexion n'est pas la bonne réponse, je vous le dis avant de faire un devis."
-      },
-      {
-        "number": "3",
-        "title": "Je construis et je teste sur vos données",
-        "description": "La connexion est construite puis testée sur vos données réelles, y compris les cas tordus, jusqu'à ce que le résultat soit celui attendu."
-      },
-      {
-        "number": "4",
-        "title": "Ça tourne, et vous êtes prévenu si ça coince",
-        "description": "La connexion est en service, surveillée, et une alerte part si un jour l'information ne passe plus."
-      }
-    ]
+    "note": "Et si votre logiciel métier n'offre aucune de ces portes d'entrée, il en reste presque toujours une : un export, une base de données, ou un fichier déposé quelque part.",
+    "more": "Vous avez déjà des flux Talend ? Voyez <a href=\"/talend-talaxie/\">comment les reprendre ou les passer à Talaxie</a>."
   },
   "faq": {
     "title": "Questions fréquentes",
     "items": [
+      {
+        "q": "Comment supprimer la double saisie entre deux logiciels ?",
+        "a": "On choisit le logiciel où l'information est saisie en premier, puis on l'envoie automatiquement à l'autre. Si vos logiciels ont déjà une fonction pour cela, il suffit de l'activer, et je vous le dis. Sinon, je construis une liaison sur mesure. La méthode est expliquée dans <a href=\"/blog/ressaisies-tpe-pme-cout-cache/\">comment supprimer la double saisie</a>."
+      },
       {
         "q": "Faut-il changer nos logiciels actuels ?",
         "a": "Non, et c'est justement l'intérêt. Une interconnexion se construit autour de vos outils existants. Changer de logiciel est un autre chantier, plus lourd, qui ne se justifie que si l'outil lui-même ne convient plus."
@@ -185,17 +244,5 @@
         "a": "Oui. Chacun a sa page, avec les solutions possibles, un cas réel et les limites : <a href=\"/connecter-pennylane/\">connecter Pennylane</a> et <a href=\"/connecter-sage/\">connecter Sage</a>."
       }
     ]
-  },
-  "cta": {
-    "title": "Combien d'heures par semaine passent en recopie chez vous ?",
-    "subtitle": "Un échange de 30 minutes suffit à savoir si vos outils peuvent se parler, et ce que ça coûterait. Gratuit, sans engagement.",
-    "primary": {
-      "label": "Parler de mon projet",
-      "url": "/contact/?service=interconnexion"
-    },
-    "secondary": {
-      "label": "Voir toutes les prestations",
-      "url": "/services/"
-    }
   }
 }

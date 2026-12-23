@@ -28,6 +28,25 @@ maillage-audit.md
 maillage-changements.md
 scripts/*-n8n.md
 scripts/*-n8n.json
+# Plan de travail, textes préparés, tarifs internes
+/BACKLOG*
+/PROMPT*
+/NOTES*
+/TJM*
+# Tests et réglages anti-spam : utiles sur le poste, jamais nécessaires au site
+scripts/test-*
+scripts/antispam-*
+scripts/audit-*
+# Fichiers bureautiques et archives : le site n'en propose aucun
+*.xls
+*.xlsx
+*.docx
+*.pptx
+*.pbix
+*.zip
+*.7z
+*.old
+*.bak
 lighthouse*.json
 lighthouse*.html
 

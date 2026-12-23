@@ -28,6 +28,11 @@
     "phone_label": "Appeler directement",
     "devis_label": "Demander un devis"
   },
+  "booking": {
+    "url": "https://outlook.office.com/book/meeting@bmdata.fr/?ismsaljsauthenabled",
+    "label": "Réserver un échange gratuit",
+    "hours": "Du lundi au vendredi, 9 h à 18 h"
+  },
   "hub": {
     "url": "https://hub.bmdata.fr",
     "label": "Ma carte de visite numérique"

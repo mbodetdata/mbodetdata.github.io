@@ -47,7 +47,7 @@ Ce site est construit avec **Jekyll** et hébergé via GitHub Pages.
 - `assets/` : CSS, JS, images
 - `pages/` : pages statiques
 - `portfolio/` : cas clients
-- `scripts/` : outils internes (audit SEO, maillage) — non publiés
+- `scripts/` : fabrication du site (CSS et JS allégés, images, dates du sitemap), non publié
 
 ---
 

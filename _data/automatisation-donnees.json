@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Automatiser les tâches répétitives en TPE et PME",
-    "description": "Exports, copier-coller, fichiers à regrouper, envois : je fais en sorte que vos tâches répétitives se fassent toutes seules, à l'heure. Devis gratuit sous 24 h.",
+    "description": "Exports, copier-coller, fichiers à regrouper, envois : je fais en sorte que vos tâches répétitives se fassent toutes seules, à l'heure. Premier échange gratuit.",
     "og_hint": "automatisation, tâches répétitives, gain de temps, TPE PME"
   },
   "hero": {
@@ -13,53 +13,143 @@
       "Ça tourne à l'heure dite",
       "Vous êtes prévenu si ça coince",
       "Agen et partout en France",
-      "Devis sous 24 h"
+      "Réponse sous 24 h ouvrées"
     ]
-  },
-  "intro": {
-    "title": "Le temps perdu ne se voit pas sur une facture",
-    "text": "Deux heures chaque lundi, ce sont quatre-vingt-dix heures par an. Elles n'apparaissent nulle part dans vos comptes, elles sont juste prises sur autre chose. Et comme la manipulation est toujours faite par la même personne, elle finit par devenir un point de fragilité autant qu'un coût.",
-    "text2": "Automatiser, ce n'est pas remplacer quelqu'un. C'est lui rendre le temps qu'il passait à faire ce qu'une machine fait mieux : la même chose, dans le même ordre, sans se tromper."
   },
   "signs": {
     "title": "Vous êtes concerné si",
-    "subtitle": "Les tâches que j'automatise le plus souvent commencent toutes par une de ces phrases.",
     "items": [
       {
         "icon": "clock",
         "title": "« Tous les lundis, je refais la même chose »",
-        "text": "Un export, un tri, un copier-coller, une mise en forme, un envoi. La séquence est toujours identique : c'est précisément ce qui la rend automatisable."
+        "text": "Un export, un tri, un copier-coller, un envoi. La séquence est toujours identique."
       },
       {
         "icon": "package",
         "title": "Vous assemblez des fichiers à la main",
-        "text": "Plusieurs exports à consolider, des colonnes à aligner, des totaux à recalculer avant de pouvoir transmettre quoi que ce soit."
+        "text": "Plusieurs exports à regrouper, des colonnes à aligner, des totaux à recalculer."
       },
       {
         "icon": "database",
         "title": "Vos fichiers Excel deviennent fragiles",
-        "text": "Des formules empilées au fil des années, une macro que plus personne n'ose modifier, et un fichier qui casse dès qu'une colonne bouge."
+        "text": "Une macro que plus personne n'ose modifier, un fichier qui casse dès qu'une colonne bouge."
       },
       {
         "icon": "users",
         "title": "Une seule personne sait faire",
-        "text": "La procédure n'est écrite nulle part. Quand cette personne est absente, le travail n'est pas fait, ou il est fait autrement."
+        "text": "Quand elle est absente, le travail n'est pas fait, ou il est fait autrement."
       },
       {
         "icon": "map",
         "title": "Les erreurs de recopie coûtent cher",
-        "text": "Un chiffre décalé d'une ligne, une TVA oubliée, un montant collé au mauvais endroit. Ça se rattrape, mais toujours plus tard et toujours dans l'urgence."
+        "text": "Un chiffre décalé d'une ligne, une TVA oubliée. Ça se rattrape, mais toujours dans l'urgence."
       },
       {
         "icon": "building",
         "title": "C'est fait en retard, ou pas du tout",
-        "text": "Quand la semaine est chargée, le suivi des chiffres saute. Ce qui dépend de la disponibilité de quelqu'un finit toujours par être irrégulier."
+        "text": "Quand la semaine est chargée, le suivi des chiffres saute."
+      }
+    ]
+  },
+  "band": {
+    "title": "Vous vous reconnaissez ?",
+    "text": "Décrivez-moi la tâche en deux phrases. Je vous dis si elle peut se faire toute seule.",
+    "label": "Parler de ma tâche"
+  },
+  "intro": {
+    "title": "Le temps perdu ne se voit pas sur une facture",
+    "text": "Deux heures chaque lundi, ce sont quatre-vingt-dix heures par an. Automatiser, ce n'est pas remplacer quelqu'un : c'est lui rendre ce temps.",
+    "guides": [
+      {
+        "url": "/blog/heures-perdues-taches-repetitives/",
+        "label": "combien d'heures les tâches répétitives coûtent réellement"
+      },
+      {
+        "url": "/blog/automatiser-ses-reportings-guide-pratique/",
+        "label": "le guide pour automatiser ses reportings"
+      }
+    ]
+  },
+  "flow": {
+    "before_title": "Aujourd'hui, chaque lundi",
+    "after_title": "Une fois automatisé",
+    "before": [
+      {
+        "who": "Vous",
+        "what": "Téléchargez les fichiers un par un"
+      },
+      {
+        "who": "Vous",
+        "what": "Les nettoyez et les recollez"
+      },
+      {
+        "who": "Vous",
+        "what": "Recalculez les totaux"
+      },
+      {
+        "who": "Vous",
+        "what": "Envoyez le résultat par email"
+      }
+    ],
+    "after": [
+      {
+        "who": "Tout seul",
+        "what": "Les fichiers sont récupérés à l'heure dite",
+        "auto": true
+      },
+      {
+        "who": "Tout seul",
+        "what": "Ils sont regroupés, et les totaux vérifiés",
+        "auto": true
+      },
+      {
+        "who": "Tout seul",
+        "what": "Le résultat arrive par email",
+        "auto": true
+      },
+      {
+        "who": "Vous",
+        "what": "Lisez, et décidez"
+      }
+    ]
+  },
+  "cases": {
+    "title": "Des tâches qui se font toutes seules",
+    "subtitle": "Un loueur de vélos, un artisan, un service public : le même principe.",
+    "ids": [
+      "velos-du-bassin-consolidation-caisses",
+      "declic-serrurerie-cadulis-pennylane",
+      "regie-de-l-eau-bordeaux"
+    ]
+  },
+  "process": {
+    "title": "Comment ça se passe",
+    "subtitle": "On commence petit, sur une tâche précise, et on mesure.",
+    "steps": [
+      {
+        "number": "1",
+        "title": "Vous me montrez la manipulation",
+        "description": "Un partage d'écran de trente minutes vaut mieux qu'un cahier des charges. Je vois les fichiers réels et les cas particuliers."
+      },
+      {
+        "number": "2",
+        "title": "Je chiffre cette tâche, pas un grand projet",
+        "description": "Un périmètre précis, un prix annoncé. Si le gain de temps ne justifie pas le coût, je vous le dis avant de commencer."
+      },
+      {
+        "number": "3",
+        "title": "Construction et vérification côte à côte",
+        "description": "Le résultat automatique est comparé à celui produit à la main, sur plusieurs périodes, jusqu'à ce que les deux coïncident exactement."
+      },
+      {
+        "number": "4",
+        "title": "Ça tourne, sous surveillance",
+        "description": "Tout se lance à l'heure prévue, et la moindre erreur est signalée. Vous récupérez le temps, pas un nouveau sujet de préoccupation."
       }
     ]
   },
   "chain": {
     "title": "Ce qu'on fait, et dans cet ordre",
-    "subtitle": "Automatiser une mauvaise méthode ne fait qu'accélérer le problème : on commence donc par le regarder.",
     "steps": [
       {
         "number": "1",
@@ -121,48 +211,16 @@
     ],
     "note": "Il arrive qu'une fonction native de votre logiciel fasse déjà le travail, ou qu'un export programmé suffise. Quand c'est le cas, je vous le dis : ça ne me fait pas de mission, mais ça vous fait une dépendance de moins."
   },
-  "cases": {
-    "title": "Des tâches qui se font toutes seules",
-    "subtitle": "Regrouper des caisses, préparer des factures, suivre ses chiffres : le même principe, dans des entreprises très différentes.",
-    "ids": [
-      "velos-du-bassin-consolidation-caisses",
-      "declic-serrurerie-cadulis-pennylane",
-      "uba-data-automation",
-      "edi-wms-izypro"
-    ]
-  },
-  "process": {
-    "title": "Comment ça se passe",
-    "subtitle": "On commence petit, sur une tâche précise, et on mesure.",
-    "steps": [
-      {
-        "number": "1",
-        "title": "Vous me montrez la manipulation",
-        "description": "Un partage d'écran de trente minutes vaut mieux qu'un cahier des charges. Je vois les fichiers réels et les cas particuliers."
-      },
-      {
-        "number": "2",
-        "title": "Je chiffre cette tâche, pas un grand projet",
-        "description": "Un périmètre précis, un prix annoncé. Si le gain de temps ne justifie pas le coût, je vous le dis avant de commencer."
-      },
-      {
-        "number": "3",
-        "title": "Construction et vérification côte à côte",
-        "description": "Le résultat automatique est comparé à celui produit à la main, sur plusieurs périodes, jusqu'à ce que les deux coïncident exactement."
-      },
-      {
-        "number": "4",
-        "title": "Ça tourne, sous surveillance",
-        "description": "Tout se lance à l'heure prévue, et la moindre erreur est signalée. Vous récupérez le temps, pas un nouveau sujet de préoccupation."
-      }
-    ]
-  },
   "faq": {
     "title": "Questions fréquentes",
     "items": [
       {
         "q": "Quelles tâches peut-on automatiser dans une PME ?",
         "a": "Celles qui reviennent souvent et suivent toujours les mêmes règles : récupérer des exports, regrouper des fichiers, créer des brouillons de facture, relancer des devis, envoyer un rapport à heure fixe, recopier des contacts dans un logiciel. En revanche, une tâche qui demande un vrai jugement reste chez vous : l'automatisation la prépare, vous décidez."
+      },
+      {
+        "q": "Faut-il acheter un logiciel d'automatisation ?",
+        "a": "Le plus souvent, non. Je construis une automatisation sur mesure, autour des logiciels que vous avez déjà. Selon les cas, un petit abonnement ou un serveur peut s'ajouter : je vous le dis avant de commencer."
       },
       {
         "q": "Faut-il automatiser dès maintenant ?",
@@ -188,18 +246,7 @@
         "q": "Avez-vous une liste d'exemples ?",
         "a": "Oui : <a href=\"/exemples-automatisation/\">24 tâches à automatiser</a>, classées par sujet, avec un lien vers le projet réel quand je l'ai déjà fait."
       }
-    ]
-  },
-  "cta": {
-    "title": "Quelle manipulation refaites-vous toutes les semaines ?",
-    "subtitle": "Un échange de 30 minutes suffit à savoir si elle est automatisable et ce que ça coûterait. Gratuit, sans engagement.",
-    "primary": {
-      "label": "Parler de mon projet",
-      "url": "/contact/?service=automatisations"
-    },
-    "secondary": {
-      "label": "Voir toutes les prestations",
-      "url": "/services/"
-    }
+    ],
+    "more": "L'information doit circuler entre deux logiciels ? C'est l'objet de <a href=\"/interconnexion-logiciels/\">l'interconnexion de logiciels</a>."
   }
 }

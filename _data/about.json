@@ -5,8 +5,8 @@
   },
   "hero": {
     "eyebrow": "À propos",
-    "title": "Martial Bodet : j'aide TPE, PME et ETI à mieux exploiter leurs données",
-    "subtitle": "Pas de jargon, pas d'usine à gaz. Des solutions concrètes pour gagner du temps et avoir enfin des chiffres justes.",
+    "title": "Martial Bodet : je fais gagner du temps aux TPE, PME et ETI",
+    "subtitle": "Pas de jargon, pas d'usine à gaz. Des tâches qui se font toutes seules, et des chiffres enfin justes.",
     "image": "/assets/img/Photo_profil-960.webp",
     "image_alt": "Martial Bodet, consultant data BM Data à Agen"
   },
@@ -14,8 +14,7 @@
     "title": "Pourquoi j'ai créé BM Data",
     "paragraphs": [
       "J'ai créé BM Data avec une conviction simple : les données ne sont pas réservées aux grandes entreprises. Une TPE ou une PME bien équipée, avec <a href=\"/blog/tableau-de-bord-comment-piloter-son-activite/\">les bons indicateurs</a> et les bons outils, peut prendre des décisions aussi éclairées que n'importe quel grand groupe.",
-      "Après plusieurs années dans le conseil et l'analyse de données dans des environnements variés, j'ai décidé de mettre cette expertise au service des entrepreneurs et des dirigeants locaux, ceux qui ont un vrai besoin mais qui n'ont pas la taille pour embaucher un directeur data à temps plein. Selon les cas, cela passe par une mission ponctuelle ou par une <a href=\"/formation/\">montée en compétence de l'équipe</a>.",
-      "Basé à Agen, j'interviens principalement en Lot-et-Garonne et en Nouvelle-Aquitaine, en présentiel ou à distance selon vos préférences."
+      "Après plusieurs années dans le conseil et l'analyse de données dans des environnements variés, j'ai décidé de mettre cette expertise au service des entrepreneurs et des dirigeants locaux, ceux qui ont un vrai besoin mais qui n'ont pas la taille pour embaucher un directeur data à temps plein. Selon les cas, cela passe par une mission ponctuelle ou par une <a href=\"/formation/\">montée en compétence de l'équipe</a>."
     ]
   },
   "values": {
@@ -23,28 +22,27 @@
     "items": [
       {
         "icon": "clarity",
-        "title": "La clarté avant tout",
-        "description": "Je ne parle pas de data lakes, de machine learning ou de big data si ça ne vous apporte rien. Je traduis tout en bénéfices concrets pour votre activité."
+        "title": "Des mots simples",
+        "description": "Pas de sigles ni de termes anglais s'ils ne vous apportent rien. Je vous dis ce que ça change dans votre journée."
       },
       {
         "icon": "results",
-        "title": "Les résultats, pas les livrables",
-        "description": "Un tableau de bord que personne n'utilise, ça ne sert à rien. Mon objectif est que votre organisation s'améliore réellement après chaque mission."
+        "title": "Un outil qui sert vraiment",
+        "description": "Un tableau de bord que personne n'utilise ne sert à rien. Mon objectif : que votre travail soit plus simple après mon passage."
       },
       {
         "icon": "autonomy",
         "title": "Votre autonomie",
-        "description": "Je ne cherche pas à vous rendre dépendant. Je vous forme, je documente, je construis des solutions que vous pouvez faire évoluer sans moi."
+        "description": "Je ne cherche pas à vous rendre dépendant. Je vous forme, je documente, et vous pouvez faire évoluer l'outil sans moi."
       },
       {
         "icon": "proximity",
         "title": "La proximité",
-        "description": "Être basé localement n'est pas qu'un argument commercial. C'est pouvoir venir chez vous, comprendre votre contexte et construire une relation de confiance durable."
+        "description": "Je peux venir chez vous, voir comment vous travaillez et en parler de vive voix. Loin d'Agen, on se voit en visio."
       }
     ]
   },
   "expertise": {
-    "title": "Avec quoi je travaille, et à quoi ça sert",
     "intro": "Vous n'avez pas à connaître ces noms. Je choisis l'outil selon ce que vous avez déjà, et je vous explique pourquoi.",
     "categories": [
       {
@@ -85,10 +83,11 @@
           "Serveurs VPS"
         ]
       }
-    ]
+    ],
+    "summary": "Mes outils, et à quoi ils servent"
   },
   "parcours": {
-    "title": "Parcours",
+    "title": "Mon parcours",
     "items": [
       {
         "year": "2025",
@@ -131,17 +130,5 @@
       "Nouvelle-Aquitaine",
       "France entière à distance"
     ]
-  },
-  "cta": {
-    "title": "Parlons simplement de votre situation",
-    "subtitle": "30 minutes pour faire le point sur vos outils, vos tâches répétitives et vos reportings. Je vous dis clairement ce que je peux améliorer et comment. Gratuit, sans engagement.",
-    "primary": {
-      "label": "Réserver un échange gratuit",
-      "url": "/contact/"
-    },
-    "secondary": {
-      "label": "Voir les réalisations",
-      "url": "/realisations/"
-    }
   }
 }

@@ -1,0 +1,33 @@
+{% comment %}
+  Contact dans un article, à trois endroits choisis par _layouts/post.html :
+    place="cote"   carte sous le sommaire, visible pendant la lecture (ordinateur)
+    place="debut"  bandeau court en tête d'article (tablette et téléphone)
+    place="fin"    la carte de contact du site, juste après le texte
+  Textes : front matter de l'article, clés cta_title, cta_sub, cta_label et cta_url.
+  Sans eux : ceux de la page Talend pour la catégorie « talend-talaxie », sinon le texte commun.
+  Les deux sont dans _data/fin-de-page.json. Compteurs : cta-article-* et cta-talend-*.
+{% endcomment %}
+{% assign ask_base = site.data['fin-de-page'].defaut %}
+{% assign ask_group = "cta-article-" %}
+{% if page.parent_category == "talend-talaxie" %}
+{% assign ask_group = "cta-talend-" %}
+{% assign ask_base = site.data['fin-de-page'].pages['/talend-talaxie/'] %}
+{% endif %}
+{% assign ask_track = ask_group | append: include.place %}
+{% assign ask_title = page.cta_title | default: ask_base.title | replace: " ?", "&nbsp;?" %}
+{% assign ask_text = page.cta_sub | default: ask_base.text %}
+{% assign ask_label = page.cta_label | default: "Écrire un message" %}
+{% capture ask_url %}{% if page.cta_url %}{{ page.cta_url }}{% elsif ask_base.service %}/contact/?service={{ ask_base.service }}{% else %}/contact/{% endif %}{% endcapture %}
+{% if include.place == "fin" %}
+{% capture ask_role %}Consultant data indépendant, à Agen. <a href="{{ '/a-propos/' | relative_url }}">Qui suis-je&nbsp;?</a>{% endcapture %}
+{% capture ask_more %}{% if ask_group == "cta-talend-" %}Pour commencer : <a href="{{ '/talend-talaxie/' | relative_url }}#offre" data-track="cta-talend-page">l'état des lieux de vos flux, avec un rapport écrit</a>. À voir aussi : <a href="{{ '/formation/#talend' | relative_url }}" data-track="cta-talend-formation">la formation Talend et Talaxie</a>.{% else %}Trop tôt pour en parler&nbsp;? <a href="{{ '/score-maturite-data/' | relative_url }}" data-track="cta-diagnostic">Faites le diagnostic gratuit</a> : 3&nbsp;minutes, sans email.{% endif %}{% endcapture %}
+{% include components/carte-contact.html title=ask_title text=ask_text url=ask_url label=ask_label role=ask_role more=ask_more track=ask_track %}
+{% else %}
+<div class="ask ask--{{ include.place }}">
+  <img class="ask__photo" src="{{ '/assets/img/Photo_profil-96.webp' | relative_url }}" alt="Martial Bodet" width="48" height="48" loading="lazy" decoding="async">
+  {% if include.place == "cote" %}<p class="ask__who">Martial Bodet<span>Consultant data, Agen</span></p>{% endif %}
+  <p class="ask__title">{{ ask_title }}</p>
+  <a class="btn btn-gold ask__btn" href="{{ ask_url | relative_url }}#agenda" data-track="{{ ask_track }}">{% if include.place == "cote" %}Réserver un échange{% else %}{% include icons/agenda.html %}{{ site.data.global.booking.label }}{% endif %}</a>
+  <a class="ask__link" href="{{ ask_url | relative_url }}#formulaire" data-track="{{ ask_track }}">{{ ask_label }}</a>
+</div>
+{% endif %}

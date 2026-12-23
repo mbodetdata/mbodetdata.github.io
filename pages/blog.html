@@ -57,6 +57,14 @@ body_class: "page-blog"
 <section class="section">
   <div class="container">
 
+    <nav class="blog-serv" aria-labelledby="blog-serv-title">
+      <p class="blog-serv__title" id="blog-serv-title">{{ site.data.blog.services.title | replace: " ?", "&nbsp;?" }}</p>
+      <ul>
+        {% for l in site.data.blog.services.links %}<li><a href="{{ l.url | relative_url }}">{{ l.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+
     {% comment %} Un article pas encore rangé dans _data/blog.json s'affiche en tête {% endcomment %}
     {% capture nouveaux %}{% for post in pme_posts %}{% assign key = "|" | append: post.slug | append: "|" %}{% unless listed contains key %}{% include components/post-card.html post=post %}{% endunless %}{% endfor %}{% endcapture %}
     {% assign nouveaux = nouveaux | strip %}
@@ -116,22 +124,3 @@ body_class: "page-blog"
   </div>
 </section>
 {% endif %}
-
-<!-- CTA Newsletter / Contact -->
-<section class="section section--light">
-  <div class="container">
-    <div class="blog-ask">
-      <div>
-        <h2 class="blog-ask__title">Une question sur la data dans votre entreprise&nbsp;?</h2>
-        <p class="blog-ask__text">Je réponds à toutes les questions, sans engagement, lors d'un premier échange gratuit.</p>
-      </div>
-      <div>
-        <a href="{{ '/contact/?service=autre' | relative_url }}" class="btn btn-gold">Poser ma question</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-
-

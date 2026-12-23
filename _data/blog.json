@@ -1,4 +1,13 @@
 {
+  "services": {
+    "title": "Vous préférez que je m'en occupe ?",
+    "links": [
+      { "label": "Tableau de bord PME sur mesure", "url": "/tableaux-de-bord/" },
+      { "label": "Interconnecter vos logiciels", "url": "/interconnexion-logiciels/" },
+      { "label": "Automatiser une tâche répétitive", "url": "/automatisation-donnees/" },
+      { "label": "Changer de logiciel sans rien perdre", "url": "/migration-donnees/" }
+    ]
+  },
   "themes": [
     {
       "id": "gagner-du-temps",

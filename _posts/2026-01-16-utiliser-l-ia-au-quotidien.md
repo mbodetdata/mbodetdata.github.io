@@ -11,6 +11,10 @@ image: "/assets/img/blog/9-utiliser-l-ia-au-quotidien/logo_1024.webp"
 active: true
 parent_category: ia
 category_label: Intelligence artificielle
+cta_title: "Une tâche que vous aimeriez confier à l'IA ?"
+cta_sub: "Décrivez-la-moi en deux phrases. Je vous dis si l'IA est la bonne réponse, ou s'il existe plus simple."
+cta_label: "Décrire ma tâche"
+cta_url: "/contact/?service=automatisations"
 ---
 
 ## Introduction : L’IA fait rire… mais ce n’est pas pour ça qu’elle est utile

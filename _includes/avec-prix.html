@@ -1,0 +1,16 @@
+{%- comment -%}
+  Rend un texte en remplaçant {prix:automatisations}, {prix:talend}… par le montant de _data/tarifs.json.
+  Usage : {% include avec-prix.html texte=item.a %}
+{%- endcomment -%}
+{%- assign ap_texte = include.texte -%}
+{%- if ap_texte contains "{prix:" -%}
+{%- for t in site.data.tarifs.a_partir_de -%}
+{%- assign ap_n = t[1] -%}
+{%- if ap_n -%}
+{%- capture ap_cle -%}{prix:{{ t[0] }}}{%- endcapture -%}
+{%- capture ap_montant -%}{%- include montant.html n=ap_n -%} € HT{%- endcapture -%}
+{%- assign ap_texte = ap_texte | replace: ap_cle, ap_montant -%}
+{%- endif -%}
+{%- endfor -%}
+{%- endif -%}
+{{- ap_texte -}}

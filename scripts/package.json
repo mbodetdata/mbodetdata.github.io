@@ -2,7 +2,7 @@
   "name": "bmdata-tests",
   "version": "1.0.0",
   "private": true,
-  "description": "Outils de test internes du site bmdata.fr (non publies : le dossier scripts est exclu du build Jekyll).",
+  "description": "Fabrication du site bmdata.fr : CSS et JS alleges (dossier exclu du build Jekyll).",
   "scripts": {
     "build": "node build-assets.mjs",
     "build:check": "node build-assets.mjs --check",

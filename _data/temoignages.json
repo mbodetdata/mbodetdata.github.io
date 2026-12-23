@@ -11,7 +11,9 @@
   "testimonials": [
     {
       "id": 2,
+      "home_excerpt": "Nous travaillons avec Martial Bodet depuis plusieurs années et nous sommes pleinement satisfaits de cette collaboration. […] Nous le recommandons sans hésitation et le remercions pour ces années de collaboration réussie.",
       "quote": "Nous travaillons avec Martial Bodet depuis plusieurs années et nous sommes pleinement satisfaits de cette collaboration. Martial est une personne très réactive, professionnelle et toujours à l'écoute de nos besoins. Son sérieux, sa disponibilité et la qualité de son accompagnement font toute la différence au quotidien. C'est un véritable partenaire de confiance avec qui il est agréable de travailler. Nous le recommandons sans hésitation et le remercions pour ces années de collaboration réussie.",
+      "excerpt": "Martial est une personne très réactive, professionnelle et toujours à l'écoute de nos besoins.",
       "author": "Vincent B",
       "role": "Client",
       "company": "UBA",
@@ -33,13 +35,5 @@
       "source_url": "https://www.linkedin.com/in/martial-bodet/"
     }
   ],
-  "linkedin_url": "https://www.linkedin.com/in/martial-bodet/",
-  "cta": {
-    "title": "Parlons de votre projet",
-    "subtitle": "Un premier échange de 30 minutes pour comprendre votre situation et voir ce que je peux améliorer concrètement. Gratuit, sans engagement.",
-    "primary": {
-      "label": "Réserver un échange gratuit",
-      "url": "/contact/"
-    }
-  }
+  "linkedin_url": "https://www.linkedin.com/in/martial-bodet/"
 }

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Exemples d'automatisations et de tableaux de bord"
-description: "Caisses de 5 magasins réunies, factures créées sans ressaisie, boutique en ligne migrée : 17 projets expliqués simplement, avec le problème et le résultat."
+description: "Une heure de recopie ramenée à 15 minutes, 5 fichiers de caisse réunis en un seul : l'avant et l'après de mes projets, expliqués simplement."
 permalink: /realisations/
 # Ancienne URL encore positionnee (147 impressions, pos. 5,8) : elle renvoyait un 404.
 redirect_from:
@@ -10,9 +10,8 @@ body_class: "page-realisations"
 ---
 
 {% assign d = site.data.realisations %}
-{% assign g = site.data.global %}
+{% assign prior = site.data.projets | where: "anterieur", true %}
 
-<!-- HERO -->
 <section class="page-hero" aria-labelledby="realisations-title">
   <canvas class="hero-particles" aria-hidden="true"></canvas>
   <div class="container">
@@ -24,67 +23,50 @@ body_class: "page-realisations"
           <span>Réalisations</span>
         </nav>
         <span class="section-eyebrow">{{ d.hero.eyebrow }}</span>
-        <h1 id="realisations-title">Des réalisations concrètes en <span class="hero-accent-green">automatisation, migration et reporting</span></h1>
+        <h1 id="realisations-title">{{ d.hero.title }} <span class="hero-accent-green">{{ d.hero.title_accent }}</span></h1>
       </div>
       <div class="page-hero__right">
         <p>{{ d.hero.subtitle }}</p>
+        <div class="lp-hero__cta">
+          <a href="{{ '/contact/' | relative_url }}#agenda" class="btn btn-gold btn-lg" data-track="cta-contact">{% include icons/agenda.html %}{{ site.data.global.booking.label }}</a>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- FILTRES + GRILLE PROJETS -->
-{% assign total_projects = d.projects | size %}
-<section class="section rz-section" aria-label="Projets réalisés">
+<!-- LES CLIENTS BM DATA -->
+<section class="section" aria-label="Mes clients">
   <div class="container">
+    <div class="proofs">
+      {% for id in d.clients %}{% include components/preuve.html id=id level=2 %}{% endfor %}
+    </div>
+    {% include components/contact-band.html title=d.band.title text=d.band.text url=d.band.url label=d.band.label %}
+  </div>
+</section>
 
-    <div class="rz-toolbar">
-      <div class="rz-filters" role="group" aria-label="Filtrer les projets par type">
-        {% for f in d.filters %}
-          {% if forloop.first %}
-            {% assign f_count = total_projects %}
-          {% else %}
-            {% assign f_count = d.projects | where: "category", f | size %}
-          {% endif %}
-          <button type="button"
-                  class="rz-filter{% if forloop.first %} is-active{% endif %}"
-                  data-filter="{{ f | downcase | replace: ' ', '-' }}"
-                  aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">
-            {{ f }}
-            <span class="rz-filter__count">{{ f_count }}</span>
-          </button>
+{% include components/mon-outil.html %}
+
+<!-- AVANT BM DATA -->
+<section class="section section--light" aria-labelledby="prior-title">
+  <div class="container">
+    <div class="section-header">
+      <h2 id="prior-title">{{ d.prior.title }}</h2>
+      <p>{{ d.prior.text }}</p>
+    </div>
+    <details class="tech tech--list">
+      <summary><span>Voir ces {{ prior | size }} projets</span></summary>
+      <ul class="prior">
+        {% for p in prior %}
+        <li>
+          <a href="{{ p.link | relative_url }}">
+            <span class="prior__name">{{ p.title | split: " • " | first }}</span>
+            <span class="prior__what">{{ p.title | split: " • " | last }}</span>
+            <span class="prior__result">{{ p.preuve.apres }}</span>
+          </a>
+        </li>
         {% endfor %}
-      </div>
-
-      <p class="rz-result" role="status" aria-live="polite">
-        <span id="rzCount">{{ total_projects }}</span> projets
-      </p>
-    </div>
-
-    <div class="grid grid-auto rz-grid">
-      {% for project in d.projects %}
-        {% include components/realisation-card.html project=project heading_level=2 %}
-      {% endfor %}
-    </div>
-
-    <p class="rz-empty" id="rzEmpty" hidden>
-      Aucun projet dans cette catégorie pour le moment.
-    </p>
-
+      </ul>
+    </details>
   </div>
 </section>
-
-<!-- CTA -->
-<section class="section">
-  <div class="container">
-    <div class="cta-banner">
-      <h2>{{ d.cta.title }}</h2>
-      <p>{{ d.cta.subtitle }}</p>
-      <div class="cta-actions">
-        <a href="{{ d.cta.primary.url | relative_url }}" class="btn btn-gold btn-lg">{{ d.cta.primary.label }}</a>
-        <a href="{{ d.cta.secondary.url | relative_url }}" class="btn btn-outline btn-lg">{{ d.cta.secondary.label }}</a>
-      </div>
-    </div>
-  </div>
-</section>
-

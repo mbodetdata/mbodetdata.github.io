@@ -1,0 +1,27 @@
+{% comment %}
+  Une preuve : le client, ce qui a changé en gros, une phrase, un lien.
+  Usage : {% include components/preuve.html id="declic-serrurerie-cadulis-pennylane" %}
+          {% include components/preuve.html id=id level=2 %}      niveau du titre, 3 par défaut
+          {% include components/preuve.html id=id court=true %}   sans sujet ni phrase, sans titre (page Services)
+          {% include components/preuve.html id=id repere="Un cas réel" texte="…" %}   repère au-dessus du nom, phrase propre à la page
+  Textes : clé « preuve » dans _data/projets.json. Sans « avant », seul le résultat s'affiche.
+  Projet en cours : on annonce un objectif, pas un résultat.
+{% endcomment %}
+{% assign pv = site.data.projets | where: "id", include.id | first %}
+{% if pv %}
+{% assign pv_nom = pv.title | split: " • " | first %}
+{% assign pv_h = include.level | default: 3 %}
+{% assign pv_apres = "Résultat" %}{% if pv.en_cours %}{% assign pv_apres = "Objectif" %}{% elsif pv.preuve.avant %}{% assign pv_apres = "Après" %}{% endif %}
+<article class="proof{% unless include.court %} fade-up{% endunless %}">
+  {% if include.repere %}<p class="proof__eyebrow">{{ include.repere }}</p>{% endif %}
+  <div class="proof__head">
+    {% if include.court %}<p class="proof__client">{{ pv_nom }}</p>{% else %}<h{{ pv_h }} class="proof__client">{{ pv_nom }}</h{{ pv_h }}>{% endif %}
+    {% if pv.en_cours %}<span class="proof__tag">En cours</span>{% elsif pv.anterieur %}<span class="proof__tag" title="Projet réalisé en tant que salarié, avant la création de BM Data">Avant BM Data</span>{% elsif pv.perso %}<span class="proof__tag">Mon propre outil</span>{% endif %}
+  </div>
+  {% unless include.court %}<p class="proof__subject">{{ pv.title | split: " • " | last }}</p>{% endunless %}
+  {% if pv.preuve.avant %}<p class="proof__from"><span class="proof__label">Avant</span>{{ pv.preuve.avant }}</p>{% endif %}
+  <p class="proof__to"><span class="proof__label">{{ pv_apres }}</span>{{ pv.preuve.apres }}</p>
+  {% unless include.court %}<p class="proof__text">{{ include.texte | default: pv.preuve.texte }}</p>{% endunless %}
+  <a class="proof__link" href="{{ pv.link | relative_url }}">Voir le projet<span class="sr-only"> {{ pv_nom }}</span>&nbsp;→</a>
+</article>
+{% endif %}

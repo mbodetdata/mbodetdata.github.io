@@ -1,0 +1,2 @@
+{%- comment -%} Écrit un montant : 1199 devient « 1 199 ». Usage : {% include montant.html n=1199 %} {%- endcomment -%}
+{%- if include.n >= 1000 -%}{%- capture mt_reste -%}{{ include.n | modulo: 1000 | prepend: "000" | slice: -3, 3 }}{%- endcapture -%}{{ include.n | divided_by: 1000 }} {{ mt_reste }}{%- else -%}{{ include.n }}{%- endif -%}

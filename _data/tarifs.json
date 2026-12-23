@@ -1,0 +1,11 @@
+{
+  "_lire": "TOUS LES PRIX DU SITE SONT ICI, et nulle part ailleurs. Montants en euros hors taxes. Changer un nombre, enregistrer, publier : toutes les pages suivent. null = pas de prix affiché pour cette prestation (ne pas mettre null pour « automatisations » ni « talend » : des phrases du site citent leur prix). Dans un texte de faq.json, de fin-de-page.json ou dans la description d'une page, écrire {prix:automatisations} ou {prix:talend} : le montant s'affiche à la place, avec « € HT ».",
+  "a_partir_de": {
+    "automatisations": 799,
+    "talend": 1199,
+    "interconnexion": null,
+    "reporting": null,
+    "application": null,
+    "migration": null
+  }
+}

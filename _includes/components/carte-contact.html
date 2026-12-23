@@ -1,0 +1,43 @@
+{% comment %}
+  La carte de contact du site : un visage, une question, deux façons d'écrire,
+  et les réponses aux trois freins habituels (_data/fin-de-page.json, clé « questions »).
+  Appelée par fin-de-page.html (toutes les pages) et post-contact.html (fin d'article).
+    title, text   la question et la phrase qui suit
+    url           page Contact, avec le sujet : /contact/?service=…
+    label         bouton vers le formulaire (« Écrire un message » par défaut)
+    role          ligne sous le nom
+    more          ligne en plus sous les boutons (facultatif)
+    track         nom du compteur de clics
+    seule         true : sans les trois questions
+{% endcomment %}
+{% assign g = site.data.global %}
+{% assign fq = site.data['fin-de-page'].questions %}
+{% assign cc_track = include.track | default: "cta-contact" %}
+<div class="fin__card{% if include.seule %} fin__card--seule{% endif %}">
+  <div class="fin__main">
+    <div class="fin__who">
+      <img class="fin__photo" src="{{ '/assets/img/Photo_profil-192.webp' | relative_url }}" alt="Martial Bodet" width="64" height="64" loading="lazy" decoding="async">
+      <p>Martial Bodet<span>{{ include.role | default: "Consultant data indépendant. C'est moi qui vous réponds." }}</span></p>
+    </div>
+    <h2 class="fin__title" id="fin-title">{{ include.title }}</h2>
+    <p class="fin__text">{{ include.text }}</p>
+    <div class="fin__actions">
+      <a href="{{ include.url | relative_url }}#agenda" class="btn btn-gold btn-lg" data-track="{{ cc_track }}">{% include icons/agenda.html %}{{ g.booking.label }}</a>
+      <a href="{{ include.url | relative_url }}#formulaire" class="btn btn-outline btn-lg" data-track="{{ cc_track }}">{{ include.label | default: "Écrire un message" }}</a>
+    </div>
+    <p class="fin__more">Réponse sous 24&nbsp;h ouvrées. Ou au <a href="tel:{{ g.contact.phone_link }}" data-track="click-phone">{{ g.contact.phone_display }}</a>.</p>
+    {% if include.more %}<p class="fin__more">{{ include.more }}</p>{% endif %}
+  </div>
+  {% unless include.seule %}
+  <div class="fin__questions">
+    <h3 class="fin__label">{{ fq.title }}</h3>
+    {% for item in fq.items %}
+    <details class="fin__q" name="fin"{% if forloop.first %} open{% endif %}>
+      <summary>{{ item.q | replace: " ?", "&nbsp;?" }}</summary>
+      <p>{% include avec-prix.html texte=item.a %}</p>
+    </details>
+    {% endfor %}
+    <a class="fin__faq" href="{{ fq.more_url | relative_url }}">{{ fq.more_label }}&nbsp;→</a>
+  </div>
+  {% endunless %}
+</div>

@@ -1,6 +1,7 @@
 {% comment %}
   Carte témoignage.
   Usage : {% include components/testimonial-card.html testimonial=t %}
+  Citation raccourcie (phrases exactes, coupe signalée par « […] ») : extrait=t.home_excerpt
 
   La source (recommandation LinkedIn, avis Google…) est remontée en tête :
   c'est elle qui rend le témoignage vérifiable, donc crédible.
@@ -30,7 +31,7 @@
   </div>
 
   <blockquote class="testimonial-quote">
-    {% assign paragraphs = t.quote | split: '
+    {% assign citation = include.extrait | default: t.quote %}{% assign paragraphs = citation | split: '
 ' %}
     {% for para in paragraphs %}
       {% assign clean = para | strip %}

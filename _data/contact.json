@@ -1,98 +1,32 @@
 {
-  "meta": {
-    "title": "Contact : prendre rendez-vous avec BM Data | Consultant data Agen",
-    "description": "Contactez BM Data pour un premier échange gratuit. Martial Bodet, consultant data à Agen, répond sous 24 h. Formulaire, téléphone ou email."
-  },
   "hero": {
-    "eyebrow": "Contact",
-    "title": "Dites-moi ce qui vous fait perdre du temps",
-    "subtitle": "Choisissez un créneau dans mon agenda ou écrivez-moi en quelques lignes. Le premier échange est gratuit, sans engagement, et je réponds sous 24 h ouvrées."
+    "subtitle": "Écrivez-moi en quelques lignes, ou <a href='#agenda'>choisissez un créneau dans mon agenda</a>. Le premier échange est gratuit et sans engagement."
   },
-  "intro": {
-    "title": "Comment puis-je vous aider ?",
-    "text": "Que vous ayez un projet précis en tête ou que vous souhaitiez simplement comprendre comment les données pourraient améliorer votre activité, le premier échange est là pour ça. Pas de discours commercial, pas de pression : juste une conversation honnête."
-  },
-  "contact_info": [
-    {
-      "icon": "email",
-      "label": "Email",
-      "value": "contact@bmdata.fr",
-      "link": "mailto:contact@bmdata.fr"
-    },
-    {
-      "icon": "phone",
-      "label": "Téléphone",
-      "value": "06 70 21 09 28",
-      "link": "tel:+33670210928"
-    },
-    {
-      "icon": "location",
-      "label": "Localisation",
-      "value": "Agen, Lot-et-Garonne (47)",
-      "link": null
-    },
-    {
-      "icon": "clock",
-      "label": "Disponibilité",
-      "value": "Lundi – Vendredi, 9h – 18h",
-      "link": null
-    }
-  ],
-  "form": {
-    "title": "Envoyer un message",
-    "fields": [
-      {
-        "id": "firstname",
-        "label": "Prénom",
-        "type": "text",
-        "required": true,
-        "placeholder": "Jean"
-      },
-      {
-        "id": "lastname",
-        "label": "Nom",
-        "type": "text",
-        "required": true,
-        "placeholder": "Dupont"
-      },
-      {
-        "id": "email",
-        "label": "Adresse email",
-        "type": "email",
-        "required": true,
-        "placeholder": "jean.dupont@exemple.fr"
-      },
-      {
-        "id": "message",
-        "label": "Votre demande",
-        "type": "textarea",
-        "required": false,
-        "placeholder": "Décrivez brièvement votre situation ou votre question…"
-      }
-    ],
-    "submit_label": "Envoyer ma demande",
-    "privacy_notice": "Vos données servent uniquement à répondre à votre demande : elles arrivent dans ma messagerie et dans mon outil de suivi client. Elles ne sont jamais vendues. <a href='/politique-de-confidentialite/'>En savoir plus</a>.",
-    "success_message": "Merci pour votre message ! Je vous réponds sous 24 h ouvrées.",
-    "error_message": "Une erreur est survenue. Veuillez réessayer ou me contacter directement par email.",
-    "endpoint": "https://n8n.bmdata.fr/webhook/formulaire-contact"
-  },
-  "alternatives": {
-    "title": "D'autres façons de me contacter",
+  "topics": {
+    "_lire": "Phrases à cliquer au-dessus du formulaire. « service » doit exister dans la liste « subjects » de main.js : c'est le sujet qui arrive dans l'email. « hint » est la question posée sous le message.",
+    "title": "Qu'est-ce qui vous freine ?",
+    "default_hint": "Deux phrases suffisent. Laissez votre numéro si vous préférez être rappelé.",
     "items": [
-      {
-        "icon": "calendar",
-        "title": "Réserver un créneau",
-        "description": "Prenez directement rendez-vous dans mon agenda en ligne pour un échange de 30 minutes.",
-        "cta_label": "Choisir un créneau",
-        "cta_url": "/contact/"
-      },
-      {
-        "icon": "linkedin",
-        "title": "LinkedIn",
-        "description": "Suivez BM Data sur LinkedIn pour des conseils data réguliers à destination des TPE/PME.",
-        "cta_label": "Voir le profil",
-        "cta_url": "https://www.linkedin.com/in/martial-bodet/"
-      }
+      { "service": "interconnexion",  "label": "Je recopie d'un logiciel à l'autre", "hint": "Quels logiciels utilisez-vous, et que recopiez-vous de l'un à l'autre ?" },
+      { "service": "automatisation",  "label": "La même tâche revient sans arrêt",   "hint": "Quelle tâche, et combien de fois par semaine ?" },
+      { "service": "tableau-de-bord", "label": "Je n'ai pas mes chiffres à jour",    "hint": "Quels chiffres aimeriez-vous suivre, et où se trouvent-ils aujourd'hui ?" },
+      { "service": "migration",       "label": "Je change de logiciel",              "hint": "Quel logiciel quittez-vous, et lequel prenez-vous ?" },
+      { "service": "application",     "label": "Mon fichier Excel ne tient plus",    "hint": "À quoi sert ce fichier, et combien de personnes le remplissent ?" },
+      { "service": "autre",           "label": "Autre chose",                        "hint": "Racontez-moi avec vos mots, même si ce n'est pas encore clair." }
+    ]
+  },
+  "form": {
+    "placeholder": "Par exemple : chaque vendredi, je recopie les ventes de la semaine dans un fichier Excel.",
+    "submit_label": "Envoyer ma demande",
+    "privacy_notice": "Vos données servent uniquement à répondre à votre demande : elles arrivent dans ma messagerie et dans mon outil de suivi client. Elles ne sont jamais vendues. <a href='/politique-de-confidentialite/'>En savoir plus</a>.",
+    "success_message": "Merci pour votre message ! Je vous réponds sous 24 h ouvrées."
+  },
+  "next": {
+    "title": "Ce qui se passe ensuite",
+    "steps": [
+      { "title": "Je vous réponds", "text": "Sous 24 h ouvrées, par email, ou par téléphone si vous m'avez laissé votre numéro." },
+      { "title": "On en parle 30 minutes", "text": "Vous me montrez ce qui vous prend du temps. C'est gratuit, et sans engagement." },
+      { "title": "Vous recevez une proposition", "text": "Les étapes et le prix, par écrit. Rien ne démarre sans votre accord." }
     ]
   }
 }

@@ -1,9 +1,8 @@
 {% comment %}
-  « À partir de … », réglé par price_from dans _data/services.json (nombre, en euros HT).
-  Tant que price_from vaut null, rien ne s'affiche.
+  « À partir de … » : le montant vient de _data/tarifs.json. Avec null, rien ne s'affiche.
   Usage : {% include components/prix.html id="migration" %}
 {% endcomment %}
-{% assign px = site.data.services.services | where: "id", include.id | first %}
-{% if px.price_from %}
-<p class="prix">À partir de <strong>{{ px.price_from }}&nbsp;€&nbsp;HT</strong>. Le prix exact vous est annoncé avant de commencer, après un premier échange gratuit.</p>
+{% assign px = site.data.tarifs.a_partir_de[include.id] %}
+{% if px %}
+<p class="prix">À partir de <strong>{% include montant.html n=px %}&nbsp;€&nbsp;HT</strong>. Le prix exact vous est annoncé avant de commencer, après un premier échange gratuit.</p>
 {% endif %}

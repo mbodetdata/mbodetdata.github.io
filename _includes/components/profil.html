@@ -22,7 +22,7 @@
       <div class="page-hero__right">
         <p class="svc-hero__sub">{{ d.subtitle }}</p>
         <div class="lp-hero__cta">
-          <a href="{{ d.contact | relative_url }}" class="btn btn-gold btn-lg" data-track="cta-contact">Réserver un échange gratuit</a>
+          <a href="{{ d.contact | relative_url }}#agenda" class="btn btn-gold btn-lg" data-track="cta-contact">{% include icons/agenda.html %}{{ site.data.global.booking.label }}</a>
         </div>
         {% if d.demo %}<p class="pro-hero__model">Envie de voir ? <a href="#exemple">Essayez un exemple</a></p>{% endif %}
       </div>
@@ -44,6 +44,7 @@
       </article>
       {% endfor %}
     </div>
+    {% include components/contact-band.html title=d.band_title text=d.band_text url=d.contact label=d.band_label %}
   </div>
 </section>
 
@@ -76,27 +77,14 @@
 </section>
 {% endif %}
 
-<section class="section lp-cases-section" aria-labelledby="pro-cases">
+<section class="section{% if d.demo %} section--suite{% endif %}" aria-labelledby="pro-cases">
   <div class="container">
     <div class="section-header">
       <h2 id="pro-cases">{{ d.cases_title }}</h2>
       <p>{{ d.cases_text }}</p>
     </div>
-    <div class="lp-cases">
-      {% for id in d.cases %}
-        {% assign p = site.data.projets | where: "id", id | first %}
-        {% if p %}
-        <article class="lp-case fade-up">
-          <div class="lp-case__head">
-            <span class="lp-case__cat">{{ p.category }}</span>
-            {% if p.sector %}<span class="lp-case__sector">{{ p.sector }}</span>{% endif %}
-            {% if p.anterieur %}<span class="lp-case__sector" title="Projet réalisé en tant que salarié, avant la création de BM Data">Avant BM Data</span>{% endif %}
-          </div>
-          <h3 class="lp-case__title"><a href="{{ p.link | relative_url }}">{{ p.title }}</a></h3>
-          <p class="lp-case__desc">{{ p.solution }}</p>
-        </article>
-        {% endif %}
-      {% endfor %}
+    <div class="proofs proofs--duo">
+      {% for id in d.cases %}{% include components/preuve.html id=id %}{% endfor %}
     </div>
   </div>
 </section>
@@ -114,11 +102,5 @@
         {% endfor %}
       </div>
     </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    {% include components/contact-band.html title=d.band_title text=d.band_text url=d.contact label=d.band_label %}
   </div>
 </section>

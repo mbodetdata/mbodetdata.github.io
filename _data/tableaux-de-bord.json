@@ -1,64 +1,154 @@
 {
   "meta": {
     "title": "Tableau de bord sur mesure pour TPE et PME",
-    "description": "Un tableau de bord clair, mis à jour tout seul à partir d'Excel, de votre logiciel de gestion et de votre comptabilité. Devis gratuit sous 24 h."
+    "description": "Un tableau de bord clair, mis à jour tout seul à partir d'Excel, de votre logiciel de gestion et de votre comptabilité. Premier échange gratuit."
   },
   "hero": {
-    "eyebrow": "Tableaux de bord et reporting",
+    "eyebrow": "Tableau de bord PME sur mesure",
     "title_lead": "Un tableau de bord de pilotage",
     "title_accent": "que vous ouvrez vraiment le lundi matin",
-    "subtitle": "La plupart des tableaux de bord finissent abandonnés : trop de graphiques, une mise à jour à la main, et des réponses à des questions que personne ne se posait. Je construis l'inverse.",
+    "subtitle": "La plupart des tableaux de bord finissent abandonnés : trop de graphiques, une mise à jour à la main, et des réponses à des questions que personne ne se posait. Je construis l'inverse, sur mesure, à partir de vos logiciels et de vos fichiers Excel.",
     "pills": [
       "Mis à jour tout seul",
       "Sur vos données réelles",
       "Agen et partout en France",
-      "Devis sous 24 h"
+      "Réponse sous 24 h ouvrées"
     ]
   },
-  "intro": {
-    "title": "Le problème n'est presque jamais l'outil",
-    "text": "Excel, Power BI, Looker Studio : tous savent afficher un graphique. Ce qui sépare un tableau de bord utile d'un tableau de bord abandonné, ce n'est pas la technologie : c'est d'avoir clarifié, avant de construire, quelles décisions il doit aider à prendre.",
-    "text2": "Un bon tableau de bord tient sur une page, se met à jour sans que personne y touche, et donne le même chiffre à tout le monde."
-  },
+  "avis": 2,
   "signs": {
     "title": "Vous êtes concerné si",
-    "subtitle": "Les situations qui reviennent le plus souvent avant une mission de ce type.",
     "items": [
       {
         "icon": "clock",
-        "title": "Vous consolidez vos chiffres à la main",
-        "text": "Un export ici, un copier-coller là, et une demi-journée qui disparaît à chaque clôture. Tous les mois, la même manipulation."
+        "title": "Vous regroupez vos chiffres à la main",
+        "text": "Un export ici, un copier-coller là, et une demi-journée qui disparaît chaque mois."
       },
       {
         "icon": "database",
         "title": "Les chiffres ne concordent pas d'un service à l'autre",
-        "text": "Le commercial annonce un montant, la comptabilité un autre. Personne n'a tort : ce sont deux façons de compter qui n'ont jamais été mises d'accord."
+        "text": "Le commercial annonce un montant, la comptabilité un autre."
       },
       {
         "icon": "map",
         "title": "Vous voyez les problèmes trop tard",
-        "text": "Une marge qui s'érode, un client qui décroche, un poste de coût qui dérape : visible à la clôture trimestrielle, quand il n'y a plus grand-chose à faire."
+        "text": "Une marge qui baisse, un client qui décroche : visible à la clôture, quand il est trop tard."
       },
       {
         "icon": "users",
         "title": "Vos chiffres dépendent d'une seule personne",
-        "text": "Le fichier est sur son poste, les formules dans sa tête. Quand elle est absente, il n'y a plus de chiffres."
+        "text": "Le fichier est sur son poste, les formules dans sa tête."
       },
       {
         "icon": "package",
         "title": "Le tableau de bord existe, mais personne ne l'ouvre",
-        "text": "Vingt graphiques et aucune réponse. C'est le symptôme d'indicateurs choisis avant qu'on ait posé les questions."
+        "text": "Vingt graphiques, et aucune réponse à vos questions."
       },
       {
         "icon": "building",
         "title": "Vous pilotez à l'instinct, faute de mieux",
-        "text": "L'intuition d'un dirigeant qui connaît son métier est précieuse. Elle est simplement meilleure quand un chiffre juste vient la confirmer ou la contredire."
+        "text": "Votre intuition est précieuse. Un chiffre juste la confirme, ou la contredit."
+      }
+    ]
+  },
+  "band": {
+    "title": "Vous vous reconnaissez ?",
+    "text": "Dites-moi quels chiffres vous attendez trop longtemps. Je vous dis comment les avoir chaque matin.",
+    "label": "Parler de mes chiffres"
+  },
+  "intro": {
+    "title": "Le problème n'est presque jamais l'outil",
+    "text": "Excel, Power BI : tous savent afficher un graphique. Un bon tableau de bord part de vos décisions, tient sur une page, se met à jour sans que personne y touche, et donne le même chiffre à tout le monde.",
+    "guides": [
+      {
+        "url": "/blog/tableau-de-bord-comment-piloter-son-activite/",
+        "label": "choisir les bons indicateurs"
+      },
+      {
+        "url": "/blog/vos-rapports-bi-ne-doivent-pas-etre-une-photo-du-passe/",
+        "label": "un rapport ne devrait pas être une photo du passé"
+      }
+    ]
+  },
+  "flow": {
+    "before_title": "Aujourd'hui",
+    "after_title": "Avec votre tableau de bord",
+    "before": [
+      {
+        "who": "Vous",
+        "what": "Demandez les chiffres à chaque service"
+      },
+      {
+        "who": "Vous",
+        "what": "Les recollez dans Excel"
+      },
+      {
+        "who": "Vous",
+        "what": "Cherchez pourquoi ils ne concordent pas"
+      },
+      {
+        "who": "Vous",
+        "what": "Décidez avec les chiffres du mois dernier"
+      }
+    ],
+    "after": [
+      {
+        "who": "Tout seul",
+        "what": "Vos logiciels sont lus, chaque matin",
+        "auto": true
+      },
+      {
+        "who": "Tout seul",
+        "what": "Les calculs se font, toujours de la même façon",
+        "auto": true
+      },
+      {
+        "who": "Vous",
+        "what": "Ouvrez une seule page"
+      },
+      {
+        "who": "Vous",
+        "what": "Décidez avec les chiffres du jour"
+      }
+    ]
+  },
+  "cases": {
+    "title": "Des tableaux de bord utilisés tous les jours",
+    "subtitle": "Chez deux clients, et dans ma propre entreprise.",
+    "ids": [
+      "uba-data-automation",
+      "velos-du-bassin-consolidation-caisses",
+      "pilotage-bm-data"
+    ]
+  },
+  "process": {
+    "title": "Comment ça se passe",
+    "subtitle": "Vous voyez quelque chose de concret vite, pas au bout de trois mois.",
+    "steps": [
+      {
+        "number": "1",
+        "title": "On liste les décisions à éclairer",
+        "description": "Un échange de 30 minutes pour comprendre votre activité et ce que vous aimeriez pouvoir trancher plus vite."
+      },
+      {
+        "number": "2",
+        "title": "Je vous montre une première version",
+        "description": "Une maquette sur un échantillon de vos données réelles. C'est en la voyant que l'on repère ce qui manque et ce qui ne sert à rien."
+      },
+      {
+        "number": "3",
+        "title": "On ajuste sur vos vrais chiffres",
+        "description": "Branchement de toutes les sources, validation des règles de calcul, contrôle que les totaux tombent juste face à vos références."
+      },
+      {
+        "number": "4",
+        "title": "Ça tourne, et vous savez le faire vivre",
+        "description": "Mise en service, mise à jour automatique, et prise en main pour que vous puissiez ajuster un filtre ou ajouter un indicateur sans redemander un devis."
       }
     ]
   },
   "chain": {
     "title": "Ce qu'on fait, et dans cet ordre",
-    "subtitle": "L'ordre compte plus que l'outil : commencer par les données plutôt que par les décisions est la façon la plus sûre de produire un tableau que personne n'ouvrira.",
     "steps": [
       {
         "number": "1",
@@ -120,48 +210,16 @@
     ],
     "note": "Si un classeur Excel bien construit et alimenté automatiquement répond à votre besoin, je vous le dirai plutôt que de vous faire payer une licence de plus."
   },
-  "cases": {
-    "title": "Des tableaux de bord utilisés tous les jours",
-    "subtitle": "Du suivi d'activité en direct aux chiffres regroupés de cinq magasins.",
-    "ids": [
-      "pilotage-bm-data",
-      "uba-data-automation",
-      "velos-du-bassin-consolidation-caisses",
-      "reporting-change-itop"
-    ]
-  },
-  "process": {
-    "title": "Comment ça se passe",
-    "subtitle": "Vous voyez quelque chose de concret vite, pas au bout de trois mois.",
-    "steps": [
-      {
-        "number": "1",
-        "title": "On liste les décisions à éclairer",
-        "description": "Un échange de 30 minutes pour comprendre votre activité et ce que vous aimeriez pouvoir trancher plus vite."
-      },
-      {
-        "number": "2",
-        "title": "Je vous montre une première version",
-        "description": "Une maquette sur un échantillon de vos données réelles. C'est en la voyant que l'on repère ce qui manque et ce qui ne sert à rien."
-      },
-      {
-        "number": "3",
-        "title": "On ajuste sur vos vrais chiffres",
-        "description": "Branchement de toutes les sources, validation des règles de calcul, contrôle que les totaux tombent juste face à vos références."
-      },
-      {
-        "number": "4",
-        "title": "Ça tourne, et vous savez le faire vivre",
-        "description": "Mise en service, mise à jour automatique, et prise en main pour que vous puissiez ajuster un filtre ou ajouter un indicateur sans redemander un devis."
-      }
-    ]
-  },
   "faq": {
     "title": "Questions fréquentes",
     "items": [
       {
         "q": "Power BI ou Excel : lequel choisir ?",
         "a": "Cela dépend surtout du nombre de sources à croiser et du nombre de personnes qui consultent. Excel reste très bien pour un besoin isolé et une poignée d'utilisateurs. Power BI prend l'avantage dès qu'il faut croiser plusieurs sources, rafraîchir automatiquement et diffuser à plusieurs personnes avec des droits différents."
+      },
+      {
+        "q": "Tableau de bord, reporting, business intelligence : quelle différence ?",
+        "a": "Presque aucune pour vous. « Business intelligence », ou BI, est le nom technique : réunir les chiffres de plusieurs logiciels pour aider à décider. Le tableau de bord est ce que vous voyez à l'écran, le reporting ce que vous envoyez. Pour une PME, une BI sur mesure peut tenir sur une seule page."
       },
       {
         "q": "Un outil sur mesure est-il réservé aux grandes entreprises ?",
@@ -191,18 +249,7 @@
         "q": "Qui pourra le faire évoluer ensuite ?",
         "a": "Vous, si vous le souhaitez. Je remets le fichier construit ensemble et je montre comment ajouter un indicateur ou modifier un filtre. Si votre équipe veut aller plus loin et reprendre entièrement la main, c'est l'objet d'une formation dédiée."
       }
-    ]
-  },
-  "cta": {
-    "title": "Quelle décision aimeriez-vous pouvoir prendre plus vite ?",
-    "subtitle": "Un échange de 30 minutes suffit à identifier les trois ou quatre indicateurs qui changeraient vraiment quelque chose pour vous. Gratuit, sans engagement.",
-    "primary": {
-      "label": "Parler de mon projet",
-      "url": "/contact/?service=tableau-de-bord"
-    },
-    "secondary": {
-      "label": "Voir toutes les prestations",
-      "url": "/services/"
-    }
+    ],
+    "more": "Votre équipe veut construire ses rapports elle-même ? C'est l'objet de la <a href=\"/formation/\">formation Power BI sur vos propres données</a>."
   }
 }

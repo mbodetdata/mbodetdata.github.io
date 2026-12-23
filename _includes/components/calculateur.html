@@ -1,11 +1,14 @@
 {% comment %}
   Calculateur : ce que coûte une tâche répétitive sur un an.
-  Usage : {% include components/calculateur.html level=2 %}  (level : niveau du titre, 3 par défaut)
+  Usage : {% include components/calculateur.html level=2 %}
+    level        niveau du titre, 3 par défaut
+    titre, texte pour remplacer ceux de base
+    sans_bouton  true : pas de bouton ; le résultat suit alors le bouton « Choisir un créneau » du diagnostic
   Base de calcul : 5 jours par semaine, 48 semaines ou 12 mois travaillés, comme dans l'article.
   Rien n'est envoyé : tout se calcule dans la page. Sans JavaScript, l'exemple reste lisible.
 {% endcomment %}{% assign lvl = include.level | default: 3 %}<div class="calc-box" data-calc>
-<h{{ lvl }} class="calc-box__title no_toc">Calculez ce que vous coûte une tâche</h{{ lvl }}>
-<p class="calc-box__sub">Pensez à une tâche que vous refaites souvent : recopier des commandes, préparer un rapport, relancer des clients.</p>
+<h{{ lvl }} class="calc-box__title no_toc">{{ include.titre | default: "Calculez ce que vous coûte une tâche" | replace: " ?", "&nbsp;?" }}</h{{ lvl }}>
+<p class="calc-box__sub">{{ include.texte | default: "Pensez à une tâche que vous refaites souvent : recopier des commandes, préparer un rapport, relancer des clients." }}</p>
 <div class="calc-box__grid">
 <div class="calc-box__fields">
 <label class="calc-box__field"><span>Durée à chaque fois, en minutes</span><input type="number" inputmode="numeric" min="1" max="600" value="60" data-calc-min></label>
@@ -19,7 +22,7 @@
 <p class="calc-box__label">et vous coûte</p>
 <p class="calc-box__big calc-box__big--money"><span data-calc-euros>6 000</span> €</p>
 <p class="calc-box__note" data-calc-note>Soit environ 7 semaines de travail à 35 heures.</p>
-<a class="btn btn-gold calc-box__btn" href="{{ '/contact/?service=automatisations' | relative_url }}" data-track="cta-calculateur" data-calc-link>Voir si elle peut se faire toute seule</a>
+{% unless include.sans_bouton %}<a class="btn btn-gold calc-box__btn" href="{{ '/contact/?service=automatisations' | relative_url }}" data-track="cta-calculateur" data-calc-link>Voir si elle peut se faire toute seule</a>{% endunless %}
 </div>
 </div>
 </div>

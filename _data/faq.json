@@ -1,259 +1,213 @@
 {
-  "meta": {
-    "title": "FAQ : questions fréquentes sur les services BM Data | Agen",
-    "description": "Questions fréquentes sur les services de BM Data : automatisation des tâches répétitives, migration de données, tableaux de bord, budget, délais et périmètre d'intervention pour TPE et PME."
-  },
+  "_lire": "Questions de la page /faq/, reprises aussi dans les données structurées (_includes/schema.html). Réponses courtes, sans jargon.",
   "hero": {
-    "eyebrow": "FAQ",
-    "title": "Les questions qu'on me pose le plus souvent",
-    "subtitle": "Des réponses claires sur l'automatisation des données et les tableaux de bord, sans jargon inutile."
+    "title_lead": "Les questions qu'on me pose",
+    "title_accent": "le plus souvent",
+    "subtitle": "Des réponses courtes, sans jargon. Cherchez un mot, ou choisissez un thème."
+  },
+  "search": {
+    "label": "Chercher dans les questions",
+    "placeholder": "Prix, Excel, délai…",
+    "none": "Aucune réponse avec ce mot. <a href=\"/contact/?service=autre#formulaire\">Posez-moi la question</a> : je réponds sous 24 h ouvrées."
   },
   "categories": [
     {
       "id": "general",
-      "label": "En général",
+      "label": "Avant de commencer",
       "questions": [
         {
           "id": "q1",
-          "question": "À quoi sert concrètement un accompagnement en automatisation et visualisation de données ?",
-          "answer": "Mon rôle est de vous aider à mieux exploiter les données que vous avez déjà, sans complexifier votre quotidien. Concrètement, cela peut consister à automatiser des tâches répétitives, <a href=\"/blog/connecter-ses-logiciels-entre-eux/\">connecter plusieurs outils</a>, fiabiliser des fichiers ou <a href=\"/blog/tableau-de-bord-comment-piloter-son-activite/\">construire un tableau de bord clair</a> pour suivre votre activité. Le but est simple : moins de manipulations manuelles, moins d'erreurs, et une meilleure lecture de vos chiffres."
-        },
-        {
-          "id": "q2",
-          "question": "Est-ce que mes données sont suffisantes pour commencer ?",
-          "answer": "Dans la plupart des cas, oui. Beaucoup d'entreprises ont déjà de quoi avancer avec leurs exports Excel, leur ERP, leur CRM, leur logiciel de gestion, leurs fichiers CSV ou leurs <a href=\"/portfolio/velos-du-bassin-consolidation-caisses.html\">données de caisse</a>. L'objectif n'est pas de créer plus de données, mais de mieux utiliser celles qui existent déjà."
+          "mots": "services prestations offre automatiser automatisation aide",
+          "question": "Concrètement, que pouvez-vous faire pour moi ?",
+          "answer": "Supprimer le travail refait à la main : recopier d'un logiciel à l'autre, regrouper des fichiers Excel, préparer toujours le même rapport. Je peux aussi réunir <a href=\"/blog/tableau-de-bord-comment-piloter-son-activite/\">les chiffres qui comptent</a> sur un seul écran, reprendre vos données quand vous changez de logiciel, ou remplacer un fichier partagé par <a href=\"/application-metier/\">une petite application</a>. Le plus parlant : ces <a href=\"/exemples-automatisation/\">24 exemples concrets</a>."
         },
         {
           "id": "q3",
-          "question": "Je ne suis pas à l'aise avec la technique. Est-ce un problème ?",
-          "answer": "Non. Je travaille justement pour rendre des sujets techniques compréhensibles et utiles à des personnes non techniques. Vous n'avez pas besoin de connaître Talend, n8n, Node-RED ou Power BI pour bénéficier d'un système plus simple et plus fiable."
-        },
-        {
-          "id": "q4",
-          "question": "À partir de quand une entreprise a-t-elle besoin d'automatiser ses données ?",
-          "answer": "En général, le besoin apparaît quand vous perdez du temps à refaire toujours les mêmes manipulations, quand les chiffres ne sont pas fiables, quand les données sont dispersées dans plusieurs outils ou quand le reporting devient trop lourd à produire. À ce moment-là, l'automatisation et une meilleure visualisation peuvent faire gagner un temps réel. Reste à viser le bon moment : <a href=\"/blog/automatisation-pme-bon-moment/\">ni trop tôt, ni trop tard</a>."
+          "mots": "débutant informatique comprendre jargon compliqué simple novice",
+          "question": "Je ne suis pas à l'aise avec la technique. Est-ce un problème ?",
+          "answer": "Non. Vous me décrivez votre journée avec vos mots, et je m'occupe de la technique. Vous n'avez aucun nom d'outil à connaître, et je vous explique ce que je mets en place."
         },
         {
           "id": "q4b",
-          "question": "Je suis une très petite structure (moins de 10 personnes). Est-ce vraiment adapté à ma taille ?",
-          "answer": "Oui. C'est même souvent là que l'impact est le plus visible. Une petite structure n'a pas de DSI, pas de service IT, et <a href=\"/blog/heures-perdues-taches-repetitives/\">chaque heure gagnée</a> ou chaque erreur évitée a un effet direct sur le quotidien. Je travaille justement avec des entreprises de toutes tailles, y compris des structures de 2 à 10 personnes qui veulent fiabiliser leurs données ou automatiser une tâche précise sans monter un projet lourd."
+          "mots": "TPE artisan indépendant commerçant taille petite entreprise",
+          "question": "Je suis une très petite structure (moins de 10 personnes). Est-ce adapté à ma taille ?",
+          "answer": "Oui. C'est même souvent là que la différence se voit le plus : sans service informatique, <a href=\"/blog/heures-perdues-taches-repetitives/\">chaque heure gagnée</a> et chaque erreur évitée comptent tout de suite. On peut commencer par une seule tâche, sans lancer un gros projet."
+        },
+        {
+          "id": "q2",
+          "mots": "qualité propre mauvaises incomplètes désordre",
+          "question": "Est-ce que mes données sont suffisantes pour commencer ?",
+          "answer": "Dans la plupart des cas, oui. Des fichiers Excel, un logiciel de gestion, des <a href=\"/portfolio/velos-du-bassin-consolidation-caisses.html\">données de caisse</a> : c'est déjà une base. Le but n'est pas d'en créer plus, mais de mieux vous servir de celles que vous avez."
+        },
+        {
+          "id": "q4",
+          "mots": "moment rentable utile besoin quand",
+          "question": "À partir de quand faut-il automatiser ?",
+          "answer": "Quand vous refaites souvent les mêmes manipulations, quand les chiffres changent d'un fichier à l'autre, ou quand préparer un rapport devient trop long. Reste à viser le bon moment : <a href=\"/blog/automatisation-pme-bon-moment/\">ni trop tôt, ni trop tard</a>."
         },
         {
           "id": "q4c",
-          "question": "Est-ce que je vais devoir m'impliquer beaucoup dans le projet ?",
-          "answer": "Pas de façon excessive. Un projet typique demande quelques échanges pour cadrer le besoin, puis des retours intermédiaires pour valider que ce qui est mis en place correspond bien à votre réalité. Je m'adapte à vos contraintes de disponibilité. Mon rôle est justement de limiter la charge côté client tout en produisant quelque chose de réellement utile."
-        }
-      ]
-    },
-    {
-      "id": "quotidien",
-      "label": "Vos questions du quotidien",
-      "questions": [
-        {
-          "id": "q30",
-          "question": "Comment supprimer la double saisie entre mes logiciels ?",
-          "answer": "En faisant en sorte que l'information ne soit saisie qu'une seule fois, à un seul endroit, puis transmise automatiquement aux autres outils. La première étape consiste à repérer où vous recopiez : devis vers facturation, commandes vers comptabilité, fichiers clients en double. Voici <a href=\"/blog/ressaisies-tpe-pme-cout-cache/\">7 signes qui montrent que la double saisie vous coûte cher</a>, et ce que donne une <a href=\"/interconnexion-logiciels/\">interconnexion de logiciels</a> une fois en place."
-        },
-        {
-          "id": "q31",
-          "question": "Comment connecter mes outils entre eux sans tout changer ?",
-          "answer": "La plupart des logiciels du marché savent déjà échanger des données, par API, par export automatique ou par un outil d'automatisation comme n8n ou Power Automate. Il est rarement nécessaire de remplacer vos outils : il suffit souvent de les faire se parler. J'explique les trois façons de faire dans <a href=\"/blog/connecter-ses-logiciels-entre-eux/\">connecter ses outils et logiciels entre eux</a>."
-        },
-        {
-          "id": "q32",
-          "question": "C'est quoi, concrètement, un tableau de bord ?",
-          "answer": "C'est une page unique qui affiche les quelques chiffres dont vous avez besoin pour décider : chiffre d'affaires, marge, trésorerie, retards, selon votre métier. Un bon tableau de bord se met à jour tout seul et donne le même chiffre à tout le monde. Pour voir à quoi cela ressemble en pratique : <a href=\"/blog/tableau-de-bord-et-pilotage-temps-reel/\">piloter son entreprise en temps réel sans multiplier les outils</a>."
-        },
-        {
-          "id": "q33",
-          "question": "Excel suffit-il, ou faut-il passer à Power BI ?",
-          "answer": "Excel suffit tant que vos données viennent d'une ou deux sources, qu'une seule personne consulte les chiffres et que la mise à jour ne vous prend pas des heures. Power BI devient utile quand les sources se multiplient et que plusieurs personnes doivent voir les mêmes chiffres. Les signes qui ne trompent pas sont dans <a href=\"/blog/excel-vs-power-bi-lequel-choisir/\">Excel ou Power BI : quand passer le cap ?</a>"
-        },
-        {
-          "id": "q34",
-          "question": "Combien coûte Power BI pour une PME ?",
-          "answer": "Power BI Desktop, l'outil qui sert à construire les rapports, est gratuit. Pour partager un rapport en ligne, chaque personne qui le consulte a besoin d'une licence Power BI Pro, à 12,10 € HT par mois et par utilisateur. L'essentiel du budget n'est pas dans les licences mais dans la préparation des données : c'est ce que je chiffre lors d'un <a href=\"/tableaux-de-bord/\">projet de tableau de bord</a>."
-        },
-        {
-          "id": "q35",
-          "question": "Je change de logiciel : comment ne pas perdre mes données ?",
-          "answer": "En traitant la reprise des données comme un projet à part entière, et pas comme un simple export de dernière minute : inventaire de ce qui existe, correspondance entre l'ancien et le nouvel outil, nettoyage, puis contrôle des totaux avant la bascule. Les erreurs les plus courantes sont détaillées dans <a href=\"/blog/changer-logiciel-sans-perdre-donnees-pme/\">changer de logiciel sans perdre ses données</a>, et la méthode complète sur la page <a href=\"/migration-donnees/\">migration de données</a>."
-        },
-        {
-          "id": "q36",
-          "question": "Facturation électronique : que doit faire une PME avant septembre 2027 ?",
-          "answer": "Depuis septembre 2026, vous devez déjà pouvoir recevoir des factures électroniques via une plateforme agréée. En septembre 2027, il faudra aussi les émettre, avec de nouvelles mentions obligatoires comme le SIREN de vos clients. Le vrai travail consiste à vérifier que ces informations existent, proprement, dans vos outils. Tout est détaillé dans <a href=\"/blog/facturation-electronique-2026-pme-integration-logiciels/\">facturation électronique : calendrier 2026-2027</a>."
+          "mots": "temps disponibilité réunion charge implication",
+          "question": "Est-ce que je vais devoir m'impliquer beaucoup dans le projet ?",
+          "answer": "Non. Quelques échanges au départ pour comprendre votre besoin, puis de courts points pour vérifier que le résultat vous convient. Je m'adapte à vos disponibilités."
         },
         {
           "id": "q37",
-          "question": "Comment savoir où en est mon entreprise avec ses données ?",
-          "answer": "Le plus simple est de commencer par un état des lieux : où sont vos données, combien de temps vous passez à les manipuler, et à quel point vous leur faites confiance. Le <a href=\"/score-maturite-data/\">diagnostic data gratuit</a> vous donne un premier résultat en 3 minutes, avec des conseils concrets, sans jargon."
-        }
-      ]
-    },
-    {
-      "id": "expertise",
-      "label": "Expertise & périmètre",
-      "questions": [
-        {
-          "id": "q5",
-          "question": "Quel est exactement votre métier ?",
-          "answer": "Mon cœur de métier, c'est l'automatisation des flux de données et la visualisation. J'interviens sur la récupération, la transformation, la circulation, la fiabilisation et la restitution des données, notamment avec des outils comme <a href=\"/blog/talend-studios/\">Talend, Talaxie</a>, n8n, Node-RED, Timi, ClicData, Power BI, Metabase ou Looker Studio."
-        },
-        {
-          "id": "q6",
-          "question": "Faites-vous du conseil en pilotage d'entreprise ou en stratégie ?",
-          "answer": "Non, ce n'est pas mon cœur de métier. Je peux vous aider à mettre à disposition des données propres, automatisées et lisibles pour mieux suivre votre activité, mais je ne me présente pas comme expert en stratégie d'entreprise, contrôle de gestion ou pilotage global. Quand le besoin dépasse mon périmètre, je peux vous orienter vers des contacts de confiance."
-        },
-        {
-          "id": "q7",
-          "question": "Pouvez-vous m'aider à définir mes indicateurs ?",
-          "answer": "Je peux vous aider à structurer, clarifier et mettre en forme des indicateurs de suivi, à condition qu'ils soient liés à vos besoins opérationnels et à vos données disponibles. En revanche, si votre besoin relève d'un travail poussé de pilotage d'entreprise ou d'analyse financière avancée, je préfère être transparent et vous orienter si nécessaire vers un spécialiste complémentaire."
-        },
-        {
-          "id": "q8",
-          "question": "Travaillez-vous seul ou avec d'autres experts ?",
-          "answer": "J'interviens en direct sur mon domaine d'expertise. Si un projet nécessite des compétences complémentaires en pilotage, stratégie, RGPD, juridique ou organisation, je peux vous recommander des partenaires ou contacts adaptés. Cela permet de rester sérieux sur le périmètre de chacun."
-        }
-      ]
-    },
-    {
-      "id": "prestations",
-      "label": "Prestations",
-      "questions": [
-        {
-          "id": "q9",
-          "question": "Quels types de missions proposez-vous ?",
-          "answer": "Cinq types de missions : automatiser une tâche répétitive, relier des logiciels, reprendre les données lors d'un changement d'outil, créer un tableau de bord, ou remplacer un fichier Excel partagé par une petite application. Je forme aussi les équipes à Power BI et Talend. Le plus simple est de parcourir <a href=\"/exemples-automatisation/\">24 exemples concrets</a>."
-        },
-        {
-          "id": "q10",
-          "question": "Pouvez-vous automatiser mes reportings Excel ?",
-          "answer": "Oui. C'est même un besoin très fréquent. Beaucoup d'entreprises passent encore du temps à copier-coller, consolider, nettoyer et reformater des données à la main. L'automatisation permet de réduire ces tâches répétitives et de produire un reporting plus régulier et plus fiable. La démarche est détaillée pas à pas dans le guide pour <a href=\"/blog/automatiser-ses-reportings-guide-pratique/\">automatiser ses reportings</a>."
-        },
-        {
-          "id": "q11",
-          "question": "Pouvez-vous connecter plusieurs outils entre eux ?",
-          "answer": "Oui. Une mission peut consister à faire circuler l'information entre plusieurs logiciels ou plusieurs fichiers, par exemple entre un ERP, un CRM, des exports CSV, Excel, une base de données ou un outil métier. L'objectif est d'<a href=\"/blog/ressaisies-tpe-pme-cout-cache/\">éviter les ressaisies</a> et de créer une chaîne de données plus fluide."
-        },
-        {
-          "id": "q12",
-          "question": "Créez-vous aussi des tableaux de bord ?",
-          "answer": "Oui. Je conçois des tableaux de bord pour rendre les données plus lisibles et plus exploitables. Le but n'est pas d'afficher un maximum de graphiques, mais de vous donner une vue claire, utile et compréhensible de vos données. Un bon tableau de bord doit d'ailleurs <a href=\"/blog/tableau-de-bord-et-pilotage-temps-reel/\">refléter l'activité en cours</a>, pas seulement le mois dernier."
-        },
-        {
-          "id": "q13",
-          "question": "Intervenez-vous sur des projets simples ou seulement sur des sujets techniques complexes ?",
-          "answer": "Les deux. Une mission peut être très simple, comme automatiser un export ou fiabiliser un reporting existant, par exemple <a href=\"/portfolio/declic-serrurerie-cadulis-pennylane.html\">générer les factures à partir des interventions déjà planifiées</a>. Elle peut aussi être plus technique, avec plusieurs sources de données, des transformations, des règles métier ou une restitution dans un outil de BI. L'important est de garder une solution proportionnée à votre besoin."
-        }
-      ]
-    },
-    {
-      "id": "outils",
-      "label": "Outils & technologies",
-      "questions": [
-        {
-          "id": "q14",
-          "question": "Avec quels outils travaillez-vous ?",
-          "answer": "Pour faire circuler les données : <a href=\"/blog/utilisation-talend/\">Talend et Talaxie</a>, n8n et Power Automate. Pour les tableaux de bord : Power BI. Pour <a href=\"/application-metier/\">remplacer un fichier Excel partagé</a> : Power Apps. Je travaille aussi avec les bases de données et les échanges de fichiers sécurisés. Le choix dépend de ce que vous avez déjà, de votre budget et de la simplicité recherchée."
-        },
-        {
-          "id": "q15",
-          "question": "Devrai-je changer mes outils actuels ?",
-          "answer": "Pas forcément. Je commence toujours par regarder ce que vous utilisez déjà. Si votre existant peut être amélioré sans tout refaire, c'est souvent la meilleure option. Je ne pousse pas un nouvel outil pour le principe ; je le recommande seulement s'il apporte un vrai gain. Et si un changement s'impose, tout l'enjeu est de <a href=\"/blog/changer-logiciel-sans-perdre-donnees-pme/\">changer de logiciel sans perdre vos données</a>."
-        },
-        {
-          "id": "q16",
-          "question": "Power BI, Metabase ou Looker Studio : est-ce adapté à une petite structure ?",
-          "answer": "Oui, à condition de choisir le bon outil pour le bon besoin. Une petite structure n'a pas besoin d'une usine à gaz. L'enjeu est d'avoir un tableau de bord simple à maintenir, lisible et utile au quotidien. Mon rôle est justement de vous orienter vers une solution cohérente avec <a href=\"/score-maturite-data/\">votre niveau de maturité</a> et vos moyens."
-        },
-        {
-          "id": "q17",
-          "question": "Peut-on garder Excel en complément ?",
-          "answer": "Oui, bien sûr. Excel reste souvent utile pour certaines saisies, certains contrôles ou certains exports. L'objectif n'est pas d'<a href=\"/blog/excel-vs-power-bi-lequel-choisir/\">opposer Excel aux outils de BI</a>, mais de donner à chaque outil le bon rôle dans votre organisation."
+          "mots": "diagnostic audit début premier",
+          "question": "Comment savoir par où commencer ?",
+          "answer": "Avec un état des lieux : où sont vos informations, combien de temps vous y passez, et si vous leur faites confiance. Le <a href=\"/score-maturite-data/\">diagnostic gratuit</a> vous donne un premier résultat en 3 minutes, sans laisser votre email."
         }
       ]
     },
     {
       "id": "budget",
-      "label": "Budget & délais",
+      "label": "Prix et délais",
       "questions": [
         {
           "id": "q18",
-          "question": "Combien coûte une mission ?",
-          "answer": "Chaque mission est chiffrée sur mesure après un premier échange. Le budget dépend surtout du nombre de sources de données, du niveau de complexité, du volume de transformations à mettre en place et du livrable attendu. Je cherche toujours à proposer une solution proportionnée au besoin réel."
+          "mots": "prix tarif devis budget cher facture forfait paiement argent",
+          "question": "Combien coûte une mission ?",
+          "answer": "Une <a href=\"/automatisation-donnees/#offre\">première automatisation</a> commence à {prix:automatisations}. Au-delà, le prix dépend surtout du nombre de logiciels concernés et de l'état de vos données. Le premier échange est gratuit, puis vous recevez une proposition écrite, avec les étapes et le prix. Rien ne démarre sans votre accord."
         },
         {
           "id": "q19",
-          "question": "Peut-on commencer petit ?",
-          "answer": "Oui. C'est souvent la meilleure approche. On peut démarrer par un besoin précis : automatiser un fichier, <a href=\"/portfolio/active-square-resamania-zoho-crm.html\">connecter deux outils</a>, fiabiliser un reporting ou créer un premier tableau de bord. Cela permet d'obtenir des résultats concrets rapidement, sans lancer un projet trop ambitieux dès le départ."
+          "mots": "test essai pilote étape prix budget risque",
+          "question": "Peut-on commencer petit ?",
+          "answer": "Oui, c'est souvent la meilleure façon. On règle une seule chose : un fichier, un rapport, <a href=\"/portfolio/active-square-resamania-zoho-crm.html\">deux logiciels à relier</a>, ou <a href=\"/portfolio/declic-serrurerie-cadulis-pennylane.html\">des factures à créer depuis un planning</a>. Vous voyez le résultat, puis vous décidez de la suite."
         },
         {
           "id": "q19b",
-          "question": "En combien de temps est-ce que je verrai des résultats concrets ?",
-          "answer": "Pour une intervention ciblée (automatiser un traitement récurrent ou fiabiliser un reporting existant), les premiers résultats sont visibles en quelques jours à quelques semaines. Pour un projet plus structuré avec plusieurs sources de données ou un tableau de bord connecté, le délai est plus long mais cadré dès le départ. Dans tous les cas, je préfère livrer quelque chose d'utile rapidement plutôt que de promettre un projet ambitieux qui tarde à produire de la valeur. Pour situer l'enjeu : <a href=\"/blog/heures-perdues-taches-repetitives/\">combien d'heures les tâches répétitives coûtent-elles réellement chaque semaine</a> ?"
+          "mots": "délai durée planning rapide quand semaines mois date",
+          "question": "En combien de temps est-ce que je verrai des résultats concrets ?",
+          "answer": "Pour une tâche précise, de quelques jours à quelques semaines. Un tableau de bord relié à plusieurs logiciels demande plus de temps, et la durée est fixée avant de commencer. Je préfère livrer vite une première partie utile plutôt que de vous faire attendre la fin."
         },
         {
-          "id": "q20",
-          "question": "Combien de temps dure une mission type ?",
-          "answer": "Cela dépend du sujet. Une intervention ciblée peut aller vite. Une automatisation plus complète ou un tableau de bord connecté à plusieurs sources prendra plus de temps. Le calendrier dépend surtout du périmètre, de l'état des données et du nombre d'outils impliqués. Dans tous les cas, je cadre cela en amont."
+          "id": "q34",
+          "mots": "prix tarif licence abonnement microsoft budget",
+          "question": "Combien coûte Power BI pour une PME ?",
+          "answer": "Créer des rapports est gratuit, avec Power BI Desktop. Pour les partager en ligne, chaque personne qui les consulte a besoin d'une licence Power BI Pro, à 12,10 € HT par mois. L'essentiel du budget n'est pas là : c'est la préparation de vos données, que je chiffre avant tout <a href=\"/tableaux-de-bord/\">projet de tableau de bord</a>."
+        }
+      ]
+    },
+    {
+      "id": "quotidien",
+      "label": "Vos logiciels et vos fichiers",
+      "questions": [
+        {
+          "id": "q30",
+          "mots": "ressaisie recopier copier coller doublon",
+          "question": "Comment supprimer la double saisie entre mes logiciels ?",
+          "answer": "En saisissant l'information une seule fois, à un seul endroit, puis en l'envoyant automatiquement aux autres logiciels. On commence par repérer où vous recopiez : devis vers factures, commandes vers comptabilité, fiches clients en double. Voici <a href=\"/blog/ressaisies-tpe-pme-cout-cache/\">7 signes que la double saisie vous coûte cher</a>, et <a href=\"/interconnexion-logiciels/\">comment je relie vos logiciels</a>."
         },
         {
-          "id": "q21",
-          "question": "Travaillez-vous uniquement sur des projets longs ?",
-          "answer": "Non. Je peux intervenir sur un besoin ponctuel comme sur un accompagnement plus étalé dans le temps. Tout dépend de votre situation, de vos priorités et de la taille du chantier."
+          "id": "q31",
+          "mots": "relier synchroniser intégration API interface CRM ERP Sage Pennylane",
+          "question": "Comment connecter mes outils entre eux sans tout changer ?",
+          "answer": "La plupart des logiciels savent déjà échanger des informations : il suffit souvent de les relier. Je ne propose un nouvel outil que s'il apporte un vrai gain. Je détaille ici les <a href=\"/blog/connecter-ses-logiciels-entre-eux/\">trois façons de connecter ses logiciels</a>."
+        },
+        {
+          "id": "q10",
+          "mots": "reporting macro tableur automatisation",
+          "question": "Pouvez-vous automatiser mes rapports Excel ?",
+          "answer": "Oui, c'est une demande très fréquente. Les fichiers se regroupent tout seuls, les contrôles se font au passage, et le rapport arrive déjà rempli. La démarche est expliquée dans ce guide pour <a href=\"/blog/automatiser-ses-reportings-guide-pratique/\">automatiser ses rapports pas à pas</a>."
+        },
+        {
+          "id": "q32",
+          "mots": "indicateurs KPI pilotage reporting graphique suivi",
+          "question": "C'est quoi, concrètement, un tableau de bord ?",
+          "answer": "Une page unique avec les quelques chiffres dont vous avez besoin pour décider : ventes, marge, trésorerie, retards, selon votre métier. Elle se met à jour toute seule et donne le même chiffre à tout le monde. Le mieux est d'<a href=\"/exemple-tableau-de-bord/\">en essayer un en ligne</a>, ou de lire <a href=\"/blog/tableau-de-bord-et-pilotage-temps-reel/\">comment suivre son activité en direct</a>."
+        },
+        {
+          "id": "q33",
+          "mots": "choisir comparaison différence tableur",
+          "question": "Excel suffit-il, ou faut-il passer à Power BI ?",
+          "answer": "Excel suffit tant que vos chiffres viennent d'une ou deux sources, qu'une seule personne les consulte et que la mise à jour reste rapide. Power BI devient utile quand plusieurs personnes doivent voir les mêmes chiffres, venus de plusieurs logiciels. Vous pouvez garder Excel pour le reste. Les signes à surveiller : <a href=\"/blog/excel-vs-power-bi-lequel-choisir/\">Excel ou Power BI, quand passer le cap ?</a>"
+        },
+        {
+          "id": "q35",
+          "mots": "migration reprise transfert historique ERP CRM ancien nouveau",
+          "question": "Je change de logiciel : comment ne pas perdre mes données ?",
+          "answer": "En préparant la reprise bien avant la date du changement : lister ce qui existe, faire correspondre l'ancien et le nouveau logiciel, nettoyer, puis vérifier les totaux. Voici <a href=\"/blog/changer-logiciel-sans-perdre-donnees-pme/\">les erreurs les plus courantes</a>, et <a href=\"/migration-donnees/\">ma méthode pour reprendre vos données</a>."
+        },
+        {
+          "id": "q36",
+          "mots": "facture obligation loi plateforme",
+          "question": "Facturation électronique : que doit faire une PME avant septembre 2027 ?",
+          "answer": "Depuis septembre 2026, vous devez déjà pouvoir recevoir des factures électroniques, par une plateforme agréée. En septembre 2027, il faudra aussi les émettre, avec de nouvelles mentions obligatoires comme le SIREN de vos clients. Le vrai travail : vérifier que ces informations existent, sans erreur, dans vos logiciels. Tout est dans <a href=\"/blog/facturation-electronique-2026-pme-integration-logiciels/\">le calendrier 2026-2027 de la facturation électronique</a>."
         }
       ]
     },
     {
       "id": "securite",
-      "label": "Sécurité & cadre de travail",
+      "label": "Vos données et la suite",
       "questions": [
         {
           "id": "q22",
-          "question": "Mes données seront-elles traitées de manière confidentielle ?",
-          "answer": "Oui. La confidentialité fait partie du cadre de travail. Les modalités d'accès, d'échange et de traitement des données doivent être définies clairement dès le départ. Si besoin, un accord de confidentialité peut être prévu. Côté technique, cela passe aussi par des pratiques concrètes, comme <a href=\"/blog/chiffrer-des-mots-de-passe-AES/\">ne jamais laisser un mot de passe en clair dans un traitement</a>."
+          "mots": "sécurité confidentialité secret protection vol",
+          "question": "Mes données seront-elles traitées de manière confidentielle ?",
+          "answer": "Oui. On fixe dès le départ qui accède à quoi, et comment les fichiers s'échangent. Un accord de confidentialité peut être prévu si vous le souhaitez. Côté technique, je ne laisse <a href=\"/blog/chiffrer-des-mots-de-passe-AES/\">aucun mot de passe en clair</a> dans un traitement."
         },
         {
           "id": "q22b",
+          "mots": "hébergement serveur cloud sécurité mot de passe",
           "question": "Où tournent les automatisations, et qui y a accès ?",
-          "answer": "Chez vous d'abord, si vous avez déjà un serveur ou un espace Microsoft. Sinon, je loue un serveur à votre nom : souvent chez Infomaniak, un hébergeur suisse, ou chez un autre, français, européen ou ailleurs, selon vos règles. Vous restez propriétaire des accès, et je vous en laisse la liste. Si nous arrêtons de travailler ensemble, tout reste chez vous."
+          "answer": "Chez vous d'abord, si vous avez déjà un serveur ou un espace Microsoft. Sinon, je loue un serveur à votre nom : souvent chez Infomaniak, un hébergeur suisse, ou chez un autre selon vos règles. Vous restez propriétaire des accès, et je vous en laisse la liste."
         },
         {
-          "id": "q23",
-          "question": "Intervenez-vous sur le RGPD ou la conformité juridique ?",
-          "answer": "Je peux être attentif aux bonnes pratiques de traitement des données dans le cadre technique du projet, mais je ne me présente pas comme expert juridique ou DPO. Si vous avez un besoin spécifique en <a href=\"/blog/rgpd-donnees-clients-guide-pme/\">conformité RGPD</a> ou en accompagnement juridique, je préfère vous orienter vers un spécialiste."
+          "id": "q38",
+          "mots": "bug erreur alerte maintenance assistance support dépannage arrêt",
+          "question": "Et si ça tombe en panne ?",
+          "answer": "Vous êtes prévenu, avec la ligne concernée et la raison. Rien ne s'arrête en silence. Et je peux rester disponible après la mission, pour corriger ou ajuster."
         },
         {
           "id": "q24",
-          "question": "Que se passe-t-il après la fin de la mission ?",
-          "answer": "Je peux rester disponible pour un ajustement, une correction, une évolution ou un accompagnement léger selon le besoin. L'objectif est de vous livrer quelque chose d'utile et compréhensible, pas de vous rendre dépendant inutilement. Quand l'autonomie de votre équipe est justement l'objectif, la <a href=\"/formation/\">formation</a> est parfois la meilleure suite."
+          "mots": "suivi maintenance dépendance support documentation abonnement engagement",
+          "question": "Que se passe-t-il après la fin de la mission ?",
+          "answer": "Tout reste chez vous : les règles sont écrites, et les accès sont à votre nom. Vous ne dépendez pas de moi. Je peux rester disponible pour une correction ou une évolution. Et si votre équipe veut continuer seule, je peux <a href=\"/formation/\">la former</a>."
+        },
+        {
+          "id": "q23",
+          "mots": "juridique loi CNIL données personnelles",
+          "question": "Intervenez-vous sur le RGPD ou la conformité juridique ?",
+          "answer": "Je suis attentif aux bonnes pratiques dans ce que je mets en place, mais je ne suis ni juriste ni délégué à la protection des données. Voici <a href=\"/blog/rgpd-donnees-clients-guide-pme/\">ce que toute PME doit savoir sur le RGPD</a>. Pour un besoin précis, je préfère vous orienter vers un spécialiste."
         }
       ]
     },
     {
-      "id": "local",
-      "label": "Agen & accompagnement à distance",
+      "id": "expertise",
+      "label": "Travailler avec moi",
       "questions": [
         {
-          "id": "q25",
-          "question": "Intervenez-vous uniquement à Agen et dans le Lot-et-Garonne ?",
-          "answer": "Je suis basé à Agen et j'interviens localement dans le Lot-et-Garonne, mais aussi à distance partout en France selon les projets. La majorité des missions d'automatisation de données et de tableaux de bord peut très bien se faire à distance."
+          "id": "q5",
+          "mots": "consultant data rôle",
+          "question": "Quel est exactement votre métier ?",
+          "answer": "Faire circuler l'information entre vos logiciels, puis la rendre lisible. Vous n'avez plus à la recopier, et vous retrouvez vos chiffres au même endroit."
         },
         {
-          "id": "q26",
-          "question": "Pourquoi travailler avec un spécialiste local basé à Agen ?",
-          "answer": "Un interlocuteur local peut faciliter les échanges, les rendez-vous sur site si nécessaire, et permettre une relation de travail plus directe. Cela dit, l'essentiel reste la clarté du besoin, la qualité de l'accompagnement et l'adéquation de la solution proposée."
+          "id": "q8",
+          "mots": "équipe partenaire indépendant sous-traitance",
+          "question": "Travaillez-vous seul ou avec d'autres experts ?",
+          "answer": "Vous parlez directement à celui qui fait le travail. Si votre projet demande aussi un juriste ou un spécialiste de l'organisation, je peux vous recommander des contacts adaptés."
+        },
+        {
+          "id": "q6",
+          "mots": "comptable gestion stratégie",
+          "question": "Faites-vous du conseil en gestion ou en stratégie ?",
+          "answer": "Non. Je vous aide à obtenir des chiffres justes et à mettre en forme les indicateurs que vous suivez. Pour la stratégie, l'analyse financière ou le contrôle de gestion, je préfère vous orienter vers un spécialiste."
+        },
+        {
+          "id": "q14",
+          "mots": "Talend Talaxie n8n Power Automate Power BI Power Apps technologie logiciel",
+          "question": "Avec quels outils travaillez-vous ?",
+          "answer": "Pour faire circuler l'information : <a href=\"/blog/utilisation-talend/\">Talend et Talaxie</a>, n8n et Power Automate. Pour les tableaux de bord : Power BI. Pour remplacer un fichier partagé : Power Apps. Je travaille aussi avec les bases de données et les échanges de fichiers sécurisés. Le choix dépend de ce que vous avez déjà, de votre budget et de la simplicité recherchée. Vous utilisez Talend ? Voici <a href=\"/blog/talend-studios/\">les différentes versions du Studio</a>."
+        },
+        {
+          "id": "q25",
+          "mots": "distance loin déplacement région Bordeaux Toulouse lieu visio",
+          "question": "Intervenez-vous uniquement à Agen et dans le Lot-et-Garonne ?",
+          "answer": "Non. Je me déplace autour d'Agen et dans le Lot-et-Garonne, et je travaille à distance partout en France. La plupart des projets se font très bien à distance."
         }
       ]
     }
-  ],
-  "cta": {
-    "title": "Vous avez une question sur l'automatisation de vos données ou vos tableaux de bord ?",
-    "subtitle": "Expliquez-moi votre besoin. Je vous dirai clairement ce que je peux prendre en charge, et ce qui relève d'un autre expert.",
-    "primary": {
-      "label": "Réserver un échange gratuit",
-      "url": "/contact/"
-    }
-  }
+  ]
 }

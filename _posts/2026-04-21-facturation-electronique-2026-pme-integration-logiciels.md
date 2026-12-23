@@ -25,7 +25,7 @@ test_intro: "Cochez ce qui se passe chez vous :"
 test_min: 3
 test_low: "Vous êtes plutôt en avance. Réglez le point coché avec votre expert-comptable ou votre éditeur."
 test_high: "Votre situation mérite un point rapide, tant qu'il reste du temps avant septembre 2027."
-test_label: "Faire le point en 30 minutes"
+test_label: "Faire le point"
 test_items:
   - "Je ne sais pas avec certitude par quelle plateforme agréée je reçois mes factures fournisseurs."
   - "Mes factures reçues sont encore ressaisies ou téléchargées à la main pour la comptabilité."

@@ -1,40 +1,11 @@
 {% comment %}
-  CTA de fin d'article (hors Talend).
-  Usage : {% include components/cta-diagnostic.html %}
-  Paramètres optionnels (surchargeables depuis le front matter d'un article) :
-    title  — titre du bloc
-    sub    — phrase de contexte
-    label  — libellé du bouton
-    url    : adresse du bouton. Sans elle, le bloc mène au diagnostic.
+  Invitation au diagnostic, à placer au milieu d'un article : {% include components/cta-diagnostic.html %}
+  Le contact, lui, est géré par la mise en page des articles (components/post-contact.html).
 {% endcomment %}
-{% assign to_contact = false %}
-{% if include.url contains '/contact/' %}{% assign to_contact = true %}{% endif %}
-<div class="cta-diag">
-  <div class="cta-diag__text">
-    <p class="cta-diag__eyebrow">{% if to_contact %}Premier échange gratuit{% else %}Diagnostic gratuit{% endif %}</p>
-
-    <p class="cta-diag__title">
-      {{ include.title | default: "Combien de temps perdez-vous chaque semaine ?" }}
-    </p>
-
-    <p class="cta-diag__sub">
-      {{ include.sub | default: "15 questions simples pour repérer ce qui vous fait perdre du temps, et savoir par quoi commencer." }}
-    </p>
+<div class="encart">
+  <div class="encart__text">
+    <p class="encart__title">Combien de temps perdez-vous chaque semaine&nbsp;?</p>
+    <p class="encart__sub">15 questions simples pour repérer ce qui vous prend du temps, et savoir par quoi commencer. Résultat en 3&nbsp;minutes, sans donner votre email.</p>
   </div>
-
-  <div class="cta-diag__action">
-    <a href="{{ include.url | default: '/score-maturite-data/' | relative_url }}" class="cta-diag__btn" data-track="{% if to_contact %}cta-contact{% else %}cta-diagnostic{% endif %}">
-      <span>{{ include.label | default: "Faire mon diagnostic" }}</span>
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M5 12h14M13 6l6 6-6 6"/>
-      </svg>
-    </a>
-    {% if to_contact %}
-    <p class="cta-diag__reassure">30&nbsp;minutes, sans engagement</p>
-    <p class="cta-diag__reassure"><a href="{{ '/score-maturite-data/' | relative_url }}" data-track="cta-diagnostic">Ou faire le diagnostic en 3&nbsp;minutes</a></p>
-    {% else %}
-    <p class="cta-diag__reassure">Résultat en 3&nbsp;minutes, sans donner votre email</p>
-    <p class="cta-diag__reassure"><a href="{{ '/contact/' | relative_url }}" data-track="cta-contact">Ou parlons-en directement</a></p>
-    {% endif %}
-  </div>
+  <a href="{{ '/score-maturite-data/' | relative_url }}" class="btn btn-outline" data-track="cta-diagnostic">Faire le diagnostic</a>
 </div>

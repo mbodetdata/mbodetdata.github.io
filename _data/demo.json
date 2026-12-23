@@ -52,5 +52,10 @@
       "q": "Faut-il des données parfaites pour démarrer ?",
       "a": "Non. On commence avec ce que vous avez, et le tableau montre vite ce qui manque ou se contredit. Voyez <a href=\"/tableaux-de-bord/\">comment je construis un tableau de bord</a>."
     }
-  ]
+  ],
+  "band": {
+    "title": "Quel chiffre aimeriez-vous voir en premier ?",
+    "text": "Dites-moi où il se trouve aujourd'hui. Je vous dis comment l'afficher tout seul.",
+    "label": "Parler de mes chiffres"
+  }
 }

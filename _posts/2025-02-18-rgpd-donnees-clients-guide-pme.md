@@ -16,6 +16,10 @@ last_modified_at: 2026-10-01
 category: "Stratégie data"
 read_time: "9 min"
 image_alt: "Guide RGPD pour les PME - protection des données clients"
+cta_title: "Vos fiches clients sont dans plusieurs fichiers ?"
+cta_sub: "Dites-moi où elles se trouvent. Je vous dis comment les réunir au même endroit, sans doublon."
+cta_label: "Décrire ma situation"
+cta_url: "/contact/?service=interconnexion"
 ---
 
 *Article mis à jour le 1er octobre 2026 : fichier clients et durées de conservation, sanctions de la CNIL envers les petites entreprises, FAQ.*

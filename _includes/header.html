@@ -24,8 +24,11 @@
         {% for c in item.children %}{% if page.url == c.url %}{% assign sub_active = true %}{% endif %}{% endfor %}
       <div class="nav-dropdown">
       {% endif %}
+      {% if item.highlight %}
+      <a href="tel:{{ g.contact.phone_link }}" class="nav-tel" data-track="click-phone" aria-label="Appeler le {{ g.contact.phone_display }}">{% include icons/telephone.html %}<span>{{ g.contact.phone_display }}</span></a>
+      {% endif %}
       <a href="{{ item.url | relative_url }}"
-         class="nav-link{% if item.highlight %} nav-cta{% endif %}{% if item.pill %} nav-quiz{% endif %}{% if page.url == item.url or page.url == item.active_path or sub_active %} active{% endif %}"
+         {% if item.highlight %}data-track="cta-contact" {% endif %}class="nav-link{% if item.highlight %} nav-cta{% endif %}{% if item.pill %} nav-quiz{% endif %}{% if page.url == item.url or page.url == item.active_path or sub_active %} active{% endif %}"
          {% if page.url == item.url or page.url == item.active_path %}aria-current="page"{% endif %}>
         <span class="nav-link__icon" aria-hidden="true">
           {% if item.icon == 'home' %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
@@ -35,6 +38,7 @@
           {% elsif item.icon == 'edit' %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
           {% elsif item.icon == 'help' %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><circle cx="12" cy="17" r=".5" fill="currentColor"/></svg>
           {% elsif item.icon == 'mail' %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          {% elsif item.icon == 'agenda' %}{% include icons/agenda.html %}
           {% elsif item.icon == 'activity' %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
           {% endif %}
         </span>
@@ -66,11 +70,12 @@
 
     </nav>
 
-    <!-- Actions mobile : contact + burger -->
+    <!-- Actions mobile : appel, réservation, burger -->
     <div class="header-actions">
 
-      <!-- Contact toujours à portée de pouce (mobile et tablette) -->
-      <a href="{{ '/contact/' | relative_url }}" class="header-contact" data-track="cta-contact">Contact</a>
+      <!-- Toujours à portée de pouce (mobile et tablette) -->
+      <a href="tel:{{ g.contact.phone_link }}" class="header-tel" data-track="click-phone" aria-label="Appeler le {{ g.contact.phone_display }}">{% include icons/telephone.html %}</a>
+      <a href="{{ '/contact/' | relative_url }}#agenda" class="header-contact" data-track="cta-contact">Réserver<span class="sr-only"> un échange gratuit</span></a>
 
       <!-- Burger mobile -->
       <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Ouvrir le menu">

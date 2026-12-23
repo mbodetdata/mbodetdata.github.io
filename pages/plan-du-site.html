@@ -54,7 +54,9 @@ body_class: "page-sitemap"
         {% assign seen = "|" %}
         {% for item in nav.main %}{% if item.url != '/services/' %}{% continue %}{% endif %}{% for c in item.children %}{% assign seen = seen | append: c.url | append: "|" %}{% endfor %}{% endfor %}
         <ul class="sm-list">
-          {% assign all_links = nav.main | concat: nav.footer_col1 | concat: nav.footer_col2 | concat: nav.footer_col3 %}
+          {% assign all_links = nav.main %}
+          {% for col in nav.footer %}{% assign all_links = all_links | concat: col.links %}{% endfor %}
+          {% assign all_links = all_links | concat: nav.footer_legal %}
           {% for item in all_links %}
             {% assign key = "|" | append: item.url | append: "|" %}
             {% unless seen contains key or item.url == page.url %}

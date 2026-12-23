@@ -16,13 +16,17 @@ test_intro: "Cochez ce qui se passe chez vous :"
 test_min: 3
 test_low: "Vos bases sont plutôt saines. Vous pouvez essayer l'IA sur une tâche précise et limitée."
 test_high: "Vos bases sont encore trop fragiles pour que l'IA vous aide vraiment. Commencez par elles."
-test_label: "En parler 30 minutes"
+test_label: "Parler de mes données"
 test_items:
   - "Mes données clients ou produits existent dans plusieurs outils qui ne se mettent pas à jour entre eux."
   - "Deux personnes de l'équipe donnent parfois des chiffres différents pour la même question."
   - "Nos façons de faire ne sont écrites nulle part : elles sont dans les têtes."
   - "Nous passons par des exports et des imports à la main pour rassembler l'information."
   - "Aucun tableau de bord n'est regardé par tout le monde au même moment."
+cta_title: "Vos données sont-elles prêtes pour l'IA ?"
+cta_sub: "Dites-moi ce que vous aimeriez en faire, et où sont vos informations aujourd'hui. Je vous dis par quoi commencer."
+cta_label: "Faire le point"
+cta_url: "/contact/?service=automatisations"
 ---
 
 Laurent est un dirigeant de PME industrielle en Lot-et-Garonne qui a décidé début 2025 d'intégrer l'IA dans son pilotage. 

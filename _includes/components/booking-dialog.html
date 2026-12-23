@@ -1,0 +1,28 @@
+{% comment %}
+  Agenda de réservation, présent sur toutes les pages (voir _layouts/default.html).
+  Tout lien qui finit par « #agenda » l'ouvre sur place : voir « AGENDA » dans main.js.
+  Exemple : <a href="/contact/?service=migration#agenda">Réserver un échange gratuit</a>
+  L'agenda Microsoft n'est chargé qu'à l'ouverture : rien ne part chez Microsoft avant le clic.
+  Sans JavaScript, le lien mène à la page Contact, où l'agenda s'ouvre dans un nouvel onglet.
+{% endcomment %}
+{% assign g = site.data.global %}
+<dialog class="bk" id="bk" aria-labelledby="bk-title">
+  <div class="bk__head">
+    <img class="bk__photo" src="{{ '/assets/img/Photo_profil-96.webp' | relative_url }}" alt="" width="48" height="48" loading="lazy" decoding="async">
+    <div class="bk__intro">
+      <h2 class="bk__title" id="bk-title">Choisissez votre créneau</h2>
+      <p class="bk__sub">30 minutes, en visio ou par téléphone. Gratuit, sans engagement.</p>
+    </div>
+    <button class="bk__close" id="bk-close" type="button" aria-label="Fermer l'agenda">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="bk__body">
+    <p class="bk__wait" id="bk-wait" role="status"><span class="bk__spin" aria-hidden="true"></span>L'agenda se charge…</p>
+    <iframe class="bk__frame" id="bk-frame" data-src="{{ g.booking.url }}" title="Agenda de Martial Bodet : choisir un créneau de 30 minutes"></iframe>
+  </div>
+  <div class="bk__foot">
+    <p>Pas le bon créneau ? <a class="open-form" id="bk-write" href="{{ '/contact/' | relative_url }}#formulaire">Écrivez-moi</a> ou <a class="bk__tel" href="tel:{{ g.contact.phone_link }}" data-track="click-phone">{{ g.contact.phone_display }}</a></p>
+    <p>Rien ne s'affiche ? <a href="{{ g.booking.url }}" target="_blank" rel="noopener">Ouvrir dans un nouvel onglet</a></p>
+  </div>
+</dialog>

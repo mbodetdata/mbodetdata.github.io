@@ -7,25 +7,10 @@ body_class: "page-faq"
 ---
 
 {% assign d = site.data.faq %}
-{% assign g = site.data.global %}
-{% assign faq_total_questions = 0 %}
-{% for cat in d.categories %}
-  {% assign faq_total_questions = faq_total_questions | plus: cat.questions.size %}
-{% endfor %}
-{% assign faq_total_categories = d.categories | size %}
 
-<!-- ═══════════════════════════════════════════
-     HERO PREMIUM
-═══════════════════════════════════════════ -->
-<section class="faq-hero" aria-labelledby="faq-title">
+<section class="page-hero" aria-labelledby="faq-title">
   <canvas class="hero-particles" aria-hidden="true"></canvas>
-  <div class="faq-hero__bg" aria-hidden="true">
-    <div class="faq-hero__grid"></div>
-    <div class="faq-hero__orb faq-hero__orb--1"></div>
-    <div class="faq-hero__orb faq-hero__orb--2"></div>
-    <div class="faq-hero__orb faq-hero__orb--3"></div>
-  </div>
-  <div class="container faq-hero__content">
+  <div class="container">
     <div class="page-hero__content">
       <div class="page-hero__left">
         <nav class="breadcrumb" aria-label="Fil d'Ariane">
@@ -33,169 +18,43 @@ body_class: "page-faq"
           <span class="breadcrumb-sep">›</span>
           <span>FAQ</span>
         </nav>
-        <h1 id="faq-title" class="faq-hero__title">{{ d.hero.title }}</h1>
+        <h1 id="faq-title" class="svc-hero__title">{{ d.hero.title_lead }} <span class="svc-hero__accent">{{ d.hero.title_accent }}</span></h1>
       </div>
       <div class="page-hero__right">
-        <p class="faq-hero__subtitle">{{ d.hero.subtitle }}</p>
-        <div class="faq-hero__stats" aria-label="Statistiques FAQ">
-          <div class="stat-pill">
-            <span class="stat-number">{{ faq_total_questions }}</span>
-            <span class="stat-label">réponses</span>
-          </div>
-          <div class="stat-divider" aria-hidden="true"></div>
-          <div class="stat-pill">
-            <span class="stat-number">{{ faq_total_categories }}</span>
-            <span class="stat-label">thèmes</span>
-          </div>
-          <div class="stat-divider" aria-hidden="true"></div>
-          <div class="stat-pill">
-            <span class="stat-number">24 h</span>
-            <span class="stat-label">pour répondre</span>
-          </div>
+        <p class="svc-hero__sub">{{ d.hero.subtitle }}</p>
+        <!-- La recherche demande JavaScript : elle ne s'affiche que s'il est actif -->
+        <div class="faq-search" role="search" hidden>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+          <input type="search" id="faq-search" placeholder="{{ d.search.placeholder }}" aria-label="{{ d.search.label }}" autocomplete="off" spellcheck="false">
         </div>
+        <p class="faq-count" id="faq-count" role="status"></p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════
-     FAQ LAYOUT : SIDEBAR GAUCHE + CONTENU
-═══════════════════════════════════════════ -->
-<div class="faq-layout">
-  <div class="container faq-layout__inner">
-
-    <!-- ── SIDEBAR GAUCHE : recherche + filtres ── -->
-    <aside class="faq-sidebar" aria-label="Filtres et recherche">
-      <div class="faq-sidebar__inner">
-
-        <!-- Recherche -->
-        <div class="faq-search-wrap">
-          <svg class="faq-search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          <input
-            type="search"
-            class="faq-search-input"
-            id="faq-search"
-            placeholder="Rechercher…"
-            aria-label="Rechercher dans la FAQ"
-            autocomplete="off"
-            spellcheck="false">
-          <button class="faq-search-clear" id="faq-search-clear" type="button" aria-label="Effacer" title="Effacer">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-          </button>
-        </div>
-
-        <!-- Filtres verticaux -->
-        <div class="faq-sidebar__section">
-          <span class="faq-sidebar__label">Catégories</span>
-          <div class="faq-filters" role="tablist" aria-label="Filtrer par thème">
-            <button class="faq-filter-btn active" type="button" data-category="all" role="tab" aria-selected="true">
-              <span class="faq-filter-icon" aria-hidden="true">{% include components/faq-icon.html id="all" %}</span>
-              <span class="faq-filter-name">Toutes les questions</span>
-              <span class="faq-filter-count">{{ faq_total_questions }}</span>
-            </button>
-            {% for cat in d.categories %}
-            <button class="faq-filter-btn" type="button" data-category="{{ cat.id }}" role="tab" aria-selected="false">
-              <span class="faq-filter-icon" aria-hidden="true">{% include components/faq-icon.html id=cat.id %}</span>
-              <span class="faq-filter-name">{{ cat.label }}</span>
-              <span class="faq-filter-count">{{ cat.questions | size }}</span>
-            </button>
-            {% endfor %}
-          </div>
-        </div>
-
-      </div>
-    </aside>
-
-    <!-- ── CONTENU FAQ ── -->
-    <section class="faq-body" aria-label="Questions fréquentes">
-      <div class="faq-body__inner">
-
-        <!-- État "aucun résultat" -->
-        <div class="faq-empty" id="faq-empty" hidden aria-live="polite">
-          <div class="faq-empty__icon" aria-hidden="true">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none"><circle cx="28" cy="28" r="18" stroke="currentColor" stroke-width="3" opacity=".3"/><line x1="41" y1="41" x2="56" y2="56" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity=".3"/><path d="M22 28h12M28 22v12" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity=".5"/></svg>
-          </div>
-          <div class="faq-empty__title">Aucun résultat</div>
-          <p class="faq-empty__text">Aucune question ne correspond à votre recherche.</p>
-          <button class="btn btn-outline btn-sm" type="button" id="faq-reset">Voir toutes les questions</button>
-        </div>
-
-        <!-- Catégories -->
-        {% for cat in d.categories %}
-        {% assign cat_index = forloop.index0 %}
-        <div class="faq-category fade-up" data-category="{{ cat.id }}" id="faqcat-{{ cat.id }}">
-          <div class="faq-category__header">
-            <span class="faq-category__icon" aria-hidden="true">{% include components/faq-icon.html id=cat.id %}</span>
-            <h2 class="faq-category__title">{{ cat.label }}</h2>
-            <span class="faq-category__count" aria-label="{{ cat.questions | size }} questions">{{ cat.questions | size }}</span>
-          </div>
-
-          <div class="faq-category__items">
-            {% for q in cat.questions %}
-            <div class="faq-card" data-id="{{ q.id }}" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-              <button
-                type="button"
-                class="faq-card__question"
-                aria-expanded="false"
-                aria-controls="fqa-{{ q.id }}"
-                id="fqb-{{ q.id }}"
-                itemprop="name">
-                <span class="faq-card__num" aria-hidden="true">{{ forloop.index }}</span>
-                <span class="faq-card__text">{{ q.question }}</span>
-                <span class="faq-card__toggle" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-                </span>
-              </button>
-              <div
-                class="faq-card__answer"
-                id="fqa-{{ q.id }}"
-                role="region"
-                aria-labelledby="fqb-{{ q.id }}"
-                itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-                <div class="faq-card__answer-inner">
-                  <span itemprop="text">{{ q.answer }}</span>
-                </div>
-              </div>
-            </div>
-            {% endfor %}
-          </div>
-        </div>
+<section class="section faq" aria-label="Questions et réponses">
+  <div class="container faq__grid">
+    <nav class="faq__nav" aria-label="Thèmes">
+      <ul>
+        {% for cat in d.categories %}<li><a href="#{{ cat.id }}">{{ cat.label }}</a></li>
         {% endfor %}
-
-      </div>
-    </section><!-- /.faq-body -->
-
-  </div><!-- /.faq-layout__inner -->
-</div><!-- /.faq-layout -->
-
-<!-- ═══════════════════════════════════════════
-     CTA PREMIUM
-═══════════════════════════════════════════ -->
-<section class="faq-cta" aria-labelledby="faq-cta-title">
-  <div class="container">
-    <div class="faq-cta__card">
-      <div class="faq-cta__glow" aria-hidden="true"></div>
-      <div class="faq-cta__rings" aria-hidden="true">
-        <span class="cta-ring cta-ring--1"></span>
-        <span class="cta-ring cta-ring--2"></span>
-      </div>
-      <div class="faq-cta__icon" aria-hidden="true">{% include components/faq-icon.html id="contact" %}</div>
-      <h2 id="faq-cta-title" class="faq-cta__title">{{ d.cta.title }}</h2>
-      <p class="faq-cta__subtitle">{{ d.cta.subtitle }}</p>
-      <a href="{{ d.cta.primary.url | relative_url }}" class="btn btn-primary btn-lg faq-cta__btn">
-        {{ d.cta.primary.label }}
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-      </a>
+      </ul>
+    </nav>
+    <div class="faq__body">
+      {% for cat in d.categories %}
+      {% assign premier = forloop.first %}
+      <section class="faq__group" id="{{ cat.id }}" aria-labelledby="{{ cat.id }}-t">
+        <h2 id="{{ cat.id }}-t">{{ cat.label }}</h2>
+        {% for q in cat.questions %}
+        <details class="lp-faq__item" id="{{ q.id }}" data-mots="{{ q.mots }}"{% if premier and forloop.first %} open{% endif %}>
+          <summary>{{ q.question }}</summary>
+          <div class="lp-faq__answer">{% include avec-prix.html texte=q.answer %}</div>
+        </details>
+        {% endfor %}
+      </section>
+      {% endfor %}
+      <p class="faq__none" id="faq-none" hidden>{{ d.search.none }}</p>
     </div>
   </div>
 </section>
-
-<!-- ═══════════════════════════════════════════
-     STYLES
-═══════════════════════════════════════════ -->
-
-
-<!-- ═══════════════════════════════════════════
-     SCRIPTS
-═══════════════════════════════════════════ -->
-

@@ -15,9 +15,12 @@
 
   <main id="main-content">
     {{ content }}
+    {% include components/fin-de-page.html %}
   </main>
 
   {% include footer.html %}
+
+  {% include components/booking-dialog.html %}
 
   <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[download],[target=_blank]"}}]},"eagerness":"moderate"}]}</script>
   <script src="{{ '/assets/js/main.min.js' | relative_url }}?v={{ site.data.assets.js }}" defer onerror="document.documentElement.classList.remove('js')"></script>

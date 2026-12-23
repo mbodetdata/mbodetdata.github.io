@@ -28,32 +28,45 @@
       ]
     },
     { "label": "Diagnostic gratuit", "url": "/score-maturite-data/", "active_path": "/score-maturite-data/", "icon": "activity", "pill": true },
-    { "label": "Contact",       "url": "/contact/",     "active_path": "/contact/",     "icon": "mail", "highlight": true }
+    { "label": "Réserver un échange", "url": "/contact/#agenda", "active_path": "/contact/", "icon": "agenda", "highlight": true }
   ],
-  "footer_col1": [
-    { "label": "Accueil",       "url": "/" },
-    { "label": "Services",      "url": "/services/" },
-    { "label": "Connecter vos logiciels", "url": "/interconnexion-logiciels/" },
-    { "label": "Tableaux de bord de pilotage", "url": "/tableaux-de-bord/" },
-    { "label": "Migration de données", "url": "/migration-donnees/" },
-    { "label": "Automatiser les tâches répétitives", "url": "/automatisation-donnees/" },
-    { "label": "Remplacer un Excel partagé", "url": "/application-metier/" },
-    { "label": "Formation Power BI et Talend", "url": "/formation/" },
-    { "label": "Réalisations",  "url": "/realisations/" },
-    { "label": "À propos",      "url": "/a-propos/" }
+  "footer": [
+    { "title": "Votre besoin",
+      "links": [
+        { "label": "Automatiser une tâche répétitive", "url": "/automatisation-donnees/" },
+        { "label": "Connecter mes logiciels",          "url": "/interconnexion-logiciels/" },
+        { "label": "Suivre mes chiffres",              "url": "/tableaux-de-bord/" },
+        { "label": "Changer de logiciel",              "url": "/migration-donnees/" },
+        { "label": "Remplacer un Excel partagé",       "url": "/application-metier/" },
+        { "label": "Former mon équipe",                "url": "/formation/" }
+      ]
+    },
+    { "title": "Votre métier, votre logiciel",
+      "links": [
+        { "label": "Direction financière",      "url": "/direction-financiere/" },
+        { "label": "Ressources humaines",       "url": "/ressources-humaines/" },
+        { "label": "ETI et grandes structures", "url": "/eti/" },
+        { "label": "Connecter Pennylane",       "url": "/connecter-pennylane/" },
+        { "label": "Connecter Sage",            "url": "/connecter-sage/" },
+        { "label": "Talend et Talaxie",         "url": "/talend-talaxie/" }
+      ]
+    },
+    { "title": "Avant de vous décider",
+      "links": [
+        { "label": "Des cas réels",              "url": "/realisations/" },
+        { "label": "Avis clients",               "url": "/temoignages/" },
+        { "label": "24 exemples à automatiser",  "url": "/exemples-automatisation/" },
+        { "label": "Essayer un tableau de bord", "url": "/exemple-tableau-de-bord/" },
+        { "label": "Diagnostic gratuit",         "url": "/score-maturite-data/" },
+        { "label": "Questions fréquentes",       "url": "/faq/" },
+        { "label": "Conseils et guides",         "url": "/blog/" },
+        { "label": "Qui est Martial",            "url": "/a-propos/" }
+      ]
+    }
   ],
-  "footer_col2": [
-    { "label": "Blog",                       "url": "/blog/" },
-    { "label": "Témoignages",               "url": "/temoignages/" },
-    { "label": "Exemples d'automatisation",  "url": "/exemples-automatisation/" },
-    { "label": "Essayer un tableau de bord", "url": "/exemple-tableau-de-bord/" },
-    { "label": "FAQ",                        "url": "/faq/" },
-    { "label": "Diagnostic gratuit",           "url": "/score-maturite-data/" },
-    { "label": "Contact",                    "url": "/contact/" },
-    { "label": "Plan du site",               "url": "/plan-du-site/" }
-  ],
-  "footer_col3": [
-    { "label": "Mentions légales",            "url": "/mentions-legales/" },
-    { "label": "Politique de confidentialité","url": "/politique-de-confidentialite/" }
+  "footer_legal": [
+    { "label": "Mentions légales",             "url": "/mentions-legales/" },
+    { "label": "Politique de confidentialité", "url": "/politique-de-confidentialite/" },
+    { "label": "Plan du site",                 "url": "/plan-du-site/" }
   ]
 }

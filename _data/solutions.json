@@ -48,11 +48,8 @@
       ]
     ],
     "case": {
-      "client": "Declic Serrurerie",
-      "before": "Chaque intervention planifiée dans Cadulis était recopiée dans Pennylane. Une heure par jour.",
-      "after": "Les brouillons de facture se créent tout seuls. Il reste quinze minutes de contrôle.",
-      "text": "Aucun outil supplémentaire : le connecteur existait déjà dans Cadulis. Il fallait le régler, définir ce qui devient une ligne de facture, et s'arrêter au brouillon.",
-      "url": "/portfolio/declic-serrurerie-cadulis-pennylane.html"
+      "id": "declic-serrurerie-cadulis-pennylane",
+      "text": "Chaque intervention planifiée dans Cadulis était recopiée dans Pennylane. Les brouillons de facture se créent maintenant tout seuls. Aucun outil en plus : le connecteur existait déjà, il fallait le régler."
     },
     "ways_title": "Trois façons de relier Pennylane",
     "ways_text": "Je regarde toujours la première avant de proposer les suivantes.",
@@ -144,11 +141,8 @@
       ]
     ],
     "case": {
-      "client": "Les Vélos du Bassin",
-      "before": "Cinq magasins, cinq fichiers de caisse que la comptabilité ne pouvait pas intégrer tels quels.",
-      "after": "Chaque jour, un seul fichier prêt à importer dans Sage arrive par email, avec un classeur de suivi.",
-      "text": "Avant tout calcul, le programme vérifie que les cinq fichiers sont là. S'il en manque un, une alerte part : un total faux est plus dangereux qu'un total absent.",
-      "url": "/portfolio/velos-du-bassin-consolidation-caisses.html"
+      "id": "velos-du-bassin-consolidation-caisses",
+      "text": "Chaque jour, un seul fichier prêt à importer dans Sage arrive par email, avec un classeur de suivi. S'il manque un magasin, une alerte part : un total faux est plus dangereux qu'un total absent."
     },
     "ways_title": "Trois façons de relier Sage",
     "ways_text": "Du plus simple au plus lourd. Beaucoup de besoins s'arrêtent à la première.",
@@ -245,11 +239,8 @@
       ]
     ],
     "case": {
-      "client": "Régie de l'eau de Bordeaux",
-      "before": "Une feuille papier remplie sur le chantier, recopiée au bureau dans plusieurs outils, puis suivie par email.",
-      "after": "Une seule saisie, sur smartphone, photos comprises. Les demandes partent en un clic.",
-      "text": "Projet en cours, avec Power Apps et Power Automate. L'équipe pourra faire évoluer l'outil sans moi.",
-      "url": "/portfolio/regie-de-l-eau-bordeaux.html"
+      "id": "regie-de-l-eau-bordeaux",
+      "text": "Le chantier saisit sur smartphone, photos comprises. Les demandes partent en un clic. Avec Power Apps et Power Automate, l'équipe pourra faire évoluer l'outil sans moi."
     },
     "ways_title": "Trois façons de faire",
     "ways_text": "Le choix dépend de ce que vous avez déjà.",
@@ -350,11 +341,8 @@
       ]
     ],
     "case": {
-      "client": "Samsung, avant BM Data",
-      "before": "SAP et le logiciel d'entrepôt IzyPro devaient échanger sans ressaisie.",
-      "after": "Talend fait le pont entre les deux, sous surveillance continue.",
-      "text": "Mission réalisée en tant que salarié chez ACSEP, comme celle pour Lustucru entre Reflex et IzyPro.",
-      "url": "/portfolio/edi-wms-izypro.html"
+      "id": "edi-wms-izypro",
+      "text": "SAP et le logiciel d'entrepôt IzyPro échangent grâce à Talend, sous surveillance continue. Mission réalisée en tant que salarié chez ACSEP, comme celle pour Lustucru entre Reflex et IzyPro."
     },
     "ways_title": "Comment je procède",
     "ways_text": "Chaque étape peut s'arrêter là. Vous décidez de la suite.",

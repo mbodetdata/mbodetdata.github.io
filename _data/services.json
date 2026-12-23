@@ -1,201 +1,83 @@
 {
-  "meta": {
-    "title": "Services : automatisation, interconnexion, migration et reporting pour TPE/PME | BM Data",
-    "description": "Automatisez vos tâches répétitives, sécurisez votre changement d’outil ou mettez en place un reporting utile. BM Data accompagne les TPE et PME à Agen et partout en France."
-  },
+  "_lire": "Textes de la page /services/. « situation » est la phrase du client, « proof » le projet montré à côté (voir projets.json, clé « preuve »). Les prix sont dans tarifs.json. « title », « subtitle » et « description » servent aussi aux données lues par Google.",
   "hero": {
     "eyebrow": "Services",
-    "title": "Des solutions simples pour automatiser, connecter, migrer et mieux suivre vos chiffres",
-    "subtitle": "BM Data aide TPE, PME et ETI à réduire les tâches manuelles, faciliter les changements d’outils et suivre leurs chiffres dans des tableaux de bord clairs, sans jargon technique."
-  },
-  "intro": {
-    "title": "Des services pensés pour TPE, PME et ETI",
-    "text": "Chaque entreprise a ses habitudes, ses outils et ses contraintes. Mon rôle est de proposer des solutions concrètes, adaptées à votre fonctionnement, pour vous faire gagner du temps et simplifier votre quotidien.",
-    "needs_title": "Certains besoins reviennent si souvent qu'ils ont leur propre page",
-    "needs": [
-      {
-        "url": "/automatisation-donnees/",
-        "label": "Tout savoir sur l'automatisation",
-        "text": "Le même export, le même nettoyage, le même envoi, toutes les semaines."
-      },
-      {
-        "url": "/interconnexion-logiciels/",
-        "label": "Comment faire communiquer vos logiciels",
-        "text": "La même information ressaisie à la main d'un outil à l'autre."
-      },
-      {
-        "url": "/migration-donnees/",
-        "label": "Comment se passe la reprise de vos données",
-        "text": "Un nouvel outil, et des années d'historique à ne pas perdre."
-      },
-      {
-        "url": "/tableaux-de-bord/",
-        "label": "Construire un tableau de bord de pilotage",
-        "text": "Des chiffres éparpillés dans plusieurs fichiers, jamais à jour en même temps."
-      },
-      {
-        "url": "/application-metier/",
-        "label": "Excel ou application : que choisir ?",
-        "text": "Un fichier partagé où tout le monde écrase tout le monde."
-      }
-    ]
+    "title": "Cinq façons de",
+    "title_accent": "vous faire gagner du temps",
+    "subtitle": "Choisissez la phrase qui vous ressemble. Chaque page explique ce que je fais, montre un vrai projet et répond à vos questions."
   },
   "services": [
     {
       "id": "automatisations",
-      "price_from": null,
       "icon": "automatisation",
-      "number": "01",
+      "situation": "Je refais les mêmes manipulations chaque semaine",
       "title": "Automatiser les tâches répétitives",
       "subtitle": "Moins de tâches manuelles, moins d’erreurs, plus de temps",
-      "description": "Vous passez du temps à copier, coller, mettre à jour des fichiers ou refaire les mêmes actions chaque semaine ? Je mets en place des automatisations simples pour que ces manipulations se fassent toutes seules, à l’heure et sans erreur.",
-      "benefits": [
-        "Réduction des copier-coller et des ressaisies",
-        "Moins d’erreurs manuelles",
-        "Gain de temps au quotidien",
-        "Un travail fait à l’heure, même en votre absence"
-      ],
-      "tools": [
-        "Talend",
-        "Talaxie",
-        "n8n",
-        "Power Automate",
-        "Python",
-        "API"
-      ],
-      "target": "TPE et PME qui veulent gagner du temps sur leurs tâches répétitives",
-      "example": "Un gérant passait 2 h chaque lundi à copier ses chiffres de vente dans un fichier de suivi. Après automatisation : le récapitulatif arrive tout seul dans sa boîte mail le lundi matin à 8 h.",
-      "cta": {
-        "label": "Parler de mon projet",
-        "url": "/contact/?service=automatisations"
-      },
-      "detail_url": "/automatisation-donnees/"
+      "description": "Copier, coller, mettre à jour un fichier, renvoyer le même rapport. Ces manipulations se font toutes seules, à l'heure et sans erreur.",
+      "detail_url": "/automatisation-donnees/",
+      "detail_label": "Voir ce qui peut s'automatiser",
+      "proof": "velos-du-bassin-consolidation-caisses"
     },
     {
       "id": "interconnexion",
-      "price_from": null,
       "icon": "interconnexion",
-      "number": "02",
+      "situation": "Je recopie les mêmes informations d'un logiciel à l'autre",
       "title": "Connecter vos logiciels entre eux",
       "subtitle": "Vos outils se parlent, vous arrêtez de recopier",
-      "description": "Un devis dans un outil, une facture dans un autre, un fichier Excel pour recoller le tout : la même information circule à la main. Je fais communiquer vos logiciels entre eux, sans remplacer ce qui fonctionne déjà.",
-      "benefits": [
-        "Fin des doubles saisies",
-        "Une information saisie une seule fois",
-        "Des chiffres cohérents d'un outil à l'autre",
-        "Aucun changement de logiciel imposé"
-      ],
-      "tools": [
-        "API",
-        "Webhook",
-        "Talend",
-        "n8n",
-        "Power Automate"
-      ],
-      "target": "TPE et PME dont les logiciels ne communiquent pas entre eux",
-      "example": "Chaque intervention planifiée était recopiée à la main dans l'outil de facturation : une heure par jour. Après interconnexion, les brouillons de facture arrivent pré-remplis, il ne reste qu'à contrôler.",
+      "description": "Un devis ici, une facture là, un fichier Excel pour recoller le tout. Je fais circuler l'information d'un logiciel à l'autre, sans remplacer ceux que vous avez déjà.",
       "detail_url": "/interconnexion-logiciels/",
-      "cta": {
-        "label": "Parler de mon projet",
-        "url": "/contact/?service=interconnexion"
-      }
-    },
-    {
-      "id": "migration",
-      "price_from": null,
-      "icon": "migration",
-      "number": "03",
-      "title": "Changer de logiciel sans perdre vos données",
-      "subtitle": "La migration de données, préparée et vérifiée",
-      "description": "Vous changez de logiciel, vous regroupez vos données ou vous souhaitez repartir sur une base plus propre ? Je vous accompagne pour transférer vos informations de façon sécurisée, claire et progressive, sans repartir de zéro.",
-      "benefits": [
-        "Reprise des données existantes",
-        "Changement d’outil plus simple à gérer",
-        "Moins de risques de perte ou d’erreur",
-        "Transition plus fluide pour votre activité"
-      ],
-      "tools": [
-        "Talend",
-        "Talaxie",
-        "SQL",
-        "API"
-      ],
-      "target": "TPE et PME qui changent d’outil ou veulent mieux organiser leurs données",
-      "example": "Un artisan changeait de logiciel de facturation. Il craignait de perdre 4 ans d’historique clients. Résultat : toutes les fiches et commandes ont été reprises proprement, sans ressaisie, en quelques jours.",
-      "cta": {
-        "label": "Parler de mon projet",
-        "url": "/contact/?service=migration"
-      },
-      "detail_url": "/migration-donnees/"
+      "detail_label": "Voir comment je relie vos logiciels",
+      "proof": "declic-serrurerie-cadulis-pennylane"
     },
     {
       "id": "reporting",
-      "price_from": null,
       "icon": "dashboard",
-      "number": "04",
+      "situation": "Je n'ai jamais les bons chiffres sous les yeux",
       "title": "Suivre vos chiffres sur un tableau de bord",
       "subtitle": "Des chiffres clairs, au bon endroit, au bon moment",
-      "description": "Fini les fichiers dispersés et les rapports bricolés à la main. Je construis un tableau de bord simple, qui se met à jour tout seul et montre les chiffres importants pour votre activité.",
-      "benefits": [
-        "Informations plus faciles à retrouver",
-        "Des tableaux clairs, lisibles en deux minutes",
-        "Des chiffres mis à jour automatiquement",
-        "Meilleure visibilité sur l’activité"
-      ],
-      "tools": [
-        "Power BI",
-        "Excel",
-        "Talend",
-        "Talaxie"
-      ],
-      "target": "TPE et PME qui veulent suivre leur activité sans y passer la journée",
-      "example": "Un responsable commercial cherchait ses chiffres dans 3 fichiers différents à chaque fin de semaine. Après : un tableau de bord actualisé automatiquement, avec les indicateurs qui comptent, lisible en 2 minutes.",
-      "cta": {
-        "label": "Parler de mon projet",
-        "url": "/contact/?service=reporting"
-      },
-      "detail_url": "/tableaux-de-bord/"
+      "description": "Les chiffres qui comptent pour vous, sur un seul écran, à jour sans rien préparer. Fini les trois fichiers à croiser à la fin du mois.",
+      "detail_url": "/tableaux-de-bord/",
+      "detail_label": "Voir comment je construis un tableau de bord",
+      "proof": "uba-data-automation"
     },
     {
       "id": "application",
-      "price_from": null,
       "icon": "application",
-      "number": "05",
+      "situation": "Notre fichier Excel partagé ne tient plus",
       "title": "Remplacer un fichier Excel par une application",
       "subtitle": "Une saisie simple, à plusieurs, sans rien écraser",
-      "description": "Le même fichier rempli par cinq personnes, des feuilles papier recopiées le soir, une demande perdue entre deux emails ? Je crée un écran simple, fait pour cette tâche et rien d'autre.",
-      "benefits": [
-        "Chacun remplit sa fiche, sans gêner les autres",
-        "Une saisie possible depuis le téléphone",
-        "Des champs contrôlés, donc moins d'erreurs",
-        "L'application vous appartient"
-      ],
-      "tools": [
-        "Power Apps",
-        "Power Automate",
-        "Power BI",
-        "n8n"
-      ],
-      "target": "Équipes qui se partagent un fichier Excel ou travaillent encore sur papier",
-      "cta": {
-        "label": "Parler de mon projet",
-        "url": "/contact/?service=application"
-      },
+      "description": "Cinq personnes sur le même fichier, des feuilles papier recopiées le soir. Je crée un écran simple, fait pour cette tâche et rien d'autre.",
       "detail_url": "/application-metier/",
-      "example": null
+      "detail_label": "Excel ou application : que choisir ?",
+      "proof": "regie-de-l-eau-bordeaux"
+    },
+    {
+      "id": "migration",
+      "icon": "migration",
+      "situation": "Je veux changer de logiciel sans rien perdre",
+      "title": "Changer de logiciel sans perdre vos données",
+      "subtitle": "La migration de données, préparée et vérifiée",
+      "description": "Vos fiches, vos commandes et votre historique passent de l'ancien logiciel au nouveau. Tout est vérifié avant de basculer, sans ressaisie.",
+      "detail_url": "/migration-donnees/",
+      "detail_label": "Voir comment se passe la reprise de vos données",
+      "proof": "media-participations-migration"
     }
   ],
+  "band": {
+    "title": "Vous hésitez entre deux ?",
+    "text": "Racontez-moi ce qui vous prend du temps. Je vous dis laquelle correspond, ou si aucune n'est utile.",
+    "label": "Décrire ma situation",
+    "url": "/contact/"
+  },
+  "jobs": {
+    "title": "Une page pour votre métier",
+    "subtitle": "Vos indicateurs, vos logiciels, vos questions."
+  },
   "formation_teaser": {
-    "eyebrow": "Autre forme d'accompagnement",
-    "title": "Ou apprendre à le faire vous-même",
-    "text": "Les cinq prestations ci-dessus, c'est « je le construis pour vous ». Il arrive qu'une équipe n'ait pas besoin de ça : elle a besoin de comprendre ses propres rapports et ses propres flux, pour les faire évoluer seule. Dans ce cas, je forme, en intra-entreprise et sur vos données.",
-    "items": [
-      "Power BI : de la source de données au rapport publié et sécurisé",
-      "Talend / Talaxie : construire des flux qu'on peut relancer sans crainte",
-      "À Agen en présentiel, partout en France à distance"
-    ],
+    "title": "Vous préférez apprendre à le faire ?",
+    "text": "Je forme aussi votre équipe à Power BI et à Talend, sur vos propres fichiers. À Agen, ou à distance partout en France.",
     "proof": {
-      "text": "Dernier parcours en date : 21 h chez Fonroche Lighting",
+      "text": "Dernier parcours : 21 h chez Fonroche Lighting.",
       "url": "/portfolio/fonroche-formation-power-bi.html",
       "label": "Voir le cas"
     },
@@ -204,42 +86,18 @@
       "url": "/formation/"
     }
   },
-  "process": {
-    "title": "Comment se déroule un accompagnement ?",
-    "subtitle": "Un cadre simple, en 4 étapes.",
-    "steps": [
-      {
-        "number": "1",
-        "title": "Premier échange",
-        "description": "Nous faisons le point sur votre situation, vos outils actuels et ce qui vous fait perdre du temps."
-      },
-      {
-        "number": "2",
-        "title": "Proposition adaptée",
-        "description": "Je vous propose une solution claire, avec un périmètre défini, des étapes compréhensibles et un budget annoncé."
-      },
-      {
-        "number": "3",
-        "title": "Mise en place",
-        "description": "Je réalise la solution retenue en l’adaptant à votre fonctionnement et à vos contraintes."
-      },
-      {
-        "number": "4",
-        "title": "Prise en main",
-        "description": "Je vous montre comment utiliser ce qui a été mis en place, simplement, pour que cela soit vraiment utile au quotidien."
-      }
-    ]
-  },
-  "cta": {
-    "title": "Vous ne savez pas par où commencer ? C’est normal.",
-    "subtitle": "Un premier échange de 30 minutes suffit souvent pour identifier la priorité la plus simple et la plus utile. Gratuit, sans engagement.",
-    "primary": {
-      "label": "Réserver un échange gratuit",
-      "url": "/contact/"
+  "guides": [
+    {
+      "url": "/blog/automatiser-ses-reportings-guide-pratique/",
+      "label": "automatiser ses rapports pas à pas"
     },
-    "secondary": {
-      "label": "Faire le diagnostic gratuit",
-      "url": "/score-maturite-data/"
+    {
+      "url": "/blog/tableau-de-bord-comment-piloter-son-activite/",
+      "label": "choisir les bons indicateurs"
+    },
+    {
+      "url": "/blog/architecture-data-PME/",
+      "label": "organiser les données d'une PME"
     }
-  }
+  ]
 }

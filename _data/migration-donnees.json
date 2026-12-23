@@ -12,53 +12,136 @@
       "Historique conservé",
       "Testée avant le grand jour",
       "Agen et partout en France",
-      "Devis sous 24 h"
+      "Réponse sous 24 h ouvrées"
     ]
-  },
-  "intro": {
-    "title": "Ce qui coûte cher, ce n'est pas le nouvel outil",
-    "text": "Une entreprise reporte rarement un changement de logiciel parce que le nouveau ne lui convient pas. Elle le reporte parce que personne ne sait ce que deviendront quatre ans d'historique, et parce que la reprise proposée par l'éditeur s'arrête aux informations de base.",
-    "text2": "Une migration, c'est d'abord un travail d'inventaire et de contrôle. La partie technique vient après, et c'est la plus simple."
   },
   "signs": {
     "title": "Vous êtes concerné si",
-    "subtitle": "Les situations qui déclenchent le plus souvent une mission de reprise.",
     "items": [
       {
         "icon": "clock",
         "title": "Votre éditeur annonce une fin de support",
-        "text": "La date approche, la nouvelle solution est choisie, et la question de la reprise reste entière. C'est le scénario le plus fréquent, et le plus contraint par le calendrier."
+        "text": "La date approche, et la question de la reprise reste entière."
       },
       {
         "icon": "package",
         "title": "Le devis de reprise vous a refroidi",
-        "text": "L'éditeur du nouvel outil sait importer un fichier standard. Dès qu'il s'agit de vos champs personnalisés ou de votre historique, le devis grimpe ou la réponse devient floue."
+        "text": "Dès qu'il s'agit de votre historique, le prix grimpe ou la réponse devient floue."
       },
       {
         "icon": "database",
         "title": "Vous craignez de perdre votre historique",
-        "text": "Quatre ans de fiches clients, de devis et de commandes. Personne ne veut être celui qui appuie sur le bouton sans savoir ce qui sera repris."
+        "text": "Quatre ans de fiches clients, de devis et de commandes à faire suivre."
       },
       {
         "icon": "building",
         "title": "Le nouvel outil n'accepte pas vos fichiers",
-        "text": "Les exports de l'ancien système ne rentrent pas dans le format d'import du nouveau. Il manque une étape de remise en forme que personne n'avait prévue au budget."
+        "text": "Il manque une étape de remise en forme que personne n'avait prévue au budget."
       },
       {
         "icon": "map",
         "title": "Personne ne sait ce qu'il y a dans l'ancienne base",
-        "text": "Des champs remplis à moitié, des doublons, des libellés inventés au fil des années. Ça se découvre pendant la migration, ou ça se découvre avant."
+        "text": "Des champs remplis à moitié, des doublons, des libellés inventés au fil des années."
       },
       {
         "icon": "users",
         "title": "Vous repoussez le changement depuis deux ans",
-        "text": "L'outil actuel ne convient plus, mais le risque perçu de la bascule dépasse la gêne quotidienne. C'est exactement ce que la préparation fait tomber."
+        "text": "L'outil ne convient plus, mais le risque du changement paraît plus grand que la gêne."
+      }
+    ]
+  },
+  "band": {
+    "title": "Vous changez bientôt de logiciel ?",
+    "text": "Dites-moi d'où vous partez et où vous allez. Je vous dis ce qui peut être repris.",
+    "label": "Parler de mon projet"
+  },
+  "intro": {
+    "title": "Ce qui coûte cher, ce n'est pas le nouvel outil",
+    "text": "On repousse un changement de logiciel parce que personne ne sait ce que deviendra l'historique. Une reprise réussie, c'est d'abord un inventaire et des contrôles. La technique vient après, et c'est le plus simple.",
+    "guides": [
+      {
+        "url": "/blog/changer-logiciel-sans-perdre-donnees-pme/",
+        "label": "les erreurs fréquentes lors d'un changement de logiciel"
+      }
+    ]
+  },
+  "flow": {
+    "before_title": "Sans préparation",
+    "after_title": "Avec une reprise préparée",
+    "before": [
+      {
+        "who": "L'éditeur",
+        "what": "Reprend les informations de base"
+      },
+      {
+        "who": "Vous",
+        "what": "Ressaisissez ce qui manque"
+      },
+      {
+        "who": "Vous",
+        "what": "Découvrez les oublis après le changement"
+      },
+      {
+        "who": "Vous",
+        "what": "Gardez l'ancien logiciel, au cas où"
+      }
+    ],
+    "after": [
+      {
+        "who": "Ensemble",
+        "what": "On liste ce qui doit suivre"
+      },
+      {
+        "who": "Moi",
+        "what": "Je fais un transfert d'essai, sur une copie"
+      },
+      {
+        "who": "Vous",
+        "what": "Vérifiez vos propres dossiers"
+      },
+      {
+        "who": "Le jour J",
+        "what": "On bascule. L'ancien outil reste consultable"
+      }
+    ]
+  },
+  "cases": {
+    "title": "Des changements de logiciel déjà menés",
+    "subtitle": "Trois projets réalisés en tant que salarié, avant BM Data. Le contexte change, la méthode reste la même.",
+    "ids": [
+      "frele-loup-migration-prestashop",
+      "media-participations-migration",
+      "eiffage-migration-medicale"
+    ]
+  },
+  "process": {
+    "title": "Comment ça se passe",
+    "subtitle": "Vous savez ce qui sera repris avant que quoi que ce soit ne bouge.",
+    "steps": [
+      {
+        "number": "1",
+        "title": "On regarde l'ancien système",
+        "description": "Un accès en lecture ou un export suffit pour dresser l'inventaire et vous dire ce qui est récupérable, et à quel coût."
+      },
+      {
+        "number": "2",
+        "title": "Je vous remets un périmètre écrit",
+        "description": "Ce qui est repris, ce qui est archivé, ce qui est abandonné. Validé par vous avant que le travail commence."
+      },
+      {
+        "number": "3",
+        "title": "Migration à blanc",
+        "description": "Une première reprise complète, dans une copie de test. Vous vérifiez vos propres dossiers dans le nouvel outil, avant la vraie bascule."
+      },
+      {
+        "number": "4",
+        "title": "Bascule et filet de sécurité",
+        "description": "La migration finale se fait sur un créneau convenu, l'ancien système reste consultable le temps nécessaire, et les écarts éventuels sont corrigés à chaud."
       }
     ]
   },
   "chain": {
     "title": "Ce qu'on fait, et dans cet ordre",
-    "subtitle": "Une migration réussie se joue avant la bascule, pas pendant.",
     "steps": [
       {
         "number": "1",
@@ -119,43 +202,8 @@
         ]
       }
     ],
-    "note": "L'éditeur de votre nouvel outil propose souvent une reprise standard. Quand elle suffit, je vous le dis. Mon travail commence là où elle s'arrête : les champs personnalisés, l'historique complet, et tout ce qui n'entre pas dans son modèle d'import."
-  },
-  "cases": {
-    "title": "Des migrations déjà menées",
-    "subtitle": "Bases de données, boutique en ligne, logiciel spécialisé : le contexte change, la méthode reste la même.",
-    "ids": [
-      "frele-loup-migration-prestashop",
-      "eiffage-migration-medicale",
-      "media-participations-migration",
-      "migration-talend-oss-talaxie"
-    ]
-  },
-  "process": {
-    "title": "Comment ça se passe",
-    "subtitle": "Vous savez ce qui sera repris avant que quoi que ce soit ne bouge.",
-    "steps": [
-      {
-        "number": "1",
-        "title": "On regarde l'ancien système",
-        "description": "Un accès en lecture ou un export suffit pour dresser l'inventaire et vous dire ce qui est récupérable, et à quel coût."
-      },
-      {
-        "number": "2",
-        "title": "Je vous remets un périmètre écrit",
-        "description": "Ce qui est repris, ce qui est archivé, ce qui est abandonné. Validé par vous avant que le travail commence."
-      },
-      {
-        "number": "3",
-        "title": "Migration à blanc",
-        "description": "Une première reprise complète, dans une copie de test. Vous vérifiez vos propres dossiers dans le nouvel outil, avant la vraie bascule."
-      },
-      {
-        "number": "4",
-        "title": "Bascule et filet de sécurité",
-        "description": "La migration finale se fait sur un créneau convenu, l'ancien système reste consultable le temps nécessaire, et les écarts éventuels sont corrigés à chaud."
-      }
-    ]
+    "note": "L'éditeur de votre nouvel outil propose souvent une reprise standard. Quand elle suffit, je vous le dis. Mon travail commence là où elle s'arrête : les champs personnalisés, l'historique complet, et tout ce qui n'entre pas dans son modèle d'import.",
+    "more": "À voir aussi : <a href=\"/blog/tSchemaComplianceCheck/\">contrôler la qualité des données en entrée</a>, et <a href=\"/talend-talaxie/\">reprendre des flux Talend</a>."
   },
   "faq": {
     "title": "Questions fréquentes",
@@ -180,18 +228,7 @@
         "q": "Et si la bascule se passe mal ?",
         "a": "C'est justement le rôle des migrations à blanc : au moment de la vraie bascule, l'opération a déjà été jouée plusieurs fois. L'ancien système reste par ailleurs accessible en lecture le temps que vous ayez confiance dans le nouveau."
       }
-    ]
-  },
-  "cta": {
-    "title": "Qu'est-ce qui vous retient de changer d'outil ?",
-    "subtitle": "Un échange de 30 minutes suffit à savoir ce qui est récupérable dans votre ancien système, et à quel coût. Gratuit, sans engagement.",
-    "primary": {
-      "label": "Parler de mon projet",
-      "url": "/contact/?service=migration"
-    },
-    "secondary": {
-      "label": "Voir toutes les prestations",
-      "url": "/services/"
-    }
+    ],
+    "more": "Le nouvel outil devra parler aux autres ? C'est l'objet de <a href=\"/interconnexion-logiciels/\">l'interconnexion de logiciels</a>."
   }
 }

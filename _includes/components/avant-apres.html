@@ -1,0 +1,23 @@
+{% comment %}
+  Schéma « avant / après » en deux colonnes : qui fait quoi, étape par étape.
+  Usage : {% include components/avant-apres.html flow=d.flow %}              (fond clair)
+          {% include components/avant-apres.html flow=p.flow dark=true %}    (page d'un projet)
+  Une étape avec « auto: true » se fait toute seule : elle est cochée en vert.
+{% endcomment %}
+{% assign f = include.flow %}
+<div class="flow{% if include.dark %} flow--dark{% endif %}">
+  <div class="flow__col">
+    <h3>{{ f.before_title }}</h3>
+    <ol>
+      {% for s in f.before %}<li><span>{{ s.who }}</span>{{ s.what }}</li>
+      {% endfor %}
+    </ol>
+  </div>
+  <div class="flow__col flow__col--after">
+    <h3>{{ f.after_title }}</h3>
+    <ol>
+      {% for s in f.after %}<li{% if s.auto %} class="is-auto"{% endif %}><span>{{ s.who }}</span>{{ s.what }}</li>
+      {% endfor %}
+    </ol>
+  </div>
+</div>

@@ -5,9 +5,9 @@
   },
   "hero": {
     "eyebrow": "Formation",
-    "title_lead": "Reprendre la main sur",
-    "title_accent": "vos propres outils data",
-    "subtitle": "Power BI, Talend, Talaxie : des parcours construits sur vos données et vos flux réels, pour que votre équipe tienne l'outil dans la durée sans dépendre d'un prestataire.",
+    "title_lead": "Formez votre équipe à Power BI ou Talend,",
+    "title_accent": "sur vos propres fichiers",
+    "subtitle": "Votre équipe apprend avec ses rapports et ses données, pas sur un exemple de manuel. L'objectif : qu'elle sache corriger, faire évoluer et créer sans appeler un prestataire à chaque changement.",
     "pills": [
       "En intra-entreprise",
       "Sur vos données",
@@ -16,124 +16,134 @@
     ]
   },
   "intro": {
-    "title": "Une prestation complémentaire, pas un catalogue",
-    "text": "La formation n'est pas mon cœur de métier : je construis des automatisations, des migrations et des reportings. Mais il arrive qu'une équipe n'ait pas besoin qu'on fasse à sa place : elle a besoin de comprendre ce qui a été fait, et de pouvoir le faire évoluer seule. Quand c'est le cas, je forme.",
-    "text2": "C'est exactement la situation rencontrée chez Fonroche Lighting : l'équipe héritait de rapports Power BI développés par d'autres, sans en maîtriser ni la construction ni les choix de modélisation. Vingt-et-une heures plus tard, elle les tenait."
+    "eyebrow": "Pour qui ?",
+    "title": "Pour une équipe qui veut savoir faire elle-même",
+    "text": "Mon métier, c'est de construire des tableaux de bord et des échanges entre logiciels. Quand une équipe préfère les faire évoluer seule, je lui apprends. Pas de catalogue de stages : on part de ce que vous utilisez déjà.",
+    "audience": "Contrôleur de gestion, responsable administratif, chargé de reporting, informaticien polyvalent, ou dirigeant qui veut rester maître de ses chiffres."
+  },
+  "proof": {
+    "id": "fonroche-formation-power-bi",
+    "text": "21 heures de formation Power BI, en six demi-journées, sur ses propres rapports. L'équipe sait maintenant les corriger, en créer et les publier."
   },
   "fit": {
-    "title": "La formation, ou une mission classique ?",
-    "subtitle": "Les deux se valent. Ce qui compte, c'est de choisir la bonne pour votre situation.",
+    "title": "Se former, ou me confier le travail ?",
+    "subtitle": "Les deux marchent. L'important, c'est de choisir la bonne solution pour vous.",
     "yes": {
       "label": "La formation est la bonne réponse",
       "items": [
-        "Vous héritez de rapports ou de flux développés par d'autres, et plus personne ne sait comment ils sont construits.",
-        "L'outil est déjà en place : c'est la compétence interne qui manque.",
-        "Quelqu'un de l'équipe est déjà à l'aise sur Excel et doit passer à l'échelle supérieure.",
-        "Vous voulez faire évoluer vos tableaux de bord sans redemander un devis à chaque changement."
+        "Vous héritez de rapports faits par d'autres, et plus personne ne sait comment ils sont construits.",
+        "L'outil est déjà là : c'est le savoir-faire qui manque.",
+        "Quelqu'un de l'équipe est à l'aise sur Excel et veut aller plus loin.",
+        "Vous voulez faire évoluer vos tableaux de bord sans demander un devis à chaque changement."
       ]
     },
     "no": {
-      "label": "Mieux vaut une mission",
+      "label": "Mieux vaut me confier le travail",
       "items": [
         {
-          "text": "Le besoin est ponctuel et technique : une automatisation livrée clé en main ira plus vite.",
-          "url": "/services/#automatisations",
-          "label": "Automatisations"
+          "text": "Le besoin est ponctuel : une automatisation livrée prête à l'emploi ira plus vite.",
+          "url": "/automatisation-donnees/",
+          "label": "Automatiser une tâche"
         },
         {
-          "text": "Vous changez d'outil et l'enjeu est de ne rien perdre en route : c'est une migration.",
-          "url": "/services/#migration",
-          "label": "Migration de données"
+          "text": "Vous changez de logiciel, et rien ne doit se perdre en route.",
+          "url": "/migration-donnees/",
+          "label": "Reprendre vos données"
         },
         {
-          "text": "Personne n'a de temps à dégager dans les prochains mois : un reporting prêt à l'emploi est plus réaliste.",
-          "url": "/services/#reporting",
-          "label": "Reporting"
+          "text": "Personne n'a de temps à dégager dans les prochains mois.",
+          "url": "/tableaux-de-bord/",
+          "label": "Un tableau de bord clé en main"
         }
       ]
     }
   },
+  "band": {
+    "title": "Quel outil votre équipe veut-elle maîtriser ?",
+    "text": "Dites-moi ce qu'elle utilise aujourd'hui et ce qui la bloque. Je vous propose un contenu et une durée.",
+    "label": "Parler de mon équipe"
+  },
   "parcours_intro": {
-    "title": "Deux parcours",
-    "subtitle": "Construits sur la chaîne de production réelle d'un projet data, pas sur un sommaire théorique."
+    "title": "Deux formations possibles",
+    "subtitle": "On suit l'ordre d'un vrai projet, le vôtre."
   },
   "parcours": [
     {
       "id": "power-bi",
-      "number": "01",
       "icon": "dashboard",
       "title": "Power BI",
-      "subtitle": "De la source de données au rapport publié et sécurisé",
-      "description": "Le parcours suit l'ordre réel d'un projet : préparer, modéliser, calculer, restituer, publier. Cet ordre n'est pas neutre : la modélisation et les mesures passent avant la création des rapports, parce qu'un rapport n'a de sens que s'il s'appuie sur un modèle relié et des mesures fiables. C'est ce qui évite de tout reconstruire en cours de route.",
-      "duration": "Format sur mesure",
-      "duration_note": "Le parcours complet couvre les cinq étapes ci-dessous. Rythme, profondeur et périmètre s'ajustent au niveau de départ de l'équipe.",
+      "subtitle": "Lire, corriger et créer vos rapports, de la donnée brute au rapport partagé",
+      "description": "On récupère les données, on les relie, on calcule, on présente, on partage. Cet ordre évite de tout refaire en cours de route.",
+      "duration": "Durée sur mesure",
+      "duration_note": "Le rythme et le contenu s'ajustent au niveau de départ de l'équipe.",
+      "prerequis": "Être à l'aise avec Excel : formules et tableaux croisés dynamiques. Pas besoin de connaître Power BI.",
+      "modules_label": "Voir le programme en 5 étapes",
       "modules": [
         {
-          "num": "01",
+          "num": "1",
           "title": "Se connecter et préparer",
-          "detail": "Fichiers CSV et Excel, dossier complet, API, base de données. Power Query : profilage des colonnes, dépivotement, colonnes personnalisées en langage M, gestion des erreurs, Append et Merge."
+          "detail": "Fichiers CSV et Excel, dossier complet, API, base de données. Power Query : profilage des colonnes, dépivotement, colonnes personnalisées en langage M, gestion des erreurs, Append et Merge."
         },
         {
-          "num": "02",
+          "num": "2",
           "title": "Modéliser",
           "detail": "Schéma en étoile, relations et cardinalités, sens de filtrage, table Date dédiée. Le socle sur lequel tout le reste repose."
         },
         {
-          "num": "03",
+          "num": "3",
           "title": "Calculer en DAX",
-          "detail": "CALCULATE et FILTER, variables VAR / RETURN, RANKX, et Time Intelligence : comparaison N-1, cumul annuel, périodes glissantes."
+          "detail": "CALCULATE et FILTER, variables VAR / RETURN, RANKX, et Time Intelligence : comparaison N-1, cumul annuel, périodes glissantes."
         },
         {
-          "num": "04",
+          "num": "4",
           "title": "Restituer",
           "detail": "Choix des visuels, thème d'entreprise, drill-down, drillthrough, signets et navigation multi-pages."
         },
         {
-          "num": "05",
+          "num": "5",
           "title": "Publier et sécuriser",
           "detail": "Espaces de travail et Apps, actualisation automatique via passerelle, gestion des accès et sécurité au niveau des lignes (RLS statique et dynamique)."
         }
       ],
       "tools": ["Power BI Desktop", "Power Query", "DAX", "Power BI Service"],
-      "prerequis": "Être à l'aise avec Excel (formules, tableaux croisés dynamiques). Aucune connaissance préalable de Power BI n'est nécessaire.",
       "links": [
-        { "url": "/blog/excel-vs-power-bi-lequel-choisir/", "label": "Excel ou Power BI : lequel choisir ?" },
+        { "url": "/blog/excel-vs-power-bi-lequel-choisir/", "label": "Excel ou Power BI : lequel choisir ?" },
         { "url": "/blog/tableau-de-bord-comment-piloter-son-activite/", "label": "Choisir les bons indicateurs avant l'outil" }
       ]
     },
     {
       "id": "talend",
-      "number": "02",
       "icon": "automatisation",
       "title": "Talend / Talaxie",
       "subtitle": "Construire des flux de données qu'on peut relancer sans crainte",
-      "description": "Un job qui tourne une fois ne vaut pas grand-chose. Ce parcours porte sur ce qui fait la différence en production : le contrôle de ce qui entre, le traitement des lignes non conformes, le paramétrage par environnement et la capacité à relancer un traitement sans tout casser.",
-      "duration": "Durée fixée après cadrage",
+      "description": "Un traitement qui marche une fois ne suffit pas. On apprend à contrôler ce qui entre, à mettre de côté les lignes fausses et à relancer sans tout casser.",
+      "duration": "Durée fixée après un premier échange",
       "duration_note": "Selon le niveau de départ et le nombre de flux à couvrir.",
+      "prerequis": "Savoir lire une requête SQL simple et comprendre un fichier de données. Pas besoin d'avoir déjà programmé.",
+      "modules_label": "Voir le programme en 4 étapes",
       "modules": [
         {
-          "num": "01",
+          "num": "1",
           "title": "Prendre en main le studio",
           "detail": "Repository et métadonnées, contextes, exécution et lecture des logs, organisation d'un projet qui reste lisible à plusieurs."
         },
         {
-          "num": "02",
+          "num": "2",
           "title": "Construire un job fiable",
           "detail": "Composants d'entrée et de sortie, tMap, jointures, et surtout gestion des rejets plutôt que des plantages."
         },
         {
-          "num": "03",
+          "num": "3",
           "title": "Contrôler la qualité en entrée",
           "detail": "tSchemaComplianceCheck, typage, séparation des lignes conformes et rejetées, journalisation réellement exploitable."
         },
         {
-          "num": "04",
+          "num": "4",
           "title": "Industrialiser",
           "detail": "Contextes multi-environnements, paramétrage, ordonnancement, reprise sur erreur, et gestion des identifiants sans mot de passe en clair."
         }
       ],
       "tools": ["Talend Open Studio", "Talaxie", "SQL", "API REST"],
-      "prerequis": "Savoir lire une requête SQL simple et comprendre la logique d'un fichier de données. Aucun développement préalable requis.",
       "links": [
         { "url": "/blog/talend-studios/", "label": "Les différents Studios Talend" },
         { "url": "/blog/tSchemaComplianceCheck/", "label": "Sécuriser le pipeline avec tSchemaComplianceCheck" },
@@ -143,70 +153,46 @@
   ],
   "format": {
     "title": "Comment ça se passe",
-    "subtitle": "Un cadre simple, adapté à la taille des équipes de TPE et PME.",
     "items": [
       {
         "icon": "building",
-        "title": "En intra-entreprise",
-        "text": "Une seule équipe, la vôtre. Pas de session inter-entreprises, donc aucun temps perdu sur des cas qui ne vous concernent pas."
+        "title": "Votre équipe, et elle seule",
+        "text": "Pas de session partagée avec d'autres entreprises, donc aucun temps perdu sur des cas qui ne vous concernent pas."
       },
       {
         "icon": "database",
         "title": "Sur vos données",
-        "text": "Le fil rouge du parcours, c'est votre fichier, vos sources, vos rapports. Pas un jeu de données de démonstration."
+        "text": "On travaille sur votre fichier, vos sources, vos rapports. Pas sur un jeu de démonstration."
       },
       {
         "icon": "clock",
         "title": "Par demi-journées",
-        "text": "Des séances de 3 h 30 espacées, pour laisser le temps de pratiquer entre deux. Le fichier de travail s'enrichit de séance en séance."
+        "text": "Des séances de 3 h 30, espacées. Vous pratiquez entre deux, et votre fichier avance à chaque séance."
       },
       {
         "icon": "map",
         "title": "Sur place ou à distance",
-        "text": "En présentiel à Agen et dans le Lot-et-Garonne, à distance partout en France."
+        "text": "À Agen et dans le Lot-et-Garonne, ou à distance partout en France."
       },
       {
         "icon": "users",
         "title": "En petit groupe",
-        "text": "De une à six personnes. Au-delà, chacun ne pratique plus assez pour que la formation serve à quelque chose."
+        "text": "De une à six personnes. Au-delà, chacun ne pratique plus assez."
       },
       {
         "icon": "package",
-        "title": "Un livrable qui reste",
-        "text": "À la fin, le fichier construit ensemble reste chez vous : vos données, votre modèle, vos mesures. Pas seulement des diapositives."
+        "title": "Un fichier qui reste",
+        "text": "À la fin, le fichier construit ensemble reste chez vous. Pas seulement des diapositives."
       }
     ]
-  },
-  "audience": {
-    "title": "Pour qui",
-    "text": "Les personnes qui, dans une TPE ou une PME, produisent ou maintiennent les tableaux de bord et les flux de données : contrôleur de gestion, responsable administratif, chargé de reporting, informaticien polyvalent, ou dirigeant qui veut rester maître de ses chiffres."
   },
   "notice": {
     "label": "Bon à savoir",
     "text": "Déclaration d'activité enregistrée sous le numéro 75470205147 auprès du préfet de région Nouvelle-Aquitaine. Cet enregistrement ne vaut pas agrément de l'État.",
     "details": [
-      "Ces parcours sont facturés comme des prestations d'accompagnement. À ce jour, BM Data ne peut pas les faire prendre en charge par un OPCO ou le CPF. Si un financement est indispensable à votre projet, dites-le dès le premier échange : nous verrons si un organisme partenaire peut l'étudier, sans garantie.",
-      "Une situation de handicap à prendre en compte ? Contactez-moi avant la formation pour étudier les adaptations possibles."
+      "Ces parcours sont facturés comme des prestations d'accompagnement. À ce jour, BM Data ne peut pas les faire prendre en charge par un OPCO ou le CPF. Si un financement est indispensable à votre projet, dites-le dès le premier échange : nous verrons si un organisme partenaire peut l'étudier, sans garantie.",
+      "Une situation de handicap à prendre en compte ? Contactez-moi avant la formation pour étudier les adaptations possibles."
     ],
     "nda": "75470205147"
-  },
-  "proof": {
-    "eyebrow": "Cas concret",
-    "title": "Fonroche Lighting • 21 h de formation Power BI",
-    "text": "Une équipe qui héritait de rapports développés par d'autres, six demi-journées sur ses propres données, et à l'arrivée : l'autonomie sur les rapports déjà en production, jusqu'à la publication et la sécurité au niveau des lignes.",
-    "cta_label": "Lire le cas complet",
-    "cta_url": "/portfolio/fonroche-formation-power-bi.html"
-  },
-  "cta": {
-    "title": "Votre équipe doit-elle apprendre, ou faut-il d'abord construire ?",
-    "subtitle": "Un échange de 30 minutes suffit à trancher. Et si c'est une mission classique qu'il vous faut plutôt qu'une formation, je vous le dirai.",
-    "primary": {
-      "label": "Parler de mon projet",
-      "url": "/contact/?service=formation"
-    },
-    "secondary": {
-      "label": "Découvrir les services",
-      "url": "/services/"
-    }
   }
 }

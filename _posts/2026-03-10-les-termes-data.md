@@ -12,6 +12,10 @@ image: "/assets/img/blog/13-les-termes-data/logo_1024.webp"
 active: false
 parent_category: data
 category_label: Glossaire
+cta_title: "Un projet en tête, mais pas les mots pour le dire ?"
+cta_sub: "Racontez-le avec les vôtres. Le traduire en technique, c'est mon travail."
+cta_label: "Raconter mon projet"
+cta_url: "/contact/"
 ---
 
 ## Introduction : Quand le vocabulaire bloque plus que la technique

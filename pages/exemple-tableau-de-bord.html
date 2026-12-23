@@ -34,6 +34,7 @@ body_class: "page-profil page-demo"
     <span id="finance"></span><span id="rh"></span><span id="chantier"></span>
     {% include components/demo-dash.html tab="finance" %}
     <p class="dash-note">{{ d.note }}</p>
+    {% include components/contact-band.html title=d.band.title text=d.band.text url="/contact/?service=reporting" label=d.band.label %}
   </div>
 </section>
 
@@ -73,7 +74,7 @@ body_class: "page-profil page-demo"
   </div>
 </section>
 
-<section class="section lp-faq-section" aria-labelledby="demo-faq">
+<section class="section lp-faq-section section--suite" aria-labelledby="demo-faq">
   <div class="container">
     <div class="lp-faq">
       <h2 id="demo-faq">Vos questions</h2>
@@ -83,11 +84,5 @@ body_class: "page-profil page-demo"
         {% endfor %}
       </div>
     </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    {% include components/contact-band.html title="Quel chiffre aimeriez-vous voir en premier ?" text="Dites-moi où il se trouve aujourd'hui. Je vous dis comment l'afficher tout seul." url="/contact/?service=reporting" label="Parler de mes chiffres" %}
   </div>
 </section>

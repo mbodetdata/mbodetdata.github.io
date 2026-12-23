@@ -12,6 +12,10 @@ image: "/assets/img/blog/12-architecture-data-pme/logo_1024.webp"
 active: true
 parent_category: data
 category_label: Architecture
+cta_title: "Vos chiffres changent d'un rapport à l'autre ?"
+cta_sub: "Dites-moi d'où ils viennent. Je vous dis comment repartir d'une seule source fiable."
+cta_label: "Parler de mes chiffres"
+cta_url: "/contact/?service=reporting"
 ---
 
 ## Introduction : Le vrai problème n’est souvent pas le dashboard

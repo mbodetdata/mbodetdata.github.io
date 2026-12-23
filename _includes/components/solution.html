@@ -1,6 +1,7 @@
 {% comment %}
   Page « un logiciel ou un besoin précis ». Usage : {% include components/solution.html id="pennylane" %}
   Textes : _data/solutions.json
+  Ordre : la réponse, un cas réel, les situations, le choix, le contact, la méthode, les questions.
 {% endcomment %}
 {% assign d = site.data.solutions[include.id] %}
 
@@ -22,7 +23,7 @@
       <div class="page-hero__right">
         <p class="svc-hero__sub">{{ d.subtitle }}</p>
         <div class="lp-hero__cta">
-          <a href="{{ d.contact | relative_url }}" class="btn btn-gold btn-lg" data-track="cta-contact">Réserver un échange gratuit</a>
+          <a href="{{ d.contact | relative_url }}#agenda" class="btn btn-gold btn-lg" data-track="cta-contact">{% include icons/agenda.html %}{{ site.data.global.booking.label }}</a>
         </div>
       </div>
     </div>
@@ -37,13 +38,7 @@
         <h2 class="answer-box__q" id="sol-short">{{ d.short_q }}</h2>
         <p class="answer-box__text">{{ d.short_a }}</p>
       </div>
-      <article class="ba-card">
-        <p class="ba-card__client">Un cas réel : {{ d.case.client }}</p>
-        <p class="ba-card__before"><span class="ba-card__label">Avant</span>{{ d.case.before }}</p>
-        <p class="ba-card__after"><span class="ba-card__label">Après</span>{{ d.case.after }}</p>
-        <p class="sol-case__text">{{ d.case.text }}</p>
-        <a class="ba-card__link" href="{{ d.case.url | relative_url }}">Voir le projet<span class="sr-only"> {{ d.case.client }}</span>&nbsp;→</a>
-      </article>
+      {% include components/preuve.html id=d.case.id repere="Un cas réel" texte=d.case.text %}
     </div>
   </div>
 </section>
@@ -79,10 +74,11 @@
         {% endfor %}
       </tbody>
     </table>
+    {% include components/contact-band.html title=d.band_title text=d.band_text url=d.contact label=d.band_label %}
   </div>
 </section>
 
-<section class="section svc-process-section" aria-labelledby="sol-ways">
+<section class="section{% if d.situations %} section--light{% endif %}" aria-labelledby="sol-ways">
   <div class="container">
     <div class="section-header">
       <h2 id="sol-ways">{{ d.ways_title }}</h2>
@@ -97,11 +93,12 @@
       </div>
       {% endfor %}
     </div>
+    {% include components/offre.html id=include.id %}
     <p class="sol-source">{{ d.source }}</p>
   </div>
 </section>
 
-<section class="section lp-faq-section" aria-labelledby="sol-faq">
+<section class="section lp-faq-section{% if d.situations %} section--suite{% endif %}" aria-labelledby="sol-faq">
   <div class="container">
     <div class="lp-faq">
       <h2 id="sol-faq">Vos questions</h2>
@@ -113,13 +110,7 @@
         </details>
         {% endfor %}
       </div>
+      <p class="lp-faq__more">Un autre besoin ? Voici <a href="{{ '/exemples-automatisation/' | relative_url }}">24 exemples de tâches à automatiser</a>.</p>
     </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    {% include components/contact-band.html title=d.band_title text=d.band_text url=d.contact label=d.band_label %}
-    <p class="home-more"><a href="{{ '/exemples-automatisation/' | relative_url }}" class="btn btn-outline">Voir 24 exemples d'automatisation</a></p>
   </div>
 </section>

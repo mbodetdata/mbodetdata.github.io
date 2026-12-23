@@ -47,9 +47,9 @@ window.QUIZ_DATA = { axes: [
         </h1>
       </div>
       <div class="page-hero__right">
-        <p class="ch-subtitle">15 questions simples pour savoir où vous en êtes et découvrir ce que vous pourriez gagner en temps, en sérénité et en clarté.</p>
+        <p class="ch-subtitle">15 questions simples. À la fin, vous voyez où vous perdez du temps, et ce que votre tâche la plus répétitive vous coûte sur un an.</p>
         <div class="ch-ctas">
-          <a href="#quiz-section" class="btn-cta-dark">
+          <a href="#quiz-section" class="btn btn-gold btn-lg">
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
             Commencer le diagnostic
           </a>
@@ -158,6 +158,19 @@ window.QUIZ_DATA = { axes: [
             <!-- généré par JS -->
           </div>
 
+          <!-- La promesse du titre : des heures et des euros, pas seulement un score -->
+          {% include components/calculateur.html titre="Et combien de temps cela vous prend ?" texte="Choisissez la tâche que vous refaites le plus souvent. Le calcul reste dans cette page." sans_bouton=true %}
+
+          <!-- En parler : juste après les conseils. main.js règle le sujet sur le thème le plus faible -->
+          <div class="qr-book">
+            <img class="qr-book__photo" src="{{ '/assets/img/Photo_profil-192.webp' | relative_url }}" alt="Martial Bodet" width="72" height="72" loading="lazy" decoding="async">
+            <div class="qr-book__text">
+              <h3 class="qr-book__title">On regarde votre résultat ensemble&nbsp;?</h3>
+              <p>30 minutes, gratuitement, en visio ou par téléphone. Si vous pouvez vous débrouiller seul, je vous le dis.</p>
+            </div>
+            <a href="{{ '/contact/' | relative_url }}#agenda" class="btn btn-gold btn-lg" id="qr-cta-link" data-qr-book data-track="cta-contact">{% include icons/agenda.html %}Choisir un créneau</a>
+          </div>
+
           <!-- Résultat par email, facultatif -->
           <div class="qr-mail">
             <h3 class="qr-mail__title">Recevoir ce résultat par email</h3>
@@ -195,23 +208,16 @@ window.QUIZ_DATA = { axes: [
               </label>
               <button type="submit" class="btn-quiz-submit" id="quiz-submit">Recevoir mon résultat</button>
             </form>
-            <p class="qr-mail__sent" id="quiz-sent" role="status" tabindex="-1" hidden>C'est envoyé. Votre résultat arrive dans votre boîte email d'ici quelques minutes. Pensez à regarder dans les indésirables.</p>
-          </div>
-
-          <!-- CTA -->
-          <div class="qr-cta">
-            <p class="qr-cta-text">Envie d'un avis sur votre situation&nbsp;? On en parle 30 minutes, gratuitement. Si vous pouvez vous débrouiller seul, je vous le dis.</p>
-            <div class="qr-cta-btns">
-              <a href="{{ '/contact/' | relative_url }}" class="btn-cta-dark" id="qr-cta-link" data-track="cta-contact">
-                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                Réserver un échange gratuit
-              </a>
-              <button class="btn-quiz-restart" id="btn-restart" type="button">
-                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-4.95"/></svg>
-                Refaire le diagnostic
-              </button>
+            <div class="qr-mail__sent" id="quiz-sent" role="status" tabindex="-1" hidden>
+              <p><strong>C'est envoyé.</strong> Votre résultat arrive dans votre boîte email d'ici quelques minutes. Pensez à regarder dans les indésirables.</p>
+              <p>Vous voulez aller plus vite&nbsp;? <a href="{{ '/contact/' | relative_url }}#agenda" data-qr-book data-track="cta-contact">Choisissez un créneau de 30 minutes</a>, c'est gratuit.</p>
             </div>
           </div>
+
+          <button class="btn-quiz-restart" id="btn-restart" type="button">
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-4.95"/></svg>
+            Refaire le diagnostic
+          </button>
         </div>
       </div>
 
@@ -245,7 +251,7 @@ window.QUIZ_DATA = { axes: [
       <dl class="lp-faq__list">
         <div class="lp-faq__item">
           <dt>À qui s'adresse ce diagnostic&nbsp;?</dt>
-          <dd>Aux dirigeants et équipes de TPE et PME qui ont le sentiment de passer trop de temps sur leurs fichiers, leurs exports ou leurs ressaisies, sans savoir par où commencer pour améliorer les choses.</dd>
+          <dd>Aux dirigeants et équipes de TPE, PME et ETI qui ont le sentiment de passer trop de temps sur leurs fichiers, leurs exports ou leurs ressaisies, sans savoir par où commencer pour améliorer les choses.</dd>
         </div>
         <div class="lp-faq__item">
           <dt>Est-ce vraiment gratuit&nbsp;?</dt>

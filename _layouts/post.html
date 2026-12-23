@@ -4,12 +4,12 @@ layout: default
 
 {% assign g = site.data.global %}
 
-<!-- Reading Progress Bar -->
+<!-- Progression de lecture -->
 <div class="reading-progress" id="readingProgress" role="progressbar" aria-label="Progression de lecture" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
   <div class="reading-progress__bar" id="readingProgressBar"></div>
 </div>
 
-<!-- Post Hero -->
+<!-- En-tête -->
 <header class="post-hero">
   <div class="post-hero__noise" aria-hidden="true"></div>
   <div class="post-hero__mesh" aria-hidden="true"></div>
@@ -43,27 +43,15 @@ layout: default
         <p class="post-hero__excerpt">{{ page.description }}</p>
         {% endif %}
 
-        <div class="post-hero__footer">
-          <div class="post-hero__author">
-            <div class="post-hero__avatar" aria-hidden="true">
-              <img src="{{ '/assets/img/Photo_profil-96.webp' | relative_url }}" alt="" width="44" height="44" decoding="async">
-            </div>
-            <div class="post-hero__author-info">
-              <span class="post-hero__author-name">{{ page.author | default: g.author.name }}</span>
-              <time class="post-hero__date" datetime="{{ page.date | date_to_xmlschema }}">
-                {{ page.date | date: "%d %B %Y" | replace: "January","janvier" | replace: "February","février" | replace: "March","mars" | replace: "April","avril" | replace: "May","mai" | replace: "June","juin" | replace: "July","juillet" | replace: "August","août" | replace: "September","septembre" | replace: "October","octobre" | replace: "November","novembre" | replace: "December","décembre" }}
-              </time>
-            </div>
+        <div class="post-hero__author">
+          <div class="post-hero__avatar" aria-hidden="true">
+            <img src="{{ '/assets/img/Photo_profil-96.webp' | relative_url }}" alt="" width="44" height="44" decoding="async">
           </div>
-
-          <div class="post-hero__quick-share" aria-label="Partage rapide">
-            <span class="post-hero__quick-share-label">Partager</span>
-            <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener noreferrer" class="post-qshare-btn post-qshare-btn--li" aria-label="Partager sur LinkedIn" title="Partager sur LinkedIn">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-            </a>
-            <button type="button" class="post-qshare-btn post-qshare-btn--native" id="nativeShareHero" aria-label="Partager" title="Partager">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
-            </button>
+          <div class="post-hero__author-info">
+            <span class="post-hero__author-name">{{ page.author | default: g.author.name }}</span>
+            <time class="post-hero__date" datetime="{{ page.date | date_to_xmlschema }}">
+              {{ page.date | date: "%d %B %Y" | replace: "January","janvier" | replace: "February","février" | replace: "March","mars" | replace: "April","avril" | replace: "May","mai" | replace: "June","juin" | replace: "July","juillet" | replace: "August","août" | replace: "September","septembre" | replace: "October","octobre" | replace: "November","novembre" | replace: "December","décembre" }}
+            </time>
           </div>
         </div>
 
@@ -86,161 +74,85 @@ layout: default
   </div>
 </header>
 
-<!-- Wave separator -->
+<!-- Vague de séparation -->
 <div class="post-hero-wave" aria-hidden="true">
-  <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"><path d="M0,40 C360,80 1080,0 1440,40 L1440,60 L0,60 Z" fill="var(--color-white)"/></svg>
+  <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"><path d="M0,40 C360,80 1080,0 1440,40 L1440,60 L0,60 Z" fill="var(--color-bg)"/></svg>
 </div>
 
-<!-- Post Article -->
+<!-- Article -->
 <article class="post-article" id="postArticle">
   <div class="container">
     <div class="post-layout">
 
-      <!-- ── Sidebar : sommaire + partage ── -->
-      <aside class="post-sidebar" id="postSidebar" aria-label="Navigation et partage">
+      <!-- Sommaire (rempli par main.js) et contact, visibles pendant la lecture -->
+      <aside class="post-sidebar" aria-label="Sommaire et contact">
         <div class="post-sidebar__sticky">
-
-          <!-- Table des matières -->
           <nav class="post-toc post-toc--hidden" id="postToc" aria-label="Sommaire">
-            <div class="post-toc__header">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
-              Sommaire
-            </div>
+            <p class="post-toc__header">Dans cet article</p>
             <ol class="post-toc__list" id="postTocList"></ol>
           </nav>
-
-          <!-- Partage compact -->
-          <div class="post-sidebar-share" aria-label="Partager l'article">
-            <p class="post-sidebar-share__label">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
-              Partager
-            </p>
-            <div class="post-sidebar-share__btns">
-              <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener noreferrer" class="post-sidebar-share__btn post-sidebar-share__btn--li" aria-label="LinkedIn" title="Partager sur LinkedIn">
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-              </a>
-              <button type="button" class="post-sidebar-share__btn post-sidebar-share__btn--native" id="nativeShareSidebar" aria-label="Partager" title="Partager">
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
-              </button>
-              <button class="post-sidebar-share__btn post-sidebar-share__btn--copy" id="copyLinkBtn" type="button" aria-label="Copier le lien" title="Copier le lien">
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-              </button>
-            </div>
-          </div>
-
+          {% include components/post-contact.html place="cote" %}
         </div>
       </aside>
 
-      <!-- ── Contenu principal ── -->
       <div class="post-content" id="postContent">
-
-        <!-- Sommaire repliable, mobile et tablette (rempli par main.js) -->
+        <!-- Sommaire repliable, tablette et téléphone (rempli par main.js) -->
         <details class="post-toc-mobile" id="postTocMobile" hidden>
-          <summary>Sommaire de l'article</summary>
+          <summary>Dans cet article</summary>
         </details>
 
+        {% comment %}
+          Le bandeau de contact suit la réponse courte. Sans réponse courte, il se place
+          après l'introduction, ou après la première partie si l'article commence par un titre.
+        {% endcomment %}
+        {% if page.answer_q %}
         {% include components/reponse-courte.html %}
-
+        {% include components/post-contact.html place="debut" %}
         {{ content }}
-
-        <!-- CTA de fin d'article : Talend pour la catégorie talend-talaxie, Diagnostic sinon -->
-        {% unless page.cta == false %}
-        {% if page.parent_category == "talend-talaxie" %}
-        {% include components/cta-talend.html title=page.cta_title sub=page.cta_sub label=page.cta_label %}
         {% else %}
-        {% include components/cta-diagnostic.html title=page.cta_title sub=page.cta_sub label=page.cta_label url=page.cta_url %}
+        {% assign parts = content | split: "<h2" %}
+        {% assign intro_words = parts[0] | strip_html | number_of_words %}
+        {% assign band_after = 1 %}{% if intro_words > 40 %}{% assign band_after = 0 %}{% endif %}
+        {% for part in parts %}{% unless forloop.first %}<h2{% endunless %}{{ part }}{% if forloop.index0 == band_after %}{% include components/post-contact.html place="debut" %}{% endif %}{% endfor %}
         {% endif %}
-        {% endunless %}
-
-        <!-- Tags -->
-        {% if page.tags.size > 0 %}
-        <div class="post-tags reveal">
-          <span class="post-tags__label">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
-            Tags
-          </span>
-          <div class="post-tags__list">
-            {% for tag in page.tags %}
-            <span class="post-tag">{{ tag }}</span>
-            {% endfor %}
-          </div>
-        </div>
-        {% endif %}
-
-        <!-- Author Bio -->
-        <div class="post-author-bio reveal" aria-label="À propos de l'auteur">
-          <div class="post-author-bio__inner">
-            <div class="post-author-bio__avatar">
-              <img src="{{ '/assets/img/Photo_profil-96.webp' | relative_url }}" alt="Martial Bodet, consultant data BM Data" width="48" height="48" loading="lazy">
-            </div>
-            <div class="post-author-bio__content">
-              <p class="post-author-bio__name">Martial Bodet</p>
-              <p class="post-author-bio__desc">Je suis consultant data indépendant spécialisé en automatisation, migration et reporting pour les TPE et PME. Basé à Agen, j'accompagne les dirigeants qui veulent gagner du temps sur leurs données sans prise de tête technique.</p>
-              <div class="post-author-bio__links">
-                <a href="{{ '/a-propos/' | relative_url }}" class="post-author-bio__link">En savoir plus</a>
-                <a href="https://www.linkedin.com/in/martial-bodet/" target="_blank" rel="noopener noreferrer" class="post-author-bio__link post-author-bio__link--li">LinkedIn</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Share Banner -->
-        <div class="post-share-banner reveal" aria-label="Partager cet article">
-          <div class="post-share-banner__text">
-            <p class="post-share-banner__title">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
-              Partagez cet article
-            </p>
-            <p class="post-share-banner__sub">Un simple partage aide d'autres professionnels à découvrir ces ressources.</p>
-          </div>
-          <div class="post-share-banner__actions">
-              <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener noreferrer" class="post-share-banner__btn post-share-banner__btn--li" aria-label="Partager sur LinkedIn">
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-                <span>LinkedIn</span>
-              </a>
-              <button type="button" class="post-share-banner__btn post-share-banner__btn--native" id="nativeShareCta" aria-label="Partager">
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
-                <span>Partager</span>
-              </button>
-              <button type="button" class="post-share-banner__btn post-share-banner__btn--copy" id="copyLinkBtn2" aria-label="Copier le lien">
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-              <span>Copier le lien</span>
-            </button>
-          </div>
-        </div>
-
-
-      </div><!-- /.post-content -->
-    </div><!-- /.post-layout -->
-
-    <!-- CTA banner -->
-    <div class="post-cta-wrap reveal">
-      <div class="cta-banner">
-        <h2>Cet article vous a inspiré ?</h2>
-        <p>Découvrez comment ces idées pourraient s'appliquer concrètement à votre entreprise.</p>
-        <div class="cta-actions">
-          <a href="{{ '/contact/' | relative_url }}" class="btn btn-gold btn-lg">Réserver un échange gratuit</a>
-          <a href="{{ '/blog/' | relative_url }}" class="btn btn-outline">Voir tous les articles</a>
-        </div>
       </div>
+
     </div>
 
+    <section class="post-end" aria-labelledby="fin-title">
+      {% include components/post-contact.html place="fin" %}
+
+      <div class="post-share" role="group" aria-label="Partager cet article">
+        <p>Cet article peut servir à quelqu'un&nbsp;?</p>
+        <a class="post-share__btn" href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <button class="post-share__btn" type="button" data-share="copy">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          <span aria-live="polite">Copier le lien</span>
+        </button>
+        <button class="post-share__btn" type="button" data-share="native" hidden>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+          Envoyer
+        </button>
+      </div>
+    </section>
   </div>
 </article>
 
-<!-- Back to top -->
+<!-- Retour en haut -->
 <button class="back-to-top" id="backToTop" type="button" aria-label="Retour en haut de page" title="Retour en haut">
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
 </button>
 
-<!-- Articles récents -->
-<section class="section section--light">
+<!-- À lire ensuite -->
+<section class="section section--light" aria-labelledby="post-next">
   <div class="container">
     <div class="section-header">
-      <span class="section-eyebrow">À lire aussi</span>
-      <h2>D'autres articles qui pourraient vous intéresser</h2>
+      <h2 id="post-next">À lire ensuite</h2>
     </div>
-    <div class="grid grid-auto">
+    <div class="grid grid-auto swipe">
       {% comment %} 3 articles au plus : même thème d'abord, puis même univers, puis les plus récents {% endcomment %}
       {% assign same_label = site.posts | where: "category_label", page.category_label %}
       {% assign same_parent = site.posts | where: "parent_category", page.parent_category %}
@@ -262,5 +174,3 @@ layout: default
     </div>
   </div>
 </section>
-
-

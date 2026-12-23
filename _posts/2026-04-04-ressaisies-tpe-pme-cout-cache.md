@@ -23,7 +23,7 @@ answer_steps:
   - "Vérifiez pendant quelques semaines, puis passez à la suivante."
 answer_url: "/interconnexion-logiciels/"
 answer_label: "Voir comment je relie deux logiciels"
-cta_title: "Vos logiciels peuvent-ils se parler ?"
+cta_title: "Et si vos logiciels se parlaient ?"
 cta_sub: "Dites-moi lesquels, et ce que vous recopiez de l'un à l'autre. Je vous réponds si c'est possible, et comment."
 cta_label: "Voir si c'est possible"
 cta_url: "/contact/?service=interconnexion"

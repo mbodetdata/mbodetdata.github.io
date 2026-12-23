@@ -1,0 +1,136 @@
+{
+  "_lire": "Carte de contact affichée en bas des pages, juste au-dessus du pied de page. Une entrée par adresse ; « defaut » sert à toutes les autres pages et « cas » aux fiches projet. « service » est le sujet transmis avec la demande. Les pages de « masquer » n'ont pas de carte, les articles non plus : ils ont leur propre bloc de contact.",
+  "defaut": {
+    "title": "Et chez vous, qu'est-ce qui prend du temps ?",
+    "text": "30 minutes en visio ou par téléphone. Vous me montrez ce qui vous prend du temps, je vous dis si ça peut se faire tout seul."
+  },
+  "cas": {
+    "title": "Votre situation ressemble à celle-ci ?",
+    "text": "Racontez-la-moi en 30 minutes. Je vous dis ce qui est possible chez vous, avec vos logiciels."
+  },
+  "pages": {
+    "/services/": {
+      "title": "Vous ne savez pas par où commencer ? C'est normal.",
+      "text": "30 minutes suffisent souvent à trouver la priorité la plus simple et la plus utile."
+    },
+    "/automatisation-donnees/": {
+      "title": "Quelle manipulation refaites-vous toutes les semaines ?",
+      "text": "30 minutes suffisent à savoir si elle peut se faire toute seule, et ce que ça coûterait.",
+      "service": "automatisations"
+    },
+    "/interconnexion-logiciels/": {
+      "title": "Combien d'heures par semaine passent en recopie chez vous ?",
+      "text": "30 minutes suffisent à savoir si vos logiciels peuvent se parler, et ce que ça coûterait.",
+      "service": "interconnexion"
+    },
+    "/migration-donnees/": {
+      "title": "Qu'est-ce qui vous retient de changer de logiciel ?",
+      "text": "30 minutes suffisent à savoir ce qui peut être repris de l'ancien, et à quel coût.",
+      "service": "migration"
+    },
+    "/tableaux-de-bord/": {
+      "title": "Quelle décision aimeriez-vous prendre plus vite ?",
+      "text": "30 minutes suffisent à trouver les trois ou quatre chiffres qui changeraient vraiment quelque chose pour vous.",
+      "service": "reporting"
+    },
+    "/formation/": {
+      "title": "Votre équipe doit-elle apprendre, ou faut-il d'abord construire ?",
+      "text": "30 minutes suffisent à trancher. Si une formation n'est pas la bonne réponse, je vous le dis.",
+      "service": "formation"
+    },
+    "/application-metier/": {
+      "title": "Quel fichier Excel ne tient plus chez vous ?",
+      "text": "Montrez-le-moi pendant 30 minutes. Je vous dis si une petite application ferait mieux, ou si Excel suffit.",
+      "service": "application"
+    },
+    "/connecter-pennylane/": {
+      "title": "Que recopiez-vous dans Pennylane ?",
+      "text": "Dites-moi d'où viennent vos factures. En 30 minutes, je vous dis si elles peuvent arriver toutes seules.",
+      "service": "pennylane"
+    },
+    "/connecter-sage/": {
+      "title": "Que recopiez-vous dans Sage, ou depuis Sage ?",
+      "text": "Donnez-moi le nom exact et la version de votre Sage. En 30 minutes, je vous dis ce qui est possible.",
+      "service": "sage"
+    },
+    "/talend-talaxie/": {
+      "title": "Un flux Talend à reprendre, à migrer ou à fiabiliser ?",
+      "text": "Montrez-moi où vous en êtes. En 30 minutes, je vous dis par quoi commencer.",
+      "service": "talend"
+    },
+    "/direction-financiere/": {
+      "title": "Quel chiffre vous manque pour décider ?",
+      "text": "Dites-moi où il se trouve aujourd'hui. Je vous dis comment l'avoir à jour, sans refaire le fichier chaque mois.",
+      "service": "reporting"
+    },
+    "/ressources-humaines/": {
+      "title": "Quel suivi RH refaites-vous à la main ?",
+      "text": "Dites-moi d'où viennent vos chiffres. Je vous dis comment les réunir, sans exposer les données de vos salariés.",
+      "service": "reporting"
+    },
+    "/eti/": {
+      "title": "Quels systèmes ne se parlent pas chez vous ?",
+      "text": "30 minutes pour poser le sujet, avec votre DSI si vous le souhaitez. Je vous dis ce que je peux prendre en charge.",
+      "service": "interconnexion"
+    },
+    "/exemples-automatisation/": {
+      "title": "Votre phrase n'est pas dans la liste ?",
+      "text": "Dites-la-moi avec vos mots. Je vous réponds si je sais faire, et comment.",
+      "service": "automatisations"
+    },
+    "/exemple-tableau-de-bord/": {
+      "title": "Et si c'étaient vos chiffres ?",
+      "text": "Dites-moi où ils se trouvent aujourd'hui. En 30 minutes, je vous dis comment les afficher tout seuls.",
+      "service": "reporting"
+    },
+    "/realisations/": {
+      "title": "Votre situation ressemble à l'un de ces cas ?",
+      "text": "Racontez-la-moi en 30 minutes. Je vous dis ce qui est possible chez vous, avec vos logiciels."
+    },
+    "/temoignages/": {
+      "title": "Et si on parlait de votre cas ?",
+      "text": "30 minutes pour comprendre votre situation et voir ce que je peux améliorer chez vous."
+    },
+    "/a-propos/": {
+      "title": "Parlons simplement de votre situation",
+      "text": "30 minutes pour faire le point sur vos outils et vos tâches répétitives. Je vous dis clairement ce que je peux améliorer, et comment."
+    },
+    "/blog/": {
+      "title": "Vous n'avez pas trouvé votre réponse ?",
+      "text": "Posez-moi votre question, par message ou pendant un échange de 30 minutes.",
+      "service": "autre"
+    },
+    "/faq/": {
+      "title": "Votre question n'est pas dans la liste ?",
+      "text": "Posez-la-moi. Je vous dis clairement ce que je peux prendre en charge, et ce qui relève d'un autre expert.",
+      "service": "autre"
+    }
+  },
+  "masquer": [
+    "/contact/",
+    "/score-maturite-data/",
+    "/mentions-legales/",
+    "/politique-de-confidentialite/",
+    "/plan-du-site/",
+    "/404.html"
+  ],
+  "questions": {
+    "title": "Avant de vous lancer",
+    "items": [
+      {
+        "q": "Combien ça coûte ?",
+        "a": "Le premier échange est gratuit. Une première automatisation commence à {prix:automatisations}. Pour le reste, vous recevez une proposition écrite avec les étapes et le prix. Rien ne démarre sans votre accord."
+      },
+      {
+        "q": "Et si ça tombe en panne ?",
+        "a": "Vous êtes prévenu, avec la ligne concernée et la raison. Rien ne s'arrête en silence. Et je peux rester disponible après la mission, pour corriger ou ajuster."
+      },
+      {
+        "q": "Vais-je dépendre de vous ?",
+        "a": "Non. Les règles sont écrites, et vous restez propriétaire des accès. Si nous arrêtons de travailler ensemble, tout reste chez vous."
+      }
+    ],
+    "more_label": "Toutes les questions",
+    "more_url": "/faq/"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_lire": "Textes des offres de départ, affichées par _includes/components/offre.html. Les prix sont dans tarifs.json.",
+  "automatisations": {
+    "eyebrow": "Pour commencer",
+    "title": "Votre première automatisation",
+    "text": "Une seule tâche, un périmètre écrit, un prix fixé avant de démarrer.",
+    "items": [
+      "Je regarde la tâche avec vous, sur vos vrais fichiers",
+      "Je l'automatise, puis je compare avec le résultat fait à la main",
+      "Vous êtes prévenu si quelque chose bloque"
+    ],
+    "note": "Le prix dépend du nombre de logiciels et de cas particuliers.",
+    "contact": "/contact/?service=automatisations"
+  },
+  "talend": {
+    "eyebrow": "Pour commencer",
+    "title": "L'état des lieux de vos flux Talend",
+    "text": "Un rapport écrit, pour décider sans vous engager sur la suite.",
+    "items": [
+      "La liste de vos flux, et à quoi sert chacun",
+      "Les points fragiles, et ce qui peut s'arrêter",
+      "Mon conseil pour chaque flux : garder, migrer ou remplacer"
+    ],
+    "note": "Le prix dépend du nombre de flux.",
+    "contact": "/contact/?service=talend"
+  }
+}

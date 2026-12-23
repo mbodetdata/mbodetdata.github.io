@@ -1,6 +1,6 @@
+{% capture description_page %}{% include avec-prix.html texte=page.description %}{% endcapture %}
 {% assign g = site.data.global %}
 {% assign svc = site.data.services %}
-{% assign real = site.data.realisations %}
 {% assign form = site.data.formation %}
 {% assign itc = site.data.interconnexion %}
 {% assign tdb = site.data['tableaux-de-bord'] %}
@@ -270,7 +270,7 @@
       "@id": "{{ page.url | absolute_url }}#webpage",
       "url": "{{ page.url | absolute_url }}",
       "name": {{ page.title | default: site.title | strip_html | jsonify }},
-      "description": {{ page.description | default: site.description | strip_html | truncate: 200 | jsonify }},
+      "description": {{ description_page | default: site.description | strip_html | truncate: 200 | jsonify }},
       "inLanguage": "fr-FR",
       "isPartOf": { "@id": "{{ site.url }}/#website" },
       {% if page.url contains '/a-propos' %}
@@ -401,7 +401,7 @@
           "name": {{ q.question | jsonify }},
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": {{ q.answer | jsonify }}
+            "text": {% capture q_reponse %}{% include avec-prix.html texte=q.answer %}{% endcapture %}{{ q_reponse | jsonify }}
           }
         }{% unless forloop.last %},{% endunless %}
         {% endfor %}
@@ -564,7 +564,7 @@
       "@id": "{{ page.url | absolute_url }}#service",
       "name": {{ page.title | jsonify }},
       "serviceType": "Automatisation, intégration de données et tableaux de bord",
-      "description": {{ page.description | jsonify }},
+      "description": {{ description_page | jsonify }},
       "url": "{{ page.url | absolute_url }}",
       "provider": { "@id": "{{ site.url }}/#business" },
       "areaServed": [
@@ -581,7 +581,7 @@
       "@id": "{{ page.url | absolute_url }}#service",
       "name": {{ page.title | jsonify }},
       "serviceType": {{ so.label | jsonify }},
-      "description": {{ page.description | jsonify }},
+      "description": {{ description_page | jsonify }},
       "url": "{{ page.url | absolute_url }}",
       "provider": { "@id": "{{ site.url }}/#business" },
       "areaServed": { "@type": "Country", "name": "France" },
@@ -595,9 +595,9 @@
       "@id": "{{ page.url | absolute_url }}#portfolio",
       "name": "Réalisations de Martial Bodet, projets data",
       "description": "Projets data menés par Martial Bodet, avec BM Data ou en tant que salarié avant sa création : migrations Talend, automatisations, tableaux de bord Power BI, intégrations EDI et interconnexions API.",
-      "numberOfItems": {{ real.projects | size }},
+      "numberOfItems": {{ site.data.projets | size }},
       "itemListElement": [
-        {% for project in real.projects %}
+        {% for project in site.data.projets %}
         {
           "@type": "ListItem",
           "position": {{ forloop.index }},

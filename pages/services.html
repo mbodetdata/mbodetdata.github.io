@@ -13,13 +13,8 @@ body_class: "page-services"
 ---
 
 {% assign d = site.data.services %}
-{% assign g = site.data.global %}
 
-
-<!-- ══════════════════════════════════════════════
-     HERO
-     ══════════════════════════════════════════════ -->
-<section class="page-hero svc-hero" aria-labelledby="services-title">
+<section class="page-hero" aria-labelledby="services-title">
   <canvas class="hero-particles" aria-hidden="true"></canvas>
   <div class="container">
     <div class="page-hero__content">
@@ -30,221 +25,60 @@ body_class: "page-services"
           <span>Services</span>
         </nav>
         <span class="section-eyebrow">{{ d.hero.eyebrow }}</span>
-        <h1 id="services-title" class="svc-hero__title">Des solutions simples pour <span class="svc-hero__accent">automatiser, connecter, migrer et mieux suivre vos chiffres</span></h1>
+        <h1 id="services-title">{{ d.hero.title }} <span class="hero-accent-green">{{ d.hero.title_accent }}</span></h1>
       </div>
       <div class="page-hero__right">
-        <p class="svc-hero__sub">{{ d.hero.subtitle }}</p>
-        <!-- Ancres rapides vers chaque service -->
-        <nav class="svc-pills" aria-label="Accès rapide aux services">
-          {% for s in d.services %}
-          <a href="#{{ s.id }}" class="svc-pill">
-            <span class="svc-pill__num">{{ s.number }}</span>
-            <span>{{ s.title }}</span>
-            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-          </a>
-          {% endfor %}
-        </nav>
+        <p>{{ d.hero.subtitle }}</p>
+        <div class="lp-hero__cta">
+          <a href="{{ '/contact/' | relative_url }}#agenda" class="btn btn-gold btn-lg" data-track="cta-contact">{% include icons/agenda.html %}{{ site.data.global.booking.label }}</a>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-
-<!-- ══════════════════════════════════════════════
-     SERVICES — Cartes premium
-     ══════════════════════════════════════════════ -->
-<section class="section svc-section" aria-label="Liste des services">
+<!-- UNE PHRASE DE CLIENT, UNE RÉPONSE, UNE PREUVE -->
+<section class="section" aria-label="Mes services">
   <div class="container">
-    <div class="svc-cards-list">
-
+    <div class="offers">
       {% for s in d.services %}
-      <article id="{{ s.id }}" class="svc-card fade-up delay-{{ forloop.index }}" aria-labelledby="svc-title-{{ s.id }}">
-
-        <!-- Numéro décoratif en arrière-plan -->
-        <span class="svc-card__bg-num" aria-hidden="true">{{ s.number }}</span>
-
-        <div class="svc-card__body">
-
-          <!-- ── COLONNE GAUCHE : info principale ── -->
-          <div class="svc-card__main">
-
-            <div class="svc-card__top">
-              <div class="svc-card__icon-wrap">
-                {% include icons/service-icon.html id=s.icon %}
-              </div>
-              <div>
-                <h2 id="svc-title-{{ s.id }}" class="svc-card__name">{{ s.title }}</h2>
-                <p class="svc-card__tagline">{{ s.subtitle }}</p>
-              </div>
-            </div>
-
-            <p class="svc-card__desc">{{ s.description }}</p>
-
-            {% if s.example %}
-            <div class="svc-card__example">
-              <span class="svc-card__example-label">
-                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-                Cas réel anonymisé
-              </span>
-              <p>{{ s.example }}</p>
-            </div>
-            {% endif %}
-
-            {% include components/prix.html id=s.id %}
-
-            <div class="svc-card__bottom">
-              <a href="{{ s.cta.url | relative_url }}" class="btn btn-primary svc-card__cta">
-                {{ s.cta.label }}
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </a>
-
-              {% if s.detail_url %}
-              <a href="{{ s.detail_url | relative_url }}" class="svc-card__detail">
-                {% comment %} Ancre descriptive : elle reprend le besoin exprimé par le client {% endcomment %}
-                {% assign need = d.intro.needs | where: "url", s.detail_url | first %}{{ need.label | default: "Voir le détail de la prestation" }}
-                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </a>
-              {% endif %}
-
-              {% if s.tools %}
-              <p class="svc-card__tools"><span>Outils que j'utilise :</span> {{ s.tools | join: ", " }}</p>
-              {% endif %}
-            </div>
-
-          </div>
-
-          <!-- ── COLONNE DROITE : bénéfices + cible ── -->
-          <div class="svc-card__side">
-
-            {% if s.benefits %}
-            <div class="svc-benefits-box">
-              <p class="svc-benefits-box__label">Ce que vous gagnez</p>
-              {% for b in s.benefits %}
-              <div class="svc-benefit-row">
-                <span class="svc-benefit-check" aria-hidden="true">
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
-                </span>
-                <span>{{ b }}</span>
-              </div>
-              {% endfor %}
-            </div>
-            {% endif %}
-
-            {% if s.target %}
-            <div class="svc-target-box">
-              <svg class="svc-target-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-              <span>{{ s.target }}</span>
-            </div>
-            {% endif %}
-
-          </div>
+      <div class="offer fade-up" id="{{ s.id }}">
+        <div class="offer__main">
+          <span class="offer__icon" aria-hidden="true">{% include icons/service-icon.html id=s.icon %}</span>
+          <h2 class="offer__title">
+            <span class="offer__quote">«&nbsp;{{ s.situation }}&nbsp;»</span>
+            <span class="offer__name">{{ s.title }}</span>
+          </h2>
+          <p class="offer__text">{{ s.description }}</p>
+          {% include components/prix.html id=s.id %}
+          <a class="offer__link" href="{{ s.detail_url | relative_url }}">{{ s.detail_label | replace: " ?", "&nbsp;?" }}&nbsp;→</a>
         </div>
-
-      </article>
+        {% include components/preuve.html id=s.proof court=true %}
+      </div>
       {% endfor %}
-
     </div>
-
-    <p class="svc-needs__more">Envie d'en lire plus avant d'en discuter ? Trois guides : <a href="{{ '/blog/automatiser-ses-reportings-guide-pratique/' | relative_url }}">automatiser ses reportings pas à pas</a>, <a href="{{ '/blog/tableau-de-bord-comment-piloter-son-activite/' | relative_url }}">choisir les bons indicateurs</a>, et <a href="{{ '/blog/architecture-data-PME/' | relative_url }}">structurer une architecture data de PME</a> quand les fichiers et les logiciels se multiplient.</p>
+    {% include components/contact-band.html title=d.band.title text=d.band.text url=d.band.url label=d.band.label %}
   </div>
 </section>
 
-
+<!-- PAR MÉTIER, ET LA FORMATION -->
 <section class="section section--light" aria-labelledby="metiers-title">
   <div class="container">
     <div class="section-header">
-      <h2 id="metiers-title">Une page pour votre métier</h2>
-      <p>Vos indicateurs, vos logiciels, vos questions.</p>
+      <h2 id="metiers-title">{{ d.jobs.title }}</h2>
+      <p>{{ d.jobs.subtitle }}</p>
     </div>
     {% include components/metiers.html %}
-  </div>
-</section>
 
-<!-- ══════════════════════════════════════════════
-     FORMATION — autre forme d'accompagnement
-     ══════════════════════════════════════════════ -->
-{% assign ft = d.formation_teaser %}
-<section class="section svc-formation-section" aria-labelledby="svc-formation-title">
-  <div class="container">
-    <div class="svc-formation fade-up">
-
-      <div class="svc-formation__main">
-        <span class="svc-formation__eyebrow">
-          <span class="svc-formation__icon" aria-hidden="true">
-            {% include icons/service-icon.html id='formation' %}
-          </span>
-          {{ ft.eyebrow }}
-        </span>
-        <h2 id="svc-formation-title" class="svc-formation__title">{{ ft.title }}</h2>
-        <p class="svc-formation__text">{{ ft.text }}</p>
-
-        <div class="svc-formation__actions">
-          <a href="{{ ft.cta.url | relative_url }}" class="btn btn-primary">
-            {{ ft.cta.label }}
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
-          <p class="svc-formation__proof">
-            {{ ft.proof.text }}.
-            <a href="{{ ft.proof.url | relative_url }}">{{ ft.proof.label }}</a>
-          </p>
-        </div>
+    {% assign ft = d.formation_teaser %}
+    <div class="encart">
+      <div class="encart__text">
+        <h2 class="encart__title">{{ ft.title | replace: " ?", "&nbsp;?" }}</h2>
+        <p class="encart__sub">{{ ft.text }} {{ ft.proof.text }} <a href="{{ ft.proof.url | relative_url }}">{{ ft.proof.label }}</a></p>
       </div>
-
-      <ul class="svc-formation__list">
-        {% for item in ft.items %}
-        <li>
-          <span class="svc-formation__check" aria-hidden="true">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-          </span>
-          <span>{{ item }}</span>
-        </li>
-        {% endfor %}
-      </ul>
-
+      <a href="{{ ft.cta.url | relative_url }}" class="btn btn-outline">{{ ft.cta.label }}</a>
     </div>
+
+    <p class="more-links">À lire avant d'en discuter : {% for g in d.guides %}<a href="{{ g.url | relative_url }}">{{ g.label }}</a>{% if forloop.last %}.{% elsif forloop.rindex == 2 %} et {% else %}, {% endif %}{% endfor %}</p>
   </div>
 </section>
-
-
-<!-- ══════════════════════════════════════════════
-     PROCESS — 4 étapes
-     ══════════════════════════════════════════════ -->
-<section class="section svc-process-section" aria-labelledby="process-title">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-eyebrow">Méthode</span>
-      <h2 id="process-title">{{ d.process.title }}</h2>
-      <p>{{ d.process.subtitle }}</p>
-    </div>
-
-    <div class="svc-process">
-      {% for step in d.process.steps %}
-      <div class="svc-process__step fade-up delay-{{ forloop.index }}">
-        <div class="svc-process__num" aria-hidden="true">{{ step.number }}</div>
-        <h3 class="svc-process__title">{{ step.title }}</h3>
-        <p class="svc-process__desc">{{ step.description }}</p>
-      </div>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-
-<!-- ══════════════════════════════════════════════
-     CTA FINAL
-     ══════════════════════════════════════════════ -->
-<section class="section">
-  <div class="container">
-    <div class="cta-banner cta-banner--gold">
-      <h2>{{ d.cta.title }}</h2>
-      <p>{{ d.cta.subtitle }}</p>
-      <div class="cta-actions">
-        <a href="{{ d.cta.primary.url | relative_url }}" class="btn btn-gold btn-lg">{{ d.cta.primary.label }}</a>
-        <a href="{{ d.cta.secondary.url | relative_url }}" class="btn btn-outline btn-lg">{{ d.cta.secondary.label }}</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-

@@ -1,0 +1,12 @@
+{% comment %}
+  Un avis client court, avec son lien d'origine.
+  Usage : {% include components/avis-client.html id=2 %}   (id dans _data/temoignages.json, clé « excerpt » obligatoire)
+{% endcomment %}
+{% assign avis = site.data.temoignages.testimonials | where: "id", include.id | first %}
+{% if avis.excerpt %}
+<figure class="avis">
+  <div class="avis__stars" role="img" aria-label="{{ avis.rating }} étoiles sur 5">{% for i in (1..avis.rating) %}<span aria-hidden="true">★</span>{% endfor %}</div>
+  <blockquote class="avis__text">«&nbsp;{{ avis.excerpt }}&nbsp;»</blockquote>
+  <figcaption class="avis__who"><strong>{{ avis.author }}</strong>, client, {{ avis.company }}. <a href="{{ avis.source_url }}" target="_blank" rel="noopener nofollow">{{ avis.source_label }}</a></figcaption>
+</figure>
+{% endif %}

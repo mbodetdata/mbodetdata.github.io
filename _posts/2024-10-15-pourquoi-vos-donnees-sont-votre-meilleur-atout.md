@@ -22,7 +22,7 @@ answer_url: "/score-maturite-data/"
 answer_label: "Trouver mon point de départ en 3 minutes"
 cta_title: "Vous ne savez pas par quoi commencer ?"
 cta_sub: "C'est le cas le plus fréquent. Racontez-moi une semaine ordinaire : je vous dis par quoi je commencerais."
-cta_label: "En parler 30 minutes"
+cta_label: "Raconter ma semaine"
 cta_url: "/contact/?service=automatisations"
 ---
 
