@@ -29,9 +29,7 @@ body_class: "page-services"
       </div>
       <div class="page-hero__right">
         <p>{{ d.hero.subtitle }}</p>
-        <div class="lp-hero__cta">
-          <a href="{{ '/contact/' | relative_url }}#agenda" class="btn btn-gold btn-lg" data-track="cta-contact">{% include icons/agenda.html %}{{ site.data.global.booking.label }}</a>
-        </div>
+        {% include components/cta-contact.html url="/contact/" %}
       </div>
     </div>
   </div>

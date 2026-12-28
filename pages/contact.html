@@ -129,18 +129,23 @@ body_class: "page-contact"
           </ul>
         </aside>
 
-        {% include components/avis-client.html id=2 %}
+        <!-- Ce qui se passe ensuite -->
+        <div class="contact-next contact-next--cote" role="group" aria-labelledby="contact-next-title">
+          <h2 class="contact-next__title" id="contact-next-title">{{ d.next.title }}</h2>
+          <ol class="contact-next__list">
+            {% for st in d.next.steps %}
+            <li><span class="contact-next__num" aria-hidden="true">{{ forloop.index }}</span><div><h3>{{ st.title }}</h3><p>{{ st.text }}</p></div></li>
+            {% endfor %}
+          </ol>
+        </div>
       </div>
     </div>
 
-    <!-- Ce qui se passe ensuite -->
-    <div class="contact-next" role="group" aria-labelledby="contact-next-title">
-      <h2 class="contact-next__title" id="contact-next-title">{{ d.next.title }}</h2>
-      <ol class="contact-next__list">
-        {% for st in d.next.steps %}
-        <li><span class="contact-next__num" aria-hidden="true">{{ forloop.index }}</span><div><h3>{{ st.title }}</h3><p>{{ st.text }}</p></div></li>
-        {% endfor %}
-      </ol>
+    <!-- Avis Google : en direct, avec leur copie écrite dans la page -->
+    <div class="contact-avis">
+      <h2 class="contact-next__title">Ils ont travaillé avec moi</h2>
+      {% include components/avis-bloc.html %}
+      <p class="contact-avis__more"><a href="{{ '/temoignages/' | relative_url }}">Lire tous les témoignages</a> ou <a href="{{ '/realisations/' | relative_url }}">voir mes projets</a>.</p>
     </div>
 
     <!-- Contact cards -->

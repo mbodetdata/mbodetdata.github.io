@@ -22,8 +22,8 @@
     <h2 class="fin__title" id="fin-title">{{ include.title }}</h2>
     <p class="fin__text">{{ include.text }}</p>
     <div class="fin__actions">
-      <a href="{{ include.url | relative_url }}#agenda" class="btn btn-gold btn-lg" data-track="{{ cc_track }}">{% include icons/agenda.html %}{{ g.booking.label }}</a>
-      <a href="{{ include.url | relative_url }}#formulaire" class="btn btn-outline btn-lg" data-track="{{ cc_track }}">{{ include.label | default: "Écrire un message" }}</a>
+      <a href="{{ include.url | relative_url }}" class="btn btn-gold btn-lg" data-track="{{ cc_track }}">{{ include.label | default: "Écrire un message" }}</a>
+      <a href="{{ include.url | relative_url }}#agenda" class="btn btn-outline btn-lg" data-track="cta-agenda">{% include icons/agenda.html %}Réserver 30 minutes</a>
     </div>
     <p class="fin__more">Réponse sous 24&nbsp;h ouvrées. Ou au <a href="tel:{{ g.contact.phone_link }}" data-track="click-phone">{{ g.contact.phone_display }}</a>.</p>
     {% if include.more %}<p class="fin__more">{{ include.more }}</p>{% endif %}

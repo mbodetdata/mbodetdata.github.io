@@ -13,10 +13,13 @@ breadcrumbs:
   - name: Réalisations
     url: /realisations/
   - name: "Eiffage • Migration de données médicales"
-    url: /portfolio/eiffage-migration-medicale.html
-permalink: /portfolio/eiffage-migration-medicale.html
-project_link: "/portfolio/eiffage-migration-medicale.html"
+    url: /realisations/eiffage-migration-medicale/
+permalink: /realisations/eiffage-migration-medicale/
+# Ancienne adresse, connue de Google : elle redirige.
+redirect_from:
+  - /portfolio/eiffage-migration-medicale.html
+project_link: "/realisations/eiffage-migration-medicale/"
 sector: "BTP & santé au travail"
 ---
 {% assign project = site.data.projets | where: "link", page.project_link | first %}
-{% include portfolio-case.html project=project sector=page.sector %}
+{% include portfolio-case.html project=project %}

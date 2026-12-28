@@ -13,10 +13,13 @@ breadcrumbs:
   - name: Réalisations
     url: /realisations/
   - name: "UBA • Automatisation & pilotage financier"
-    url: /portfolio/uba-data-automation.html
-permalink: /portfolio/uba-data-automation.html
-project_link: "/portfolio/uba-data-automation.html"
-sector: "Services financiers"
+    url: /realisations/uba-data-automation/
+permalink: /realisations/uba-data-automation/
+# Ancienne adresse, connue de Google : elle redirige.
+redirect_from:
+  - /portfolio/uba-data-automation.html
+project_link: "/realisations/uba-data-automation/"
+sector: "Transport maritime de passagers"
 ---
 {% assign project = site.data.projets | where: "link", page.project_link | first %}
-{% include portfolio-case.html project=project sector=page.sector %}
+{% include portfolio-case.html project=project %}

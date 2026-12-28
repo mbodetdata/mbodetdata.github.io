@@ -21,15 +21,10 @@ seo_title: "Automatisation et tableaux de bord pour PME à Agen | BM Data"
         <div class="hero-eyebrow">{{ h.hero.eyebrow }}</div>
         <h1 class="hero-title">Moins de tâches manuelles,<br>plus <span class="accent">de temps pour votre activité</span></h1>
         <p class="hero-subtitle">{{ h.hero.subtitle }}</p>
-        <div class="hero-actions">
-          <a href="{{ h.hero.cta_primary.url | relative_url }}" class="btn btn-gold btn-lg" data-track="cta-contact">
-            {% include icons/agenda.html %}{{ h.hero.cta_primary.label }}
-          </a>
-        </div>
-        <div class="hero-trust" role="list">
-          {% for item in h.hero.trust_indicators %}
-          <div class="hero-trust-item" role="listitem">{{ item }}</div>
-          {% endfor %}
+        {% include components/cta-contact.html url="/contact/" %}
+        <div class="hero-sign">
+          <img src="{{ '/assets/img/Photo_profil-192.webp' | relative_url }}" alt="" width="56" height="56" decoding="async">
+          <p><strong>{{ h.hero.sign.title }}</strong>{{ h.hero.sign.text }}</p>
         </div>
       </div>
 
@@ -47,7 +42,12 @@ seo_title: "Automatisation et tableaux de bord pour PME à Agen | BM Data"
   <div class="container">
     <h2 id="refs-title" class="home-refs__title">{{ h.refs.title }}</h2>
     <ul class="home-refs__list">
-      {% for r in h.refs.items %}<li><a href="{{ r.url | relative_url }}">{{ r.name }}</a></li>{% endfor %}
+      {% for id in h.refs.ids %}{% assign rp = site.data.projets | where: "id", id | first %}{% assign rl = site.data.logos[id] %}
+      <li><a href="{{ rp.link | relative_url }}" data-track="logo-client">
+        <span class="home-refs__logo" aria-hidden="true">{% include components/logo-client.html id=id vite=true %}</span>
+        <span class="home-refs__cap"><b>{{ rl.short }}</b><span class="sr-only"> : </span>{{ rp.title | split: " • " | last }}</span>
+      </a></li>
+      {% endfor %}
     </ul>
     <p class="home-refs__prior">{{ h.refs.prior_label }} {% for r in h.refs.prior %}<a href="{{ r.url | relative_url }}">{{ r.name }}</a>{% if forloop.last %}.{% elsif forloop.rindex == 2 %} et {% else %}, {% endif %}{% endfor %}</p>
   </div>
@@ -93,14 +93,13 @@ seo_title: "Automatisation et tableaux de bord pour PME à Agen | BM Data"
     </div>
     {% assign first_price = site.data.tarifs.a_partir_de.automatisations %}
     {% if first_price %}<p class="prix prix--centre">Une première automatisation commence à <strong>{% include montant.html n=first_price %}&nbsp;€&nbsp;HT</strong>. <a href="{{ '/automatisation-donnees/' | relative_url }}#offre">Voir ce qu'elle comprend</a></p>{% endif %}
-    <p class="home-more"><a href="{{ '/contact/' | relative_url }}#agenda" class="btn btn-gold btn-lg" data-track="cta-contact">{% include icons/agenda.html %}{{ g.booking.label }}</a></p>
+    {% include components/cta-contact.html url="/contact/" clair=true %}
   </div>
 </section>
 
 <!-- ═══════════════════════════════════ QUI VOUS RÉPOND + AVIS ═══════════════════════════════════ -->
 <section class="section section--cream" aria-labelledby="about-home-title">
   <div class="container">
-    {% assign t = site.data.temoignages.testimonials | where: "featured", true | first %}
     <div class="home-about">
       <div class="home-about__me">
         <div class="home-about__head">
@@ -117,11 +116,7 @@ seo_title: "Automatisation et tableaux de bord pour PME à Agen | BM Data"
         <p class="home-about__slogan">{{ h.hero.slogan | join: " " }}</p>
         <a class="ba-card__link" href="{{ h.about.link_url | relative_url }}">{{ h.about.link_label }}&nbsp;→</a>
       </div>
-      {% comment %} Les avis Google en direct. La carte écrite à la main ne reste que s'ils ne répondent pas. {% endcomment %}
-      <div class="home-about__proof" data-gr-proof>
-        {% include components/google-reviews.html max=2 %}
-        {% include components/testimonial-card.html testimonial=t extrait=t.home_excerpt %}
-      </div>
+      <div class="home-about__proof">{% include components/avis-bloc.html %}</div>
     </div>
 
     <p class="home-more"><a href="{{ h.testimonial_featured.link_url | relative_url }}" class="btn btn-outline">{{ h.testimonial_featured.link_label }}</a></p>

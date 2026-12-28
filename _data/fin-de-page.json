@@ -58,6 +58,16 @@
       "text": "Montrez-moi où vous en êtes. En 30 minutes, je vous dis par quoi commencer.",
       "service": "talend"
     },
+    "/dirigeants/": {
+      "title": "Quelle question vous posez-vous chaque lundi ?",
+      "text": "Racontez-moi comment vous trouvez la réponse aujourd'hui. Je vous dis comment l'avoir sans chercher.",
+      "service": "reporting"
+    },
+    "/suivi-tresorerie/": {
+      "title": "Quel sera votre mois le plus difficile ?",
+      "text": "Dites-moi où se trouvent vos factures, vos charges et votre solde. Je vous dis comment les réunir.",
+      "service": "reporting"
+    },
     "/direction-financiere/": {
       "title": "Quel chiffre vous manque pour décider ?",
       "text": "Dites-moi où il se trouve aujourd'hui. Je vous dis comment l'avoir à jour, sans refaire le fichier chaque mois.",

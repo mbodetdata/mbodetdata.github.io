@@ -1,0 +1,11 @@
+{
+  "_lire": "Logos des clients, rangés dans assets/img/clients/. POUR COUPER OU REMETTRE UN LOGO : « actif » à false ou à true, sur la ligne du client. Pour tous les couper d'un coup : « tous_les_logos » à false. Un logo coupé est remplacé partout par un pictogramme du métier, choisi par « icone » (dessins dans _includes/components/logo-client.html). La clé est l'identifiant du projet dans projets.json. « h » est la hauteur d'affichage en pixels, réglée à l'œil pour que tous les logos pèsent pareil ; taille du fichier dans « w0 » et « h0 ». Jamais de logo pour les entreprises d'avant BM Data : ce ne sont pas des clients.",
+  "tous_les_logos": true,
+  "regie-de-l-eau-bordeaux": { "actif": false, "icone": "goutte", "name": "Régie de l'eau de Bordeaux", "short": "Régie de l'eau de Bordeaux", "src": "/assets/img/clients/regie-de-l-eau-bordeaux.webp", "w0": 70, "h0": 95, "h": 60 },
+  "fonroche-formation-power-bi": { "actif": true, "icone": "lampadaire", "name": "Fonroche Lighting", "short": "Fonroche Lighting", "src": "/assets/img/clients/fonroche-lighting.svg", "w0": 417, "h0": 153, "h": 62 },
+  "uba-data-automation": { "actif": true, "icone": "bateau", "name": "UBA, Union des Bateliers Arcachonnais", "short": "UBA", "src": "/assets/img/clients/uba.webp", "w0": 240, "h0": 240, "h": 66 },
+  "active-square-resamania-zoho-crm": { "actif": true, "icone": "haltere", "name": "Active Square", "short": "Active Square", "src": "/assets/img/clients/active-square.svg", "w0": 208, "h0": 86, "h": 46 },
+  "declic-serrurerie-cadulis-pennylane": { "actif": true, "icone": "cle", "name": "Declic Serrurerie", "short": "Declic Serrurerie", "src": "/assets/img/clients/declic-serrurerie.webp", "w0": 270, "h0": 240, "h": 52 },
+  "velos-du-bassin-consolidation-caisses": { "actif": true, "icone": "velo", "name": "Les Vélos du Bassin", "short": "Les Vélos du Bassin", "src": "/assets/img/clients/velos-du-bassin.svg", "w0": 1139, "h0": 469, "h": 54 },
+  "pilotage-bm-data": { "name": "BM Data", "short": "BM Data", "src": "/assets/img/logo_112.webp", "w0": 112, "h0": 112, "h": 50 }
+}

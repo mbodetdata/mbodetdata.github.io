@@ -13,10 +13,13 @@ breadcrumbs:
   - name: Réalisations
     url: /realisations/
   - name: "Support informatique • Suivi des délais et des demandes"
-    url: /portfolio/reporting-change-itop.html
-permalink: /portfolio/reporting-change-itop.html
-project_link: "/portfolio/reporting-change-itop.html"
+    url: /realisations/reporting-change-itop/
+permalink: /realisations/reporting-change-itop/
+# Ancienne adresse, connue de Google : elle redirige.
+redirect_from:
+  - /portfolio/reporting-change-itop.html
+project_link: "/realisations/reporting-change-itop/"
 sector: "ITSM & support"
 ---
 {% assign project = site.data.projets | where: "link", page.project_link | first %}
-{% include portfolio-case.html project=project sector=page.sector %}
+{% include portfolio-case.html project=project %}

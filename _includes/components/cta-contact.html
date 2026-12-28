@@ -1,0 +1,10 @@
+{%- comment -%}
+  Les deux façons de me joindre, dans le bon ordre : la page Contact d'abord, l'agenda ensuite.
+  Usage : {% include components/cta-contact.html url="/contact/?service=migration" %}   (fond sombre)
+          {% include components/cta-contact.html url="/contact/" clair=true %}          (fond clair)
+          label="…" change le texte du bouton, track="…" le nom du compteur de clics.
+{%- endcomment -%}
+<div class="cta-duo{% if include.clair %} cta-duo--clair{% endif %}">
+  <a href="{{ include.url | relative_url }}" class="btn btn-gold btn-lg" data-track="{{ include.track | default: 'cta-contact' }}">{{ include.label | default: site.data.global.booking.contact_label }}</a>
+  <a href="{{ include.url | relative_url }}#agenda" class="cta-duo__agenda" data-track="cta-agenda">{% include icons/agenda.html %}{{ site.data.global.booking.short_label }}</a>
+</div>

@@ -27,9 +27,7 @@ body_class: "page-realisations"
       </div>
       <div class="page-hero__right">
         <p>{{ d.hero.subtitle }}</p>
-        <div class="lp-hero__cta">
-          <a href="{{ '/contact/' | relative_url }}#agenda" class="btn btn-gold btn-lg" data-track="cta-contact">{% include icons/agenda.html %}{{ site.data.global.booking.label }}</a>
-        </div>
+        {% include components/cta-contact.html url="/contact/" %}
       </div>
     </div>
   </div>
@@ -38,7 +36,7 @@ body_class: "page-realisations"
 <!-- LES CLIENTS BM DATA -->
 <section class="section" aria-label="Mes clients">
   <div class="container">
-    <div class="proofs">
+    <div class="proofs proofs--large">
       {% for id in d.clients %}{% include components/preuve.html id=id level=2 %}{% endfor %}
     </div>
     {% include components/contact-band.html title=d.band.title text=d.band.text url=d.band.url label=d.band.label %}

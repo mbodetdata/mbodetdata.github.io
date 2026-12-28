@@ -58,7 +58,7 @@ Excel est excellent quand :
 - Les utilisateurs sont formés
 - Les volumes restent raisonnables
 
-Et surtout : un Excel peut très bien être **alimenté automatiquement**. Chez [Les Vélos du Bassin](/portfolio/velos-du-bassin-consolidation-caisses.html), les ventes des 5 magasins sont consolidées chaque jour par un traitement automatique, qui produit un classeur de suivi par magasin. Pas de Power BI, pas de licence en plus : le problème n'était pas l'outil d'affichage, c'était la récupération des chiffres.
+Et surtout : un Excel peut très bien être **alimenté automatiquement**. Chez [Les Vélos du Bassin](/realisations/velos-du-bassin-consolidation-caisses/), les ventes des 5 magasins sont consolidées chaque jour par un traitement automatique, qui produit un classeur de suivi par magasin. Pas de Power BI, pas de licence en plus : le problème n'était pas l'outil d'affichage, c'était la récupération des chiffres.
 
 Pour sentir la différence, [manipulez un tableau de bord d'exemple](/exemple-tableau-de-bord/) : un clic sur un mois filtre toute la page.
 
@@ -160,7 +160,7 @@ Si vous avez décidé de franchir le pas, voici l'ordre qui évite les mauvaises
 5. **Automatisez la mise à jour.** Un tableau de bord qu'il faut alimenter à la main sera abandonné dans les trois mois.
 6. **Formez ceux qui vont le faire vivre.** Ajouter un filtre ou un indicateur ne doit pas demander un nouveau devis.
 
-Un exemple de ce que ça donne une fois le besoin clarifié : chez [UBA](/portfolio/uba-data-automation.html), le pilotage financier était dispersé entre plusieurs systèmes et fichiers Excel. Les données sont aujourd'hui centralisées et alimentées automatiquement, avec une vision de trésorerie consolidée dans Power BI.
+Un exemple de ce que ça donne une fois le besoin clarifié : chez [UBA](/realisations/uba-data-automation/), le pilotage financier était dispersé entre plusieurs systèmes et fichiers Excel. Les données sont aujourd'hui centralisées et alimentées automatiquement, avec une vision de trésorerie consolidée dans Power BI.
 
 ## Le piège à éviter
 
@@ -197,7 +197,7 @@ Une première version exploitable se voit en quelques jours quand les données s
 
 ### Et si je ne sais pas encore ce dont j'ai besoin ?
 
-C'est normal, et c'est même le cas le plus fréquent. La question "quel outil ?" vient après la question "que veux-je pouvoir décider ?". C'est justement le cadrage que je fais au début d'une mission [tableau de bord](/tableaux-de-bord/). Et si votre équipe doit ensuite tenir l'outil elle-même, c'est une [formation Power BI sur vos propres données](/formation/) qu'il faut viser plutôt qu'une mission. C'est ce qu'a fait [l'équipe de Fonroche Lighting](/portfolio/fonroche-formation-power-bi.html), en six demi-journées.
+C'est normal, et c'est même le cas le plus fréquent. La question "quel outil ?" vient après la question "que veux-je pouvoir décider ?". C'est justement le cadrage que je fais au début d'une mission [tableau de bord](/tableaux-de-bord/). Et si votre équipe doit ensuite tenir l'outil elle-même, c'est une [formation Power BI sur vos propres données](/formation/) qu'il faut viser plutôt qu'une mission. C'est ce qu'a fait [l'équipe de Fonroche Lighting](/realisations/fonroche-formation-power-bi/), en six demi-journées.
 
 ## Sources
 

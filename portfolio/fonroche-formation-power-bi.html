@@ -13,10 +13,13 @@ breadcrumbs:
   - name: Réalisations
     url: /realisations/
   - name: "Fonroche Lighting • Formation Power BI"
-    url: /portfolio/fonroche-formation-power-bi.html
-permalink: /portfolio/fonroche-formation-power-bi.html
-project_link: "/portfolio/fonroche-formation-power-bi.html"
+    url: /realisations/fonroche-formation-power-bi/
+permalink: /realisations/fonroche-formation-power-bi/
+# Ancienne adresse, connue de Google : elle redirige.
+redirect_from:
+  - /portfolio/fonroche-formation-power-bi.html
+project_link: "/realisations/fonroche-formation-power-bi/"
 sector: "Industrie"
 ---
 {% assign project = site.data.projets | where: "link", page.project_link | first %}
-{% include portfolio-case.html project=project sector=page.sector %}
+{% include portfolio-case.html project=project %}

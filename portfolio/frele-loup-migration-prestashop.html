@@ -13,10 +13,13 @@ breadcrumbs:
   - name: Réalisations
     url: /realisations/
   - name: "Frère-Loup • Migration d'une boutique en ligne"
-    url: /portfolio/frele-loup-migration-prestashop.html
-permalink: /portfolio/frele-loup-migration-prestashop.html
-project_link: "/portfolio/frele-loup-migration-prestashop.html"
+    url: /realisations/frele-loup-migration-prestashop/
+permalink: /realisations/frele-loup-migration-prestashop/
+# Ancienne adresse, connue de Google : elle redirige.
+redirect_from:
+  - /portfolio/frele-loup-migration-prestashop.html
+project_link: "/realisations/frele-loup-migration-prestashop/"
 sector: "E-commerce"
 ---
 {% assign project = site.data.projets | where: "link", page.project_link | first %}
-{% include portfolio-case.html project=project sector=page.sector %}
+{% include portfolio-case.html project=project %}

@@ -1997,6 +1997,46 @@ window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault()
 
 })();
 
+/* ═══ CARTE des zones (page À propos, components/carte-zone.html) ═══
+   Un clic sur un lieu ou sur la carte allume les départements et affiche le détail. */
+(function () {
+  'use strict';
+  var root = document.querySelector('[data-zone-map]');
+  if (!root) return;
+  var btns  = Array.prototype.slice.call(root.querySelectorAll('.zone__btn'));
+  var deps  = Array.prototype.slice.call(root.querySelectorAll('.zone__dep'));
+  var pins  = Array.prototype.slice.call(root.querySelectorAll('.zone__pin'));
+  var infos = Array.prototype.slice.call(root.querySelectorAll('[data-zone-info]'));
+
+  function light(codes, ville, france) {
+    deps.forEach(function (d) { d.classList.toggle('is-on', codes.indexOf(d.dataset.code) !== -1); });
+    pins.forEach(function (p) { p.classList.toggle('is-on', p.dataset.pin === ville); });
+    root.classList.toggle('is-france', !!france);
+  }
+  function show(id) { infos.forEach(function (i) { i.hidden = i.dataset.zoneInfo !== id; }); }
+  function press(btn) { btns.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); }); }
+  function pick(btn) {
+    press(btn);
+    light(btn.dataset.dep.split(' '), btn.dataset.ville, btn.hasAttribute('data-france'));
+    show(btn.dataset.zone);
+  }
+
+  btns.forEach(function (b) { b.addEventListener('click', function () { pick(b); }); });
+  pins.forEach(function (p) {
+    p.addEventListener('click', function () { pick(root.querySelector('.zone__btn[data-ville="' + p.dataset.pin + '"]')); });
+  });
+  deps.forEach(function (d) {
+    d.addEventListener('click', function () {
+      var own = btns.filter(function (b) { return b.dataset.dep === d.dataset.code && !b.dataset.ville; })[0];
+      if (own) { pick(own); return; }
+      press(null);
+      light([d.dataset.code]);
+      root.querySelector('[data-zone-nom]').textContent = d.dataset.nom + ' (' + d.dataset.code + ')';
+      show('dep');
+    });
+  });
+}());
+
 /* ─── Avis Google ───
    Chargés à l'approche du bloc, depuis l'adresse réglée dans _data/global.json
    (google_reviews.endpoint). Sans adresse, en cas d'erreur ou sans avis, le bloc
@@ -2068,11 +2108,12 @@ window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault()
     var plain = function (t) { return t.toLowerCase().replace(/[^a-zà-ÿ0-9]+/g, ''); };
     var live = reviews.map(function (r) { return plain(r.text); });
     document.querySelectorAll('[data-google-copy]').forEach(function (card) {
+      if (card.closest('[data-gr-proof]')) { card.hidden = true; return; }
       var quote = card.querySelector('.testimonial-quote');
       if (!quote) return;
       /* La citation peut être raccourcie : chaque morceau, entre les « […] », doit se trouver dans le même avis */
       var parts = quote.textContent.split('[…]').map(plain).filter(Boolean);
-      if (card.closest('[data-gr-proof]') || live.some(function (t) { return parts.every(function (p) { return t.indexOf(p) !== -1; }); })) card.hidden = true;
+      if (live.some(function (t) { return parts.every(function (p) { return t.indexOf(p) !== -1; }); })) card.hidden = true;
     });
 
     var alone = document.querySelector('[data-gr-alone]');

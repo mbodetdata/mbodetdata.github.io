@@ -13,10 +13,13 @@ breadcrumbs:
   - name: Réalisations
     url: /realisations/
   - name: "Media Participations • Changement d'application"
-    url: /portfolio/media-participations-migration.html
-permalink: /portfolio/media-participations-migration.html
-project_link: "/portfolio/media-participations-migration.html"
+    url: /realisations/media-participations-migration/
+permalink: /realisations/media-participations-migration/
+# Ancienne adresse, connue de Google : elle redirige.
+redirect_from:
+  - /portfolio/media-participations-migration.html
+project_link: "/realisations/media-participations-migration/"
 sector: "Édition & médias"
 ---
 {% assign project = site.data.projets | where: "link", page.project_link | first %}
-{% include portfolio-case.html project=project sector=page.sector %}
+{% include portfolio-case.html project=project %}

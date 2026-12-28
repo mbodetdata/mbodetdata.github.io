@@ -76,13 +76,13 @@ Dans une TPE ou une PME, presque tous les projets data rentables tombent dans l'
 
 ### 1. Arrêter de recopier les mêmes informations
 
-C'est le gisement le plus fréquent, et souvent le plus rentable. Un devis ressaisi en facture, une commande recopiée en comptabilité, un client créé deux fois. Chez [Declic Serrurerie](/portfolio/declic-serrurerie-cadulis-pennylane.html), les factures étaient retapées à partir des fiches d'intervention : une heure par jour. Une fois les deux logiciels connectés, il ne reste qu'un quart d'heure de contrôle.
+C'est le gisement le plus fréquent, et souvent le plus rentable. Un devis ressaisi en facture, une commande recopiée en comptabilité, un client créé deux fois. Chez [Declic Serrurerie](/realisations/declic-serrurerie-cadulis-pennylane/), les factures étaient retapées à partir des fiches d'intervention : une heure par jour. Une fois les deux logiciels connectés, il ne reste qu'un quart d'heure de contrôle.
 
 Pour aller plus loin : [les 7 signes de la double saisie](/blog/ressaisies-tpe-pme-cout-cache/) et [comment connecter ses outils entre eux](/blog/connecter-ses-logiciels-entre-eux/).
 
 ### 2. Automatiser les tâches qui reviennent chaque semaine
 
-Exports, consolidations, mises en forme, envois de fichiers : tout ce qui se refait à l'identique peut tourner seul. Chez [Les Vélos du Bassin](/portfolio/velos-du-bassin-consolidation-caisses.html), les ventes des 5 magasins sont désormais réunies chaque jour automatiquement, avec un fichier prêt à intégrer en comptabilité.
+Exports, consolidations, mises en forme, envois de fichiers : tout ce qui se refait à l'identique peut tourner seul. Chez [Les Vélos du Bassin](/realisations/velos-du-bassin-consolidation-caisses/), les ventes des 5 magasins sont désormais réunies chaque jour automatiquement, avec un fichier prêt à intégrer en comptabilité.
 
 Pour aller plus loin : [automatiser ses reportings](/blog/automatiser-ses-reportings-guide-pratique/) et [savoir quand se lancer](/blog/automatisation-pme-bon-moment/).
 
@@ -100,7 +100,7 @@ Pour aller plus loin : [changer de logiciel sans perdre ses données](/blog/chan
 
 ## Un exemple concret : des données qui existaient déjà
 
-[Active Square](/portfolio/active-square-resamania-zoho-crm.html) accueille ses adhérents sur deux sites, chacun équipé de son propre outil de réservation. Les informations sur les clients existaient déjà, et en double : une partie dans chaque outil de réservation, une autre dans le CRM. Chaque nouveau client devait être recopié à la main de l'un vers l'autre.
+[Active Square](/realisations/active-square-resamania-zoho-crm/) accueille ses adhérents sur deux sites, chacun équipé de son propre outil de réservation. Les informations sur les clients existaient déjà, et en double : une partie dans chaque outil de réservation, une autre dans le CRM. Chaque nouveau client devait être recopié à la main de l'un vers l'autre.
 
 Le travail a consisté à faire converger les deux outils de réservation vers une base client et un CRM uniques. Chaque jour, les données des deux sites sont récupérées, harmonisées, dédoublonnées sur l'adresse email, puis envoyées dans le CRM. Résultat : une vision unifiée des adhérents, un nouveau client qui arrive dans le CRM sans intervention, et la fin des copier-coller.
 

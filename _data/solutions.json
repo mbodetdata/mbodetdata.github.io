@@ -282,7 +282,7 @@
       },
       {
         "q": "L'utilisez-vous vous-même ?",
-        "a": "Oui, à petite échelle. De petits formulaires, ouverts depuis <a href=\"/portfolio/pilotage-bm-data.html\">mon propre tableau de bord</a>, me servent à corriger mes jours travaillés ou une charge."
+        "a": "Oui, à petite échelle. De petits formulaires, ouverts depuis <a href=\"/realisations/pilotage-bm-data/\">mon propre tableau de bord</a>, me servent à corriger mes jours travaillés ou une charge."
       }
     ],
     "band_title": "Quel fichier vous fait perdre patience ?",
@@ -360,7 +360,7 @@
         "text": "Vers Talaxie, flux par flux, testée sur une copie. L'ancien reste prêt jusqu'à la validation."
       }
     ],
-    "source": "Pour aller plus loin : <a href=\"/blog/migration-talend-vers-talaxie/\">la migration vers Talaxie en 8 étapes</a>, <a href=\"/portfolio/migration-talend-oss-talaxie.html\">une étude de cas</a> et <a href=\"/formation/\">la formation Talend</a>. BM Data est indépendant de Qlik, l'éditeur de Talend, et du projet Talaxie.",
+    "source": "Pour aller plus loin : <a href=\"/blog/migration-talend-vers-talaxie/\">la migration vers Talaxie en 8 étapes</a>, <a href=\"/realisations/migration-talend-oss-talaxie/\">une étude de cas</a> et <a href=\"/formation/\">la formation Talend</a>. BM Data est indépendant de Qlik, l'éditeur de Talend, et du projet Talaxie.",
     "faq": [
       {
         "q": "Nos flux vont-ils s'arrêter ?",
@@ -380,7 +380,7 @@
       },
       {
         "q": "Peut-on relier SAP, un ERP ou un logiciel d'entrepôt ?",
-        "a": "Oui, par base de données, API ou fichier. Le <a href=\"/portfolio/edi-wms-izypro.html\">cas Samsung</a> et le <a href=\"/portfolio/edi-wms-reflex.html\">cas Lustucru</a> en sont deux exemples."
+        "a": "Oui, par base de données, API ou fichier. Le <a href=\"/realisations/edi-wms-izypro/\">cas Samsung</a> et le <a href=\"/realisations/edi-wms-reflex/\">cas Lustucru</a> en sont deux exemples."
       }
     ],
     "band_title": "Combien de flux avez-vous, et lequel vous inquiète ?",

@@ -104,7 +104,7 @@ Concrètement :
 - la correction des écarts
 - l’accompagnement des équipes
 
-Deux projets menés avant BM Data montrent ce que cela donne : [un changement d’application où chaque lot de données était contrôlé avant et après](/portfolio/media-participations-migration.html), et [le transfert de données médicales sensibles](/portfolio/eiffage-migration-medicale.html).
+Deux projets menés avant BM Data montrent ce que cela donne : [un changement d’application où chaque lot de données était contrôlé avant et après](/realisations/media-participations-migration/), et [le transfert de données médicales sensibles](/realisations/eiffage-migration-medicale/).
 
 Ce cadre change tout.
 
@@ -219,7 +219,7 @@ Ce sont celles qui les anticipent.
 
 Et c’est précisément ce qui fait la différence.
 
-Un cas concret, mené avant la création de BM Data : l’étude de cas [migration e-commerce Frère-Loup](/portfolio/frele-loup-migration-prestashop.html) montre comment produits, clients et commandes ont été repris sans perte lors d’un changement de plateforme.
+Un cas concret, mené avant la création de BM Data : l’étude de cas [migration e-commerce Frère-Loup](/realisations/frele-loup-migration-prestashop/) montre comment produits, clients et commandes ont été repris sans perte lors d’un changement de plateforme.
 
 
 ---

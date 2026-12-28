@@ -117,18 +117,146 @@
     ]
   },
   "local": {
+    "_lire": "Carte des zones. « ville » renvoie à carte.json, « dep » est la liste des départements allumés, « clients » les projets cités (identifiants de projets.json).",
     "title": "Basé à Agen, disponible localement et à distance",
-    "text": "BM Data accompagne TPE, PME et ETI depuis Agen, principalement en Lot-et-Garonne, dans le Gers, les Landes et plus largement en Nouvelle-Aquitaine. Les missions peuvent se faire sur place ou à distance, partout en France, selon vos besoins.",
-    "zones": [
-      "Agen et son agglomération",
-      "Villeneuve-sur-Lot",
-      "Marmande",
-      "Nérac",
-      "Lot-et-Garonne (47)",
-      "Gers (32)",
-      "Landes (40)",
-      "Nouvelle-Aquitaine",
-      "France entière à distance"
+    "text": "BM Data accompagne TPE, PME et ETI depuis Agen, principalement en Lot-et-Garonne, dans le Gers, les Landes, la Gironde et plus largement en Nouvelle-Aquitaine. Les missions peuvent se faire sur place ou à distance, partout en France, selon vos besoins.",
+    "hint": "Choisissez un lieu, ou touchez la carte.",
+    "groups": [
+      {
+        "title": "Autour d'Agen",
+        "zones": [
+          {
+            "nom": "Agen et son agglomération",
+            "ville": "agen",
+            "dep": [
+              "47"
+            ],
+            "texte": "C'est ici que je travaille. On peut se voir chez vous, autour de vos fichiers et de vos logiciels.",
+            "clients": [
+              "fonroche-formation-power-bi"
+            ]
+          },
+          {
+            "nom": "Villeneuve-sur-Lot",
+            "ville": "villeneuve",
+            "dep": [
+              "47"
+            ],
+            "texte": "Je viens chez vous quand c'est plus simple que la visio."
+          },
+          {
+            "nom": "Marmande",
+            "ville": "marmande",
+            "dep": [
+              "47"
+            ],
+            "texte": "Je viens chez vous quand c'est plus simple que la visio."
+          },
+          {
+            "nom": "Nérac",
+            "ville": "nerac",
+            "dep": [
+              "47"
+            ],
+            "texte": "Je viens chez vous quand c'est plus simple que la visio."
+          },
+          {
+            "nom": "Lot-et-Garonne (47)",
+            "dep": [
+              "47"
+            ],
+            "texte": "Tout le département, sur place ou à distance.",
+            "clients": [
+              "fonroche-formation-power-bi"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Dans le Sud-Ouest",
+        "zones": [
+          {
+            "nom": "Bordeaux",
+            "ville": "bordeaux",
+            "dep": [
+              "33"
+            ],
+            "texte": "Deux clients dans la métropole bordelaise.",
+            "clients": [
+              "regie-de-l-eau-bordeaux",
+              "active-square-resamania-zoho-crm"
+            ]
+          },
+          {
+            "nom": "Bassin d'Arcachon",
+            "ville": "arcachon",
+            "dep": [
+              "33"
+            ],
+            "texte": "Deux clients autour du bassin.",
+            "clients": [
+              "velos-du-bassin-consolidation-caisses",
+              "uba-data-automation"
+            ]
+          },
+          {
+            "nom": "Gironde (33)",
+            "dep": [
+              "33"
+            ],
+            "texte": "Le département où j'ai le plus de clients.",
+            "clients": [
+              "regie-de-l-eau-bordeaux",
+              "active-square-resamania-zoho-crm",
+              "velos-du-bassin-consolidation-caisses",
+              "uba-data-automation"
+            ]
+          },
+          {
+            "nom": "Landes (40)",
+            "dep": [
+              "40"
+            ],
+            "texte": "Sur place ou à distance, selon la mission."
+          },
+          {
+            "nom": "Gers (32)",
+            "dep": [
+              "32"
+            ],
+            "texte": "Le département voisin. Sur place ou à distance, selon la mission."
+          }
+        ]
+      },
+      {
+        "title": "Plus loin",
+        "zones": [
+          {
+            "nom": "Nouvelle-Aquitaine",
+            "dep": [
+              "16",
+              "17",
+              "19",
+              "23",
+              "24",
+              "33",
+              "40",
+              "47",
+              "64",
+              "79",
+              "86",
+              "87"
+            ],
+            "texte": "Je me déplace quand la mission le demande. Le reste se fait très bien à distance."
+          },
+          {
+            "nom": "France entière à distance",
+            "france": true,
+            "dep": [],
+            "texte": "Visio, partage d'écran, téléphone : la distance ne change rien au résultat."
+          }
+        ]
+      }
     ]
   }
 }

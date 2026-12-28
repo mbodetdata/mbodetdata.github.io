@@ -13,10 +13,13 @@ breadcrumbs:
   - name: Réalisations
     url: /realisations/
   - name: "Declic Serrurerie • Facturation automatisée"
-    url: /portfolio/declic-serrurerie-cadulis-pennylane.html
-permalink: /portfolio/declic-serrurerie-cadulis-pennylane.html
-project_link: "/portfolio/declic-serrurerie-cadulis-pennylane.html"
+    url: /realisations/declic-serrurerie-cadulis-pennylane/
+permalink: /realisations/declic-serrurerie-cadulis-pennylane/
+# Ancienne adresse, connue de Google : elle redirige.
+redirect_from:
+  - /portfolio/declic-serrurerie-cadulis-pennylane.html
+project_link: "/realisations/declic-serrurerie-cadulis-pennylane/"
 sector: "Serrurerie & dépannage"
 ---
 {% assign project = site.data.projets | where: "link", page.project_link | first %}
-{% include portfolio-case.html project=project sector=page.sector %}
+{% include portfolio-case.html project=project %}

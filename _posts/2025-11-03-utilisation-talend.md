@@ -44,7 +44,7 @@ Vous êtes dirigeant et vous voulez d’abord comprendre le principe, sans entre
 > **Expérience antérieure, avant BM Data : SOFIPEL (interconnexion KeplerVo)**  
 > **Contexte :** données éparses issues de plusieurs garages et applications métiers.  
 > **Mise en place :** collecte via **API KeplerVo**, intégration dans **MySQL** et modélisation analytique.  
-> **Résultat :** une **vue consolidée du parc automobile**, un suivi précis des coûts et une aide à la décision fiable. [Voir le projet SOFIPEL](/portfolio/sofipel-interconnexion-keplervo.html)
+> **Résultat :** une **vue consolidée du parc automobile**, un suivi précis des coûts et une aide à la décision fiable. [Voir le projet SOFIPEL](/realisations/sofipel-interconnexion-keplervo/)
 
 ---
 
@@ -56,7 +56,7 @@ Talend exécute ces jobs de manière régulière (toutes les nuits, chaque heure
 > **Exemple client : UBA (Data & automatisations Azure)**  
 > **Contexte :** pilotage financier dispersé entre plusieurs systèmes et fichiers Excel.  
 > **Mise en place :** flux Talend connectés à une base **Azure** pour automatiser répartitions, suivis de caisse et virements.  
-> **Résultat :** processus quotidiens accélérés, **moins d’erreurs**, et une vision de trésorerie consolidée dans Power BI. [Voir le projet UBA](/portfolio/uba-data-automation.html)
+> **Résultat :** processus quotidiens accélérés, **moins d’erreurs**, et une vision de trésorerie consolidée dans Power BI. [Voir le projet UBA](/realisations/uba-data-automation/)
 
 ---
 
@@ -72,7 +72,7 @@ Talend permet de :
 > **Expérience antérieure, avant BM Data : Frère-Loup (migration e-commerce)**  
 > **Contexte :** changement de site PrestaShop avec conservation intégrale des produits, commandes et clients.  
 > **Mise en place :** audit des données clés, transformation et alimentation automatisée via **API PrestaShop**.  
-> **Résultat :** **migration fluide et sans perte**, mise en production rapide et continuité d’activité e-commerce assurée. [Voir la migration Frère-Loup](/portfolio/frele-loup-migration-prestashop.html)
+> **Résultat :** **migration fluide et sans perte**, mise en production rapide et continuité d’activité e-commerce assurée. [Voir la migration Frère-Loup](/realisations/frele-loup-migration-prestashop/)
 
 ---
 
@@ -85,7 +85,7 @@ Les entreprises gagnent ainsi en **proactivité** et en fiabilité opérationnel
 > **Expérience antérieure, avant BM Data : ACSEP (supervision EDI & interfaçage WMS/TMS)**  
 > **Contexte :** flux critiques entre systèmes Reflex, IzyPro et TMS OneWorld à fiabiliser.  
 > **Mise en place :** intégrations EDI standardisées, **alertes automatiques** et supervision centralisée des échanges.  
-> **Résultat :** diminution des incidents, **interopérabilité renforcée** et meilleure réactivité des équipes support. [Voir les échanges autour du WMS Reflex](/portfolio/edi-wms-reflex.html)
+> **Résultat :** diminution des incidents, **interopérabilité renforcée** et meilleure réactivité des équipes support. [Voir les échanges autour du WMS Reflex](/realisations/edi-wms-reflex/)
 
 ---
 
@@ -100,7 +100,7 @@ tout en apportant des mises à jour techniques (Java 17+, PostgreSQL 15, support
 > **Expérience antérieure, avant BM Data : ACSEP (migration Talend OS → Talaxie)**  
 > **Contexte :** sécuriser le socle d’intégration interne face à l’arrêt de Talend Open Source.  
 > **Mise en place :** cadrage de l’architecture cible, analyse des dépendances et migration progressive vers **Talaxie**.  
-> **Résultat :** **continuité garantie**, réduction du risque d’obsolescence et plateforme d’intégration durable. [Voir l’étude de passage à Talaxie](/portfolio/migration-talend-oss-talaxie.html)
+> **Résultat :** **continuité garantie**, réduction du risque d’obsolescence et plateforme d’intégration durable. [Voir l’étude de passage à Talaxie](/realisations/migration-talend-oss-talaxie/)
 
 ---
 
@@ -117,7 +117,7 @@ tout en apportant des mises à jour techniques (Java 17+, PostgreSQL 15, support
 Talend (et Talaxie) transforment les processus “artisanaux” en **chaînes de données robustes et pilotables**.  
 Pas besoin d’une plateforme cloud ou d’un service data dédié : un poste, un peu de méthode, et vos flux deviennent fiables.
 
-C’est la mécanique à l’œuvre dans l’étude de cas, antérieure à BM Data, [flux EDI vers le TMS OneWorld]({{ '/portfolio/edi-tms-oneworld.html' | relative_url }}) : des échanges standardisés entre logiciels clients, automatisés avec Talend plutôt que repris à la main.
+C’est la mécanique à l’œuvre dans l’étude de cas, antérieure à BM Data, [flux EDI vers le TMS OneWorld]({{ '/realisations/edi-tms-oneworld/' | relative_url }}) : des échanges standardisés entre logiciels clients, automatisés avec Talend plutôt que repris à la main.
 
 ![Bénéfices Talend]({{ 'assets/img/blog/4-benefices_talend/blog-4-img-1.webp' | relative_url }}){: alt="Illustration des bénéfices Talend" loading="lazy" decoding="async" width="1536" height="1024"}
 

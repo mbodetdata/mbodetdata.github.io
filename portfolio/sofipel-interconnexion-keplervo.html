@@ -13,10 +13,13 @@ breadcrumbs:
   - name: Réalisations
     url: /realisations/
   - name: "SOFIPEL • Pilotage multi-garages"
-    url: /portfolio/sofipel-interconnexion-keplervo.html
-permalink: /portfolio/sofipel-interconnexion-keplervo.html
-project_link: "/portfolio/sofipel-interconnexion-keplervo.html"
+    url: /realisations/sofipel-interconnexion-keplervo/
+permalink: /realisations/sofipel-interconnexion-keplervo/
+# Ancienne adresse, connue de Google : elle redirige.
+redirect_from:
+  - /portfolio/sofipel-interconnexion-keplervo.html
+project_link: "/realisations/sofipel-interconnexion-keplervo/"
 sector: "Automobile & services"
 ---
 {% assign project = site.data.projets | where: "link", page.project_link | first %}
-{% include portfolio-case.html project=project sector=page.sector %}
+{% include portfolio-case.html project=project %}

@@ -15,7 +15,7 @@ parent_category: talend-talaxie
 category_label: Talaxie / Talend
 answer_q: "Comment passer de Talend Open Studio à Talaxie ?"
 answer: "Partez d'un projet Talend en version 7.3.1 au minimum. Faites l'inventaire de vos jobs, exportez-les avec leurs dépendances, puis importez l'archive dans Talaxie, qui convertit le projet à l'ouverture. Activez ensuite Java 17, vérifiez le référentiel et comparez les résultats avec l'ancien outil avant de basculer."
-answer_url: "/portfolio/migration-talend-oss-talaxie.html"
+answer_url: "/realisations/migration-talend-oss-talaxie/"
 answer_label: "Voir un cas de passage à Talaxie"
 ---
 
@@ -125,7 +125,7 @@ Assurez-vous que tous les éléments du projet ont bien été repris :
 - Vérifiez les logs d’exécution (erreurs de dépendances, compatibilité Java).  
 - Comparez les résultats avec Talend pour garantir la **non-régression**.
 
-C’est l’étape à ne jamais raccourcir. Sur une [migration de données médicales](/portfolio/eiffage-migration-medicale.html) menée avant BM Data, on comparait ce qui était arrivé avec ce qui était parti : le même réflexe vaut pour vos jobs.
+C’est l’étape à ne jamais raccourcir. Sur une [migration de données médicales](/realisations/eiffage-migration-medicale/) menée avant BM Data, on comparait ce qui était arrivé avec ce qui était parti : le même réflexe vaut pour vos jobs.
 
 ---
 
@@ -155,7 +155,7 @@ Avec ces **8 étapes**, vous sécurisez vos flux ETL tout en rejoignant une comm
 
 Reste ensuite à situer ces flux dans un ensemble cohérent : voir comment [structurer une architecture data de PME]({{ '/blog/architecture-data-PME/' | relative_url }}) autour de vos sources, de l’ETL et de vos outils de reporting.
 
-Pour voir ces étapes appliquées à un cas réel, l’étude de cas [migration Talend OSS vers Talaxie]({{ '/portfolio/migration-talend-oss-talaxie.html' | relative_url }}), menée en tant que salarié avant la création de BM Data, détaille le cadrage et la reprise des flux.
+Pour voir ces étapes appliquées à un cas réel, l’étude de cas [migration Talend OSS vers Talaxie]({{ '/realisations/migration-talend-oss-talaxie/' | relative_url }}), menée en tant que salarié avant la création de BM Data, détaille le cadrage et la reprise des flux.
 
 
 ➡️ Découvrez davantage sur [**Talaxie**](https://talaxie.deilink.fr/).

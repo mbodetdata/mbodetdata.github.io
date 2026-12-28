@@ -1,0 +1,52 @@
+{
+  "_lire": "Blocs propres à la page /realisations/pilotage-bm-data/ (components/plus-pilotage.html). Tout ce qui est décrit tourne vraiment ; tous les chiffres de l'email sont fictifs.",
+  "semaine": {
+    "title": "Ma semaine, sans ouvrir quatre logiciels",
+    "text": "Voici ce qui se fait tout seul, et à quel moment.",
+    "items": [
+      { "when": "Tous les jours, 6 h 15", "title": "Les chiffres se mettent à jour", "text": "Factures, heures, affaires et banque sont lues, contrôlées et réunies avant que je commence ma journée." },
+      { "when": "Toutes les 15 minutes", "title": "Le suivi commercial avance", "text": "Un devis part, une facture est émise : l'affaire et le projet changent d'étape sans que j'y touche." },
+      { "when": "Chaque matin", "title": "Les virements retrouvent leur facture", "text": "Un paiement arrive, il est rapproché de la facture qui l'attendait. Je le sais par email." },
+      { "when": "Le lundi, 7 h", "title": "L'essentiel m'attend par email", "text": "Ce qu'il y a sur le compte, ce que je dois faire, et dans quel ordre." },
+      { "when": "Au fil de l'eau", "title": "Les dates importantes s'écrivent dans l'agenda", "text": "Les échéances s'y inscrivent toutes seules : je n'ai plus à y penser." },
+      { "when": "Chaque mois", "title": "La prévision est gardée en mémoire", "text": "Je compare ce que j'avais prévu avec ce qui s'est passé. La prévision suivante est meilleure." }
+    ]
+  },
+  "email": {
+    "title": "L'email du lundi",
+    "text": "C'est la partie que je regarde le plus. Il se lit en une minute, sur téléphone, et il commence par ce qu'il y a à faire.",
+    "points": [
+      "Des actions, pas seulement des chiffres",
+      "Le plus urgent en premier",
+      "Une ligne qui confirme que toutes les sources ont bien été lues"
+    ],
+    "subject": "Ta semaine",
+    "from": "Mon pilotage",
+    "when": "Lundi, 7:00",
+    "money": [
+      { "label": "Sur le compte", "value": "24 180 €" },
+      { "label": "Mois le plus bas", "value": "avril, 12 980 €" }
+    ],
+    "todo": [
+      { "tag": "Urgent", "text": "Relancer le client B : 1 280 € en retard de 12 jours" },
+      { "tag": "Cette semaine", "text": "Client D : 4 h de plus que prévu, à voir avec lui" },
+      { "tag": "Cette semaine", "text": "Client C : il reste 8 h, rendu vendredi" }
+    ],
+    "foot": "4 sources sur 4 lues ce matin à 6 h 15",
+    "note": "Reconstitution, avec des chiffres et des clients fictifs."
+  },
+  "metiers": {
+    "title": "Et vous, quelle est votre question du lundi ?",
+    "text": "La méthode est la même dans tous les métiers : une question, les logiciels qui ont la réponse, un écran qui la donne.",
+    "items": [
+      { "job": "Dirigeant", "q": "Est-ce que je peux embaucher ?", "a": "Commandes signées, marge et trésorerie prévue, côte à côte.", "url": "/dirigeants/" },
+      { "job": "Trésorerie", "q": "Quel sera mon mois le plus difficile ?", "a": "Le solde prévu sur 12 mois, et la date du point bas.", "url": "/suivi-tresorerie/" },
+      { "job": "Direction financière", "q": "Pourquoi la marge baisse ?", "a": "Le détail par activité, sans attendre la clôture.", "url": "/direction-financiere/" },
+      { "job": "Ressources humaines", "q": "Combien d'absences ce mois-ci ?", "a": "Absences, effectifs et heures, comptés de la même façon toute l'année.", "url": "/ressources-humaines/" },
+      { "job": "Commerce", "q": "Quels devis attendent une réponse ?", "a": "La liste des clients à rappeler, du plus ancien au plus récent.", "url": "/exemples-automatisation/#clients" },
+      { "job": "Terrain et chantiers", "q": "Quel chantier dépasse ses heures ?", "a": "Les heures prévues face aux heures passées, chantier par chantier.", "url": "/exemples-automatisation/#equipe" },
+      { "job": "Stocks et logistique", "q": "Qu'est-ce qui va manquer ?", "a": "Une alerte avant la rupture, à partir des ventes et des livraisons.", "url": "/exemples-automatisation/#stocks" },
+      { "job": "Comptabilité", "q": "Qui ne m'a pas encore payé ?", "a": "Les factures échues, avec les jours de retard, prêtes à relancer.", "url": "/exemples-automatisation/#factures" }
+    ]
+  }
+}

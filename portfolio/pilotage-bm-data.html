@@ -13,10 +13,13 @@ breadcrumbs:
   - name: Réalisations
     url: /realisations/
   - name: "BM Data • Mon propre tableau de bord"
-    url: /portfolio/pilotage-bm-data.html
-permalink: /portfolio/pilotage-bm-data.html
-project_link: "/portfolio/pilotage-bm-data.html"
+    url: /realisations/pilotage-bm-data/
+permalink: /realisations/pilotage-bm-data/
+# Ancienne adresse, connue de Google : elle redirige.
+redirect_from:
+  - /portfolio/pilotage-bm-data.html
+project_link: "/realisations/pilotage-bm-data/"
 sector: "Conseil"
 ---
 {% assign project = site.data.projets | where: "link", page.project_link | first %}
-{% include portfolio-case.html project=project sector=page.sector %}
+{% include portfolio-case.html project=project %}

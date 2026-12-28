@@ -1,0 +1,11 @@
+{%- comment -%}
+  Les avis Google : en direct quand ils répondent, sinon leur copie écrite dans la page.
+  La copie est indispensable : Google et ChatGPT ne voient pas les avis en direct, ils ne lisent que ce texte.
+  À chaque nouvel avis Google, l'ajouter dans _data/temoignages.json (source_label « Avis Google »).
+  Usage : {% include components/avis-bloc.html %}
+{%- endcomment -%}
+{%- assign ab = site.data.temoignages.testimonials | where: "source_label", "Avis Google" -%}
+<div class="avis-bloc" data-gr-proof>
+  {% include components/google-reviews.html max=3 %}
+  {% for t in ab limit: 3 %}{% include components/testimonial-card.html testimonial=t extrait=t.home_excerpt %}{% endfor %}
+</div>

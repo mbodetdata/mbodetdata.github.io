@@ -22,9 +22,7 @@
       </div>
       <div class="page-hero__right">
         <p class="svc-hero__sub">{{ d.subtitle }}</p>
-        <div class="lp-hero__cta">
-          <a href="{{ d.contact | relative_url }}#agenda" class="btn btn-gold btn-lg" data-track="cta-contact">{% include icons/agenda.html %}{{ site.data.global.booking.label }}</a>
-        </div>
+        {% include components/cta-contact.html url=d.contact %}
       </div>
     </div>
   </div>

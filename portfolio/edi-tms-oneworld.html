@@ -13,10 +13,13 @@ breadcrumbs:
   - name: Réalisations
     url: /realisations/
   - name: "Transport • TMS OneWorld relié aux logiciels des clients"
-    url: /portfolio/edi-tms-oneworld.html
-permalink: /portfolio/edi-tms-oneworld.html
-project_link: "/portfolio/edi-tms-oneworld.html"
+    url: /realisations/edi-tms-oneworld/
+permalink: /realisations/edi-tms-oneworld/
+# Ancienne adresse, connue de Google : elle redirige.
+redirect_from:
+  - /portfolio/edi-tms-oneworld.html
+project_link: "/realisations/edi-tms-oneworld/"
 sector: "Transport & logistique"
 ---
 {% assign project = site.data.projets | where: "link", page.project_link | first %}
-{% include portfolio-case.html project=project sector=page.sector %}
+{% include portfolio-case.html project=project %}

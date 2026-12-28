@@ -26,9 +26,7 @@ body_class: "page-formation"
       </div>
       <div class="page-hero__right">
         <p class="svc-hero__sub">{{ d.hero.subtitle }}</p>
-        <div class="lp-hero__cta">
-          <a href="{{ '/contact/?service=formation' | relative_url }}#agenda" class="btn btn-gold btn-lg" data-track="cta-contact">{% include icons/agenda.html %}{{ site.data.global.booking.label }}</a>
-        </div>
+        {% include components/cta-contact.html url="/contact/?service=formation" %}
         <ul class="frm-hero__pills" aria-label="Caractéristiques de la formation">
           {% for p in d.hero.pills %}
           <li class="frm-hero__pill">

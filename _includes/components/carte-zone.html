@@ -1,0 +1,53 @@
+{% comment %}
+  Carte des lieux où j'interviens (page À propos).
+  Textes et zones : _data/about.json, clé « local ». Contours et villes : _data/carte.json.
+  Les lieux sont de vrais textes dans la page : la carte s'ajoute par-dessus et n'est pas lue par les lecteurs d'écran.
+  Le choix d'un lieu est géré par main.js (« CARTE »). Sans JavaScript, la carte et la liste restent lisibles.
+{% endcomment %}
+{% assign l = site.data.about.local %}
+{% assign ca = site.data.carte %}
+{% assign zi = 0 %}
+<section class="section zone" aria-labelledby="local-title">
+  <div class="container">
+    <div class="zone__card" data-zone-map>
+      <div class="zone__text">
+        <span class="section-eyebrow">Où je travaille</span>
+        <h2 id="local-title">{{ l.title }}</h2>
+        <p>{{ l.text }}</p>
+        {% for gr in l.groups %}
+        <h3 class="zone__group">{{ gr.title }}</h3>
+        <ul class="zone__list">
+          {% for z in gr.zones %}
+          <li><button type="button" class="zone__btn" data-zone="{{ zi }}" data-dep="{{ z.dep | join: ' ' }}"{% if z.ville %} data-ville="{{ z.ville }}"{% endif %}{% if z.france %} data-france{% endif %} aria-pressed="{% if zi == 0 %}true{% else %}false{% endif %}" aria-controls="zone-info">{{ z.nom }}</button></li>
+          {% assign zi = zi | plus: 1 %}
+          {% endfor %}
+        </ul>
+        {% endfor %}
+      </div>
+      <div class="zone__side">
+        <svg class="zone__map" viewBox="-10 -10 {{ ca.w | plus: 20 }} {{ ca.h | plus: 20 }}" aria-hidden="true" focusable="false">
+          {% for d in ca.departements %}<path class="zone__dep{% if d.code == '47' %} is-on{% endif %}" data-code="{{ d.code }}" data-nom="{{ d.nom }}" d="{{ d.d }}"/>{% endfor %}
+          {% for d in ca.departements %}<text class="zone__code" x="{{ d.x }}" y="{{ d.y }}">{{ d.code }}</text>{% endfor %}
+          {% assign ag = ca.villes.agen %}
+          <g class="zone__waves"><circle cx="{{ ag.x }}" cy="{{ ag.y }}" r="60"/><circle cx="{{ ag.x }}" cy="{{ ag.y }}" r="130"/><circle cx="{{ ag.x }}" cy="{{ ag.y }}" r="220"/></g>
+          {% for v in ca.villes %}<g class="zone__pin zone__pin--{{ v[0] }}{% if v[0] == 'agen' %} is-on{% endif %}" data-pin="{{ v[0] }}" transform="translate({{ v[1].x }} {{ v[1].y }})"><circle class="zone__halo" r="22"/><circle class="zone__dot" r="{% if v[0] == 'agen' %}9{% else %}6.5{% endif %}"/></g>{% endfor %}
+          <text class="zone__city zone__city--home" x="{{ ag.x | plus: 18 }}" y="{{ ag.y | plus: 6 }}">Agen</text>
+          <text class="zone__city" x="{{ ca.villes.bordeaux.x | plus: 14 }}" y="{{ ca.villes.bordeaux.y | minus: 8 }}">Bordeaux</text>
+          <text class="zone__city" x="{{ ca.villes.arcachon.x | plus: 12 }}" y="{{ ca.villes.arcachon.y | plus: 18 }}">Arcachon</text>
+        </svg>
+        <div class="zone__info" id="zone-info" aria-live="polite">
+          {% assign zi = 0 %}
+          {% for gr in l.groups %}{% for z in gr.zones %}
+          <div data-zone-info="{{ zi }}"{% unless zi == 0 %} hidden{% endunless %}>
+            <p class="zone__name"><b>{{ z.nom }}</b>{% if z.ville and z.ville != 'agen' %}<span>à {{ ca.villes[z.ville].km }}&nbsp;km d'Agen à vol d'oiseau</span>{% endif %}</p>
+            <p>{{ z.texte }}</p>
+            {% if z.clients %}<ul>{% for id in z.clients %}{% assign zp = site.data.projets | where: "id", id | first %}<li><a href="{{ zp.link | relative_url }}">{{ site.data.logos[id].short }}</a></li>{% endfor %}</ul>{% endif %}
+          </div>
+          {% assign zi = zi | plus: 1 %}
+          {% endfor %}{% endfor %}
+          <div data-zone-info="dep" hidden><p class="zone__name"><b data-zone-nom></b></p><p>Je me déplace quand la mission le demande. Le reste se fait très bien à distance.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

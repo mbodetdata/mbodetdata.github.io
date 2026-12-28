@@ -78,7 +78,7 @@ Pour les répétitions d'actions dans Excel (mise en forme, export en PDF, déco
 **Gain : jusqu'à -90 % du temps**
 
 ### Niveau 4 : Un outil de BI connecté aux sources
-Power BI ou Looker Studio peuvent se connecter directement à vos sources de données (base de données, CRM, ERP, logiciel de caisse) et rafraîchir automatiquement les rapports. Vous ouvrez votre tableau de bord le matin : tout est à jour. C'est ce qui a été mis en place chez [UBA](/portfolio/uba-data-automation.html) : les données financières, autrefois dispersées entre plusieurs systèmes et fichiers Excel, sont centralisées et alimentent un tableau de bord Power BI avec une vision de trésorerie consolidée.
+Power BI ou Looker Studio peuvent se connecter directement à vos sources de données (base de données, CRM, ERP, logiciel de caisse) et rafraîchir automatiquement les rapports. Vous ouvrez votre tableau de bord le matin : tout est à jour. C'est ce qui a été mis en place chez [UBA](/realisations/uba-data-automation/) : les données financières, autrefois dispersées entre plusieurs systèmes et fichiers Excel, sont centralisées et alimentent un tableau de bord Power BI avec une vision de trésorerie consolidée.
 
 **Durée estimée : quelques jours à quelques semaines selon le nombre de sources**
 **Gain : reporting à jour en permanence, plus aucune préparation**
@@ -112,7 +112,7 @@ Une automatisation que vous seul savez faire fonctionner tombe en panne dès que
 
 ## Un exemple réel
 
-[Les Vélos du Bassin](/portfolio/velos-du-bassin-consolidation-caisses.html), c'est cinq magasins de location de vélos, avec chacun sa caisse et son export. Au départ, ces cinq fichiers ne pouvaient pas être intégrés en l'état par la comptabilité, et il n'y avait **plus aucune vue comptable consolidée depuis plusieurs mois**.
+[Les Vélos du Bassin](/realisations/velos-du-bassin-consolidation-caisses/), c'est cinq magasins de location de vélos, avec chacun sa caisse et son export. Au départ, ces cinq fichiers ne pouvaient pas être intégrés en l'état par la comptabilité, et il n'y avait **plus aucune vue comptable consolidée depuis plusieurs mois**.
 
 **Ce qu'on a mis en place :**
 1. Chaque jour à 11 h, un traitement automatique récupère les exports de caisse des 5 magasins

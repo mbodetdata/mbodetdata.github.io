@@ -27,7 +27,7 @@
   <img class="ask__photo" src="{{ '/assets/img/Photo_profil-96.webp' | relative_url }}" alt="Martial Bodet" width="48" height="48" loading="lazy" decoding="async">
   {% if include.place == "cote" %}<p class="ask__who">Martial Bodet<span>Consultant data, Agen</span></p>{% endif %}
   <p class="ask__title">{{ ask_title }}</p>
-  <a class="btn btn-gold ask__btn" href="{{ ask_url | relative_url }}#agenda" data-track="{{ ask_track }}">{% if include.place == "cote" %}Réserver un échange{% else %}{% include icons/agenda.html %}{{ site.data.global.booking.label }}{% endif %}</a>
-  <a class="ask__link" href="{{ ask_url | relative_url }}#formulaire" data-track="{{ ask_track }}">{{ ask_label }}</a>
+  <a class="btn btn-gold ask__btn" href="{{ ask_url | relative_url }}" data-track="{{ ask_track }}">{{ ask_label }}</a>
+  <a class="ask__link" href="{{ ask_url | relative_url }}#agenda" data-track="cta-agenda">{{ site.data.global.booking.short_label }}</a>
 </div>
 {% endif %}

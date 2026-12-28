@@ -31,7 +31,9 @@
   "booking": {
     "url": "https://outlook.office.com/book/meeting@bmdata.fr/?ismsaljsauthenabled",
     "label": "Réserver un échange gratuit",
-    "hours": "Du lundi au vendredi, 9 h à 18 h"
+    "short_label": "Ou réserver 30 minutes",
+    "contact_label": "Parler de mon besoin",
+    "hours": "Du lundi au vendredi, 9 h à 18 h 30"
   },
   "hub": {
     "url": "https://hub.bmdata.fr",

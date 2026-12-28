@@ -13,10 +13,13 @@ breadcrumbs:
   - name: Réalisations
     url: /realisations/
   - name: "Régie de l'eau de Bordeaux • Demandes de travaux"
-    url: /portfolio/regie-de-l-eau-bordeaux.html
-permalink: /portfolio/regie-de-l-eau-bordeaux.html
-project_link: "/portfolio/regie-de-l-eau-bordeaux.html"
+    url: /realisations/regie-de-l-eau-bordeaux/
+permalink: /realisations/regie-de-l-eau-bordeaux/
+# Ancienne adresse, connue de Google : elle redirige.
+redirect_from:
+  - /portfolio/regie-de-l-eau-bordeaux.html
+project_link: "/realisations/regie-de-l-eau-bordeaux/"
 sector: "Service de l'eau"
 ---
 {% assign project = site.data.projets | where: "link", page.project_link | first %}
-{% include portfolio-case.html project=project sector=page.sector %}
+{% include portfolio-case.html project=project %}

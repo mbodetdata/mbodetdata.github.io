@@ -13,10 +13,13 @@ breadcrumbs:
   - name: Réalisations
     url: /realisations/
   - name: "Passer de Talend Open Studio à Talaxie • Étude et plan"
-    url: /portfolio/migration-talend-oss-talaxie.html
-permalink: /portfolio/migration-talend-oss-talaxie.html
-project_link: "/portfolio/migration-talend-oss-talaxie.html"
+    url: /realisations/migration-talend-oss-talaxie/
+permalink: /realisations/migration-talend-oss-talaxie/
+# Ancienne adresse, connue de Google : elle redirige.
+redirect_from:
+  - /portfolio/migration-talend-oss-talaxie.html
+project_link: "/realisations/migration-talend-oss-talaxie/"
 sector: "IT interne"
 ---
 {% assign project = site.data.projets | where: "link", page.project_link | first %}
-{% include portfolio-case.html project=project sector=page.sector %}
+{% include portfolio-case.html project=project %}

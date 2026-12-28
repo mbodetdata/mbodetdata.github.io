@@ -1,381 +1,181 @@
 {% comment %}
-  Portfolio Case Study — template détail projet
-  Usage : {% include portfolio-case.html project=project sector=page.sector %}
+  Page d'un projet (/realisations/…/), même charte que les autres pages.
+  Usage : {% include portfolio-case.html project=project %}
+  Textes : _data/projets.json. Logo : _data/logos.json. Dessin : components/visuel.html.
+  « accroche » : le titre, en deux morceaux séparés par « | » (le second passe en vert).
+  « avis » : identifiant d'un témoignage de temoignages.json à montrer sur la page.
+  « plus » : nom d'un bloc propre au projet (components/plus-….html), placé après les écrans.
 {% endcomment %}
-
 {% assign p = include.project %}
-{% assign g = site.data.global %}
-
-{% comment %} Le bloc « Sous le capot » est optionnel : il décale « Pour aller plus loin » de 04 à 05. {% endcomment %}
-{% if p.tech and p.tech.size > 0 %}{% assign related_num = '05' %}{% else %}{% assign related_num = '04' %}{% endif %}
-
 {% if p == nil %}
+<section class="page-hero"><div class="container"><h1>Projet introuvable</h1><p><a href="{{ '/realisations/' | relative_url }}" class="btn btn-gold">Voir tous les projets</a></p></div></section>
+{% else %}
+{% assign p_nom = p.title | split: " • " | first %}
+{% assign p_sujet = p.title | split: " • " | last %}
+{% assign p_h1 = p.accroche | split: "|" %}
+{% assign p_logo = site.data.logos[p.id] %}
+{% capture p_contact %}/contact/{% if p.service %}?service={{ p.service }}{% endif %}{% endcapture %}
 
-<section class="pc-notfound">
+<section class="page-hero case-hero" aria-labelledby="case-title">
+  <canvas class="hero-particles" aria-hidden="true"></canvas>
   <div class="container">
-    <p class="pc-notfound__msg">Projet introuvable.</p>
-    <a href="{{ '/realisations/' | relative_url }}" class="btn btn-outline">← Retour aux réalisations</a>
+    <nav class="breadcrumb" aria-label="Fil d'Ariane">
+      <a href="{{ '/' | relative_url }}">Accueil</a>
+      <span class="breadcrumb-sep">›</span>
+      <a href="{{ '/realisations/' | relative_url }}">Réalisations</a>
+      <span class="breadcrumb-sep">›</span>
+      <span aria-current="page">{{ p_nom }}</span>
+    </nav>
+    <div class="page-hero__content">
+      <div class="page-hero__left">
+        <div class="case-hero__client">
+          {% if p_logo %}<span class="case-hero__logo" aria-hidden="true">{% include components/logo-client.html id=p.id k=0.8 vite=true %}</span>{% endif %}
+          <p><b>{{ p_nom }}</b><span>{{ p_sujet }}</span></p>
+          {% if p.en_cours %}<span class="case-hero__tag">En cours</span>{% elsif p.anterieur %}<span class="case-hero__tag">Avant BM Data</span>{% elsif p.perso %}<span class="case-hero__tag">Mon propre outil</span>{% endif %}
+        </div>
+        <h1 id="case-title" class="svc-hero__title">{{ p_h1[0] }} <span class="svc-hero__accent">{{ p_h1[1] }}</span></h1>
+      </div>
+      <div class="page-hero__right">
+        <p class="svc-hero__sub">{{ p.plain }}</p>
+        {% include components/cta-contact.html url=p_contact track="cta-cas-client" %}
+      </div>
+    </div>
   </div>
 </section>
 
-{% else %}
-
-<!-- ═══════════════════════════════════════════════════
-     HERO
-═══════════════════════════════════════════════════ -->
-<section class="pc-hero" aria-label="En-tête du projet">
-
-  <canvas class="hero-particles" aria-hidden="true"></canvas>
-
-  <!-- Décors d'arrière-plan -->
-  <div class="pc-hero__bg" aria-hidden="true">
-    <div class="pc-hero__glow pc-hero__glow--blue"></div>
-    <div class="pc-hero__glow pc-hero__glow--green"></div>
-    <div class="pc-hero__grid"></div>
-  </div>
-
-  <div class="container pc-hero__inner">
-
-    <!-- Fil d'Ariane -->
-    {% if page.breadcrumbs %}
-    <nav class="pc-breadcrumb" aria-label="Fil d'Ariane">
-      {% for crumb in page.breadcrumbs %}
-        {% unless forloop.last %}
-          <a href="{{ crumb.url | relative_url }}" class="pc-breadcrumb__link">{{ crumb.name }}</a>
-          <span class="pc-breadcrumb__sep" aria-hidden="true">›</span>
-        {% endunless %}
-        {% if forloop.last %}
-          <span class="pc-breadcrumb__current" aria-current="page">{{ crumb.name }}</span>
-        {% endif %}
+<section class="case-facts" aria-label="{% if p.en_cours %}Ce que le projet vise{% else %}Ce que ça a apporté{% endif %}">
+  <div class="container">
+    <dl class="case-facts__band">
+      {% for r in p.results %}<div><dt>{{ r.label }}</dt><dd>{{ r.value }}</dd></div>
       {% endfor %}
-    </nav>
-    {% endif %}
+    </dl>
+    {% if p.en_cours %}<p class="case-facts__note">Projet en cours : ce sont les objectifs fixés, pas encore des résultats mesurés.</p>{% endif %}
+    {% if p.anterieur %}<p class="case-facts__note">Projet réalisé en tant que salarié, avant la création de BM Data. Je le présente pour illustrer mon expérience, pas comme une mission de BM Data.</p>{% endif %}
+  </div>
+</section>
 
-    <!-- Badges -->
-    <div class="pc-hero__badges">
-      <span class="pc-badge pc-badge--sector">
-        <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
-        {{ p.sector }}
-      </span>
-      <span class="pc-badge pc-badge--category">{{ p.category }}</span>
-      {% if p.anterieur %}<span class="pc-badge pc-badge--prior">Expérience antérieure</span>{% endif %}
-      {% if p.perso %}<span class="pc-badge pc-badge--prior">Mon propre outil</span>{% endif %}{% if p.en_cours %}<span class="pc-badge pc-badge--prior">Projet en cours</span>{% endif %}
-      {% if p.featured %}
-      <span class="pc-badge pc-badge--featured">
-        <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-        Projet phare
-      </span>
+<div id="pc-main">
+<section class="section" aria-labelledby="case-depart">
+  <div class="container case-start">
+    <div>
+      <span class="section-eyebrow">Le point de départ</span>
+      <h2 id="case-depart">{% if p.perso %}Ce qui me manquait{% elsif p.en_cours %}Ce qui se passe aujourd'hui{% else %}Ce qui posait problème{% endif %}</h2>
+      <p class="case-lead">{{ p.challenge }}</p>
+    </div>
+    <div class="case-visual">
+      {% include components/visuel.html p=p %}
+      {% unless p.id contains 'declic' %}<p>{% if p.preuve.avant %}<span>{{ p.preuve.avant }}</span>{% endif %}<strong>{% if p.en_cours %}<span class="proof__goal">Objectif : </span>{% endif %}{{ p.preuve.apres }}</strong></p>{% endunless %}
+    </div>
+  </div>
+</section>
+
+{% if p.flow %}
+<section class="section section--light" aria-labelledby="case-trajet">
+  <div class="container">
+    <div class="section-header"><h2 id="case-trajet">{{ p.flow.title }}</h2></div>
+    {% include components/avant-apres.html flow=p.flow %}
+  </div>
+</section>
+{% endif %}
+
+
+{% if p.gallery %}
+<section class="section section--light" aria-labelledby="case-ecrans">
+  <div class="container">
+    <div class="section-header">
+      <h2 id="case-ecrans">{{ p.gallery_title }}</h2>
+      <p>{{ p.gallery_note }}</p>
+    </div>
+    <div class="case-ecrans">
+      {% for im in p.gallery %}
+      <figure class="case-ecran fade-up">
+        <a href="{{ im.src | relative_url }}" target="_blank" rel="noopener">
+          <img src="{{ im.src | relative_url }}" srcset="{{ im.small | relative_url }} 800w, {{ im.src | relative_url }} 1600w" sizes="(max-width: 768px) 92vw, 570px" alt="{{ im.alt }}" width="1600" height="900" loading="lazy" decoding="async">
+          <span class="sr-only"> (agrandir dans un nouvel onglet)</span>
+        </a>
+        <figcaption><b>{{ im.title }}</b>{{ im.caption }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if p.plus == "pilotage" %}{% include components/plus-pilotage.html %}{% endif %}
+
+<section class="section" aria-labelledby="case-solution">
+  <div class="container case-grid">
+    <div class="case-main">
+      <h2 id="case-solution">{% if p.en_cours %}La solution en construction{% else %}Ce que j'ai mis en place{% endif %}</h2>
+      <p class="case-lead">{{ p.solution }}</p>
+      <ol class="case-steps">
+        {% for step in p.steps %}<li>{{ step }}</li>
+        {% endfor %}
+      </ol>
+      {% if p.tech and p.tech.size > 0 %}
+      <details class="tech">
+        <summary><span>Vous êtes technique ?</span> Le détail de ce qui tourne derrière</summary>
+        <div class="tech__body tech__body--texte">{% for para in p.tech %}<p>{{ para }}</p>{% endfor %}</div>
+      </details>
       {% endif %}
     </div>
-
-    <!-- Titre -->
-    <h1 class="pc-hero__title">{{ p.title }}</h1>
-    {% if p.anterieur %}<p class="pc-hero__prior">Projet réalisé en tant que salarié, avant la création de BM Data. Je le présente pour illustrer mon expérience, pas comme une mission de BM Data.</p>{% endif %}
-
-    <!-- En clair : le projet raconté sans jargon -->
-    {% if p.plain %}<p class="pc-hero__lead">{{ p.plain }}</p>{% endif %}
-
-    <!-- Stack technique -->
-    {% if p.tools %}
-    <div class="pc-hero__tools" aria-label="Outils utilisés">
-      {% for t in p.tools %}
-      <span class="pc-tool-chip">{{ t }}</span>
-      {% endfor %}
-    </div>
-    {% endif %}
-
-    <!-- Ligne décorative -->
-    <div class="pc-hero__divider" aria-hidden="true"></div>
-
+    <aside class="case-side" aria-label="La fiche du projet">
+      <div class="case-card">
+        {% if p_logo %}<div class="case-card__logo" aria-hidden="true">{% include components/logo-client.html id=p.id %}</div>{% endif %}
+        <dl>
+          <div><dt>{% if p.anterieur %}Pour{% else %}Client{% endif %}</dt><dd>{{ p.client }}</dd></div>
+          <div><dt>Activité</dt><dd>{{ p.sector }}</dd></div>
+          <div><dt>Type de projet</dt><dd>{{ p.category }}</dd></div>
+          <div><dt>Outils</dt><dd class="case-card__tools">{% for t in p.tools %}<span>{{ t }}</span>{% endfor %}</dd></div>
+        </dl>
+      </div>
+      <div class="case-ask">
+        <img src="{{ '/assets/img/Photo_profil-96.webp' | relative_url }}" alt="" width="48" height="48" loading="lazy" decoding="async">
+        <p class="case-ask__title">Un besoin qui ressemble&nbsp;?</p>
+        <p>Décrivez-le en deux phrases. Je vous réponds sous 24&nbsp;h ouvrées.</p>
+        <a href="{{ p_contact | relative_url }}" class="btn btn-gold" data-track="cta-cas-client">Écrire à Martial</a>
+        <a href="{{ p_contact | relative_url }}#agenda" class="case-ask__agenda" data-track="cta-agenda">{{ site.data.global.booking.short_label }}</a>
+      </div>
+    </aside>
   </div>
 </section>
 
-
-<!-- ═══════════════════════════════════════════════════
-     CONTENU PRINCIPAL + SIDEBAR
-═══════════════════════════════════════════════════ -->
-<div class="pc-layout">
+{% if p.takeaways %}
+<section class="section section--light" aria-labelledby="case-retenir">
   <div class="container">
-    <div class="pc-layout__inner">
+    <div class="section-header">
+      <span class="section-eyebrow">Et chez vous&nbsp;?</span>
+      <h2 id="case-retenir">Ce que vous pouvez en retenir</h2>
+    </div>
+    <ul class="case-tips">
+      {% for t in p.takeaways %}
+      <li class="fade-up"><span aria-hidden="true">{{ forloop.index }}</span><p>{{ t }}</p></li>
+      {% endfor %}
+    </ul>
+    {% if p.avis %}
+    <div class="case-avis">{% include components/avis-client.html id=p.avis %}</div>
+    {% endif %}
+  </div>
+</section>
+{% endif %}
 
-      <!-- ── COLONNE PRINCIPALE ── -->
-      <div class="pc-content" id="pc-main">
-
-        {% if p.gallery %}
-        <div class="pc-gallery">
-          {% for im in p.gallery %}
-          <figure>
-            <a href="{{ im.src | relative_url }}" target="_blank" rel="noopener">
-              <img src="{{ im.src | relative_url }}" srcset="{{ im.small | relative_url }} 800w, {{ im.src | relative_url }} 1600w" sizes="(max-width: 1024px) 92vw, 780px" alt="{{ im.alt }}" width="1600" height="900" {% unless forloop.first %}loading="lazy" {% endunless %}decoding="async">
-              <span class="sr-only"> (agrandir dans un nouvel onglet)</span>
-            </a>
-            <figcaption>{{ im.caption }}</figcaption>
-          </figure>
-          {% endfor %}
-          <p class="pc-gallery__note">{{ p.gallery_note }}</p>
-        </div>
-        {% endif %}
-
-        {% if p.flow %}
-        <section class="pc-flow" aria-labelledby="flow-title">
-          <h2 id="flow-title" class="pc-flow__title">{{ p.flow.title }}</h2>
-          {% include components/avant-apres.html flow=p.flow dark=true %}
-        </section>
-        {% endif %}
-
-        <!-- ① Contexte & défi -->
-        <article class="pc-block pc-block--challenge">
-          <header class="pc-block__header">
-            <div class="pc-block__icon-wrap pc-block__icon-wrap--challenge" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="10"/>
-                <line x1="12" y1="8" x2="12" y2="12"/>
-                <line x1="12" y1="16" x2="12.01" y2="16"/>
-              </svg>
-            </div>
-            <div>
-              <p class="pc-block__eyebrow">01 · Contexte</p>
-              <h2 class="pc-block__title">Le défi à relever</h2>
-            </div>
-          </header>
-          <div class="pc-block__body">
-            <p class="pc-block__text">{{ p.challenge }}</p>
-          </div>
-        </article>
-
-        <!-- ② Solution -->
-        <article class="pc-block pc-block--solution">
-          <header class="pc-block__header">
-            <div class="pc-block__icon-wrap pc-block__icon-wrap--solution" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="9 11 12 14 22 4"/>
-                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
-              </svg>
-            </div>
-            <div>
-              <p class="pc-block__eyebrow">02 · Approche</p>
-              <h2 class="pc-block__title">{% if p.en_cours %}La solution en construction{% else %}La solution mise en place{% endif %}</h2>
-            </div>
-          </header>
-          <div class="pc-block__body">
-            <p class="pc-block__text">{{ p.solution }}</p>
-
-            {% if p.steps %}
-            <ol class="pc-steps" aria-label="Étapes de la solution">
-              {%- for step in p.steps -%}
-              <li class="pc-step">
-                <span class="pc-step__num" aria-hidden="true">{{ forloop.index }}</span>
-                <span class="pc-step__text">{{ step }}</span>
-              </li>
-              {%- endfor -%}
-            </ol>
-            {% endif %}
-          </div>
-        </article>
-
-        <!-- ③ Résultats -->
-        <article class="pc-block pc-block--results">
-          <header class="pc-block__header">
-            <div class="pc-block__icon-wrap pc-block__icon-wrap--results" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/>
-                <polyline points="16 7 22 7 22 13"/>
-              </svg>
-            </div>
-            <div>
-              <p class="pc-block__eyebrow">03 · Résultats</p>
-              <h2 class="pc-block__title">{% if p.en_cours %}Ce que le projet vise{% else %}Ce que ça a apporté{% endif %}</h2>
-            </div>
-          </header>
-          <div class="pc-block__body">
-            {% if p.results %}
-            <div class="pc-results">
-              {% for r in p.results %}
-              <div class="pc-result-card">
-                <span class="pc-result-card__value">{{ r.value }}</span>
-                <span class="pc-result-card__label">{{ r.label }}</span>
-              </div>
-              {% endfor %}
-            </div>
-            {% endif %}
-          </div>
-        </article>
-
-        <!-- ④ Sous le capot — détail technique (optionnel, replié par défaut) -->
-        {% if p.tech and p.tech.size > 0 %}
-        <article class="pc-block pc-block--tech">
-          <details class="pc-tech">
-            <summary class="pc-tech__summary">
-              <span class="pc-block__icon-wrap pc-block__icon-wrap--tech" aria-hidden="true">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="16 18 22 12 16 6"/>
-                  <polyline points="8 6 2 12 8 18"/>
-                </svg>
-              </span>
-              <span class="pc-tech__heading">
-                <span class="pc-block__eyebrow">04 · Sous le capot</span>
-                <span class="pc-block__title">Le détail technique</span>
-              </span>
-              <svg class="pc-tech__chevron" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="6 9 12 15 18 9"/>
-              </svg>
-            </summary>
-            <div class="pc-block__body pc-tech__body">
-              {%- for para in p.tech -%}
-              <p class="pc-block__text">{{ para }}</p>
-              {%- endfor -%}
-            </div>
-          </details>
-        </article>
-        {% endif %}
-
-        <!-- ⑤ Citation (optionnelle) -->
-        {% if p.quote %}
-        <article class="pc-block pc-block--quote">
-          <blockquote class="pc-quote">
-            <svg class="pc-quote__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
-            <p class="pc-quote__text">{{ p.quote }}</p>
-            {% if p.quote_author %}
-            <footer class="pc-quote__author">{{ p.quote_author }}</footer>
-            {% endif %}
-          </blockquote>
-        </article>
-        {% endif %}
-
-        <!-- Et chez vous ? : ce qu'un dirigeant peut en retenir -->
-        {% if p.takeaways %}
-        <article class="pc-block pc-block--takeaways">
-          <header class="pc-block__header">
-            <div class="pc-block__icon-wrap pc-block__icon-wrap--solution" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg>
-            </div>
-            <div>
-              <p class="pc-block__eyebrow">Et chez vous&nbsp;?</p>
-              <h2 class="pc-block__title">Ce que vous pouvez en retenir</h2>
-            </div>
-          </header>
-          <div class="pc-block__body">
-            <ul class="pc-takeaways">
-              {%- for t in p.takeaways -%}
-              <li>{{ t }}</li>
-              {%- endfor -%}
-            </ul>
-          </div>
-        </article>
-        {% endif %}
-
-        <!-- ⑥ Pour aller plus loin (optionnel) -->
-        {% if p.related and p.related.size > 0 %}
-        <article class="pc-block pc-block--related">
-          <header class="pc-block__header">
-            <div class="pc-block__icon-wrap pc-block__icon-wrap--related" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
-                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
-              </svg>
-            </div>
-            <div>
-              <p class="pc-block__eyebrow">{{ related_num }} · Pour aller plus loin</p>
-              <h2 class="pc-block__title">Sur le même sujet</h2>
-            </div>
-          </header>
-          <div class="pc-block__body">
-            <ul class="pc-related">
-              {%- for r in p.related -%}
-              <li class="pc-related__item">
-                <a class="pc-related__link" href="{{ r.url | relative_url }}">
-                  <span class="pc-related__label">{{ r.label }}</span>
-                  <svg class="pc-related__arrow" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                </a>
-              </li>
-              {%- endfor -%}
-            </ul>
-          </div>
-        </article>
-        {% endif %}
-
-        <!-- Retour mobile -->
-        <div class="pc-back-mobile">
-          <a href="{{ '/realisations/' | relative_url }}" class="pc-back-link">
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-            Retour aux réalisations
-          </a>
-        </div>
-
-      </div>
-
-      <!-- ── SIDEBAR ── -->
-      <aside class="pc-sidebar" aria-label="Informations du projet">
-
-        <!-- Carte : fiche projet -->
-        <div class="pc-card pc-card--info">
-          <h3 class="pc-card__title">Fiche projet</h3>
-          <dl class="pc-info-list">
-            <div class="pc-info-item">
-              <dt>
-                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-                Client
-              </dt>
-              <dd>{{ p.client }}</dd>
-            </div>
-
-            <div class="pc-info-item">
-              <dt>
-                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
-                Secteur
-              </dt>
-              <dd>{{ p.sector }}</dd>
-            </div>
-
-            <div class="pc-info-item">
-              <dt>
-                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-                Type
-              </dt>
-              <dd>{{ p.category }}</dd>
-            </div>
-
-            {% if p.tools %}
-            <div class="pc-info-item pc-info-item--tools">
-              <dt>
-                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
-                Outils
-              </dt>
-              <dd class="pc-info-tools">
-                {% for t in p.tools %}
-                <span class="pc-info-tool">{{ t }}</span>
-                {% endfor %}
-              </dd>
-            </div>
-            {% endif %}
-
-          </dl>
-        </div>
-
-        <!-- Carte : CTA -->
-        <div class="pc-card pc-card--cta">
-          <div class="pc-card__cta-glow" aria-hidden="true"></div>
-          <p class="pc-card__cta-eyebrow">Besoin similaire ?</p>
-          <p class="pc-card__cta-text">30 minutes pour en parler, en visio ou par téléphone. Gratuit, sans engagement.</p>
-          <a href="{{ '/contact/' | relative_url }}{% if p.service %}?service={{ p.service }}{% endif %}#agenda" class="btn btn-gold btn-sm pc-card__cta-btn" data-track="cta-cas-client">
-            {% include icons/agenda.html %}{{ g.booking.label }}
-          </a>
-          <a href="{{ '/contact/' | relative_url }}{% if p.service %}?service={{ p.service }}{% endif %}#formulaire" class="pc-card__audit-link" data-track="cta-contact">
-            Ou écrivez-moi
-          </a>
-        </div>
-
-        <!-- Retour desktop -->
-        <a href="{{ '/realisations/' | relative_url }}" class="pc-back-link pc-back-desktop">
-          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-          Retour aux réalisations
-        </a>
-
-      </aside>
-
-    </div><!-- /.pc-layout__inner -->
-  </div><!-- /.container -->
-</div><!-- /.pc-layout -->
-
-
+{% comment %} Deux autres projets : ceux de « related » d'abord, sinon les suivants dans l'ordre de la page Réalisations {% endcomment %}
+{% assign ordre = site.data.realisations.clients %}
+{% assign suite = "" | split: "" %}
+{% for r in p.related %}{% if r.url contains "/realisations/" %}{% assign rid = r.url | split: "/" | last %}{% assign suite = suite | push: rid %}{% endif %}{% endfor %}
+{% for id in ordre %}{% if id != p.id %}{% unless suite contains id %}{% assign suite = suite | push: id %}{% endunless %}{% endif %}{% endfor %}
+<section class="section" aria-labelledby="case-suite">
+  <div class="container">
+    <div class="section-header"><h2 id="case-suite">Continuer sur le même sujet</h2></div>
+    <div class="proofs proofs--duo">
+      {% for id in suite limit: 2 %}{% include components/preuve.html id=id %}{% endfor %}
+    </div>
+    <ul class="case-links">
+      {% for r in p.related %}{% unless r.url contains "/realisations/" %}<li><a href="{{ r.url | relative_url }}">{{ r.label }}</a></li>
+      {% endunless %}{% endfor %}
+      <li><a href="{{ '/realisations/' | relative_url }}">Tous les projets</a></li>
+    </ul>
+  </div>
+</section>
+</div>
 {% endif %}

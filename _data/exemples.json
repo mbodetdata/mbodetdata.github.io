@@ -17,7 +17,7 @@
           "do": "Le brouillon de facture se crée tout seul. Vous vérifiez, puis vous validez.",
           "url": "/interconnexion-logiciels/",
           "done": "Declic Serrurerie",
-          "done_url": "/portfolio/declic-serrurerie-cadulis-pennylane.html"
+          "done_url": "/realisations/declic-serrurerie-cadulis-pennylane/"
         },
         {
           "want": "J'oublie de relancer les factures en retard.",
@@ -29,14 +29,14 @@
           "do": "Chaque virement est rapproché de sa facture. Vous recevez la liste des factures payées.",
           "url": "/automatisation-donnees/",
           "done": "mon propre suivi",
-          "done_url": "/portfolio/pilotage-bm-data.html"
+          "done_url": "/realisations/pilotage-bm-data/"
         },
         {
           "want": "Chaque magasin m'envoie son fichier de caisse.",
           "do": "Les caisses sont réunies chaque jour dans un fichier prêt pour la comptabilité.",
           "url": "/automatisation-donnees/",
           "done": "Les Vélos du Bassin",
-          "done_url": "/portfolio/velos-du-bassin-consolidation-caisses.html"
+          "done_url": "/realisations/velos-du-bassin-consolidation-caisses/"
         }
       ]
     },
@@ -55,14 +55,14 @@
           "do": "Le rapport arrive par email le lundi matin, déjà rempli.",
           "url": "/automatisation-donnees/",
           "done": "mon propre suivi",
-          "done_url": "/portfolio/pilotage-bm-data.html"
+          "done_url": "/realisations/pilotage-bm-data/"
         },
         {
           "want": "Mon tableau de bord n'est jamais à jour.",
           "do": "Il se remplit directement depuis vos logiciels, sans passer par vous.",
           "url": "/tableaux-de-bord/",
           "done": "UBA",
-          "done_url": "/portfolio/uba-data-automation.html"
+          "done_url": "/realisations/uba-data-automation/"
         },
         {
           "want": "À plusieurs dans le même Excel, on s'écrase nos lignes.",
@@ -81,7 +81,7 @@
           "do": "Le client est créé une fois et apparaît partout, sans doublon.",
           "url": "/interconnexion-logiciels/",
           "done": "Active Square",
-          "done_url": "/portfolio/active-square-resamania-zoho-crm.html"
+          "done_url": "/realisations/active-square-resamania-zoho-crm/"
         },
         {
           "want": "Les cartes de visite dorment dans un tiroir.",
@@ -95,7 +95,7 @@
           "do": "Le devis accepté ouvre le projet et met à jour l'affaire dans le suivi commercial.",
           "url": "/interconnexion-logiciels/",
           "done": "mon propre suivi",
-          "done_url": "/portfolio/pilotage-bm-data.html"
+          "done_url": "/realisations/pilotage-bm-data/"
         },
         {
           "want": "Je n'ai pas le temps de relancer mes devis.",
@@ -113,7 +113,7 @@
           "want": "Les feuilles de chantier sont recopiées au bureau.",
           "do": "Elles se remplissent sur le téléphone, photos comprises. Le bureau reçoit tout, déjà rangé.",
           "done": "Régie de l'eau de Bordeaux",
-          "done_url": "/portfolio/regie-de-l-eau-bordeaux.html",
+          "done_url": "/realisations/regie-de-l-eau-bordeaux/",
           "en_cours": true
         },
         {
@@ -153,7 +153,7 @@
           "do": "Chaque fichier est lu et intégré dans votre logiciel, quel que soit le format du client.",
           "url": "/interconnexion-logiciels/",
           "done": "un transporteur",
-          "done_url": "/portfolio/edi-tms-oneworld.html",
+          "done_url": "/realisations/edi-tms-oneworld/",
           "before": true
         },
         {
@@ -161,7 +161,7 @@
           "do": "Une alerte part tout de suite, en disant ce qui a échoué.",
           "url": "/eti/",
           "done": "Samsung",
-          "done_url": "/portfolio/edi-wms-izypro.html",
+          "done_url": "/realisations/edi-wms-izypro/",
           "before": true
         }
       ]
@@ -176,14 +176,14 @@
           "do": "Une prévision à 12 mois, recalculée chaque matin avec vos factures et vos charges.",
           "url": "/tableaux-de-bord/",
           "done": "mon propre suivi",
-          "done_url": "/portfolio/pilotage-bm-data.html"
+          "done_url": "/realisations/pilotage-bm-data/"
         },
         {
           "want": "Je découvre qu'un projet a dépassé une fois terminé.",
           "do": "Heures vendues et heures passées se comparent en direct. Le dépassement se voit à temps.",
           "url": "/tableaux-de-bord/",
           "done": "mon propre suivi",
-          "done_url": "/portfolio/pilotage-bm-data.html"
+          "done_url": "/realisations/pilotage-bm-data/"
         },
         {
           "want": "Deux logiciels, deux chiffres d'affaires différents.",
@@ -195,7 +195,7 @@
           "do": "Les données sont reprises, testées sur une copie, puis contrôlées avant le changement.",
           "url": "/migration-donnees/",
           "done": "une boutique en ligne",
-          "done_url": "/portfolio/frele-loup-migration-prestashop.html",
+          "done_url": "/realisations/frele-loup-migration-prestashop/",
           "before": true
         }
       ]

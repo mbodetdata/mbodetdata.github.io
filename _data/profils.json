@@ -1,4 +1,241 @@
 {
+  "dirigeant": {
+    "label": "Dirigeants",
+    "url": "/dirigeants/",
+    "contact": "/contact/?service=reporting",
+    "icon": "analyse",
+    "home_situation": "Je dirige une TPE ou une PME",
+    "home_answer": "Activité, marge, trésorerie, devis en attente",
+    "eyebrow": "Dirigeants de TPE et de PME",
+    "title_lead": "Vos chiffres sous les yeux,",
+    "title_accent": "sans attendre le bilan",
+    "subtitle": "Vous décidez toute la journée, souvent avec un chiffre du mois dernier et beaucoup d'intuition. Je réunis ce que vos logiciels savent déjà, pour que la réponse soit là quand vous en avez besoin.",
+    "situations_title": "Ce que vous vivez, ce que je mets en place",
+    "situations": [
+      {
+        "before": "J'attends le comptable pour savoir si le mois a été bon.",
+        "after": "Le chiffre d'affaires et la marge du mois, calculés à partir de vos factures et de vos achats.",
+        "url": "/tableaux-de-bord/",
+        "link": "Voir les tableaux de bord"
+      },
+      {
+        "before": "Je suis le seul à savoir où en est chaque dossier.",
+        "after": "Un écran partagé : chacun voit l'avancement, sans vous appeler.",
+        "url": "/application-metier/",
+        "link": "Partager le suivi"
+      },
+      {
+        "before": "Je fais les factures le soir ou le week-end.",
+        "after": "Le brouillon se prépare tout seul à partir du travail fait. Vous vérifiez, puis vous envoyez.",
+        "url": "/realisations/declic-serrurerie-cadulis-pennylane/",
+        "link": "Voir le cas Declic Serrurerie"
+      },
+      {
+        "before": "J'ai trois logiciels, et la réponse est toujours dans le quatrième.",
+        "after": "Ils se transmettent les informations entre eux. Vous n'en changez aucun.",
+        "url": "/interconnexion-logiciels/",
+        "link": "Relier les logiciels"
+      }
+    ],
+    "kpi_title": "Quels chiffres suivre quand on dirige une PME ?",
+    "kpi_text": "Six suffisent pour décider. Chacun répond à une question que vous vous posez déjà.",
+    "kpi_head": [
+      "Votre question",
+      "Le chiffre à regarder",
+      "Ce que vous pouvez faire"
+    ],
+    "kpis": [
+      [
+        "Est-ce que le mois est bon ?",
+        "Chiffre d'affaires facturé, comparé à l'objectif et au même mois l'an dernier",
+        "Agir avant la fin du mois, pas après"
+      ],
+      [
+        "Est-ce que je gagne de l'argent sur ce que je vends ?",
+        "Marge par activité ou par chantier : prix de vente moins achats et heures passées",
+        "Revoir un prix, ou arrêter ce qui coûte"
+      ],
+      [
+        "Combien de travail est déjà signé ?",
+        "Devis acceptés qui restent à facturer",
+        "Embaucher, sous-traiter ou relancer la vente"
+      ],
+      [
+        "Est-ce que la trésorerie va tenir ?",
+        "Solde prévu à la fin de chaque mois, et le mois le plus bas",
+        "Décaler un achat, relancer un client, appeler la banque à temps"
+      ],
+      [
+        "Qui me doit de l'argent ?",
+        "Factures échues et non payées, avec le nombre de jours de retard",
+        "Relancer les bonnes personnes, dans le bon ordre"
+      ],
+      [
+        "Quels devis attendent une réponse ?",
+        "Devis envoyés sans réponse, montant et date d'envoi",
+        "Rappeler avant que le client ne signe ailleurs"
+      ]
+    ],
+    "cases_title": "Des dirigeants qui avaient le même problème",
+    "cases_text": "Facturation, caisses, chiffres dispersés : des clients de BM Data, et ma propre entreprise.",
+    "cases": [
+      "declic-serrurerie-cadulis-pennylane",
+      "velos-du-bassin-consolidation-caisses",
+      "uba-data-automation",
+      "pilotage-bm-data"
+    ],
+    "faq": [
+      {
+        "q": "Quel tableau de bord pour un dirigeant de PME ?",
+        "a": "Un seul écran, avec six chiffres au plus : activité du mois, marge, commandes signées, trésorerie prévue, factures en retard et devis en attente. Il doit se lire en une minute et se mettre à jour sans vous. Vous pouvez <a href=\"/exemple-tableau-de-bord/\">essayer un exemple</a>."
+      },
+      {
+        "q": "Je n'ai pas de service informatique. Est-ce un problème ?",
+        "a": "Non. Je mets en place, je surveille et je vous explique comment vous en servir. Vous gardez vos logiciels et vos habitudes."
+      },
+      {
+        "q": "Par quoi commencer quand tout est à faire ?",
+        "a": "Par la tâche qui vous agace le plus chaque semaine. Elle est souvent simple à automatiser, et le temps gagné se voit tout de suite. Le <a href=\"/score-maturite-data/\">diagnostic gratuit</a> aide à la trouver en 3 minutes."
+      },
+      {
+        "q": "Combien ça coûte ?",
+        "a": "Une première automatisation commence à {prix:automatisations}. Pour le reste, vous recevez un prix écrit avant de commencer, et rien ne démarre sans votre accord."
+      },
+      {
+        "q": "Mes chiffres restent-ils chez moi ?",
+        "a": "Oui. Ils restent dans vos logiciels et dans des espaces dont vous avez les accès. Je décris ce qui est lu, où c'est rangé et qui peut le voir. Plus de détails dans la <a href=\"/faq/\">foire aux questions</a>."
+      }
+    ],
+    "band_title": "Quelle question vous posez-vous chaque lundi ?",
+    "band_text": "Écrivez-la-moi telle quelle. Je vous dis où se trouve la réponse dans vos logiciels.",
+    "band_label": "Poser ma question",
+    "demo": {
+      "tab": "marge",
+      "title": "D'où vient la baisse ? Cherchez vous-même",
+      "text": "Cliquez sur une agence, puis sur une activité. L'entreprise et les chiffres sont fictifs."
+    }
+  },
+  "tresorerie": {
+    "label": "Trésorerie",
+    "url": "/suivi-tresorerie/",
+    "contact": "/contact/?service=reporting",
+    "icon": "strategie",
+    "home_situation": "Je surveille la trésorerie",
+    "home_answer": "Prévision, retards de paiement, mois difficiles",
+    "eyebrow": "Trésoriers, responsables comptables, gérants",
+    "title_lead": "Votre trésorerie prévue sur 12 mois,",
+    "title_accent": "recalculée toute seule",
+    "subtitle": "Le solde de la banque dit où vous en êtes. Il ne dit pas si avril va passer. Je relie banque, factures et charges pour que votre prévision de trésorerie se mette à jour sans vous.",
+    "situations_title": "Ce que vous vivez, ce que je mets en place",
+    "situations": [
+      {
+        "before": "Je tiens mon prévisionnel dans un fichier Excel, et il est vite dépassé.",
+        "after": "La prévision reprend vos factures, vos charges et votre solde, et se recalcule chaque matin.",
+        "url": "/realisations/pilotage-bm-data/",
+        "link": "Voir comment je le fais chez moi"
+      },
+      {
+        "before": "Je pointe les virements un par un avec les factures.",
+        "after": "Les virements reçus sont rapprochés des factures. Il reste les cas douteux à trancher.",
+        "url": "/automatisation-donnees/",
+        "link": "Automatiser le pointage"
+      },
+      {
+        "before": "Je découvre les retards de paiement trop tard.",
+        "after": "La liste des factures échues, avec les jours de retard et le montant, à jour.",
+        "url": "/exemples-automatisation/#factures",
+        "link": "Voir d'autres exemples"
+      },
+      {
+        "before": "J'ai plusieurs sociétés, ou plusieurs comptes.",
+        "after": "Un total commun, et le détail de chaque compte en un clic.",
+        "url": "/tableaux-de-bord/",
+        "link": "Voir les tableaux de bord"
+      }
+    ],
+    "kpi_title": "Quels indicateurs de trésorerie suivre, et comment les calculer ?",
+    "kpi_text": "Sept chiffres. Les trois premiers évitent déjà la plupart des mauvaises surprises.",
+    "kpi_head": [
+      "Indicateur",
+      "Comment le calculer",
+      "Ce qu'il vous dit"
+    ],
+    "kpis": [
+      [
+        "Solde disponible",
+        "Total des comptes bancaires, sans compter le découvert autorisé",
+        "Ce que vous pouvez dépenser aujourd'hui"
+      ],
+      [
+        "Solde prévu en fin de mois",
+        "Solde du début du mois + encaissements attendus − dépenses prévues",
+        "Si le mois se termine mieux ou moins bien qu'il n'a commencé"
+      ],
+      [
+        "Point bas",
+        "Le solde prévu le plus faible sur les 12 prochains mois",
+        "Votre mois le plus difficile, et sa date"
+      ],
+      [
+        "Encaissements attendus",
+        "Factures émises non payées, placées à leur date probable de paiement",
+        "L'argent qui doit arriver, et quand"
+      ],
+      [
+        "Retards de paiement",
+        "Factures échues, rangées par tranche : moins de 30 jours, 30 à 60, plus de 60",
+        "Qui relancer en premier"
+      ],
+      [
+        "Délai moyen de paiement",
+        "Créances clients TTC ÷ chiffre d'affaires TTC de la période × nombre de jours",
+        "Si vos clients paient plus tard qu'avant"
+      ],
+      [
+        "Mois d'avance",
+        "Solde disponible ÷ dépenses moyennes d'un mois",
+        "Combien de temps vous tenez sans nouvelle rentrée d'argent"
+      ]
+    ],
+    "cases_title": "Des cas proches du vôtre",
+    "cases_text": "Banque, caisses, versements et factures réunis au même endroit.",
+    "cases": [
+      "pilotage-bm-data",
+      "uba-data-automation",
+      "velos-du-bassin-consolidation-caisses",
+      "declic-serrurerie-cadulis-pennylane"
+    ],
+    "faq": [
+      {
+        "q": "Comment faire un prévisionnel de trésorerie ?",
+        "a": "Partez du solde de vos comptes. Pour chaque mois, ajoutez ce qui doit rentrer : factures émises, à leur date probable de paiement, puis commandes signées. Retirez ce qui doit sortir : salaires, loyers, fournisseurs, TVA, cotisations, emprunts. Le solde de fin de mois devient le point de départ du mois suivant. Le mois où il est le plus bas est celui à préparer."
+      },
+      {
+        "q": "À quelle fréquence le mettre à jour ?",
+        "a": "Une fois par semaine au minimum, chaque jour si la trésorerie est tendue. C'est là qu'un fichier rempli à la main s'arrête : personne n'a le temps. Quand la mise à jour se fait toute seule, la question ne se pose plus."
+      },
+      {
+        "q": "Peut-on récupérer les mouvements bancaires automatiquement ?",
+        "a": "Souvent, oui. Votre logiciel de comptabilité les reçoit peut-être déjà, et la plupart des banques proposent un export. Je vérifie avec vous ce qui est possible avant tout devis."
+      },
+      {
+        "q": "Pourquoi suis-je bénéficiaire, mais à découvert ?",
+        "a": "Le résultat compte une vente le jour où elle est facturée. La trésorerie la compte le jour où elle est payée. Entre les deux, il y a les délais de paiement, les stocks, la TVA et les emprunts. C'est cet écart qu'il faut suivre."
+      },
+      {
+        "q": "Faut-il un logiciel de trésorerie ?",
+        "a": "Pas toujours. Un logiciel dédié convient bien si vos comptes sont simples et que ses calculs vous suffisent. Je suis utile quand vos chiffres viennent de plusieurs outils, ou quand vous voulez voir la trésorerie à côté de l'activité. Si un logiciel du marché suffit, je vous le dis."
+      }
+    ],
+    "band_title": "Quel sera votre mois le plus difficile ?",
+    "band_text": "Dites-moi où se trouvent vos factures et vos charges. Je vous dis comment les réunir.",
+    "band_label": "Parler de ma trésorerie",
+    "demo": {
+      "tab": "treso",
+      "title": "Et si un client payait en retard ?",
+      "text": "Déplacez les curseurs : la courbe se recalcule. L'entreprise et les chiffres sont fictifs."
+    }
+  },
   "daf": {
     "label": "Direction financière",
     "url": "/direction-financiere/",
@@ -105,7 +342,7 @@
       },
       {
         "q": "Peut-on relier Sage, Cegid, EBP ou Pennylane à Power BI ?",
-        "a": "Souvent oui, mais le chemin dépend du logiciel, de sa version et de votre contrat. Certains donnent un accès direct aux données, d'autres seulement des exports. Je le vérifie avant tout devis. J'ai déjà travaillé avec <a href=\"/portfolio/declic-serrurerie-cadulis-pennylane.html\">Pennylane</a> et préparé des fichiers d'intégration pour <a href=\"/portfolio/velos-du-bassin-consolidation-caisses.html\">Sage</a>."
+        "a": "Souvent oui, mais le chemin dépend du logiciel, de sa version et de votre contrat. Certains donnent un accès direct aux données, d'autres seulement des exports. Je le vérifie avant tout devis. J'ai déjà travaillé avec <a href=\"/realisations/declic-serrurerie-cadulis-pennylane/\">Pennylane</a> et préparé des fichiers d'intégration pour <a href=\"/realisations/velos-du-bassin-consolidation-caisses/\">Sage</a>."
       },
       {
         "q": "Comment connecter la comptabilité et la gestion commerciale pour avoir un reporting fiable ?",
@@ -272,13 +509,13 @@
       {
         "before": "Une feuille papier part du terrain, puis quelqu'un la recopie dans trois outils.",
         "after": "La saisie se fait sur le smartphone, photos comprises. Le bureau reçoit tout, déjà rangé.",
-        "url": "/portfolio/regie-de-l-eau-bordeaux.html",
+        "url": "/realisations/regie-de-l-eau-bordeaux/",
         "link": "Voir le cas de la Régie de l'eau"
       },
       {
         "before": "Un flux est tombé, et c'est un client qui nous l'a signalé.",
         "after": "Chaque échange est surveillé, et une alerte part à la première anomalie.",
-        "url": "/portfolio/edi-wms-izypro.html",
+        "url": "/realisations/edi-wms-izypro/",
         "link": "Voir le cas Samsung"
       },
       {
@@ -362,7 +599,7 @@
       },
       {
         "q": "Que faire de nos flux Talend Open Studio ?",
-        "a": "Talend Open Studio n'est plus maintenu depuis janvier 2024. Les flux continuent de tourner, mais sans correctif. Talaxie en est la suite libre et reprend la plupart des projets existants. Voyez <a href=\"/blog/migration-talend-vers-talaxie/\">la migration en 8 étapes</a> et <a href=\"/portfolio/migration-talend-oss-talaxie.html\">une étude de cas</a>."
+        "a": "Talend Open Studio n'est plus maintenu depuis janvier 2024. Les flux continuent de tourner, mais sans correctif. Talaxie en est la suite libre et reprend la plupart des projets existants. Voyez <a href=\"/blog/migration-talend-vers-talaxie/\">la migration en 8 étapes</a> et <a href=\"/realisations/migration-talend-oss-talaxie/\">une étude de cas</a>."
       },
       {
         "q": "Êtes-vous assez grand pour un projet d'ETI ?",

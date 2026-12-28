@@ -19,7 +19,7 @@
     <p class="offre__from">À partir de</p>
     <p class="offre__sum">{% include montant.html n=of_price %}&nbsp;€ <span>HT</span></p>
     <p class="offre__note">{{ of.note }} Vous le connaissez avant de commencer.</p>
-    <a href="{{ of.contact | relative_url }}#agenda" class="btn btn-gold" data-track="cta-offre-{{ include.id }}">{% include icons/agenda.html %}En parler 30 minutes</a>
+    <a href="{{ of.contact | relative_url }}" class="btn btn-gold" data-track="cta-offre-{{ include.id }}">Demander un prix</a>
   </div>
 </div>
 {% endif %}

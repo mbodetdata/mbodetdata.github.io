@@ -28,9 +28,7 @@
       </div>
       <div class="page-hero__right">
         <p class="svc-hero__sub">{{ d.hero.subtitle }}</p>
-        <div class="lp-hero__cta">
-          <a href="{{ ps_contact | relative_url }}#agenda" class="btn btn-gold btn-lg" data-track="cta-contact">{% include icons/agenda.html %}{{ site.data.global.booking.label }}</a>
-        </div>
+        {% include components/cta-contact.html url=ps_contact %}
         {% if include.demo %}<p class="pro-hero__model">Envie de voir ? <a href="{{ '/exemple-tableau-de-bord/' | relative_url }}">Essayez un exemple</a></p>{% endif %}
         <ul class="frm-hero__pills" aria-label="Points clés">
           {% for p in d.hero.pills %}

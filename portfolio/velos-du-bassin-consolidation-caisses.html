@@ -13,10 +13,13 @@ breadcrumbs:
   - name: Réalisations
     url: /realisations/
   - name: "Les Vélos du Bassin • Consolidation des caisses"
-    url: /portfolio/velos-du-bassin-consolidation-caisses.html
-permalink: /portfolio/velos-du-bassin-consolidation-caisses.html
-project_link: "/portfolio/velos-du-bassin-consolidation-caisses.html"
+    url: /realisations/velos-du-bassin-consolidation-caisses/
+permalink: /realisations/velos-du-bassin-consolidation-caisses/
+# Ancienne adresse, connue de Google : elle redirige.
+redirect_from:
+  - /portfolio/velos-du-bassin-consolidation-caisses.html
+project_link: "/realisations/velos-du-bassin-consolidation-caisses/"
 sector: "Location de vélos"
 ---
 {% assign project = site.data.projets | where: "link", page.project_link | first %}
-{% include portfolio-case.html project=project sector=page.sector %}
+{% include portfolio-case.html project=project %}

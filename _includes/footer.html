@@ -36,7 +36,7 @@
           </a>
         </address>
         {% unless fin_visible or page.url == '/contact/' %}
-        <a href="{{ '/contact/' | relative_url }}#agenda" class="btn btn-gold footer-book" data-track="cta-contact">{% include icons/agenda.html %}{{ g.booking.label }}</a>
+        <a href="{{ '/contact/' | relative_url }}" class="btn btn-gold footer-book" data-track="cta-contact">Me contacter</a>
         {% endunless %}
       </div>
 

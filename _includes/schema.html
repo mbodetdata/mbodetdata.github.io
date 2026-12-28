@@ -14,7 +14,7 @@
   {% assign wp_type = "ContactPage" %}
 {% elsif page.layout == "post" %}
   {% assign wp_type = "WebPage" %}
-{% elsif page.url contains '/realisations' %}
+{% elsif page.url == '/realisations/' %}
   {% assign wp_type = "CollectionPage" %}
 {% elsif page.url contains '/blog' %}
   {% assign wp_type = "CollectionPage" %}
@@ -82,7 +82,10 @@
         { "@type": "City", "name": "Villeneuve-sur-Lot" },
         { "@type": "City", "name": "Marmande" },
         { "@type": "City", "name": "Nérac" },
+        { "@type": "City", "name": "Bordeaux" },
+        { "@type": "City", "name": "Arcachon" },
         { "@type": "AdministrativeArea", "name": "Lot-et-Garonne" },
+        { "@type": "AdministrativeArea", "name": "Gironde" },
         { "@type": "AdministrativeArea", "name": "Gers" },
         { "@type": "AdministrativeArea", "name": "Landes" },
         { "@type": "AdministrativeArea", "name": "Nouvelle-Aquitaine" },
@@ -521,7 +524,7 @@
     {% endif %}
 
     {% comment %}— Page Formation : égalité stricte, sinon la fiche projet
-       /portfolio/fonroche-formation-power-bi.html déclencherait ce bloc —{% endcomment %}
+       /realisations/fonroche-formation-power-bi/ déclencherait ce bloc —{% endcomment %}
     {% if page.url == '/formation/' %},
     {
       "@type": "Service",
@@ -589,7 +592,7 @@
     }
     {% endif %}
 
-    {% if page.url contains '/realisations' %},
+    {% if page.url == '/realisations/' %},
     {
       "@type": "ItemList",
       "@id": "{{ page.url | absolute_url }}#portfolio",
@@ -605,7 +608,7 @@
             "@type": "CreativeWork",
             "name": {{ project.title | jsonify }},
             "description": {{ project.challenge | jsonify }},
-            "url": "{{ site.url }}/portfolio/{{ project.id }}.html",
+            "url": "{{ site.url }}{{ project.link }}",
             "genre": {{ project.category | jsonify }},
             "keywords": {{ project.tags | join: ', ' | jsonify }},
             "creator": { "@id": "{{ site.url }}/#martial-bodet" }

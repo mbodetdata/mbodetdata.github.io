@@ -8,7 +8,9 @@
         { "label": "Tableaux de bord de pilotage",       "desc": "Vos chiffres clés, à jour automatiquement",         "url": "/tableaux-de-bord/" },
         { "label": "Remplacer un Excel partagé",        "desc": "Une petite application, sur ordinateur ou téléphone", "url": "/application-metier/" },
         { "label": "Formation Power BI et Talend",       "desc": "Sur vos propres données, en entreprise",            "url": "/formation/" },
-        { "colonne": 2, "group": "Selon votre métier",                 "label": "Direction financière",      "url": "/direction-financiere/" },
+        { "colonne": 2, "group": "Selon votre métier",                 "label": "Dirigeants",                "url": "/dirigeants/" },
+        { "label": "Direction financière",               "url": "/direction-financiere/" },
+        { "label": "Trésorerie",                         "url": "/suivi-tresorerie/" },
         { "label": "Ressources humaines",                "url": "/ressources-humaines/" },
         { "label": "ETI et grandes structures",          "url": "/eti/" },
         { "group": "Selon votre logiciel",               "label": "Connecter Pennylane",       "url": "/connecter-pennylane/" },
@@ -28,7 +30,7 @@
       ]
     },
     { "label": "Diagnostic gratuit", "url": "/score-maturite-data/", "active_path": "/score-maturite-data/", "icon": "activity", "pill": true },
-    { "label": "Réserver un échange", "url": "/contact/#agenda", "active_path": "/contact/", "icon": "agenda", "highlight": true }
+    { "label": "Me contacter", "url": "/contact/", "active_path": "/contact/", "icon": "mail", "highlight": true }
   ],
   "footer": [
     { "title": "Votre besoin",
@@ -43,7 +45,9 @@
     },
     { "title": "Votre métier, votre logiciel",
       "links": [
+        { "label": "Dirigeants",                "url": "/dirigeants/" },
         { "label": "Direction financière",      "url": "/direction-financiere/" },
+        { "label": "Trésorerie",                "url": "/suivi-tresorerie/" },
         { "label": "Ressources humaines",       "url": "/ressources-humaines/" },
         { "label": "ETI et grandes structures", "url": "/eti/" },
         { "label": "Connecter Pennylane",       "url": "/connecter-pennylane/" },

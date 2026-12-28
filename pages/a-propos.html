@@ -65,7 +65,7 @@ body_class: "page-about"
         <p>{{ p }}</p>
         {% endfor %}
         <div class="about-cta">
-          <a href="{{ '/contact/' | relative_url }}#agenda" class="btn btn-gold" data-track="cta-contact">{% include icons/agenda.html %}{{ g.booking.label }}</a>
+          <a href="{{ '/contact/' | relative_url }}" class="btn btn-gold" data-track="cta-contact">{{ g.booking.contact_label }}</a>
           <a href="{{ '/realisations/' | relative_url }}" class="btn btn-outline">Voir les réalisations</a>
         </div>
       </div>
@@ -146,18 +146,4 @@ body_class: "page-about"
 </section>
 
 <!-- ZONE D'INTERVENTION -->
-<section class="section section--light" aria-labelledby="local-title">
-  <div class="container">
-    <div class="about-local">
-      <div>
-        <h2 id="local-title">{{ d.local.title }}</h2>
-        <p>{{ d.local.text }}</p>
-      </div>
-      <ul class="about-local__zones">
-        {% for zone in d.local.zones %}
-        <li class="badge badge-gray"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>{{ zone }}</li>
-        {% endfor %}
-      </ul>
-    </div>
-  </div>
-</section>
+{% include components/carte-zone.html %}

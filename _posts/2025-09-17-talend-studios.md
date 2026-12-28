@@ -98,6 +98,6 @@ Cependant, il faut noter que la **version open source de Talend Open Studio n’
 
 Pour celles et ceux qui souhaitent continuer à utiliser une alternative libre, le projet [**Talaxie**](https://talaxie.deilink.fr/) a vu le jour. Ce fork de Talend Open Studio reprend l’héritage open source, avec des mises à jour techniques et une communauté active. [Un guide complet de migration en 8 étapes](/blog/migration-talend-vers-talaxie/) détaille la procédure pour passer de Talend Open Studio à Talaxie. Et si l’enjeu est que votre équipe sache construire et maintenir ses propres jobs, il existe aussi une [formation Talend et Talaxie](/formation/).
 
-Pour voir ce que ces outils changent dans une entreprise, lisez [à quoi sert Talend, avec des exemples réels](/blog/utilisation-talend/), ou le cas d’un [entrepôt dont les échanges ont été stabilisés](/portfolio/edi-wms-reflex.html), mené avant BM Data.  
+Pour voir ce que ces outils changent dans une entreprise, lisez [à quoi sert Talend, avec des exemples réels](/blog/utilisation-talend/), ou le cas d’un [entrepôt dont les échanges ont été stabilisés](/realisations/edi-wms-reflex/), mené avant BM Data.  
 
 ---

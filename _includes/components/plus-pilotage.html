@@ -1,0 +1,44 @@
+{% comment %} Blocs propres au projet « pilotage-bm-data ». Textes : _data/pilotage.json {% endcomment %}
+{% assign pl = site.data.pilotage %}
+<section class="section" aria-labelledby="pil-semaine">
+  <div class="container">
+    <div class="section-header"><h2 id="pil-semaine">{{ pl.semaine.title }}</h2><p>{{ pl.semaine.text }}</p></div>
+    <ol class="moments">
+      {% for m in pl.semaine.items %}
+      <li class="fade-up"><p class="moments__when">{{ m.when }}</p><h3>{{ m.title }}</h3><p>{{ m.text }}</p></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="section section--light" aria-labelledby="pil-email">
+  <div class="container lundi">
+    <div>
+      <h2 id="pil-email">{{ pl.email.title }}</h2>
+      <p class="case-lead">{{ pl.email.text }}</p>
+      <ul class="lundi__points">{% for x in pl.email.points %}<li>{{ x }}</li>{% endfor %}</ul>
+    </div>
+    <figure class="lundi__fig">
+      <div class="lundi__mail">
+        <div class="lundi__head"><span aria-hidden="true">M</span><p><b>{{ pl.email.from }}</b>{{ pl.email.subject }}</p><p class="lundi__when">{{ pl.email.when }}</p></div>
+        <div class="lundi__money">{% for x in pl.email.money %}<p>{{ x.label }}<b>{{ x.value }}</b></p>{% endfor %}</div>
+        <p class="lundi__h">Ce que tu dois faire</p>
+        <ul>{% for x in pl.email.todo %}<li><span{% if forloop.first %} class="is-urgent"{% endif %}>{{ x.tag }}</span>{{ x.text }}</li>{% endfor %}</ul>
+        <p class="lundi__foot">{{ pl.email.foot }}</p>
+      </div>
+      <figcaption>{{ pl.email.note }}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="pil-metiers">
+  <div class="container">
+    <div class="section-header"><h2 id="pil-metiers">{{ pl.metiers.title | replace: " ?", "&nbsp;?" }}</h2><p>{{ pl.metiers.text }}</p></div>
+    <ul class="questions">
+      {% for x in pl.metiers.items %}
+      <li><a href="{{ x.url | relative_url }}" data-track="question-metier"><span class="questions__job">{{ x.job }}</span><b>«&nbsp;{{ x.q | replace: " ?", "&nbsp;?" }}&nbsp;»</b><span>{{ x.a }}</span></a></li>
+      {% endfor %}
+    </ul>
+    {% include components/cta-contact.html url="/contact/?service=reporting" clair=true label="Poser ma question" %}
+  </div>
+</section>

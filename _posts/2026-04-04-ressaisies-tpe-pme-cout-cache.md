@@ -82,9 +82,9 @@ Il faut quelques vérifications pour savoir laquelle s'applique à vous. C'est c
 
 ## Deux exemples réels
 
-**Declic Serrurerie.** Chaque intervention notée dans le planning était recopiée à la main dans la facturation : une heure par jour. Les deux logiciels sont maintenant reliés. Les factures sont préparées toutes seules, et le dirigeant n'a plus qu'à les vérifier, en un quart d'heure. [Voir le projet Declic Serrurerie](/portfolio/declic-serrurerie-cadulis-pennylane.html).
+**Declic Serrurerie.** Chaque intervention notée dans le planning était recopiée à la main dans la facturation : une heure par jour. Les deux logiciels sont maintenant reliés. Les factures sont préparées toutes seules, et le dirigeant n'a plus qu'à les vérifier, en un quart d'heure. [Voir le projet Declic Serrurerie](/realisations/declic-serrurerie-cadulis-pennylane/).
 
-**Les Vélos du Bassin.** Cinq magasins, donc cinq fichiers de caisse à regrouper pour la comptabilité. Aujourd'hui, un traitement s'en charge chaque jour : il envoie un fichier prêt pour la comptabilité, et un tableau de suivi par magasin. [Voir le projet Les Vélos du Bassin](/portfolio/velos-du-bassin-consolidation-caisses.html).
+**Les Vélos du Bassin.** Cinq magasins, donc cinq fichiers de caisse à regrouper pour la comptabilité. Aujourd'hui, un traitement s'en charge chaque jour : il envoie un fichier prêt pour la comptabilité, et un tableau de suivi par magasin. [Voir le projet Les Vélos du Bassin](/realisations/velos-du-bassin-consolidation-caisses/).
 
 Dans les deux cas, les logiciels sont restés les mêmes. Vous pouvez aussi lire [les avis des clients](/temoignages/).
 

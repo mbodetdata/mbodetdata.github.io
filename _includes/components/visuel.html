@@ -1,0 +1,89 @@
+{%- comment -%}
+  Le dessin d'un projet : ce qui a changé, en une image. Décoratif, donc caché aux lecteurs d'écran :
+  tout ce qu'il montre est écrit à côté.
+  Usage : {% include components/visuel.html p=projet %}
+  Un dessin par client ; les projets d'avant BM Data partagent un dessin par type de travail (clé « service »).
+  Styles : « .viz » dans main.css.
+{%- endcomment -%}
+{%- assign vz = include.p -%}
+<svg class="viz" viewBox="0 0 360 180" aria-hidden="true" focusable="false">
+{%- case vz.id -%}
+
+{%- when 'declic-serrurerie-cadulis-pennylane' -%}
+  <text class="viz-s" x="36" y="46">Avant</text><text class="viz-s viz-end" x="324" y="46">1 h par jour</text>
+  <rect class="viz-m" x="36" y="56" width="288" height="18" rx="9"/>
+  <text class="viz-g-t" x="36" y="112">Après</text><text class="viz-t" x="120" y="137">15 min</text>
+  <rect class="viz-track" x="36" y="122" width="288" height="18" rx="9"/><rect class="viz-g viz-grow" x="36" y="122" width="72" height="18" rx="9"/>
+
+{%- when 'velos-du-bassin-consolidation-caisses' -%}
+  {%- for i in (0..4) -%}{%- assign y = i | times: 30 | plus: 18 -%}{%- assign yc = y | plus: 12 -%}
+  <path class="viz-flow" d="M86 {{ yc }} C150 {{ yc }} 150 90 214 90"/>
+  <rect class="viz-box" x="38" y="{{ y }}" width="48" height="24" rx="6"/><path class="viz-line" d="M47 {{ yc }}h20"/><circle class="viz-b" cx="77" cy="{{ yc }}" r="2.5"/>
+  {%- endfor -%}
+  <rect class="viz-box viz-box--on" x="216" y="38" width="88" height="104" rx="12"/>
+  <path class="viz-line" d="M232 62h36M232 80h56M232 98h56M232 116h30"/>
+  <circle class="viz-g" cx="304" cy="138" r="16"/><path class="viz-check" d="m297 138 5 5 9-10"/>
+
+{%- when 'regie-de-l-eau-bordeaux' -%}
+  <g transform="rotate(-7 92 92)"><rect class="viz-paper" x="52" y="36" width="80" height="108" rx="5"/>
+  <path class="viz-ink" d="M64 56h36M64 72h56M64 86h56M64 100h40M64 124h22"/><path class="viz-pen" d="M94 126c5-10 8 6 12-2s6 4 12-3"/></g>
+  <path class="viz-flow" d="M150 90h54"/><path class="viz-head" d="m200 83 8 7-8 7"/>
+  <rect class="viz-box viz-box--on" x="224" y="20" width="78" height="140" rx="14"/><path class="viz-line" d="M254 30h18"/>
+  <rect class="viz-m" x="234" y="42" width="58" height="36" rx="6"/><path class="viz-line" d="m240 72 13-15 10 10 7-7 14 12"/><circle class="viz-b" cx="281" cy="52" r="3.5"/>
+  <path class="viz-line" d="M236 92h48M236 105h32"/><rect class="viz-g" x="234" y="124" width="58" height="22" rx="7"/><path class="viz-check" d="m256 135 5 5 9-10"/>
+
+{%- when 'fonroche-formation-power-bi' -%}
+  <path class="viz-track-l" d="M40 138H214"/>
+  {%- for i in (0..5) -%}{%- assign x = i | times: 32 | plus: 46 -%}
+  <circle class="viz-dot{% if i == 5 %} viz-dot--on{% endif %}" cx="{{ x }}" cy="138" r="9"/>
+  {%- endfor -%}
+  <text class="viz-t" x="36" y="74">6 demi-journées</text><text class="viz-s" x="36" y="96">sur leurs propres données</text>
+  <rect class="viz-box viz-box--on" x="236" y="44" width="92" height="104" rx="12"/>
+  <rect class="viz-b" x="250" y="104" width="12" height="28" rx="3"/><rect class="viz-b" x="268" y="92" width="12" height="40" rx="3"/><rect class="viz-b" x="286" y="98" width="12" height="34" rx="3"/><rect class="viz-g" x="304" y="80" width="12" height="52" rx="3"/><path class="viz-line" d="M250 62h34"/>
+
+{%- when 'uba-data-automation' -%}
+  <g transform="rotate(-9 62 50)"><rect class="viz-box" x="34" y="30" width="58" height="40" rx="7"/><path class="viz-line" d="M44 44h28M44 56h18"/></g>
+  <g transform="rotate(8 78 100)"><rect class="viz-box" x="60" y="80" width="58" height="40" rx="7"/><path class="viz-line" d="M70 94h34M70 106h22"/></g>
+  <g transform="rotate(-4 52 138)"><rect class="viz-box" x="24" y="124" width="58" height="36" rx="7"/><path class="viz-line" d="M34 138h20M34 149h34"/></g>
+  <path class="viz-flow" d="M98 46C140 46 140 90 176 90M122 100C150 100 150 90 176 90M86 142C142 142 142 90 176 90"/>
+  <rect class="viz-box viz-box--on" x="180" y="30" width="146" height="120" rx="12"/>
+  <rect class="viz-m" x="192" y="42" width="36" height="20" rx="5"/><rect class="viz-m" x="235" y="42" width="36" height="20" rx="5"/><rect class="viz-m" x="278" y="42" width="36" height="20" rx="5"/>
+  <path class="viz-area" d="M192 132 216 112 240 118 264 94 288 98 314 76V138H192Z"/><path class="viz-curve" d="M192 132 216 112 240 118 264 94 288 98 314 76"/><circle class="viz-g" cx="314" cy="76" r="4.5"/>
+
+{%- when 'active-square-resamania-zoho-crm' -%}
+  <text class="viz-s" x="36" y="32">Site 1</text><rect class="viz-box" x="36" y="40" width="82" height="40" rx="9"/><circle class="viz-b" cx="54" cy="60" r="7"/><path class="viz-line" d="M70 60h34"/>
+  <text class="viz-s" x="36" y="110">Site 2</text><rect class="viz-box" x="36" y="118" width="82" height="40" rx="9"/><circle class="viz-b" cx="54" cy="138" r="7"/><path class="viz-line" d="M70 138h34"/>
+  <path class="viz-flow" d="M120 60C166 60 166 90 206 90M120 138C166 138 166 90 206 90"/>
+  <rect class="viz-box viz-box--on" x="210" y="24" width="114" height="132" rx="12"/>
+  {%- for i in (0..3) -%}{%- assign y = i | times: 28 | plus: 48 -%}
+  <circle class="{% if i == 1 %}viz-g{% else %}viz-b{% endif %}" cx="230" cy="{{ y }}" r="7"/><path class="viz-line" d="M246 {{ y }}h{% cycle '56','42','60','36' %}"/>
+  {%- endfor -%}
+
+{%- when 'pilotage-bm-data' -%}
+  {%- assign noms = "Factures,Heures,Affaires,Banque" | split: "," -%}
+  {%- for n in noms -%}{%- assign y = forloop.index0 | times: 36 | plus: 20 -%}{%- assign yc = y | plus: 14 -%}{%- assign yt = y | plus: 19 -%}
+  <path class="viz-flow" d="M112 {{ yc }} C146 {{ yc }} 146 90 178 90"/>
+  <rect class="viz-box" x="28" y="{{ y }}" width="84" height="28" rx="8"/><text class="viz-n" x="70" y="{{ yt }}">{{ n }}</text>
+  {%- endfor -%}
+  <rect class="viz-box viz-box--on" x="182" y="26" width="148" height="106" rx="12"/><path class="viz-line" d="M256 134v16M232 152h48"/>
+  <rect class="viz-m" x="194" y="38" width="58" height="20" rx="5"/><rect class="viz-m" x="260" y="38" width="58" height="20" rx="5"/>
+  <path class="viz-area" d="M194 104 214 96 236 102 258 84 280 88 318 70V120H194Z"/><path class="viz-curve" d="M194 104 214 96 236 102 258 84 280 88 318 70"/><circle class="viz-g" cx="318" cy="70" r="4.5"/>
+
+{%- else -%}
+  {%- case vz.service -%}
+  {%- when 'migration' -%}
+  <path class="viz-box" d="M44 56v68c0 10 16 18 40 18s40-8 40-18V56"/><ellipse class="viz-box" cx="84" cy="56" rx="40" ry="16"/><path class="viz-line" d="M44 80c0 10 16 18 40 18s40-8 40-18M44 102c0 10 16 18 40 18s40-8 40-18"/>
+  <path class="viz-flow" d="M140 92h74"/><path class="viz-head" d="m210 85 8 7-8 7"/>
+  <path class="viz-box viz-box--on" d="M236 56v68c0 10 16 18 40 18s40-8 40-18V56"/><ellipse class="viz-box viz-box--on" cx="276" cy="56" rx="40" ry="16"/><path class="viz-line" d="M236 80c0 10 16 18 40 18s40-8 40-18"/><circle class="viz-g" cx="312" cy="134" r="16"/><path class="viz-check" d="m305 134 5 5 9-10"/>
+  {%- when 'reporting' -%}
+  <rect class="viz-box viz-box--on" x="62" y="22" width="236" height="136" rx="14"/>
+  <rect class="viz-m" x="78" y="38" width="62" height="26" rx="6"/><rect class="viz-m" x="149" y="38" width="62" height="26" rx="6"/><rect class="viz-m" x="220" y="38" width="62" height="26" rx="6"/>
+  <rect class="viz-b" x="80" y="110" width="14" height="32" rx="3"/><rect class="viz-b" x="102" y="96" width="14" height="46" rx="3"/><rect class="viz-b" x="124" y="104" width="14" height="38" rx="3"/><rect class="viz-g" x="146" y="84" width="14" height="58" rx="3"/>
+  <path class="viz-curve" d="M184 130 208 114 232 120 256 98 282 88"/><circle class="viz-g" cx="282" cy="88" r="4.5"/>
+  {%- else -%}
+  <rect class="viz-box" x="36" y="44" width="106" height="92" rx="12"/><path class="viz-line" d="M36 64h106M52 82h52M52 98h72M52 114h40"/><circle class="viz-b" cx="50" cy="54" r="3"/>
+  <path class="viz-flow" d="M148 78h64M212 104h-64"/><path class="viz-head" d="m206 71 8 7-8 7M154 97l-8 7 8 7"/>
+  <rect class="viz-box viz-box--on" x="218" y="44" width="106" height="92" rx="12"/><path class="viz-line" d="M218 64h106M234 82h72M234 98h48M234 114h60"/><circle class="viz-g" cx="232" cy="54" r="3"/>
+  {%- endcase -%}
+{%- endcase -%}
+</svg>

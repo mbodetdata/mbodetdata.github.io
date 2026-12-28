@@ -21,9 +21,7 @@
       </div>
       <div class="page-hero__right">
         <p class="svc-hero__sub">{{ d.subtitle }}</p>
-        <div class="lp-hero__cta">
-          <a href="{{ d.contact | relative_url }}#agenda" class="btn btn-gold btn-lg" data-track="cta-contact">{% include icons/agenda.html %}{{ site.data.global.booking.label }}</a>
-        </div>
+        {% include components/cta-contact.html url=d.contact %}
         {% if d.demo %}<p class="pro-hero__model">Envie de voir ? <a href="#exemple">Essayez un exemple</a></p>{% endif %}
       </div>
     </div>
@@ -97,7 +95,7 @@
         {% for item in d.faq %}
         <details class="lp-faq__item">
           <summary>{{ item.q }}</summary>
-          <div class="lp-faq__answer">{{ item.a }}</div>
+          <div class="lp-faq__answer">{% include avec-prix.html texte=item.a %}</div>
         </details>
         {% endfor %}
       </div>

@@ -65,7 +65,7 @@ Beaucoup de dirigeants m'arrivent avec "déjà des tableaux de bord". En y regar
 - Trop de chiffres, pas assez de conclusions
 - Des données auxquelles on ne fait pas vraiment confiance
 
-Un tableau de bord qui n'est pas utilisé quotidiennement est un tableau de bord qui ne fonctionne pas. **L'objectif n'est pas d'avoir un beau rapport, c'est de prendre de meilleures décisions plus vite.** Pour voir à quoi cela ressemble en vrai, voici [le tableau de bord que j'utilise pour ma propre entreprise](/portfolio/pilotage-bm-data.html).
+Un tableau de bord qui n'est pas utilisé quotidiennement est un tableau de bord qui ne fonctionne pas. **L'objectif n'est pas d'avoir un beau rapport, c'est de prendre de meilleures décisions plus vite.** Pour voir à quoi cela ressemble en vrai, voici [le tableau de bord que j'utilise pour ma propre entreprise](/realisations/pilotage-bm-data/).
 
 ## Les 5 questions à se poser avant de choisir ses indicateurs
 
@@ -121,11 +121,11 @@ Un conseil : pour chaque indicateur retenu, **écrivez la définition noir sur b
 
 Les grands indicateurs se retrouvent partout, mais chaque métier a ses priorités.
 
-**Commerce et magasins :** chiffre d'affaires par magasin et par jour, panier moyen, nombre de tickets, taux de marge par famille de produits, rotation des stocks. Chez [Les Vélos du Bassin](/portfolio/velos-du-bassin-consolidation-caisses.html), le premier enjeu était tout simplement de réunir chaque jour les ventes des 5 magasins au même endroit.
+**Commerce et magasins :** chiffre d'affaires par magasin et par jour, panier moyen, nombre de tickets, taux de marge par famille de produits, rotation des stocks. Chez [Les Vélos du Bassin](/realisations/velos-du-bassin-consolidation-caisses/), le premier enjeu était tout simplement de réunir chaque jour les ventes des 5 magasins au même endroit.
 
 **Artisans et entreprises du bâtiment :** taux de transformation des devis, marge par chantier (prévue contre réalisée), heures passées par chantier, encours clients. Pour beaucoup d'artisans, l'encours et la trésorerie à 30 jours sont plus vitaux que le chiffre d'affaires.
 
-**Services et prestations :** taux d'occupation des équipes, chiffre d'affaires par client, délai de facturation après intervention, délai moyen de paiement. Chez [UBA](/portfolio/uba-data-automation.html), dans les services financiers, l'indicateur central était la trésorerie : elle se lit désormais dans une vue consolidée, alimentée automatiquement plutôt que reconstituée à partir de plusieurs fichiers Excel.
+**Services et prestations :** taux d'occupation des équipes, chiffre d'affaires par client, délai de facturation après intervention, délai moyen de paiement. Chez [UBA](/realisations/uba-data-automation/), dans les services financiers, l'indicateur central était la trésorerie : elle se lit désormais dans une vue consolidée, alimentée automatiquement plutôt que reconstituée à partir de plusieurs fichiers Excel.
 
 **Logistique, support et opérations :** volumes traités, délais, taux de service, tickets en retard. C'est typiquement ce qu'on affiche en direct sur un écran, pour réagir dans l'heure plutôt qu'à la fin du mois.
 
